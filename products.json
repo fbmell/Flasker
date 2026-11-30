@@ -1,5 +1,5 @@
 {
- "_comment": "Produktliste. Fjern et produkt ved at slette dets objekt. 'match' bruges af scraperne (scrape/match.js): alle 'must'-mønstre skal findes og ingen 'not'-mønstre i det normaliserede produktnavn (små bogstaver, æ->ae, ø->o, å->a, accenter og apostroffer fjernet). Mønstre er regulære udtryk.",
+ "_comment": "Produktliste. Fjern et produkt ved at slette dets objekt. 'match' bruges af scraperne (scrape/match.js): alle 'must'-mønstre skal findes og ingen 'not'-mønstre i det normaliserede produktnavn (små bogstaver, æ->ae, ø->o, å->a, accenter og apostroffer fjernet). Mønstre er regulære udtryk. size_cl er standardstørrelsen; alt_sizes_cl er andre størrelser, der også accepteres (vises med butikkens størrelse).",
  "default_size_cl": 70,
  "products": [
   {
@@ -1267,7 +1267,7 @@
    "id": "hennessy-vs",
    "name": "Hennessy VS",
    "brand": "Hennessy",
-   "category": "Cognac",
+   "category": "Cognac & brandy",
    "size_cl": 70,
    "aliases": [
     "hennessy",
@@ -1295,7 +1295,7 @@
    "id": "remy-vsop",
    "name": "Rémy Martin VSOP",
    "brand": "Rémy Martin",
-   "category": "Cognac",
+   "category": "Cognac & brandy",
    "size_cl": 70,
    "aliases": [
     "remy",
@@ -1322,7 +1322,7 @@
    "id": "jose-cuervo",
    "name": "Jose Cuervo Especial Gold",
    "brand": "Jose Cuervo",
-   "category": "Tequila",
+   "category": "Tequila & mezcal",
    "size_cl": 70,
    "aliases": [
     "cuervo",
@@ -1350,7 +1350,7 @@
    "id": "patron-silver",
    "name": "Patrón Silver",
    "brand": "Patrón",
-   "category": "Tequila",
+   "category": "Tequila & mezcal",
    "size_cl": 70,
    "aliases": [
     "patron",
@@ -1374,6 +1374,896 @@
      "citronge"
     ]
    }
+  },
+  {
+   "id": "wild-turkey-101",
+   "name": "Wild Turkey 101",
+   "brand": "Wild Turkey",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "wild turkey",
+    "wt 101"
+   ],
+   "match": {
+    "query": "wild turkey 101",
+    "must": [
+     "wild turkey",
+     "\\b101\\b"
+    ],
+    "not": [
+     "rare breed",
+     "longbranch",
+     "kentucky spirit",
+     "rye",
+     "master",
+     "\\b(8|12|13|17)\\b"
+    ]
+   }
+  },
+  {
+   "id": "bulleit-rye",
+   "name": "Bulleit 95 Rye",
+   "brand": "Bulleit",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "bulleit rye",
+    "95 rye",
+    "rye whiskey"
+   ],
+   "match": {
+    "query": "bulleit rye",
+    "must": [
+     "bulleit",
+     "\\brye\\b"
+    ],
+    "not": [
+     "\\b(10|12)\\b",
+     "cocktail",
+     "frontier",
+     "smash",
+     "single barrel",
+     "cask strength"
+    ]
+   }
+  },
+  {
+   "id": "stauning-rye",
+   "name": "Stauning Rye",
+   "brand": "Stauning",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "stauning",
+    "dansk rye"
+   ],
+   "match": {
+    "query": "stauning rye",
+    "must": [
+     "stauning",
+     "\\brye\\b|r y e"
+    ],
+    "not": [
+     "sherry",
+     "limited",
+     "single cask",
+     "port",
+     "kaos",
+     "bastard",
+     "edition",
+     "private",
+     "cask finish",
+     "high five",
+     "rum",
+     "smoke"
+    ]
+   },
+   "alt_sizes_cl": [
+    50
+   ]
+  },
+  {
+   "id": "pierre-ferrand-1840",
+   "name": "Pierre Ferrand 1840 Original Formula",
+   "brand": "Pierre Ferrand",
+   "category": "Cognac & brandy",
+   "size_cl": 70,
+   "aliases": [
+    "ferrand 1840",
+    "1840 cognac"
+   ],
+   "match": {
+    "query": "ferrand 1840",
+    "must": [
+     "ferrand",
+     "1840"
+    ],
+    "not": []
+   }
+  },
+  {
+   "id": "boulard-pays-dauge",
+   "name": "Boulard Calvados Pays d'Auge",
+   "brand": "Boulard",
+   "category": "Cognac & brandy",
+   "size_cl": 70,
+   "aliases": [
+    "boulard",
+    "calvados",
+    "pays d auge"
+   ],
+   "match": {
+    "query": "boulard calvados",
+    "must": [
+     "boulard"
+    ],
+    "not": [
+     "vsop",
+     "\\bxo\\b",
+     "x o",
+     "extra",
+     "1er cru",
+     "\\b(12|15|18|20)\\b",
+     "hors d age",
+     "auguste",
+     "cidre",
+     "cider"
+    ]
+   }
+  },
+  {
+   "id": "tanqueray-ten",
+   "name": "Tanqueray No. Ten",
+   "brand": "Tanqueray",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "tanqueray 10",
+    "no ten",
+    "tanqueray no 10"
+   ],
+   "match": {
+    "query": "tanqueray ten",
+    "must": [
+     "tanqueray",
+     "\\b(ten|10)\\b"
+    ],
+    "not": [
+     "sevilla",
+     "rangpur",
+     "0 0",
+     "alkoholfri",
+     "tonic"
+    ]
+   }
+  },
+  {
+   "id": "plymouth",
+   "name": "Plymouth Gin",
+   "brand": "Plymouth",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "plymouth original"
+   ],
+   "match": {
+    "query": "plymouth gin",
+    "must": [
+     "plymouth"
+    ],
+    "not": [
+     "navy",
+     "sloe",
+     "strength",
+     "fruit cup"
+    ]
+   }
+  },
+  {
+   "id": "elg-gin-1",
+   "name": "Elg Gin No. 1",
+   "brand": "Elg",
+   "category": "Gin",
+   "size_cl": 50,
+   "aliases": [
+    "elg",
+    "elg no 1",
+    "dansk gin"
+   ],
+   "match": {
+    "query": "elg gin",
+    "must": [
+     "\\belg\\b",
+     "\\b(no|nr)\\s?1\\b"
+    ],
+    "not": [
+     "\\b(no|nr)\\s?[02-9]",
+     "navy"
+    ]
+   },
+   "alt_sizes_cl": [
+    70
+   ]
+  },
+  {
+   "id": "ketel-one",
+   "name": "Ketel One Vodka",
+   "brand": "Ketel One",
+   "category": "Vodka",
+   "size_cl": 70,
+   "aliases": [
+    "ketel 1",
+    "ketel"
+   ],
+   "match": {
+    "query": "ketel one",
+    "must": [
+     "ketel"
+    ],
+    "not": [
+     "citroen",
+     "oranje",
+     "botanical",
+     "peach",
+     "cucumber",
+     "grapefruit"
+    ]
+   }
+  },
+  {
+   "id": "linie",
+   "name": "Linie Aquavit",
+   "brand": "Linie",
+   "category": "Akvavit & bitter",
+   "size_cl": 70,
+   "aliases": [
+    "linie akvavit",
+    "linie aquavit"
+   ],
+   "match": {
+    "query": "linie aquavit",
+    "must": [
+     "\\blinie\\b"
+    ],
+    "not": [
+     "double cask",
+     "sherry",
+     "madeira",
+     "tawny",
+     "cask finish"
+    ]
+   }
+  },
+  {
+   "id": "planteray-3-stars",
+   "name": "Planteray 3 Stars (Plantation)",
+   "brand": "Planteray",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "plantation 3 stars",
+    "3 stars",
+    "hvid rom"
+   ],
+   "match": {
+    "query": "planteray 3 stars",
+    "must": [
+     "planteray|plantation",
+     "3 stars|three stars|3 star"
+    ],
+    "not": [
+     "\\b(1|5|20)\\b",
+     "cut",
+     "original dark"
+    ]
+   }
+  },
+  {
+   "id": "appleton-signature",
+   "name": "Appleton Estate Signature",
+   "brand": "Appleton Estate",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "appleton signature blend",
+    "appleton"
+   ],
+   "match": {
+    "query": "appleton signature",
+    "must": [
+     "appleton",
+     "signature"
+    ],
+    "not": [
+     "\\b(8|12|15|21)\\b"
+    ]
+   }
+  },
+  {
+   "id": "planteray-original-dark",
+   "name": "Planteray Original Dark (Plantation)",
+   "brand": "Planteray",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "plantation original dark",
+    "plantation dark"
+   ],
+   "match": {
+    "query": "planteray original dark",
+    "must": [
+     "planteray|plantation",
+     "original dark"
+    ],
+    "not": [
+     "overproof",
+     "o f t d",
+     "oftd"
+    ]
+   }
+  },
+  {
+   "id": "el-dorado-12",
+   "name": "El Dorado 12 år",
+   "brand": "El Dorado",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "el dorado",
+    "demerara"
+   ],
+   "match": {
+    "query": "el dorado 12",
+    "must": [
+     "el dorado",
+     "\\b12\\b"
+    ],
+    "not": [
+     "\\b(3|5|8|15|21|25)\\b"
+    ]
+   }
+  },
+  {
+   "id": "planteray-oftd",
+   "name": "Planteray O.F.T.D. Overproof (Plantation)",
+   "brand": "Planteray",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "oftd",
+    "plantation oftd",
+    "overproof"
+   ],
+   "match": {
+    "query": "oftd",
+    "must": [
+     "planteray|plantation",
+     "o f t d|oftd|old fashioned traditional"
+    ],
+    "not": []
+   }
+  },
+  {
+   "id": "olmeca-altos-plata",
+   "name": "Olmeca Altos Plata",
+   "brand": "Olmeca Altos",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "olmeca altos",
+    "altos plata",
+    "altos blanco"
+   ],
+   "match": {
+    "query": "olmeca altos plata",
+    "must": [
+     "altos"
+    ],
+    "not": [
+     "reposado",
+     "anejo"
+    ]
+   }
+  },
+  {
+   "id": "espolon-reposado",
+   "name": "Espolòn Reposado",
+   "brand": "Espolòn",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "espolon"
+   ],
+   "match": {
+    "query": "espolon reposado",
+    "must": [
+     "espolon",
+     "reposado"
+    ],
+    "not": [
+     "anejo",
+     "blanco"
+    ]
+   }
+  },
+  {
+   "id": "del-maguey-vida",
+   "name": "Del Maguey Vida Mezcal",
+   "brand": "Del Maguey",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "vida mezcal",
+    "mezcal",
+    "del maguey"
+   ],
+   "match": {
+    "query": "del maguey vida",
+    "must": [
+     "maguey",
+     "vida"
+    ],
+    "not": [
+     "de muertos",
+     "puebla"
+    ]
+   }
+  },
+  {
+   "id": "carpano-antica",
+   "name": "Carpano Antica Formula",
+   "brand": "Carpano",
+   "category": "Vermouth & aperitif",
+   "size_cl": 100,
+   "aliases": [
+    "antica formula",
+    "sød vermouth"
+   ],
+   "match": {
+    "query": "carpano antica formula",
+    "must": [
+     "carpano",
+     "antica"
+    ],
+    "not": [
+     "punt e mes"
+    ]
+   }
+  },
+  {
+   "id": "martini-rosso",
+   "name": "Martini Rosso",
+   "brand": "Martini",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "martini",
+    "rød vermouth"
+   ],
+   "match": {
+    "query": "martini rosso",
+    "must": [
+     "martini",
+     "rosso"
+    ],
+    "not": [
+     "riserva",
+     "speciale",
+     "rubino",
+     "floreale",
+     "fiero",
+     "bitter",
+     "vibrante",
+     "spritz",
+     "alkoholfri",
+     "0 0",
+     "fiero"
+    ]
+   },
+   "alt_sizes_cl": [
+    70,
+    100
+   ]
+  },
+  {
+   "id": "dolin-dry",
+   "name": "Dolin Dry Vermouth",
+   "brand": "Dolin",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "dolin",
+    "tør vermouth"
+   ],
+   "match": {
+    "query": "dolin dry",
+    "must": [
+     "dolin",
+     "dry"
+    ],
+    "not": [
+     "blanc",
+     "rouge",
+     "genepy"
+    ]
+   }
+  },
+  {
+   "id": "noilly-prat",
+   "name": "Noilly Prat Original Dry",
+   "brand": "Noilly Prat",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "noilly",
+    "tør vermouth"
+   ],
+   "match": {
+    "query": "noilly prat",
+    "must": [
+     "noilly"
+    ],
+    "not": [
+     "rouge",
+     "ambre",
+     "amber"
+    ]
+   }
+  },
+  {
+   "id": "cocchi-americano",
+   "name": "Cocchi Americano",
+   "brand": "Cocchi",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "cocchi"
+   ],
+   "match": {
+    "query": "cocchi americano",
+    "must": [
+     "cocchi",
+     "americano"
+    ],
+    "not": [
+     "rosa",
+     "rosso",
+     "vermouth"
+    ]
+   }
+  },
+  {
+   "id": "lillet-blanc",
+   "name": "Lillet Blanc",
+   "brand": "Lillet",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "lillet"
+   ],
+   "match": {
+    "query": "lillet blanc",
+    "must": [
+     "lillet"
+    ],
+    "not": [
+     "rose",
+     "rouge",
+     "spritz",
+     "tonic"
+    ]
+   }
+  },
+  {
+   "id": "ferrand-dry-curacao",
+   "name": "Pierre Ferrand Dry Curaçao",
+   "brand": "Pierre Ferrand",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "dry curacao",
+    "ferrand curacao"
+   ],
+   "match": {
+    "query": "ferrand dry curacao",
+    "must": [
+     "ferrand",
+     "curacao"
+    ],
+    "not": []
+   },
+   "alt_sizes_cl": [
+    50
+   ]
+  },
+  {
+   "id": "luxardo-maraschino",
+   "name": "Luxardo Maraschino",
+   "brand": "Luxardo",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "maraschino"
+   ],
+   "match": {
+    "query": "luxardo maraschino",
+    "must": [
+     "luxardo",
+     "maraschino"
+    ],
+    "not": [
+     "cherries",
+     "kirsch",
+     "kirsebaer",
+     "cherry"
+    ]
+   },
+   "alt_sizes_cl": [
+    50
+   ]
+  },
+  {
+   "id": "chartreuse-green",
+   "name": "Chartreuse Verte (grøn)",
+   "brand": "Chartreuse",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "chartreuse",
+    "grøn chartreuse",
+    "green chartreuse"
+   ],
+   "match": {
+    "query": "chartreuse verte",
+    "must": [
+     "chartreuse",
+     "verte|green|gron"
+    ],
+    "not": [
+     "jaune",
+     "yellow",
+     "\\bgul\\b",
+     "v e p",
+     "vep",
+     "1605",
+     "met"
+    ]
+   }
+  },
+  {
+   "id": "benedictine",
+   "name": "Bénédictine D.O.M.",
+   "brand": "Bénédictine",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "benedictine dom"
+   ],
+   "match": {
+    "query": "benedictine",
+    "must": [
+     "benedictine"
+    ],
+    "not": [
+     "b b",
+     "single cask"
+    ]
+   }
+  },
+  {
+   "id": "amaro-nonino",
+   "name": "Amaro Nonino Quintessentia",
+   "brand": "Nonino",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "nonino"
+   ],
+   "match": {
+    "query": "amaro nonino",
+    "must": [
+     "nonino",
+     "amaro"
+    ],
+    "not": []
+   }
+  },
+  {
+   "id": "fernet-branca",
+   "name": "Fernet-Branca",
+   "brand": "Fernet-Branca",
+   "category": "Akvavit & bitter",
+   "size_cl": 70,
+   "aliases": [
+    "fernet"
+   ],
+   "match": {
+    "query": "fernet branca",
+    "must": [
+     "fernet",
+     "branca"
+    ],
+    "not": [
+     "menta"
+    ]
+   }
+  },
+  {
+   "id": "st-germain",
+   "name": "St-Germain",
+   "brand": "St-Germain",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "hyldeblomstlikør",
+    "elderflower",
+    "st germain"
+   ],
+   "match": {
+    "query": "st germain",
+    "must": [
+     "germain"
+    ],
+    "not": []
+   },
+   "alt_sizes_cl": [
+    50
+   ]
+  },
+  {
+   "id": "chambord",
+   "name": "Chambord",
+   "brand": "Chambord",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "hindbærlikør",
+    "raspberry"
+   ],
+   "match": {
+    "query": "chambord",
+    "must": [
+     "chambord"
+    ],
+    "not": []
+   },
+   "alt_sizes_cl": [
+    50
+   ]
+  },
+  {
+   "id": "bols-blue",
+   "name": "Bols Blue Curaçao",
+   "brand": "Bols",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "blue curacao",
+    "isbjørn"
+   ],
+   "match": {
+    "query": "bols blue",
+    "must": [
+     "bols",
+     "blue"
+    ],
+    "not": []
+   }
+  },
+  {
+   "id": "pernod-absinthe",
+   "name": "Pernod Absinthe",
+   "brand": "Pernod",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "absint",
+    "absinthe"
+   ],
+   "match": {
+    "query": "pernod absinthe",
+    "must": [
+     "pernod",
+     "absint"
+    ],
+    "not": []
+   }
+  },
+  {
+   "id": "angostura-aromatic",
+   "name": "Angostura Aromatic Bitters",
+   "brand": "Angostura",
+   "category": "Bitters",
+   "size_cl": 20,
+   "aliases": [
+    "angostura",
+    "aromatic bitters"
+   ],
+   "match": {
+    "query": "angostura aromatic bitters",
+    "must": [
+     "angostura",
+     "aromatic|bitters|bitter"
+    ],
+    "not": [
+     "orange",
+     "cocoa",
+     "\\brum\\b",
+     "\\brom\\b",
+     "1824",
+     "1787",
+     "1919",
+     "dark",
+     "reserva",
+     "no 1",
+     "amaro",
+     "\\b7\\b",
+     "cask"
+    ]
+   }
+  },
+  {
+   "id": "angostura-orange",
+   "name": "Angostura Orange Bitters",
+   "brand": "Angostura",
+   "category": "Bitters",
+   "size_cl": 10,
+   "aliases": [
+    "orange bitters"
+   ],
+   "match": {
+    "query": "angostura orange bitters",
+    "must": [
+     "angostura",
+     "orange"
+    ],
+    "not": []
+   }
+  },
+  {
+   "id": "peychauds",
+   "name": "Peychaud's Bitters",
+   "brand": "Peychaud's",
+   "category": "Bitters",
+   "size_cl": 14.8,
+   "aliases": [
+    "peychaud"
+   ],
+   "match": {
+    "query": "peychauds bitters",
+    "must": [
+     "peychaud"
+    ],
+    "not": [
+     "aperitivo"
+    ]
+   },
+   "alt_sizes_cl": [
+    15
+   ]
+  },
+  {
+   "id": "fee-black-walnut",
+   "name": "Fee Brothers Black Walnut Bitters",
+   "brand": "Fee Brothers",
+   "category": "Bitters",
+   "size_cl": 15,
+   "aliases": [
+    "black walnut"
+   ],
+   "match": {
+    "query": "fee brothers black walnut",
+    "must": [
+     "fee",
+     "walnut"
+    ],
+    "not": []
+   },
+   "alt_sizes_cl": [
+    14.8,
+    14.2
+   ]
   }
  ]
 }

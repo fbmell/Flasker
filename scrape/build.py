@@ -4,7 +4,7 @@ Indholdet af en dist-fil indsættes i javascript_tool i den indbyggede browser p
 import json, pathlib, sys
 root = pathlib.Path(__file__).resolve().parent.parent
 prods = json.load(open(root / "products.json", encoding="utf-8"))["products"]
-rules = [[p["id"], p["match"]["query"], p["match"]["must"], p["match"]["not"], p.get("size_cl", 70), p["brand"].lower().replace("'", "")] for p in prods]
+rules = [[p["id"], p["match"]["query"], p["match"]["must"], p["match"]["not"], [p.get("size_cl", 70)] + p.get("alt_sizes_cl", []), p["brand"].lower().replace("'", "")] for p in prods]
 head = "window.RULES = " + json.dumps(rules, ensure_ascii=False, separators=(",", ":")) + ";\n"
 match = (root / "scrape" / "match.js").read_text(encoding="utf-8")
 dist = root / "scrape" / "dist"; dist.mkdir(exist_ok=True)

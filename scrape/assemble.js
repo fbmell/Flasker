@@ -8,7 +8,7 @@ const path = require('path');
 const root = path.join(__dirname, '..');
 global.window = global;
 const prods = JSON.parse(fs.readFileSync(path.join(root, 'products.json'), 'utf8')).products;
-global.RULES = prods.map(p => [p.id, p.match.query, p.match.must, p.match.not, p.size_cl || 70, p.brand.toLowerCase()]);
+global.RULES = prods.map(p => [p.id, p.match.query, p.match.must, p.match.not, [p.size_cl || 70, ...(p.alt_sizes_cl || [])], p.brand.toLowerCase()]);
 eval(fs.readFileSync(path.join(__dirname, 'match.js'), 'utf8'));
 const shops = JSON.parse(fs.readFileSync(path.join(root, 'shops.json'), 'utf8')).shops;
 const date = process.argv[2] || new Date().toISOString().slice(0, 10);
