@@ -19,7 +19,9 @@
      "johnnie walker",
      "red"
     ],
-    "not": []
+    "not": [
+     "soul"
+    ]
    }
   },
   {
@@ -46,7 +48,8 @@
      "ruby",
      "blue",
      "gold",
-     "green"
+     "green",
+     "origin"
     ]
    }
   },
@@ -96,7 +99,11 @@
      "brasil",
      "passion",
      "light",
-     "barrel"
+     "barrel",
+     "kiss",
+     "gorillaz",
+     "miltonduff",
+     "queen"
     ]
    }
   },
@@ -167,7 +174,8 @@
      "ice",
      "sherry",
      "perpetual",
-     "bourbon"
+     "bourbon",
+     "triple oak"
     ]
    }
   },
@@ -344,7 +352,9 @@
      "cold brew",
      "gold",
      "bow street",
-     "distillery edition"
+     "distillery edition",
+     "single pot",
+     "pot still"
     ]
    }
   },
@@ -424,7 +434,8 @@
      "fire",
      "cola",
      "highball",
-     "choice"
+     "choice",
+     "sunshine"
     ]
    }
   },
@@ -477,7 +488,8 @@
      "\\b101\\b",
      "private",
      "wood finish",
-     "kentucky mule"
+     "kentucky mule",
+     "cellar"
     ]
    }
   },
@@ -559,7 +571,13 @@
      "macphail",
      "hindbaer",
      "passionsfrugt",
-     "jordbaer"
+     "jordbaer",
+     "tropical",
+     "passionfruit",
+     "shimmer",
+     "berry",
+     "black bottle",
+     "graham"
     ]
    }
   },
@@ -591,7 +609,10 @@
      "blackcurrant",
      "lovage",
      "tonic",
-     "nordic"
+     "nordic",
+     "aperitivo",
+     "grapefruit",
+     "pink"
     ]
    }
   },
@@ -608,7 +629,8 @@
    "match": {
     "query": "bombay sapphire",
     "must": [
-     "bombay"
+     "bombay",
+     "sapphire"
     ],
     "not": [
      "bramble",
@@ -618,7 +640,9 @@
      "sunset",
      "tonic",
      "dry gin original",
-     "original"
+     "original",
+     "premium cru",
+     "murcian"
     ]
    }
   },
@@ -694,7 +718,10 @@
     ],
     "not": [
      "capri",
-     "tonic"
+     "tonic",
+     "fuori",
+     "costiera",
+     "25zero14"
     ]
    }
   },
@@ -728,7 +755,8 @@
      "mango",
      "pineapple",
      "1671",
-     "100"
+     "100",
+     "alkoholfri"
     ]
    }
   },
@@ -767,7 +795,11 @@
      "\\b10\\b",
      "añejo",
      "anejo",
-     "caribbean"
+     "caribbean",
+     "passionfruit",
+     "tropical",
+     "facundo",
+     "glow"
     ]
    }
   },
@@ -867,7 +899,10 @@
      "gold",
      "white",
      "coffee",
-     "cola"
+     "cola",
+     "black label",
+     "unknown deep",
+     "survivor"
     ]
    }
   },
@@ -916,7 +951,12 @@
      "sense",
      "espresso",
      "sparkling",
-     "comeback"
+     "comeback",
+     "vanille",
+     "tabasco",
+     "pear",
+     "kaws",
+     "passion"
     ]
    }
   },
@@ -956,7 +996,10 @@
      "zero",
      "berry",
      "pineapple",
-     "watermelon"
+     "watermelon",
+     "peach",
+     "miami",
+     "\\bmix\\b"
     ]
    }
   },
@@ -1113,7 +1156,9 @@
      "cookie",
      "churro",
      "flavours",
-     "pumpkin"
+     "pumpkin",
+     "birthday",
+     "cake"
     ]
    }
   },
@@ -1161,7 +1206,9 @@
      "noir",
      "blood orange",
      "fizz",
-     "spritz"
+     "spritz",
+     "spicy",
+     "krydret"
     ]
    }
   },
@@ -1187,7 +1234,11 @@
      "horchata",
      "blanco",
      "negro",
-     "coffee"
+     "coffee",
+     "caramel",
+     "cookie",
+     "creme",
+     "brulee"
     ]
    }
   },
@@ -1314,7 +1365,9 @@
      "club",
      "mature cask",
      "tercet",
-     "louis"
+     "louis",
+     "\\bst remy",
+     "saint remy"
     ]
    }
   },
@@ -1456,12 +1509,14 @@
      "cask finish",
      "high five",
      "rum",
-     "smoke"
+     "smoke",
+     "barley",
+     "batch",
+     "juni",
+     "march",
+     "\\b20[12]\\d\\b"
     ]
-   },
-   "alt_sizes_cl": [
-    50
-   ]
+   }
   },
   {
    "id": "pierre-ferrand-1840",
@@ -1599,7 +1654,8 @@
    "match": {
     "query": "ketel one",
     "must": [
-     "ketel"
+     "ketel",
+     "vodka"
     ],
     "not": [
      "citroen",
@@ -1607,7 +1663,12 @@
      "botanical",
      "peach",
      "cucumber",
-     "grapefruit"
+     "grapefruit",
+     "orange",
+     "citron",
+     "jong",
+     "jenever",
+     "signature"
     ]
    }
   },
@@ -1631,7 +1692,8 @@
      "sherry",
      "madeira",
      "tawny",
-     "cask finish"
+     "cask finish",
+     "jule"
     ]
    }
   },
@@ -1860,11 +1922,7 @@
      "0 0",
      "fiero"
     ]
-   },
-   "alt_sizes_cl": [
-    70,
-    100
-   ]
+   }
   },
   {
    "id": "dolin-dry",
@@ -1971,11 +2029,10 @@
      "ferrand",
      "curacao"
     ],
-    "not": []
-   },
-   "alt_sizes_cl": [
-    50
-   ]
+    "not": [
+     "yuzu"
+    ]
+   }
   },
   {
    "id": "luxardo-maraschino",
@@ -1996,12 +2053,10 @@
      "cherries",
      "kirsch",
      "kirsebaer",
-     "cherry"
+     "cherry",
+     "fruit"
     ]
-   },
-   "alt_sizes_cl": [
-    50
-   ]
+   }
   },
   {
    "id": "chartreuse-green",
@@ -2103,13 +2158,10 @@
    "match": {
     "query": "st germain",
     "must": [
-     "germain"
+     "\\b(st|saint|sankt) germain\\b"
     ],
     "not": []
-   },
-   "alt_sizes_cl": [
-    50
-   ]
+   }
   },
   {
    "id": "chambord",
@@ -2127,10 +2179,7 @@
      "chambord"
     ],
     "not": []
-   },
-   "alt_sizes_cl": [
-    50
-   ]
+   }
   },
   {
    "id": "bols-blue",
@@ -2199,7 +2248,9 @@
      "no 1",
      "amaro",
      "\\b7\\b",
-     "cask"
+     "cask",
+     "200",
+     "anniversary"
     ]
    }
   },

@@ -1,0 +1,55 @@
+monkey-shoulder|281.06||1|70|https://bottlehero.dk/products/monkey-shoulder-whisky|Monkey Shoulder Whisky 70 cl [70 cl] – Monkey Shoulder
+talisker-10|519||1|70|https://bottlehero.dk/products/talisker-islay-10-ar-70-cl-458|Talisker Islay 10 År 70 cl, 45,8 % [70 cl] – Tallisker Destillery
+laphroaig-10|429||1|70|https://bottlehero.dk/products/laphroaig-10-ar-single-malt-whisky-70cl-40|Laphroaig 10 år Single Malt Whisky 70cl 40% [70 cl] – Laphroaig
+laphroaig-10|469.06||1||https://bottlehero.dk/products/laphroaig-10-years-single-malt-40|Laphroaig 10 Years Single Malt 40% – Laphroaig
+lagavulin-16|1149||1|70|https://bottlehero.dk/products/lagavulin-16-ar-single-malt-whisky-70cl-43|Lagavulin 16 år Single Malt Whisky 70cl 43% [70 cl] – Lagavulin Distillery
+highland-park-12|399||1||https://bottlehero.dk/products/highland-park-single-malt-12-yo-40|Highland Park Single Malt 12 YO 40% – Highland Park
+highland-park-12|422.06||1||https://bottlehero.dk/products/highland-park-12-years-old|Highland Park 12 års Viking Honour – Highland Park
+jack-daniels|269||1||https://bottlehero.dk/products/jack-daniels-old-no-tennessee-whiskey-40|Jack Daniels Old no. Tennessee Whiskey 40% – Jack Daniels
+jim-beam|235||1||https://bottlehero.dk/products/jim-beam-bourbon-whiskey|Jim Beam Bourbon Whiskey – Jim Beam
+bulleit|349||1|70|https://bottlehero.dk/products/bulleit-bourbon-kentucky-straight-bourbon-whisky-70cl-45|Bulleit Bourbon Kentucky Straight Bourbon Whisky 70cl 45% [70 cl] – Østerbro Vin & Spiritus
+bulleit-rye|399||1||https://bottlehero.dk/products/bulleit-95-rye-small-batch-american-whiskey-45|Bulleit 95 Rye Small Batch American Whiskey 45% – Bulleit
+makers-mark|299||1||https://bottlehero.dk/products/makers-mark-kentucky-straight-bourbon-whisky-45|Makers Mark Kentucky Straight Bourbon Whisky 45% – Maker’s Mark Distillery
+buffalo-trace|349||1||https://bottlehero.dk/products/buffalo-trace-kentucky-straight-bourbon-40|Buffalo Trace Kentucky Straight Bourbon 40% – Buffalo Trace
+woodford-reserve|399||1|70|https://bottlehero.dk/products/woodford-reserve-kentucky-straight-bourbon-whiskey-43-2-70cl|Woodford Reserve Kentucky Straight Bourbon Whiskey 43,2% 70cl [70 cl] – Woodford
+hendricks|379||1||https://bottlehero.dk/products/hendricks-gin|Hendricks Gin – Hendricks
+beefeater|179.1||1||https://bottlehero.dk/products/beefeater-distillery-beefeater-london-dry-gin|Beefeater Distillery, Beefeater London dry Gin – Beefeater Distillery
+gin-mare|360||1|70|https://bottlehero.dk/products/gin-mare-070l|Gin Mare 0.70L [70 cl] – Gin Mare
+gin-mare|375||1|70|https://bottlehero.dk/products/25zero14-gin-mare-fuori-costiera-07l|25Zero14 Gin Mare Fuori Costiera 0.7L [70 cl] – Bottle Hero
+havana-3|161.1||1||https://bottlehero.dk/products/ronera-de-santa-cruz-del-norte-ron-havana-club-anejo-3-anos|Ronera de Santa Cruz del Norte, Ron Havana Club Añejo 3 Años – Havana Club
+havana-7|251.1||1|70|https://bottlehero.dk/products/ronera-de-santa-cruz-del-norte-ron-havana-club-anejo-7-anos-dark|Ronera de Santa Cruz del Norte, Ron Havana Club Añejo 7 Años Dark [70 cl] – Havana Club
+grey-goose|345||1|70|https://bottlehero.dk/products/grey-goose-vodka-original-07l|Grey Goose Vodka Original 0.7L [70 cl] – Grey Goose
+smirnoff|179||1|70|https://bottlehero.dk/products/smirnoff-vodka-smirnoff-no-21-vodka-red|Smirnoff Vodka, Smirnoff No. 21 Vodka Red [70 cl] – Smirnoff
+baileys|83.85||1||https://bottlehero.dk/products/baileys-irish-cream|Baileys, Irish Cream – Bottle Hero
+kahlua|83.85||1||https://bottlehero.dk/products/kahlua-70-ctl-20|Kahlua - 70 ctl., 20% – Bottle Hero
+kahlua|211.5||1|70|https://bottlehero.dk/products/kahlua-70-cl|Kahlua 70 cl. [70 cl] – Kahlua
+cointreau|319||1|70|https://bottlehero.dk/products/cointreau-liqeuer-40-70cl|Cointreau Liqeuer 40% 70cl [70 cl] – Rémy Cointreau
+disaronno|239||1|70|https://bottlehero.dk/products/amaretto-disaronno-originale-28-70cl|Amaretto Disaronno Originale 28% 70cl [70 cl] – Disaronno
+aperol|84.47||1||https://bottlehero.dk/products/aperol-bitter-aperitivo-barbero-1891-11|Aperol Bitter Aperitivo, Barbero 1891, 11% – Bottle Hero
+campari|235||1|70|https://bottlehero.dk/products/campari-bitter-25|Campari bitter 25%, 70cl [70 cl] – Campari
+hennessy-vs|420||1|70|https://bottlehero.dk/products/hennessy-cognac-very-special-07l|Hennessy Cognac Very Special 0.7L [70 cl] – Hennessy
+jose-cuervo|275||1|70|https://bottlehero.dk/products/jose-cuervo-especial-gold-tequila-mexico-38-70-cl|Jose Cuervo Especial Gold Tequila Mexico 38% 70 cl [70 cl] – José Cuervo
+wild-turkey-101|349||1|70|https://bottlehero.dk/products/wild-turkey-101-proof-kentucky-straight-bourbon-70cl-50-5|Wild Turkey 101 Proof Kentucky Straight Bourbon 70cl 50,5% [70 cl] – Wild Turkey
+stauning-rye|495||1||https://bottlehero.dk/products/stauning-danish-whisky-rye-48|Stauning Danish Whisky Rye 48% – Stauning Whisky
+stauning-rye|611.1||1||https://bottlehero.dk/products/stauning-whisky-stauning-rye-juni-2019|Stauning Whisky, Stauning Rye - Juni 2019 – Stauning Whisky
+pierre-ferrand-1840|422.06||1||https://bottlehero.dk/products/pierre-ferrand-1840-formula|Pierre Ferrand 1840 Formula – Pierre Ferrand
+ferrand-dry-curacao|141.75||1||https://bottlehero.dk/products/pierre-ferrand-dry-curacao-1-srznw|Pierre Ferrand Dry Curacao – Maison Ferrand
+ferrand-dry-curacao|231.75||1||https://bottlehero.dk/products/pierre-ferrand-dry-curacao|Pierre Ferrand Dry Curacao – Pierre Ferrand
+ferrand-dry-curacao|284.25||1||https://bottlehero.dk/products/pierre-ferrand-dry-curacao-yuzu-limited-edition|Pierre Ferrand Dry Curacao Yuzu Limited Edition – Pierre Ferrand
+ferrand-dry-curacao|309||1||https://bottlehero.dk/products/pierre-ferrand-dry-curacao-1|Pierre Ferrand Dry Curacao – Maison Ferrand
+ferrand-dry-curacao|309||1||https://bottlehero.dk/products/pierre-ferrand-dry-curacao-2|Pierre Ferrand Dry Curacao – Maison Ferrand
+boulard-pays-dauge|281.06||1|70|https://bottlehero.dk/products/calvados-boulard|Calvados Boulard Grand Solage Dom, 40% 70cl [70 cl] – Boulard
+elg-gin-1|299||1|50|https://bottlehero.dk/products/elg-no-1-premium-danish-gin-47-2-50cl|Elg No. 1 - Premium Danish Gin 47,2% 50cl [50 cl] – Elg
+elg-gin-1|329||1|70|https://bottlehero.dk/products/elg-no-1-premium-danish-gin-47-2-70cl|Elg No. 1 - Premium Danish Gin 47,2% 70cl [70 cl] – Elg
+linie|279||1||https://bottlehero.dk/products/lysholm-dsetillery-linie-jule-akvavit-2026-415|Lysholm Dsetillery, Linie Jule Akvavit 2026 41,5% – Lysholm Dsetillery
+planteray-original-dark|220||1|70|https://bottlehero.dk/products/plantation-original-dark|Plantation Original Dark [70 cl] – Plantation
+el-dorado-12|499||1||https://bottlehero.dk/products/el-dorado-12-ar-rom|El Dorado 12 år Rom – Demerara Distillers Limited
+cocchi-americano|186.75||1||https://bottlehero.dk/products/cocchi-americano-bianco|Cocchi Americano Bianco – Giulio Cocchi
+luxardo-maraschino|279||1||https://bottlehero.dk/products/luxardo-maraschino|Luxardo Maraschino – Luxardo
+chartreuse-green|450||0|70|https://bottlehero.dk/products/chartreuse-verte-07l|Chartreuse Verte 0.7L [70 cl] – Bottle Hero
+st-germain|249.78||1||https://bottlehero.dk/products/la-foulee-jeanne-germain-saumur-champigny-2023|La Foulée Jeanne Germain Saumur Champigny, 2023 – Domaine Jeanne Germain
+st-germain|301.02||1||https://bottlehero.dk/products/saumur-clos-du-moulin-thierry-germain-saumur-2019|Saumur Clos Du Moulin Thierry Germain Saumur, 2019 – Thierry Germain
+st-germain|301.02||1||https://bottlehero.dk/products/saumur-clos-du-moulin-thierry-germain-saumur-2018|Saumur Clos Du Moulin Thierry Germain Saumur, 2018 – Thierry Germain
+st-germain|382.5||1||https://bottlehero.dk/products/domaine-germain-saint-romain-blanc-sous-le-chateau-2023|Domaine Germain, Saint-Romain Blanc "Sous le Château", 2023 – Domaine Germain
+st-germain|945||1||https://bottlehero.dk/products/henri-germain-meursault-rouge-clos-des-mouches-2023|Henri Germain Meursault Rouge Clos des Mouches 2023 – Germain Henri et Fils
+peychauds|169||1|14.5|https://bottlehero.dk/products/peychaud-s-aromatic-cocktail-bitters-35-14-5cl|Peychaud´s Aromatic Cocktail Bitters 35% 14,5cl [14.5 cl] – Østerbro Vin & Spiritus
