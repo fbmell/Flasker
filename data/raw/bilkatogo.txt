@@ -1,41 +1,41 @@
-jw-red|149.95||1|70|https://www.bilkatogo.dk/produkt/johnnie-walker-blended-scotch-whisky/19272/|Blended Scotch Whisky Johnnie Walker (Red Label) 70 cl
-jw-black|204.95||1|70|https://www.bilkatogo.dk/produkt/johnnie-walker-blended-scotch-whisky-12-aar/19241/|Blended Scotch Whisky 12 år Johnnie Walker (Black Label) 70 cl
-famous-grouse|89||1|70|https://www.bilkatogo.dk/produkt/the-famous-grouse-blended-scotch-whisky/19247/|Blended Scotch Whisky The Famous Grouse 70 cl
-ballantines|89||1|70|https://www.bilkatogo.dk/produkt/ballantines-blended-scotch-whisky/19259/|Blended Scotch Whisky Ballantine's 70 cl
-chivas-12|199||1|70|https://www.bilkatogo.dk/produkt/chivas-regal-blended-scotch-whisky-12-aar/19236/|Blended Scotch Whisky 12 år Chivas Regal 70 cl
-monkey-shoulder|302.69||1|70|https://www.bilkatogo.dk/produkt/monkey-shoulder-blended-malt-whisky/75610/|Blended Malt Whisky Monkey Shoulder 70 cl
-glenfiddich-12|399||1|70|https://www.bilkatogo.dk/produkt/glenfiddich-single-malt-scotch-whisky-12-aar/19235/|Single Malt Scotch Whisky 12 år Glenfiddich 70 cl
-glenlivet-12|279||1|70|https://www.bilkatogo.dk/produkt/the-glenlivet-single-malt-scotch-whisky-12-aar/66331/|Single Malt Scotch Whisky 12 år The Glenlivet 70 cl
-talisker-10|299||1|70|https://www.bilkatogo.dk/produkt/talisker-single-malt-scotch-whisky-10-aar/19228/|Single Malt Scotch Whisky 10 år Talisker 70 cl
-lagavulin-16|649||1|70|https://www.bilkatogo.dk/produkt/lagavulin-single-malt-scotch-whisky-16-aar/39579/|Single Malt Scotch Whisky 16 år Lagavulin 70 cl
-jameson|149||1|70|https://www.bilkatogo.dk/produkt/jameson-irish-whisky/19246/|Irish Whisky Jameson 70 cl
-jack-daniels|215||1|70|https://www.bilkatogo.dk/produkt/jack-daniels-tennessee-whisky/44455/|Tennessee Whisky Jack Daniel's 70 cl
-jim-beam|159.95||1|70|https://www.bilkatogo.dk/produkt/jim-beam-bourbon-whisky/39578/|Bourbon Whisky Jim Beam 70 cl
-bulleit|199||1|70|https://www.bilkatogo.dk/produkt/bulleit-bourbon-whisky/53322/|Bourbon Whisky Bulleit 70 cl
-gordons|127.89||1|70|https://www.bilkatogo.dk/produkt/gordons-london-dry-gin/19300/|London Dry gin Gordon's 70 cl
-tanqueray|139||1|70|https://www.bilkatogo.dk/produkt/tanqueray-london-dry-gin/19258/|London Dry gin Tanqueray 70 cl
-bombay-sapphire|174.95||1|70|https://www.bilkatogo.dk/produkt/bombay-sapphire-london-dry-gin-infused-london-dry-gin/33653/|London Dry gin Bombay Sapphire 70 cl
-hendricks|239||1|70|https://www.bilkatogo.dk/produkt/hendricks-gin/187254/|Gin Hendrick's 70 cl
-beefeater|89||1|70|https://www.bilkatogo.dk/produkt/beefeater-london-dry-gin/19267/|London Dry gin Beefeater 70 cl
-gin-mare|349||1|70|https://www.bilkatogo.dk/produkt/gin-mare-gin-m-oliven-timian-rosmarin-og-basilikum/58819/|Gin Mare 70 cl
-captain-morgan|109||1|70|https://www.bilkatogo.dk/produkt/captain-morgan-gylden-spiritus/19261/|Gylden spiritus (Spiced Gold) Captain Morgan 70 cl
-bacardi|140||1|70|https://www.bilkatogo.dk/produkt/bacardi-hvid-rom/40561/|Hvid rom (Carta Blanca) Bacardi 70 cl
-havana-3|89||1|70|https://www.bilkatogo.dk/produkt/havana-club-hvid-rom-3-aar/33647/|Hvid rom 3 år Havana Club 70 cl
-havana-7|169||1|70|https://www.bilkatogo.dk/produkt/havana-club-moerk-rom-7-aar/44419/|Mørk rom 7 år Havana Club 70 cl
-diplomatico|349||1|70|https://www.bilkatogo.dk/produkt/diplomatico-reserva-exclusiva-rom/86702/|Reserva Exclusiva Rom Diplomatico 70 cl
-kraken|199||1|70|https://www.bilkatogo.dk/produkt/the-kraken-moerk-spiritus-m-krydderier/44417/|Mørk spiritus m. krydderier The Kraken 70 cl
-absolut|89||1|70|https://www.bilkatogo.dk/produkt/absolut-vodka/19271/|Vodka Absolut 70 cl
-smirnoff|109||1|70|https://www.bilkatogo.dk/produkt/smirnoff-vodka/19281/|Vodka Smirnoff 70 cl
-grey-goose|399||1|70|https://www.bilkatogo.dk/produkt/grey-goose-vodka/19227/|Vodka Grey Goose 70 cl
-aalborg-taffel|79||1|70|https://www.bilkatogo.dk/produkt/aalborg-akvavit-taffel-akvavit/31835/|Akvavit Aalborg Taffel 70 cl
-gammel-dansk|148.75||1|70|https://www.bilkatogo.dk/produkt/gammel-dansk-bitter/31838/|Bitter Gammel Dansk 70 cl
-jagermeister|167.93||1|70|https://www.bilkatogo.dk/produkt/jagermeister-bitter/19287/|Bitter Jägermeister 70 cl
-baileys|79||1|70|https://www.bilkatogo.dk/produkt/baileys-cremelikoer/19276/|Cremelikør Baileys 70 cl
-kahlua|125||1|70|https://www.bilkatogo.dk/produkt/kahlua-kaffelikoer/84501/|Kaffelikør Kahlúa 70 cl
-cointreau|199||1|70|https://www.bilkatogo.dk/produkt/cointreau-likoer/19244/|Likør Cointreau 70 cl
-disaronno|149||1|70|https://www.bilkatogo.dk/produkt/disaronno-likoer/72125/|Likør Disaronno 70 cl
-aperol|109||1|70|https://www.bilkatogo.dk/produkt/aperol-aperol/19296/|Aperol 70 cl
-campari|189||1|70|https://www.bilkatogo.dk/produkt/campari-likoer/19270/|Likør Campari 70 cl
-hennessy-vs|299||1|70|https://www.bilkatogo.dk/produkt/hennessy-cognac-vs/44441/|Cognac V.S. Hennessy 70 cl
-remy-vsop|379.95||1|70|https://www.bilkatogo.dk/produkt/remy-martin-cognac-vsop/44436/|Cognac V.S.O.P. Rémy Martin 70 cl
-patron-silver|399||1|70|https://www.bilkatogo.dk/produkt/patron-tequila/69272/|Tequila Patrón (Silver) 70 cl
+jw-red|149.95||1|70|https://www.bilkatogo.dk/produkt/johnnie-walker-blended-scotch-whisky/19272/|Blended Scotch Whisky Johnnie Walker70 cl214,21/L. 149,95
+jw-black|204.95||1|70|https://www.bilkatogo.dk/produkt/johnnie-walker-blended-scotch-whisky-12-aar/19241/|Blended Scotch Whisky 12 år Johnnie Walker70 cl292,79/L. 204,95
+famous-grouse|89||1|70|https://www.bilkatogo.dk/produkt/the-famous-grouse-blended-scotch-whisky/19247/|SKARP PRIS BILKA AVISEN Blended Scotch Whisky The Famous Grouse70 cl127,14/L. 89,-
+ballantines|89||1|70|https://www.bilkatogo.dk/produkt/ballantines-blended-scotch-whisky/19259/|SKARP PRIS BILKA AVISEN Blended Scotch Whisky Ballantine's70 cl127,14/L. 89,-
+chivas-12|199||1|70|https://www.bilkatogo.dk/produkt/chivas-regal-blended-scotch-whisky-12-aar/19236/|SKARP PRIS BILKA AVISEN Blended Scotch Whisky 12 år Chivas Regal70 cl284,29/L. 199,-
+monkey-shoulder|302.69||1|70|https://www.bilkatogo.dk/produkt/monkey-shoulder-blended-malt-whisky/75610/|Blended Malt Whisky Monkey Shoulder70 cl432,41/L. 302,69
+glenfiddich-12|399||1|70|https://www.bilkatogo.dk/produkt/glenfiddich-single-malt-scotch-whisky-12-aar/19235/|Single Malt Scotch Whisky 12 år Glenfiddich70 cl570,00/L. 399,-
+glenlivet-12|279||1|70|https://www.bilkatogo.dk/produkt/the-glenlivet-single-malt-scotch-whisky-12-aar/66331/|SKARP PRIS Single Malt Scotch Whisky 12 år The Glenlivet70 cl398,57/L. 279,-
+talisker-10|299||1|70|https://www.bilkatogo.dk/produkt/talisker-single-malt-scotch-whisky-10-aar/19228/|SE HER Single Malt Scotch Whisky 10 år Talisker70 cl427,14/L. 299,-
+lagavulin-16|649||1|70|https://www.bilkatogo.dk/produkt/lagavulin-single-malt-scotch-whisky-16-aar/39579/|SE HER Single Malt Scotch Whisky 16 år Lagavulin70 cl927,14/L. 649,-
+jameson|149||1|70|https://www.bilkatogo.dk/produkt/jameson-irish-whisky/19246/|SE HER BILKA AVISEN Irish Whisky Jameson70 cl212,86/L. 149,-
+jack-daniels|215||1|70|https://www.bilkatogo.dk/produkt/jack-daniels-tennessee-whisky/44455/|Tennessee Whisky Jack Daniel's70 cl307,14/L. 215,-
+jim-beam|159.95||1|70|https://www.bilkatogo.dk/produkt/jim-beam-bourbon-whisky/39578/|Bourbon Whisky Jim Beam70 cl228,50/L. 159,95
+bulleit|199||1|70|https://www.bilkatogo.dk/produkt/bulleit-bourbon-whisky/53322/|SE HER BILKA AVISEN Bourbon Whisky Bulleit70 cl284,29/L. 199,-
+gordons|127.89||1|70|https://www.bilkatogo.dk/produkt/gordons-london-dry-gin/19300/|London Dry gin Gordon's70 cl182,70/L. 127,89
+tanqueray|139||1|70|https://www.bilkatogo.dk/produkt/tanqueray-london-dry-gin/19258/|SKARP PRIS London Dry gin Tanqueray70 cl198,57/L. 139,-
+bombay-sapphire|174.95||1|70|https://www.bilkatogo.dk/produkt/bombay-sapphire-london-dry-gin-infused-london-dry-gin/33653/|London Dry gin Bombay SapphireLondon Dry Gin Infus...70 cl249,93/L. 174,95
+hendricks|239||1|70|https://www.bilkatogo.dk/produkt/hendricks-gin/187254/|SE HER Gin Hendrick's70 cl341,43/L. 239,-
+beefeater|89||1|70|https://www.bilkatogo.dk/produkt/beefeater-london-dry-gin/19267/|SKARP PRIS BILKA AVISEN London Dry gin Beefeater70 cl127,14/L. 89,-
+gin-mare|349||1|70|https://www.bilkatogo.dk/produkt/gin-mare-gin-m-oliven-timian-rosmarin-og-basilikum/58819/|Gin m. oliven, timian, rosmarin og basilikum Gin Mare70 cl498,57/L. 349,-
+captain-morgan|109||1|70|https://www.bilkatogo.dk/produkt/captain-morgan-gylden-spiritus/19261/|SKARP PRIS Gylden spiritus Captain Morgan70 cl155,71/L. 109,-
+bacardi|140||1|70|https://www.bilkatogo.dk/produkt/bacardi-hvid-rom/40561/|Hvid rom Bacardi70 cl200,00/L. 140,-
+havana-3|89||1|70|https://www.bilkatogo.dk/produkt/havana-club-hvid-rom-3-aar/33647/|SKARP PRIS BILKA AVISEN Hvid rom 3 år Havana Club70 cl127,14/L. 89,-
+havana-7|169||1|70|https://www.bilkatogo.dk/produkt/havana-club-moerk-rom-7-aar/44419/|SKARP PRIS Mørk rom 7 år Havana Club70 cl241,43/L. 169,-
+diplomatico|349||1|70|https://www.bilkatogo.dk/produkt/diplomatico-reserva-exclusiva-rom/86702/|Reserva Exclusiva Rom Diplomatico70 cl498,57/L. 349,-
+kraken|199||1|70|https://www.bilkatogo.dk/produkt/the-kraken-moerk-spiritus-m-krydderier/44417/|Mørk spiritus m. krydderier The Kraken70 cl284,29/L. 199,-
+absolut|89||1|70|https://www.bilkatogo.dk/produkt/absolut-vodka/19271/|SKARP PRIS BILKA AVISEN Vodka Absolut70 cl127,14/L. 89,-
+smirnoff|109||1|70|https://www.bilkatogo.dk/produkt/smirnoff-vodka/19281/|SKARP PRIS Vodka Smirnoff70 cl155,71/L. 109,-
+grey-goose|399||1|70|https://www.bilkatogo.dk/produkt/grey-goose-vodka/19227/|Vodka Grey Goose70 cl570,00/L. 399,-
+aalborg-taffel|79||1|70|https://www.bilkatogo.dk/produkt/aalborg-akvavit-taffel-akvavit/31835/|SKARP PRIS BILKA AVISEN Akvavit Aalborg AkvavitTaffel70 cl112,86/L. 79,-
+gammel-dansk|148.75||1|70|https://www.bilkatogo.dk/produkt/gammel-dansk-bitter/31838/|Bitter Gammel Dansk70 cl212,50/L. 148,75
+jagermeister|167.93||1|70|https://www.bilkatogo.dk/produkt/jagermeister-bitter/19287/|Bitter Jägermeister70 cl239,90/L. 167,93
+baileys|79||1|70|https://www.bilkatogo.dk/produkt/baileys-cremelikoer/19276/|SKARP PRIS BILKA AVISEN Cremelikør Baileys70 cl112,86/L. 79,-
+kahlua|125||1|70|https://www.bilkatogo.dk/produkt/kahlua-kaffelikoer/84501/|SE HER Kaffelikør Kahlúa70 cl178,57/L. 125,-
+cointreau|199||1|70|https://www.bilkatogo.dk/produkt/cointreau-likoer/19244/|SKARP PRIS BILKA AVISEN Likør Cointreau70 cl284,29/L. 199,-
+disaronno|149||1|70|https://www.bilkatogo.dk/produkt/disaronno-likoer/72125/|SE HER BILKA AVISEN Likør Disaronno70 cl212,86/L. 149,-
+aperol|109||1|70|https://www.bilkatogo.dk/produkt/aperol-aperol/19296/|SKARP PRIS Aperol Aperol70 cl155,71/L. 109,-
+campari|189||1|70|https://www.bilkatogo.dk/produkt/campari-likoer/19270/|Likør Campari70 cl270,00/L. 189,-
+hennessy-vs|299||1|70|https://www.bilkatogo.dk/produkt/hennessy-cognac-vs/44441/|Cognac V.S. Hennessy70 cl427,14/L. 299,-
+remy-vsop|379.95||1|70|https://www.bilkatogo.dk/produkt/remy-martin-cognac-vsop/44436/|Cognac V.S.O.P. Rémy Martin70 cl542,79/L. 379,95
+patron-silver|399||1|70|https://www.bilkatogo.dk/produkt/patron-tequila/69272/|Tequila Patrón70 cl570,00/L. 399,-
