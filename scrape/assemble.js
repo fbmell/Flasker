@@ -28,7 +28,7 @@ for (const s of shops) {
     const pinned = pins[id] && url.includes(pins[id]);
     if (pins[id] && !pinned) { console.warn(`[${s.id}] droppet (ikke den låste vare): ${name}`); continue; }
     // Kontrol: navnet (uden butikkens ekstra info) skal stadig matche produktet
-    const clean = (name || '').replace(/\s(max|lager)\s?=?\s?\d+/g, '').replace(/priser=[\d./]+/, '');
+    const clean = (name || '').replace(/\s\[[^\]]*\]/g, '').replace(/\s–\s.*$/, '').replace(/\s(max|lager)\s?=?\s?\d+/g, '').replace(/priser=[\d./]+/, '');
     const chk = flaskerMatch(clean, size ? +size : null);
     if (!pinned && chk && chk !== id) { console.warn(`[${s.id}] matcher ${chk}, ikke ${id}: ${name}`); continue; }
     if (!pinned && !chk) { console.warn(`[${s.id}] droppet (matcher ikke reglerne): ${name}`); continue; }

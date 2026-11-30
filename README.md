@@ -10,14 +10,16 @@ Vælg flasker (søg fx "bull" → Bulleit Bourbon), angiv antal, og siden viser:
 - billigste enkelt-butik og besparelsen i forhold til den
 - hvad hver butik ville koste for hele kurven (hvis de har alle varer)
 
-Kun hjemmelevering (ingen afhentning/click & collect). Kun 70 cl-flasker – ingen miniaturer, gaveæsker eller bundter. Udsolgte varer bruges ikke.
+88 flasker (klassikere + cocktailbar: vermouth, amari, likører, bitters) og 10 butikker: Nemlig.com, BilkaToGo, Philipson Wine, Juul's, Whisky.dk, Bevco, Topdrinks, Bottle Hero, Spitus og Barlife.
+
+Kun hjemmelevering (ingen afhentning/click & collect). Kun standardstørrelsen (70 cl for spiritus, 75 cl for vermouth osv.) – ingen miniaturer, sæt med glas eller bundter. Udsolgte varer bruges ikke.
 
 ## Filer
 
 | Fil | Indhold |
 |---|---|
 | `index.html` | Hele siden (ren JS, ingen afhængigheder) |
-| `products.json` | De ~50 flasker: navn, mærke, kategori, størrelse, søgeord/aliaser og matchregler. Fjern et produkt ved at slette det. |
+| `products.json` | De 88 flasker: navn, mærke, kategori, størrelse, søgeord/aliaser og matchregler. Fjern et produkt ved at slette det. |
 | `shops.json` | Butikker og fragtregler (ret her, hvis vilkår ændres) + fravalgte butikker med begrundelse |
 | `prices.json` | Priser pr. butik og produkt (pris, mængdepris, url, lager, dato) |
 | `scrape/` | Scrapere til den indbyggede browser i Claude-appen, matcher og `assemble.js` |

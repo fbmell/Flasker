@@ -553,7 +553,7 @@
    "match": {
     "query": "gordons gin",
     "must": [
-     "gordon"
+     "\\bgordons?\\b"
     ],
     "not": [
      "pink",
@@ -671,7 +671,10 @@
      "amazonia",
      "oasium",
      "midsummer",
-     "tonic"
+     "tonic",
+     "etiquette",
+     "butterfly",
+     "gentlemen"
     ]
    }
   },
@@ -1636,10 +1639,7 @@
      "\\b(no|nr)\\s?[02-9]",
      "navy"
     ]
-   },
-   "alt_sizes_cl": [
-    70
-   ]
+   }
   },
   {
    "id": "ketel-one",
@@ -1987,7 +1987,7 @@
     "not": [
      "rosa",
      "rosso",
-     "vermouth"
+     "torino"
     ]
    }
   },
@@ -2030,7 +2030,8 @@
      "curacao"
     ],
     "not": [
-     "yuzu"
+     "yuzu",
+     "tropical"
     ]
    }
   },
@@ -2168,7 +2169,7 @@
    "name": "Chambord",
    "brand": "Chambord",
    "category": "Likør",
-   "size_cl": 70,
+   "size_cl": 50,
    "aliases": [
     "hindbærlikør",
     "raspberry"

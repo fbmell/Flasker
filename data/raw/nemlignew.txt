@@ -1,0 +1,6 @@
+tanqueray-ten|267.75||1|70|https://www.nemlig.com/produkt/5020619|Tanqueray No. Ten (47,3%) (0,70 l / Gin)
+linie|169.95||1|70|https://www.nemlig.com/produkt/5501948|Lysholm Linie Aquavit (41,5%) (0,70 l /)
+linie|179.88||1|70|https://www.nemlig.com/produkt/5018466|Linie juleakvavit (41,5%) (0,70 l /)
+martini-rosso|74.95||1|75|https://www.nemlig.com/produkt/5601448|Martini Rosso (15%) (0,75 l / Hedvin)
+noilly-prat|93.5||1|75|https://www.nemlig.com/produkt/101698|Noilly Prat Original Dry (18%) (0,75 l / Hedvin)
+fernet-branca|167.95||1|70|https://www.nemlig.com/produkt/100090|Fernet-Branca (39%) (0,70 l / Bitter)

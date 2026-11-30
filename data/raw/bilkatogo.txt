@@ -39,3 +39,9 @@ campari|189||1|70|https://www.bilkatogo.dk/produkt/campari-likoer/19270/|Likør 
 hennessy-vs|299||1|70|https://www.bilkatogo.dk/produkt/hennessy-cognac-vs/44441/|Cognac V.S. Hennessy70 cl427,14/L. 299,-
 remy-vsop|379.95||1|70|https://www.bilkatogo.dk/produkt/remy-martin-cognac-vsop/44436/|Cognac V.S.O.P. Rémy Martin70 cl542,79/L. 379,95
 patron-silver|399||1|70|https://www.bilkatogo.dk/produkt/patron-tequila/69272/|Tequila Patrón70 cl570,00/L. 399,-
+boulard-pays-dauge|302.89||1|70|https://www.bilkatogo.dk/produkt/boulard-aeblebraendevin/155726/|Æblebrændevin Boulard70 cl432,70/L. 302,89
+martini-rosso|89||1|75|https://www.bilkatogo.dk/produkt/martini-la-peritivo-rosso-vermouth/19086/|Rosso Vermouth MartiniL'a Peritivo75 cl118,67/L. 89,-
+noilly-prat|89||1|75|https://www.bilkatogo.dk/produkt/noilly-prat-dry/19072/|Dry Noilly Prat75 cl118,67/L. 89,-
+lillet-blanc|89||1|75|https://www.bilkatogo.dk/produkt/lillet-aperitif/44429/|SKARP PRIS BILKA AVISEN Aperitif Lillet75 cl118,67/L. 89,-
+fernet-branca|159.95||1|70|https://www.bilkatogo.dk/produkt/fernet-branca-bitter/19251/|Bitter Fernet-Branca70 cl228,50/L. 159,95
+angostura-aromatic|130||1|20|https://www.bilkatogo.dk/produkt/angostura-bitter/57860/|Bitter Angostura20 cl650,00/L. 130,-

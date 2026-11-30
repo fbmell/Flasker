@@ -186,8 +186,9 @@
   function shopFee(s, subtotal, bottles) {
     let fee = s.fee || 0;
     if (s.fee_by_bottles) { const row = s.fee_by_bottles.find(r => bottles <= r[0]) || s.fee_by_bottles[s.fee_by_bottles.length - 1]; fee = row[1]; }
+    if (s.fee_by_subtotal) { const row = s.fee_by_subtotal.find(r => subtotal < r[0]); if (row) fee = row[1]; }
     if (s.free_from != null && subtotal >= s.free_from) fee = s.fee_when_free || 0;
-    return fee + (s.extra_fees || 0);
+    return Math.round((fee + (s.extra_fees || 0) + (s.per_bottle_fee || 0) * bottles) * 100) / 100;
   }
   function minOk(s, subtotal, fee) {
     if (!s.min_order) return true;
@@ -207,32 +208,57 @@
   function optimize(items, ignoreMin) {
     const cands = items.map(it => SHOPS.map(s => s.id).filter(sid => OFFERS[it.id] && OFFERS[it.id][sid] && OFFERS[it.id][sid].in_stock)
       .map(sid => ({ sid, cost: unitPrice(OFFERS[it.id][sid], it.qty) * it.qty })).sort((a, b) => a.cost - b.cost));
-    const order = items.map((_, i) => i).sort((a, b) => cands[a].length - cands[b].length || (cands[b][cands[b].length - 1].cost - cands[b][0].cost) - (cands[a][cands[a].length - 1].cost - cands[a][0].cost));
-    const minRest = new Array(order.length + 1).fill(0);
-    for (let k = order.length - 1; k >= 0; k--) minRest[k] = minRest[k + 1] + cands[order[k]][0].cost;
     let best = null, bestTotal = Infinity, nodes = 0;
-    const assign = new Array(items.length);
-    function evalLeaf() {
+    function evalAssign(assign) {
       const groups = {};
       items.forEach((it, i) => (groups[assign[i]] = groups[assign[i]] || []).push(it));
       let total = 0; const parts = [];
       for (const sid of Object.keys(groups)) {
         const c = shopCost(sid, groups[sid]);
-        if (!c.ok && !ignoreMin) return;
+        if (!c.ok && !ignoreMin) return null;
         total += c.total; parts.push({ sid, items: groups[sid], ...c });
       }
-      if (total < bestTotal - 1e-9 || (Math.abs(total - bestTotal) < 1e-9 && parts.length < best.length)) { bestTotal = total; best = parts; }
+      return { total, parts };
     }
+    function consider(assign) {
+      const r = evalAssign(assign); if (!r) return;
+      if (r.total < bestTotal - 1e-9 || (Math.abs(r.total - bestTotal) < 1e-9 && best && r.parts.length < best.length)) { bestTotal = r.total; best = r.parts; }
+    }
+    // 1) Startgæt: alle kombinationer af 1-3 butikker (billigste butik i kombinationen pr. vare) + lokale forbedringer.
+    const sids = SHOPS.map(s => s.id), subsets = [];
+    for (let a = 0; a < sids.length; a++) { subsets.push([sids[a]]); for (let b = a + 1; b < sids.length; b++) { subsets.push([sids[a], sids[b]]); for (let c = b + 1; c < sids.length; c++) subsets.push([sids[a], sids[b], sids[c]]); } }
+    for (const sub of subsets) {
+      const assign = cands.map(cs => { const c = cs.find(x => sub.includes(x.sid)); return c && c.sid; });
+      if (assign.some(x => !x)) continue;
+      consider(assign);
+    }
+    if (best) {
+      const assign = items.map(it => best.find(p => p.items.includes(it)).sid);
+      for (let round = 0, improved = true; improved && round < 20; round++) {
+        improved = false;
+        for (let i = 0; i < items.length; i++) for (const c of cands[i]) {
+          if (c.sid === assign[i]) continue;
+          const prev = assign[i]; assign[i] = c.sid; const before = bestTotal; consider(assign);
+          if (bestTotal < before - 1e-9) improved = true; else assign[i] = prev;
+        }
+      }
+    }
+    // 2) Udtømmende søgning (branch-and-bound) over alle fordelinger; hver vare købes samlet i én butik.
+    const order = items.map((_, i) => i).sort((a, b) => cands[a].length - cands[b].length || (cands[b][cands[b].length - 1].cost - cands[b][0].cost) - (cands[a][cands[a].length - 1].cost - cands[a][0].cost));
+    const minRest = new Array(order.length + 1).fill(0);
+    for (let k = order.length - 1; k >= 0; k--) minRest[k] = minRest[k + 1] + cands[order[k]][0].cost;
+    const assign = new Array(items.length);
+    const LIMIT = 2e6;
     function dfs(k, partial) {
-      if (++nodes > 3e6) return;
-      if (partial + minRest[k] >= bestTotal - 1e-9 && best) return;
-      if (k === order.length) { evalLeaf(); return; }
+      if (++nodes > LIMIT) return;
+      if (best && partial + minRest[k] >= bestTotal - 1e-9) return;
+      if (k === order.length) { consider(assign); return; }
       const i = order[k];
       for (const c of cands[i]) { assign[i] = c.sid; dfs(k + 1, partial + c.cost); }
     }
     dfs(0, 0);
     if (best) best.sort((a, b) => b.total - a.total);
-    return best ? { parts: best, total: bestTotal, exhaustive: nodes <= 3e6 } : null;
+    return best ? { parts: best, total: bestTotal, exhaustive: nodes <= LIMIT } : null;
   }
 
   // ---------- Kurv ----------
@@ -258,7 +284,7 @@
       const p = PMAP[b.id];
       const sub = p._min != null ? `fra ${fmt(p._min)} · ${p._n_shops} butik${p._n_shops === 1 ? '' : 'ker'}` : 'ikke på lager i nogen butik lige nu';
       return `<li data-id="${b.id}">
-        <div><div class="nm">${esc(p.name)} <span class="muted">${p.size_cl} cl</span></div><div class="sub">${sub}</div></div>
+        <div><div class="nm">${esc(p.name)} <span class="muted">${String(p.size_cl).replace('.', ',')} cl</span></div><div class="sub">${sub}</div></div>
         <div class="qty"><button type="button" data-act="dec" aria-label="Færre">−</button><input type="number" inputmode="numeric" min="1" max="99" value="${b.qty}" aria-label="Antal ${esc(p.name)}"><button type="button" data-act="inc" aria-label="Flere">+</button></div>
         <button class="rm" type="button" data-act="rm" aria-label="Fjern ${esc(p.name)}">×</button>
       </li>`;
@@ -313,13 +339,14 @@
         const rows = part.items.map(it => {
           const o = OFFERS[it.id][part.sid]; const u = unitPrice(o, it.qty);
           const tierNote = u < o.price ? ` <span class="muted">(mængdepris, normalt ${fmt(o.price)})</span>` : '';
-          return `<tr><td>${it.qty} × <a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(PMAP[it.id].name)}</a><div class="muted">${fmt(u)} pr. flaske${tierNote}</div></td><td class="num">${fmt(u * it.qty)}</td></tr>`;
+          const sz = o.size_cl && Math.abs(o.size_cl - PMAP[it.id].size_cl) > 0.6 ? ` (${String(o.size_cl).replace('.', ',')} cl)` : '';
+          return `<tr><td>${it.qty} × <a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(PMAP[it.id].name)}</a>${sz}<div class="muted">${fmt(u)} pr. flaske${tierNote}</div></td><td class="num">${fmt(u * it.qty)}</td></tr>`;
         }).join('');
         const feeTxt = feeExplain(s, part.subtotal, part.fee);
         html += `<div class="shopblock"><div class="shophead"><b><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></b><span class="t">${fmt(part.total)}</span></div>
           <table class="lines">${rows}<tr class="fee"><td>Fragt <span class="muted">${feeTxt}</span>${part.ok ? '' : ' <span class="muted" style="color:var(--warn)">– under minimumskøb</span>'}</td><td class="num">${part.fee ? fmt(part.fee) : 'Gratis'}</td></tr></table></div>`;
       }
-      if (!best.exhaustive) html += `<p class="note">Stor kurv: beregningen blev stoppet efter 3 mio. kombinationer og viser den bedste fundne.</p>`;
+      if (!best.exhaustive) html += `<p class="note">Stor kurv: alle kombinationer kunne ikke afprøves; der vises den bedste fundne løsning.</p>`;
     } else if (!missing.length) {
       html += `<p>Ingen løsning fundet.</p>`;
     }
@@ -338,7 +365,9 @@
   function feeExplain(s, sub, fee) {
     const bits = [];
     if (s.free_from != null) bits.push(sub >= s.free_from ? `gratis fra ${fmt(s.free_from)}${s.fee_when_free ? ', dog omdelingstillæg' : ''}` : `gratis fra ${fmt(s.free_from)}`);
+    if (s.fee_by_subtotal && !(s.free_from != null && sub >= s.free_from)) bits.push(s.fee_by_subtotal.map((r, i) => (i ? 'fra ' + fmt(s.fee_by_subtotal[i - 1][0]) + ': ' : 'under ' + fmt(r[0]) + ': ') + fmt(r[1])).join(', '));
     if (s.extra_fees) bits.push(`inkl. gebyr ${fmt(s.extra_fees)}`);
+    if (s.per_bottle_fee) bits.push(`inkl. miljøtillæg ${fmt(s.per_bottle_fee)}/fl.`);
     if (s.min_order) bits.push(`min. køb ${fmt(s.min_order)}`);
     return bits.length ? '(' + bits.join(', ') + ')' : '';
   }
@@ -356,13 +385,13 @@
       <h3>Priser</h3>
       <ul>
         <li>Prisen er den, en kunde betaler for én flaske uden login, inkl. aktuelle tilbud. Har butikken mængdepris (fx “pr. fl. v/ 2”), bruges den, når du køber det antal af samme vare.</li>
-        <li>Kun standardstørrelsen 70 cl. Miniaturer, gaveæsker med glas, bundter og smagsvarianter er sorteret fra.</li>
+        <li>Kun standardstørrelsen (70 cl for spiritus, 75 cl for vermouth og aperitiffer, 1 l for Carpano Antica, 10–20 cl for bitters – står ved hver flaske). Miniaturer, sæt med glas/krus, kasser, bundter, specialudgaver og smagsvarianter er sorteret fra. Almindelig gaveæske uden tilbehør er tilladt.</li>
         <li>Udsolgte varer bruges ikke i beregningen.</li>
         <li>Priserne hentes ca. én gang om ugen og kan have ændret sig. Tjek prisen i butikken, før du bestiller.</li>
         <li>Fragten er butikkens almindelige hjemmelevering. Nemlig.com's pris afhænger af tidspunkt og postnummer, så her er brugt et typisk beløb.</li>
       </ul>
       <h3>Produktlisten</h3>
-      <p>Der findes ingen offentlig salgsstatistik for spiritus i Danmark. Listen er bygget ud fra butikkernes bestseller- og kampagnelister plus klassikerne på tværs af whisky, bourbon, gin, rom, vodka, akvavit, likør, cognac og tequila. Billigt lavkvalitetssprut er udeladt.</p>`;
+      <p>Der findes ingen offentlig salgsstatistik for spiritus i Danmark. Listen er bygget ud fra butikkernes bestseller- og kampagnelister plus klassikerne på tværs af whisky, bourbon, gin, rom, vodka, akvavit, likør, cognac og tequila, suppleret med en tjekliste til cocktailbaren (vermouth, amari, likører og bitters). Billigt lavkvalitetssprut er udeladt.</p>`;
   }
 
   function update() { save(); renderBasket(); renderResult(); }
@@ -389,7 +418,7 @@
     const q = $('q').value; const ul = $('sug');
     sugList = search(q); sugIdx = sugList.length ? 0 : -1;
     if (!q.trim()) { ul.hidden = true; $('q').setAttribute('aria-expanded', 'false'); return; }
-    ul.innerHTML = sugList.length ? sugList.map((p, i) => `<li role="option" id="opt-${i}" data-id="${p.id}" aria-selected="${i === sugIdx}"><span>${esc(p.name)} <span class="meta">${p.size_cl} cl</span></span><span class="meta">${p._min != null ? 'fra ' + fmt(p._min) : 'udsolgt'}</span></li>`).join('')
+    ul.innerHTML = sugList.length ? sugList.map((p, i) => `<li role="option" id="opt-${i}" data-id="${p.id}" aria-selected="${i === sugIdx}"><span>${esc(p.name)} <span class="meta">${String(p.size_cl).replace('.', ',')} cl</span></span><span class="meta">${p._min != null ? 'fra ' + fmt(p._min) : 'udsolgt'}</span></li>`).join('')
       : `<li class="none" aria-disabled="true">Ingen flasker matcher “${esc(q)}”</li>`;
     ul.hidden = false; $('q').setAttribute('aria-expanded', 'true');
   }
