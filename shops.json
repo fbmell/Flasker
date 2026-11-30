@@ -1,178 +1,182 @@
 {
-  "_comment": "Butikker og fragtregler (hjemmelevering). Ret beløbene her, hvis butikkerne ændrer vilkår. Alle beløb i kr. inkl. moms. fee = fragt for almindelig hjemmelevering. fee_by_bottles = [[max_flasker, fragt], ...] bruges i stedet for fee, hvis angivet. free_from = varebeløb hvor fragten bortfalder. fee_when_free = fragt der stadig betales over free_from (fx tillæg for omdeling). extra_fees = faste gebyrer pr. ordre (fx pakkegebyr). min_order = mindste varebeløb; min_order_includes_fees = true betyder at gebyrer tæller med i minimum. fee_by_subtotal = [[under_beløb, fragt], ...] bruges, hvis fragten afhænger af varebeløbet. per_bottle_fee = gebyr pr. flaske (fx miljøtillæg).",
-  "shops": [
-    {
-      "id": "nemlig",
-      "name": "Nemlig.com",
-      "url": "https://www.nemlig.com",
-      "type": "Supermarked",
-      "fee": 29,
-      "free_from": null,
-      "extra_fees": 0,
-      "min_order": 400,
-      "min_order_includes_fees": false,
-      "delivery_note": "Levering 0–69 kr. afhængigt af postnummer og tidspunkt (19–66 kr. set for Aarhus C den 30/11). Vi regner med 29 kr. Minimumskøb 400 kr."
-    },
-    {
-      "id": "bilkatogo",
-      "name": "BilkaToGo",
-      "url": "https://www.bilkatogo.dk",
-      "type": "Supermarked",
-      "fee": 39,
-      "free_from": null,
-      "extra_fees": 39,
-      "min_order": 500,
-      "min_order_includes_fees": true,
-      "delivery_note": "Hjemmelevering 39 kr. + pakkegebyr 39 kr. Minimum 500 kr. inkl. gebyrer. Priser er standardvarehusets (uden login) og kan variere lidt mellem varehuse."
-    },
-    {
-      "id": "philipson",
-      "name": "Philipson Wine",
-      "url": "https://philipsonwine.com",
-      "type": "Vin & spiritus",
-      "fee": 79,
-      "free_from": 799,
-      "extra_fees": 0,
-      "min_order": null,
-      "delivery_note": "79 kr. (Burd/Danske Fragtmænd), gratis fra 799 kr. Mængdepriser ('pr. fl. v/ 2' osv.) gælder pr. vare."
-    },
-    {
-      "id": "juuls",
-      "name": "Juul's Vin & Spiritus",
-      "url": "https://www.juuls.dk",
-      "type": "Vin & spiritus",
-      "fee": 69,
-      "free_from": 500,
-      "extra_fees": 0,
-      "min_order": null,
-      "delivery_note": "Hjemmelevering med PostNord 69 kr., gratis over 500 kr."
-    },
-    {
-      "id": "whiskydk",
-      "name": "Whisky.dk",
-      "url": "https://www.whisky.dk",
-      "type": "Whisky & spiritus",
-      "fee": 108,
-      "fee_by_bottles": [
-        [
-          7,
-          108
-        ],
-        [
-          15,
-          158
-        ],
-        [
-          999,
-          208
-        ]
-      ],
-      "free_from": 899,
-      "fee_when_free": 59,
-      "extra_fees": 0,
-      "min_order": null,
-      "delivery_note": "PostNord 49 kr. (op til 10 kg) / 99 kr. (op til 20 kg) + 59 kr. for omdeling til døren. Grundfragten er gratis over 899 kr.; omdelingstillægget regner vi med stadig betales. Ca. 1,3 kg pr. flaske."
-    },
-    {
-      "id": "bevco",
-      "name": "Bevco",
-      "url": "https://www.bevco.dk",
-      "type": "Drikkevarer",
-      "fee": 59,
-      "free_from": 499,
-      "per_bottle_fee": 0.9,
-      "extra_fees": 0,
-      "min_order": null,
-      "delivery_note": "Levering til adresse 59 kr., gratis fragt over 499 kr. Miljøtillæg 0,69 kr. pr. kg (ca. 0,90 kr. pr. flaske). Størrelse anslås ud fra produktets vægt, når navnet ikke angiver den."
-    },
-    {
-      "id": "topdrinks",
-      "name": "Topdrinks",
-      "url": "https://www.topdrinks.dk",
-      "type": "Spiritus",
-      "fee": 75,
-      "fee_by_subtotal": [
-        [
-          350,
-          75
-        ],
-        [
-          1550,
-          65
-        ]
-      ],
-      "free_from": 1550,
-      "extra_fees": 0,
-      "min_order": null,
-      "delivery_note": "DPD hjemmelevering: 75 kr. under 350 kr., 65 kr. fra 350 kr., gratis fra 1.550 kr. Rabatkampagner i kurven (fx '2 for') er ikke medregnet."
-    },
-    {
-      "id": "bottlehero",
-      "name": "Bottle Hero",
-      "url": "https://bottlehero.dk",
-      "type": "Markedsplads (vin & spiritus)",
-      "fee": 0,
-      "free_from": null,
-      "extra_fees": 0,
-      "min_order": null,
-      "delivery_note": "Gratis levering til adresse på alle ordrer. Varerne sendes fra partnerbutikker, evt. i flere pakker."
-    },
-    {
-      "id": "spitus",
-      "name": "Spitus",
-      "url": "https://spitus.dk",
-      "type": "Spiritus",
-      "fee": 69,
-      "free_from": 999,
-      "extra_fees": 0,
-      "min_order": null,
-      "delivery_note": "Danske Fragtmænd til privatadresse 69 kr. (GLS 79 kr.), gratis hjemmelevering fra 999 kr."
-    },
-    {
-      "id": "barlife",
-      "name": "Barlife",
-      "url": "https://www.barlife.dk",
-      "type": "Bar & cocktail",
-      "fee": 59,
-      "free_from": 699,
-      "fee_when_free": 29,
-      "extra_fees": 0,
-      "min_order": null,
-      "delivery_note": "Levering til privatadresse fra 59 kr.; over 699 kr. falder hjemmeleveringen til 29 kr."
-    }
-  ],
-  "excluded": [
-    {
-      "name": "Coop (Coop.dk / Kvickly / Mad)",
-      "reason": "Coop lukkede sit online-supermarked Coop.dk i 2025. Ingen hjemmelevering af spiritus."
-    },
-    {
-      "name": "Rema 1000",
-      "reason": "shop.rema1000.dk er kun en indkøbsplanlægger. Ingen hjemmelevering."
-    },
-    {
-      "name": "Føtex, Netto, Salling",
-      "reason": "Salling Groups online-dagligvarer med spiritus går gennem BilkaToGo, som er med."
-    },
-    {
-      "name": "Supervin",
-      "reason": "Leverer spiritus, men fører ingen af de store mærker på listen (0 hits på fx Johnnie Walker, Absolut, Tanqueray, Bulleit)."
-    },
-    {
-      "name": "Kjær & Sommerfeldt",
-      "reason": "Leverer, men spiritussortimentet er primært egne nicheimporter. Stikprøver fandt ingen af klassikerne (fx Bulleit)."
-    },
-    {
-      "name": "Skjold Burne",
-      "reason": "Sælger ikke længere online til private (henviser til Oskar Davidsen)."
-    },
-    {
-      "name": "Fleggaard (grænsehandel)",
-      "reason": "Ingen hjemmelevering i Danmark fundet. Webshoppen er bestil og hent i grænsebutikken."
-    },
-    {
-      "name": "Whiskysiden / Barbutikken",
-      "reason": "Kunne ikke findes som aktive danske webshops (domænet svarer ikke). Whisky.dk dækker whisky-specialisterne."
-    }
-  ]
+ "_comment": "Butikker og fragtregler (hjemmelevering). Ret beløbene her, hvis butikkerne ændrer vilkår. Alle beløb i kr. inkl. moms. fee = fragt for almindelig hjemmelevering. fee_by_bottles = [[max_flasker, fragt], ...] bruges i stedet for fee, hvis angivet. free_from = varebeløb hvor fragten bortfalder. fee_when_free = fragt der stadig betales over free_from (fx tillæg for omdeling). extra_fees = faste gebyrer pr. ordre (fx pakkegebyr). min_order = mindste varebeløb; min_order_includes_fees = true betyder at gebyrer tæller med i minimum. fee_by_subtotal = [[under_beløb, fragt], ...] bruges, hvis fragten afhænger af varebeløbet. per_bottle_fee = gebyr pr. flaske (fx miljøtillæg).",
+ "shops": [
+  {
+   "id": "nemlig",
+   "name": "Nemlig.com",
+   "url": "https://www.nemlig.com",
+   "type": "Supermarked",
+   "fee": 29,
+   "free_from": null,
+   "extra_fees": 0,
+   "min_order": 400,
+   "min_order_includes_fees": false,
+   "delivery_note": "Levering 0–69 kr. afhængigt af postnummer og tidspunkt (19–66 kr. set for Aarhus C den 30/11). Vi regner med 29 kr. Minimumskøb 400 kr."
+  },
+  {
+   "id": "bilkatogo",
+   "name": "BilkaToGo",
+   "url": "https://www.bilkatogo.dk",
+   "type": "Supermarked",
+   "fee": 39,
+   "free_from": null,
+   "extra_fees": 39,
+   "min_order": 500,
+   "min_order_includes_fees": true,
+   "delivery_note": "Hjemmelevering 39 kr. + pakkegebyr 39 kr. Minimum 500 kr. inkl. gebyrer. Priser er standardvarehusets (uden login) og kan variere lidt mellem varehuse."
+  },
+  {
+   "id": "philipson",
+   "name": "Philipson Wine",
+   "url": "https://philipsonwine.com",
+   "type": "Vin & spiritus",
+   "fee": 79,
+   "free_from": 799,
+   "extra_fees": 0,
+   "min_order": null,
+   "delivery_note": "79 kr. (Burd/Danske Fragtmænd), gratis fra 799 kr. Mængdepriser ('pr. fl. v/ 2' osv.) gælder pr. vare."
+  },
+  {
+   "id": "juuls",
+   "name": "Juul's Vin & Spiritus",
+   "url": "https://www.juuls.dk",
+   "type": "Vin & spiritus",
+   "fee": 69,
+   "free_from": 500,
+   "extra_fees": 0,
+   "min_order": null,
+   "delivery_note": "Hjemmelevering med PostNord 69 kr., gratis over 500 kr."
+  },
+  {
+   "id": "whiskydk",
+   "name": "Whisky.dk",
+   "url": "https://www.whisky.dk",
+   "type": "Whisky & spiritus",
+   "fee": 108,
+   "fee_by_bottles": [
+    [
+     7,
+     108
+    ],
+    [
+     15,
+     158
+    ],
+    [
+     999,
+     208
+    ]
+   ],
+   "free_from": 899,
+   "fee_when_free": 59,
+   "extra_fees": 0,
+   "min_order": null,
+   "delivery_note": "PostNord 49 kr. (op til 10 kg) / 99 kr. (op til 20 kg) + 59 kr. for omdeling til døren. Grundfragten er gratis over 899 kr.; omdelingstillægget regner vi med stadig betales. Ca. 1,3 kg pr. flaske."
+  },
+  {
+   "id": "bevco",
+   "name": "Bevco",
+   "url": "https://www.bevco.dk",
+   "type": "Drikkevarer",
+   "fee": 59,
+   "free_from": 499,
+   "per_bottle_fee": 0.9,
+   "extra_fees": 0,
+   "min_order": null,
+   "delivery_note": "Levering til adresse 59 kr., gratis fragt over 499 kr. Miljøtillæg 0,69 kr. pr. kg (ca. 0,90 kr. pr. flaske). Størrelse anslås ud fra produktets vægt, når navnet ikke angiver den."
+  },
+  {
+   "id": "topdrinks",
+   "name": "Topdrinks",
+   "url": "https://www.topdrinks.dk",
+   "type": "Spiritus",
+   "fee": 75,
+   "fee_by_subtotal": [
+    [
+     350,
+     75
+    ],
+    [
+     1550,
+     65
+    ]
+   ],
+   "free_from": 1550,
+   "extra_fees": 0,
+   "min_order": null,
+   "delivery_note": "DPD hjemmelevering: 75 kr. under 350 kr., 65 kr. fra 350 kr., gratis fra 1.550 kr. Rabatkampagner i kurven (fx '2 for') er ikke medregnet."
+  },
+  {
+   "id": "bottlehero",
+   "name": "Bottle Hero",
+   "url": "https://bottlehero.dk",
+   "type": "Markedsplads (vin & spiritus)",
+   "fee": 0,
+   "free_from": null,
+   "extra_fees": 0,
+   "min_order": null,
+   "delivery_note": "Gratis levering til adresse på alle ordrer. Varerne sendes fra partnerbutikker, evt. i flere pakker."
+  },
+  {
+   "id": "spitus",
+   "name": "Spitus",
+   "url": "https://spitus.dk",
+   "type": "Spiritus",
+   "fee": 69,
+   "free_from": 999,
+   "extra_fees": 0,
+   "min_order": null,
+   "delivery_note": "Danske Fragtmænd til privatadresse 69 kr. (GLS 79 kr.), gratis hjemmelevering fra 999 kr."
+  },
+  {
+   "id": "barlife",
+   "name": "Barlife",
+   "url": "https://www.barlife.dk",
+   "type": "Bar & cocktail",
+   "fee": 59,
+   "free_from": 699,
+   "fee_when_free": 29,
+   "extra_fees": 0,
+   "min_order": null,
+   "delivery_note": "Levering til privatadresse fra 59 kr.; over 699 kr. falder hjemmeleveringen til 29 kr."
+  }
+ ],
+ "excluded": [
+  {
+   "name": "Coop (Coop.dk / Kvickly / Mad)",
+   "reason": "Coop lukkede sit online-supermarked Coop.dk i 2025. Ingen hjemmelevering af spiritus."
+  },
+  {
+   "name": "Rema 1000",
+   "reason": "shop.rema1000.dk er kun en indkøbsplanlægger. Ingen hjemmelevering."
+  },
+  {
+   "name": "Føtex, Netto, Salling",
+   "reason": "Salling Groups online-dagligvarer med spiritus går gennem BilkaToGo, som er med."
+  },
+  {
+   "name": "Supervin",
+   "reason": "Leverer spiritus, men fører ingen af de store mærker på listen (0 hits på fx Johnnie Walker, Absolut, Tanqueray, Bulleit)."
+  },
+  {
+   "name": "Kjær & Sommerfeldt",
+   "reason": "Leverer, men spiritussortimentet er primært egne nicheimporter. Stikprøver fandt ingen af klassikerne (fx Bulleit)."
+  },
+  {
+   "name": "Skjold Burne",
+   "reason": "Sælger ikke længere online til private (henviser til Oskar Davidsen)."
+  },
+  {
+   "name": "Fleggaard (grænsehandel)",
+   "reason": "Ingen hjemmelevering i Danmark fundet. Webshoppen er bestil og hent i grænsebutikken."
+  },
+  {
+   "name": "Whiskysiden / Barbutikken",
+   "reason": "Kunne ikke findes som aktive danske webshops (domænet svarer ikke). Whisky.dk dækker whisky-specialisterne."
+  },
+  {
+   "name": "Øvrige specialbutikker (fx Whiskystack, VildMedVin, Uhrskov Vin, H.J. Hansen, Rom Deluxe)",
+   "reason": "Set som forhandlere på PriceRunner, men ikke gennemgået endnu. Med de 10 butikker har 87 af 88 flasker mindst én pris; flere butikker kan tilføjes med de generiske scrapere (Shopify, WooCommerce, Magento)."
+  }
+ ]
 }
