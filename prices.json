@@ -1,0 +1,2029 @@
+{
+ "_comment": "Genereres af scrape/assemble.js ud fra data/raw/*.txt. price = pris for én flaske; tiers = mængdepris pr. flaske fra et vist antal af samme vare.",
+ "updated": "2026-11-30",
+ "currency": "DKK",
+ "prices": [
+  {
+   "shop": "juuls",
+   "product": "aalborg-jubilaeum",
+   "price": 169,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/aalborg-jubilaeums-akvavit-1",
+   "name": "Aalborg Jubilæums Akvavit (• 70CL • 38%) max=71",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "aalborg-jubilaeum",
+   "price": 149.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/aalborg-jubilaeums-aquavit",
+   "name": "Aalborg Jubilæums Aquavit (Pr. fl. v/ 1 (70 cl.), lager 21)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "aalborg-jubilaeum",
+   "price": 199,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/aalborg-jubilaeums-dansk-10730p.html",
+   "name": "Aalborg Jubilæums Dansk Akvavit 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "aalborg-taffel",
+   "price": 79,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/aalborg-akvavit-taffel-akvavit/31835/",
+   "name": "Akvavit Aalborg Taffel 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "aalborg-taffel",
+   "price": 159,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/aalborg-taffel-akvavit-3",
+   "name": "Aalborg Taffel Akvavit (Aquavit • 70CL • 41%) max=57",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "aalborg-taffel",
+   "price": 119.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5602007",
+   "name": "Aalborg Taffel Akvavit 41% (0,70 l / Aalborg Akvavit)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "aalborg-taffel",
+   "price": 149.95,
+   "tiers": [
+    {
+     "min": 2,
+     "price": 129.95
+    }
+   ],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/aalborg-taffel-akvavit",
+   "name": "Aalborg Taffel Akvavit (Pr. fl. v/ 2 (70 cl.), lager 14)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "aalborg-taffel",
+   "price": 199,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/aalborg-taffel-dansk-10691p.html",
+   "name": "Aalborg Taffel Dansk Akvavit 70 cl 41%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "absolut",
+   "price": 89,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/absolut-vodka/19271/",
+   "name": "Vodka Absolut 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "absolut",
+   "price": 159,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/absolut-vodka",
+   "name": "Absolut Vodka (Vodka • 70CL • 40%) max=109",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "absolut",
+   "price": 146.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5015030",
+   "name": "Absolut vodka (40%) (0,70 l / Vodka)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "absolut",
+   "price": 149.95,
+   "tiers": [
+    {
+     "min": 6,
+     "price": 119.95
+    }
+   ],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/absolut-vodka",
+   "name": "Absolut Vodka (Pr. fl. v/ 6 (70 cl.), lager 1315)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "aperol",
+   "price": 109,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/aperol-aperol/19296/",
+   "name": "Aperol 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "aperol",
+   "price": 159,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/aperol",
+   "name": "Aperol (Likør • 70CL • 11%) max=2597",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "aperol",
+   "price": 173.25,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5013305",
+   "name": "Aperol (11%) (0,70 l /)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "aperol",
+   "price": 159.95,
+   "tiers": [
+    {
+     "min": 6,
+     "price": 109.95
+    }
+   ],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/aperol-70-cl",
+   "name": "Aperol 70 cl. (Pr. fl. v/ 6 (70 cl.), lager 100)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "ardbeg-10",
+   "price": 449,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/ardbeg-10-years",
+   "name": "Ardbeg 10 years (Whisky • 0 • 70CL • 46%) max=28",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "ardbeg-10",
+   "price": 459.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/ardbeg-ten-years-old-islay-single-malt",
+   "name": "Ardbeg TEN Years Old Islay Single Malt (Pr. fl. v/ 1 (70 cl.), lager 5)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "ardbeg-10",
+   "price": 499,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/ardbeg-ten-10-3419p.html",
+   "name": "Ardbeg Ten 10 år 70 cl 46%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "bacardi",
+   "price": 140,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/bacardi-hvid-rom/40561/",
+   "name": "Hvid rom (Carta Blanca) Bacardi 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "bacardi",
+   "price": 159,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/rom/varekort/bacardi-carta-blanca",
+   "name": "Bacardi Carta Blanca (Rom • 70CL • 37,5%) max=31",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "bacardi",
+   "price": 99.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/102500",
+   "name": "Bacardí Carta Blanca (37,5%) (0,70 l / Lys Rom)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "bacardi",
+   "price": 149.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/bacardi-carta-blanca-rom",
+   "name": "Bacardi Carta Blanca Rom (Pr. fl. v/ 1 (70 cl.), lager 6)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "baileys",
+   "price": 79,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/baileys-cremelikoer/19276/",
+   "name": "Cremelikør Baileys 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "baileys",
+   "price": 149,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/1015001",
+   "name": "Baileys Irish Cream (17%) (0,70 l / Original / Likør)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "baileys",
+   "price": 149.95,
+   "tiers": [
+    {
+     "min": 2,
+     "price": 135
+    }
+   ],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/baileys-irish-cream-likoer",
+   "name": "Baileys Irish Cream Likør (Pr. fl. v/ 2 (70 cl.), lager 274)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "ballantines",
+   "price": 89,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/ballantines-blended-scotch-whisky/19259/",
+   "name": "Blended Scotch Whisky Ballantine's 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "ballantines",
+   "price": 189,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/ballantines-finest-blended-skotch-whisky",
+   "name": "Ballantines Finest Blended Skotch Whisky (Blended Whisky • 70CL • 40%) max=8",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "ballantines",
+   "price": 146.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/1014001",
+   "name": "Ballantines finest (40%) (0,70 l / Whisky)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "ballantines",
+   "price": 199,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/ballantines-finest-blended-10082p.html",
+   "name": "Ballantines Finest Blended Scotch Whisky 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "beefeater",
+   "price": 89,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/beefeater-london-dry-gin/19267/",
+   "name": "London Dry gin Beefeater 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "beefeater",
+   "price": 169,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/beefeater-london-dry-gin",
+   "name": "Beefeater London Dry Gin (Gin • 70CL • 40%) max=84",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "beefeater",
+   "price": 146.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5023833",
+   "name": "Beefeater gin (40%) (0,70 l / Gin)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "beefeater",
+   "price": 159.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/beefeater-gin",
+   "name": "Beefeater Gin (Pr. fl. v/ 1 (70 cl.), lager 418)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "bombay-sapphire",
+   "price": 174.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/bombay-sapphire-london-dry-gin-infused-london-dry-gin/33653/",
+   "name": "London Dry gin Bombay Sapphire 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "bombay-sapphire",
+   "price": 189,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/bombay-sapphire",
+   "name": "Bombay Sapphire (Gin • 70CL • 40%) max=25",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "bombay-sapphire",
+   "price": 183.75,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5002135",
+   "name": "Bombay Sapphire (40%) (0,70 l / Gin)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "buffalo-trace",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/buffalo-trace-bourbon",
+   "name": "Buffalo Trace Bourbon (Bourbon • 70CL • 40%) max=29",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "buffalo-trace",
+   "price": 299,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whisky.dk/shop/buffalo-trace-kentucky-214p.html",
+   "name": "Buffalo Trace Kentucky Straight Bourbon Whiskey 40%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "bulleit",
+   "price": 199,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/bulleit-bourbon-whisky/53322/",
+   "name": "Bourbon Whisky Bulleit 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "bulleit",
+   "price": 259,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/bulleit-bourbon",
+   "name": "Bulleit Bourbon (Bourbon • 70CL • 45%) max=61",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "bulleit",
+   "price": 268.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5032717",
+   "name": "Bulleit Bourbon (45%) (0,70 l / Whisky)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "bulleit",
+   "price": 229.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/bulleit-bourbon",
+   "name": "Bulleit Bourbon (Pr. fl. v/ 1 (70 cl.), lager 66)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "bulleit",
+   "price": 349,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/bulleit-bourbon-kentucky-821p.html",
+   "name": "Bulleit Bourbon Kentucky Straight Bourbon Whiskey 70 cl 45%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "campari",
+   "price": 189,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/campari-likoer/19270/",
+   "name": "Likør Campari 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "campari",
+   "price": 189,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/campari-bitter",
+   "name": "Campari Bitter (Bitter • 70CL • 25%) max=1573",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "campari",
+   "price": 198.5,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/100157",
+   "name": "Campari (25%) (0,70 l /)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "campari",
+   "price": 179.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/campari-bitter",
+   "name": "Campari Bitter (Pr. fl. v/ 1 (70 cl.), lager 60)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "campari",
+   "price": 229,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/campari-bitter-italien-7092p.html",
+   "name": "Campari Bitter 70 cl 25%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "captain-morgan",
+   "price": 109,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/captain-morgan-gylden-spiritus/19261/",
+   "name": "Gylden spiritus (Spiced Gold) Captain Morgan 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "captain-morgan",
+   "price": 149.5,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/captain-morgan-original-spiced-gold",
+   "name": "Captain Morgan Original Spiced Gold (Spirit Drink • 70CL • 35%) max=15",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "captain-morgan",
+   "price": 99.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5501934",
+   "name": "Captain Morgan spiced (35%) (0,70 l / Spirit Drink)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "captain-morgan",
+   "price": 129.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/captain-morgan-spiced-gold",
+   "name": "Captain Morgan Spiced Gold (Pr. fl. v/ 1 (70 cl.), lager 338)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "captain-morgan",
+   "price": 149,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/captain-morgan-original-1388p.html",
+   "name": "Captain Morgan Original Spiced 70 cl 35%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "chivas-12",
+   "price": 199,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/chivas-regal-blended-scotch-whisky-12-aar/19236/",
+   "name": "Blended Scotch Whisky 12 år Chivas Regal 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "chivas-12",
+   "price": 289,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/chivas-regal-12-years-old",
+   "name": "Chivas Regal 12 years old (Blended Whisky • 70CL • 40%) max=9",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "chivas-12",
+   "price": 280,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/chivas-regal-12-years-old",
+   "name": "Chivas Regal 12 years old (Pr. fl. v/ 1 (70 cl.), lager 12)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "cointreau",
+   "price": 199,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/cointreau-likoer/19244/",
+   "name": "Likør Cointreau 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "cointreau",
+   "price": 259,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/cointreau-liqueur",
+   "name": "Cointreau Liqueur (Likør • 70CL • 40%) max=195",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "cointreau",
+   "price": 272.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5016544",
+   "name": "Cointreau (40%) (0,70 l / Likør)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "cointreau",
+   "price": 239.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/cointreau",
+   "name": "Cointreau (Pr. fl. v/ 1 (70 cl.), lager 102)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "diplomatico",
+   "price": 349,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/diplomatico-reserva-exclusiva-rom/86702/",
+   "name": "Reserva Exclusiva Rom Diplomatico 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "diplomatico",
+   "price": 339,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/rom/varekort/diplomatico-reserva-exclusiva",
+   "name": "Diplomatico Reserva Exclusiva (Rom • 70CL • 40%) max=46",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "diplomatico",
+   "price": 349,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/diplomatico-reserva-exclusiva-8682p.html",
+   "name": "Diplomatico Reserva Exclusiva 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "disaronno",
+   "price": 149,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/disaronno-likoer/72125/",
+   "name": "Likør Disaronno 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "disaronno",
+   "price": 179,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/disaronno-originale",
+   "name": "Disaronno Originale (Likør • 70CL • 28%) max=49",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "disaronno",
+   "price": 169.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/disaronno-original-likoer",
+   "name": "Disaronno Original Likør (Pr. fl. v/ 1 (70 cl.), lager 76)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "disaronno",
+   "price": 199,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/disaronno-amaretto-sirup-8127p.html",
+   "name": "Disaronno Amaretto Likør 70 cl 28%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "famous-grouse",
+   "price": 89,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/the-famous-grouse-blended-scotch-whisky/19247/",
+   "name": "Blended Scotch Whisky The Famous Grouse 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "famous-grouse",
+   "price": 149,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/the-famous-grouse",
+   "name": "The Famous Grouse (Blended Whisky • 70CL • 40%) max=6",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "famous-grouse",
+   "price": 99.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/101665",
+   "name": "Famous Grouse Whisky (70 cl / Whisky)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "famous-grouse",
+   "price": 179,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/famous-grouse-blended-817p.html",
+   "name": "Famous Grouse Blended Whisky 40%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "gammel-dansk",
+   "price": 148.75,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/gammel-dansk-bitter/31838/",
+   "name": "Bitter Gammel Dansk 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "gammel-dansk",
+   "price": 169,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/gammel-dansk-bitter",
+   "name": "Gammel Dansk Bitter (Bitter • 70CL • 38%) max=46",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "gammel-dansk",
+   "price": 141.77,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/1011003",
+   "name": "Gammel Dansk (38%) (0,70 l / Bitter)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "gammel-dansk",
+   "price": 139.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/gammel-dansk-bitter",
+   "name": "Gammel Dansk Bitter (Pr. fl. v/ 1 (70 cl.), lager 18)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "gin-mare",
+   "price": 349,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/gin-mare-gin-m-oliven-timian-rosmarin-og-basilikum/58819/",
+   "name": "Gin Mare 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "gin-mare",
+   "price": 399,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/gin-mare-mediterranean-gin",
+   "name": "Gin Mare Mediterranean Gin (Gin • 70CL • 42,7%) max=23",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "gin-mare",
+   "price": 344.95,
+   "tiers": [
+    {
+     "min": 2,
+     "price": 299.95
+    }
+   ],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/gin-mare",
+   "name": "Gin Mare (Pr. fl. v/ 2 (70 cl.), lager 31)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "glenfiddich-12",
+   "price": 399,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/glenfiddich-single-malt-scotch-whisky-12-aar/19235/",
+   "name": "Single Malt Scotch Whisky 12 år Glenfiddich 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "glenfiddich-12",
+   "price": 339,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/glenfiddich-12-years",
+   "name": "Glenfiddich 12 years (Whisky • 70CL • 40%) max=16",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "glenfiddich-12",
+   "price": 399.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/glenfiddich-malt-whisky-12-aars",
+   "name": "Glenfiddich Malt whisky 12 års (Pr. fl. v/ 1 (70 cl.), lager 3)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "glenfiddich-12",
+   "price": 449,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/glenfiddich-12-aar-11180p.html",
+   "name": "Glenfiddich 12 år Our Original Twelve 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "glenlivet-12",
+   "price": 279,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/the-glenlivet-single-malt-scotch-whisky-12-aar/66331/",
+   "name": "Single Malt Scotch Whisky 12 år The Glenlivet 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "glenlivet-12",
+   "price": 399,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/glenlivet-12-years-double-oak",
+   "name": "Glenlivet 12 Years Double Oak (Whisky • 70CL • 40%) max=8",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "glenlivet-12",
+   "price": 350,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/glenlivet-12-years-whisky",
+   "name": "Glenlivet 12 Years Whisky (Pr. fl. v/ 1 (70 cl.), lager 8)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "glenlivet-12",
+   "price": 599,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/glenlivet-12-aar-11102p.html",
+   "name": "Glenlivet 12 år Double Oak 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "gordons",
+   "price": 127.89,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/gordons-london-dry-gin/19300/",
+   "name": "London Dry gin Gordon's 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "gordons",
+   "price": 129,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/gordons-london-dry-gin",
+   "name": "Gordons London Dry Gin (Gin • 70CL • 37,5%) max=29",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "gordons",
+   "price": 99.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/1012001",
+   "name": "Gordons dry (37,5%) (0,70 l / Gin)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "gordons",
+   "price": 109.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/gordons-gin",
+   "name": "Gordon's Gin (Pr. fl. v/ 1 (70 cl.), lager 61)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "grey-goose",
+   "price": 399,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/grey-goose-vodka/19227/",
+   "name": "Vodka Grey Goose 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "grey-goose",
+   "price": 349,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/grey-goose-vodka",
+   "name": "Grey Goose Vodka (Vodka • 70CL • 40%) max=29",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "grey-goose",
+   "price": 419.25,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.nemlig.com/produkt/5009518",
+   "name": "Grey Goose (40%) (0,70 l / Vodka)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "grey-goose",
+   "price": 499,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whisky.dk/shop/grey-goose-french-3093p.html",
+   "name": "Grey Goose French Ultra Premium Vodka 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "havana-3",
+   "price": 89,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/havana-club-hvid-rom-3-aar/33647/",
+   "name": "Hvid rom 3 år Havana Club 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "havana-3",
+   "price": 179,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/rom/varekort/havana-club-anejo-3-anos",
+   "name": "Havana Club Anejo 3 Anos (Rom • 70CL • 37,5%) max=19",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "havana-3",
+   "price": 146.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5023836",
+   "name": "Havana Club 3 års (37,5%) (0,70 l / Lys Rom)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "havana-3",
+   "price": 164.95,
+   "tiers": [
+    {
+     "min": 2,
+     "price": 149.95
+    }
+   ],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/havana-club-anejo-3-aars",
+   "name": "Havana Club Anejo 3 års (Pr. fl. v/ 2 (70 cl.), lager 685)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "havana-3",
+   "price": 229,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/havana-club-anejo-635p.html",
+   "name": "Havana Club Anejo 3 år 37,5%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "havana-7",
+   "price": 169,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/havana-club-moerk-rom-7-aar/44419/",
+   "name": "Mørk rom 7 år Havana Club 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "havana-7",
+   "price": 289,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/rom/varekort/havana-club-anejo-7-anos",
+   "name": "Havana Club Anejo 7 Anos (Rom • 70CL • 40%) max=16",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "havana-7",
+   "price": 240.5,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5044016",
+   "name": "Havana Club 7 års (40%) (0,70 l / Mørk Rom)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "havana-7",
+   "price": 269.95,
+   "tiers": [
+    {
+     "min": 2,
+     "price": 239.95
+    }
+   ],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/havana-club-extra-7-aars",
+   "name": "Havana Club Extra 7 års (Pr. fl. v/ 2 (70 cl.), lager 168)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "havana-7",
+   "price": 399,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/havana-club-7-767p.html",
+   "name": "Havana Club 7 år 40%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "hendricks",
+   "price": 239,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/hendricks-gin/187254/",
+   "name": "Gin Hendrick's 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "hendricks",
+   "price": 329,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/hendricks-gin",
+   "name": "Hendricks Gin (Gin • 70CL • 41,4%) max=505",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "hendricks",
+   "price": 279,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5013306",
+   "name": "Hendrick's Gin (41,4%) (0,70 l / Hendrick's)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "hendricks",
+   "price": 329.95,
+   "tiers": [
+    {
+     "min": 2,
+     "price": 299.95
+    }
+   ],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/hendricks-gin",
+   "name": "Hendricks Gin (Pr. fl. v/ 2 (70 cl.), lager 118)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "hendricks",
+   "price": 399,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/hendricks-small-batch-3793p.html",
+   "name": "Hendricks Small Batch Gin 70 cl 41,4%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "hennessy-vs",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/hennessy-cognac-vs/44441/",
+   "name": "Cognac V.S. Hennessy 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "hennessy-vs",
+   "price": 309,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/hennessy-vs",
+   "name": "Hennessy VS (Cognac • 70CL • 40%) max=38",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "hennessy-vs",
+   "price": 313.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5010879",
+   "name": "Hennessy V.S. Cognac (40%) (0,70 l / Cognac)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "hennessy-vs",
+   "price": 299.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/hennessy-very-special-cognac",
+   "name": "Hennessy Very Special Cognac (Pr. fl. v/ 1 (70 cl.), lager 12)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "hennessy-vs",
+   "price": 499,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/hennessy-vs-fransk-7717p.html",
+   "name": "Hennessy VS Cognac 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "highland-park-12",
+   "price": 349,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/highland-park-12-years",
+   "name": "Highland Park 12 years (Whisky • 0 • 70CL • 40%) max=22",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "jack-daniels",
+   "price": 215,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/jack-daniels-tennessee-whisky/44455/",
+   "name": "Tennessee Whisky Jack Daniel's 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "jack-daniels",
+   "price": 184.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5002151",
+   "name": "Jack Daniel's (40%) (0,70 l / Whiskey)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "jack-daniels",
+   "price": 249.95,
+   "tiers": [
+    {
+     "min": 2,
+     "price": 199.95
+    }
+   ],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/jack-daniels-old-no-7-whiskey",
+   "name": "Jack Daniels Old No. 7 Whiskey (Pr. fl. v/ 2 (70 cl.), lager 49)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "jagermeister",
+   "price": 167.93,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/jagermeister-bitter/19287/",
+   "name": "Bitter Jägermeister 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "jagermeister",
+   "price": 169,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/jagermeister-halbbitter",
+   "name": "Jägermeister HalbBitter (Bitter • 70CL • 35%) max=279",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "jagermeister",
+   "price": 167.93,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/1011008",
+   "name": "Jägermeister (35%) (0,70 l / Bitter)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "jagermeister",
+   "price": 169.95,
+   "tiers": [
+    {
+     "min": 2,
+     "price": 149.95
+    }
+   ],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/jagermeister",
+   "name": "Jägermeister (Pr. fl. v/ 2 (70 cl.), lager 120)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "jameson",
+   "price": 149,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/jameson-irish-whisky/19246/",
+   "name": "Irish Whisky Jameson 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "jameson",
+   "price": 239,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/jameson-irish-whiskey",
+   "name": "Jameson Irish Whiskey (Blended Whisky • 70CL • 40%) max=42",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "jameson",
+   "price": 188.25,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5015032",
+   "name": "Jameson (40%) (0,70 l / Whiskey - Irsk)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "jameson",
+   "price": 219.95,
+   "tiers": [
+    {
+     "min": 2,
+     "price": 199.95
+    }
+   ],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/jameson-irish-whiskey",
+   "name": "Jameson Irish Whiskey (Pr. fl. v/ 2 (70 cl.), lager 132)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "jameson",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/jameson-triple-distilled-845p.html",
+   "name": "Jameson Triple Distilled Blended Irish Whiskey 40%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "jim-beam",
+   "price": 159.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/jim-beam-bourbon-whisky/39578/",
+   "name": "Bourbon Whisky Jim Beam 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "jim-beam",
+   "price": 179,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/jim-beam-bourbon",
+   "name": "Jim Beam Bourbon (Bourbon • 70CL • 40%) max=63",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "jim-beam",
+   "price": 229,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/jim-beam-white-840p.html",
+   "name": "Jim Beam White Kentucky Straight Bourbon Whiskey 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "jose-cuervo",
+   "price": 249,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/jose-cuervo-especial-7983p.html",
+   "name": "Jose Cuervo Especial Gold Tequila 70 cl 38%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "jw-black",
+   "price": 204.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/johnnie-walker-blended-scotch-whisky-12-aar/19241/",
+   "name": "Blended Scotch Whisky 12 år Johnnie Walker (Black Label) 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "jw-black",
+   "price": 309,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/johnnie-walker-black-label",
+   "name": "Johnnie Walker Black Label (Blended Whisky • 70CL • 40%) max=22",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "jw-black",
+   "price": 215.25,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5011329",
+   "name": "Johnnie Walker black (40%) (0,70 l / Whisky)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "jw-black",
+   "price": 449,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/johnnie-walker-black-411p.html",
+   "name": "Johnnie Walker Black Label 12 år Blended Scotch Whisky 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "jw-red",
+   "price": 149.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/johnnie-walker-blended-scotch-whisky/19272/",
+   "name": "Blended Scotch Whisky Johnnie Walker (Red Label) 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "jw-red",
+   "price": 169,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/johnnie-walker-red-label",
+   "name": "Johnnie Walker Red label (Blended Whisky • 70CL • 40%) max=11",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "jw-red",
+   "price": 99.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/1014003",
+   "name": "Johnnie Walker Red Label (40%) (0,70 l / Whisky)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "jw-red",
+   "price": 229,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/johnnie-walker-red-1396p.html",
+   "name": "Johnnie Walker Red Label Blended Whisky 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "kahlua",
+   "price": 125,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/kahlua-kaffelikoer/84501/",
+   "name": "Kaffelikør Kahlúa 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "kahlua",
+   "price": 159,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/kahlua-original-16",
+   "name": "Kahlua Original 16% (Likør • 70CL • 16%) max=180",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "kahlua",
+   "price": 156.5,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5501943",
+   "name": "Kahlua (16%) (0,70 l / Likør)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "kahlua",
+   "price": 149.95,
+   "tiers": [
+    {
+     "min": 2,
+     "price": 129.95
+    }
+   ],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/kahlua-kaffe-likoer",
+   "name": "Kahlua Kaffe Likør (Pr. fl. v/ 2 (70 cl.), lager 597)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "kraken",
+   "price": 199,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/the-kraken-moerk-spiritus-m-krydderier/44417/",
+   "name": "Mørk spiritus m. krydderier The Kraken 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "kraken",
+   "price": 219,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/kraken-dark-spiced",
+   "name": "Kraken Dark Spiced (Spirit Drink • 70CL • 40%) max=9",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "lagavulin-16",
+   "price": 649,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/lagavulin-single-malt-scotch-whisky-16-aar/39579/",
+   "name": "Single Malt Scotch Whisky 16 år Lagavulin 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "lagavulin-16",
+   "price": 739,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/lagavulin-16-years-old",
+   "name": "Lagavulin 16 Years Old (Whisky • 0 • 70CL • 43%) max=15",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "lagavulin-16",
+   "price": 895,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/lagavulin-16-aar-806p.html",
+   "name": "Lagavulin 16 år Single Islay Malt Whisky 43%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "laphroaig-10",
+   "price": 369,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/laphroaig-10-years",
+   "name": "Laphroaig 10 years (Whisky • 0 • 70CL • 40%) max=47",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "laphroaig-10",
+   "price": 549,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/laphroaig-10-aar-21716p.html",
+   "name": "Laphroaig 10 år Islay Single Malt Scotch Whisky 40%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "licor-43",
+   "price": 209,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/licor-43-cuarenta-y-tres",
+   "name": "Licor 43 Cuarenta y Tres (Likør • 70CL • 31%) max=108",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "licor-43",
+   "price": 199.95,
+   "tiers": [
+    {
+     "min": 2,
+     "price": 179.95
+    }
+   ],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/licor-43",
+   "name": "Licor 43 (Pr. fl. v/ 2 (70 cl.), lager 84)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "makers-mark",
+   "price": 269,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/makers-mark-bourbon",
+   "name": "Makers Mark Bourbon (Bourbon • 70CL • 45%) max=23",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "makers-mark",
+   "price": 299.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/makers-mark-kentucky-bourbon",
+   "name": "Makers Mark Kentucky Bourbon (Pr. fl. v/ 1 (70 cl.), lager 10)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "monkey-shoulder",
+   "price": 302.69,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/monkey-shoulder-blended-malt-whisky/75610/",
+   "name": "Blended Malt Whisky Monkey Shoulder 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "monkey-shoulder",
+   "price": 309,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/monkey-shoulder-blended-malt",
+   "name": "Monkey Shoulder Blended Malt (Blended Malt • 70CL • 40%) max=9",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "monkey-shoulder",
+   "price": 259.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/monkey-shoulder-whisky",
+   "name": "Monkey Shoulder Whisky (Pr. fl. v/ 1 (70 cl.), lager 12)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "monkey-shoulder",
+   "price": 359.1,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/monkey-shoulder-blended-666p.html",
+   "name": "Monkey Shoulder Blended Malt Scotch Whisky 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "patron-silver",
+   "price": 399,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/patron-tequila/69272/",
+   "name": "Tequila Patrón (Silver) 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "patron-silver",
+   "price": 489,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/patron-silver-tequila",
+   "name": "Patron Silver Tequila (Tequila • 70CL • 40%) max=10",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "patron-silver",
+   "price": 699,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/patron-silver-tequila-10055p.html",
+   "name": "Patron Silver Tequila 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "remy-vsop",
+   "price": 379.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/remy-martin-cognac-vsop/44436/",
+   "name": "Cognac V.S.O.P. Rémy Martin 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "remy-vsop",
+   "price": 439,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/remy-martin-vsop",
+   "name": "Remy Martin VSOP (Cognac • 70CL • 40%) max=7",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "smirnoff",
+   "price": 109,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/smirnoff-vodka/19281/",
+   "name": "Vodka Smirnoff 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "smirnoff",
+   "price": 139,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/smirnoff-vodka",
+   "name": "Smirnoff Vodka (Vodka • 70CL • 37,5%) max=37",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "smirnoff",
+   "price": 99.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/1012009",
+   "name": "Smirnoff red (37,5%) (0,70 l / Vodka)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "smirnoff",
+   "price": 139.95,
+   "tiers": [
+    {
+     "min": 6,
+     "price": 119.95
+    }
+   ],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/smirnoff-vodka",
+   "name": "Smirnoff Vodka (Pr. fl. v/ 6 (70 cl.), lager 748)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "talisker-10",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/talisker-single-malt-scotch-whisky-10-aar/19228/",
+   "name": "Single Malt Scotch Whisky 10 år Talisker 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "talisker-10",
+   "price": 359,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/talisker-10-years-old",
+   "name": "Talisker 10 Years Old (Whisky • 0 • 70CL • 45,8%) max=28",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "talisker-10",
+   "price": 367.5,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5002154",
+   "name": "Talisker malt 10 års (45,8%) (0,70 l / Whisky)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "bilkatogo",
+   "product": "tanqueray",
+   "price": 139,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.bilkatogo.dk/produkt/tanqueray-london-dry-gin/19258/",
+   "name": "London Dry gin Tanqueray 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "tanqueray",
+   "price": 189,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/tanqueray-export-gin",
+   "name": "Tanqueray Export Gin (Gin • 70CL • 43,1%) max=78",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "nemlig",
+   "product": "tanqueray",
+   "price": 167.89,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.nemlig.com/produkt/5011328",
+   "name": "Tanqueray gin (43,1%) (0,70 l / Gin)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "philipson",
+   "product": "tanqueray",
+   "price": 189.95,
+   "tiers": [
+    {
+     "min": 6,
+     "price": 139.95
+    }
+   ],
+   "in_stock": true,
+   "url": "https://philipsonwine.com/produkter/tanqueray-london-dry-gin",
+   "name": "Tanqueray London Dry Gin (Pr. fl. v/ 6 (70 cl.), lager 120)",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "tanqueray",
+   "price": 239,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/tanqueray-premium-london-3806p.html",
+   "name": "Tanqueray Premium London Dry Gin 70 cl 43,1%",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  },
+  {
+   "shop": "juuls",
+   "product": "woodford-reserve",
+   "price": 369,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/whisky/varekort/woodford-reserve-kentucky-straight-bourbon",
+   "name": "Woodford Reserve Kentucky Straight Bourbon (Bourbon • 70CL • 43,2%) max=67",
+   "size_cl": 70,
+   "fetched": "2026-11-30"
+  }
+ ]
+}

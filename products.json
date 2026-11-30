@@ -372,6 +372,7 @@
      "aeble",
      "honning",
      "gentleman",
+     "genteman",
      "single barrel",
      "rye",
      "blackberry",
@@ -444,6 +445,7 @@
     "not": [
      "rye",
      "\\b(10|12)\\b",
+     "10years",
      "frontier",
      "cocktail",
      "barrel strength",
@@ -495,6 +497,7 @@
     ],
     "not": [
      "double oaked",
+     "double oak",
      "rye",
      "wheat",
      "malt",
@@ -552,7 +555,11 @@
      "orange",
      "tonic",
      "spritz",
-     "ferskeni"
+     "ferskeni",
+     "macphail",
+     "hindbaer",
+     "passionsfrugt",
+     "jordbaer"
     ]
    }
   },
@@ -632,6 +639,7 @@
     ],
     "not": [
      "orbium",
+     "another",
      "lunar",
      "flora",
      "neptunia",
@@ -881,6 +889,7 @@
     "not": [
      "citron",
      "vanilia",
+     "vanilla",
      "raspberri",
      "mango",
      "kurant",
@@ -977,33 +986,6 @@
      "vx",
      "interpreted",
      "melon"
-    ]
-   }
-  },
-  {
-   "id": "danzka",
-   "name": "Danzka Vodka",
-   "brand": "Danzka",
-   "category": "Vodka",
-   "size_cl": 70,
-   "aliases": [
-    "danzka vodka"
-   ],
-   "match": {
-    "query": "danzka",
-    "must": [
-     "danzka"
-    ],
-    "not": [
-     "citron",
-     "grapefruit",
-     "currant",
-     "cranraz",
-     "\\b50\\b",
-     "fifty",
-     "red",
-     "vanilla",
-     "juice"
     ]
    }
   },
@@ -1324,7 +1306,7 @@
     "query": "remy martin vsop",
     "must": [
      "remy martin",
-     "vsop"
+     "\\b(vsop|v s o p)\\b"
     ],
     "not": [
      "1738",

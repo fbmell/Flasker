@@ -1,0 +1,33 @@
+{
+ "_comment": "Faste produktsider hos whiskydk: produkt-id -> sti. Scraperen bruger præcis denne vare, fordi butikkens navne er tvetydige. Slet en linje for at lade scraperen finde varen selv.",
+ "pins": {
+  "jw-red": "johnnie-walker-red-1396p.html",
+  "jw-black": "johnnie-walker-black-411p.html",
+  "famous-grouse": "famous-grouse-blended-817p.html",
+  "ballantines": "ballantines-finest-blended-10082p.html",
+  "monkey-shoulder": "monkey-shoulder-blended-666p.html",
+  "glenfiddich-12": "glenfiddich-12-aar-11180p.html",
+  "glenlivet-12": "glenlivet-12-aar-11102p.html",
+  "laphroaig-10": "laphroaig-10-aar-21716p.html",
+  "lagavulin-16": "lagavulin-16-aar-806p.html",
+  "ardbeg-10": "ardbeg-ten-10-3419p.html",
+  "jameson": "jameson-triple-distilled-845p.html",
+  "jim-beam": "jim-beam-white-840p.html",
+  "bulleit": "bulleit-bourbon-kentucky-821p.html",
+  "buffalo-trace": "buffalo-trace-kentucky-214p.html",
+  "tanqueray": "tanqueray-premium-london-3806p.html",
+  "hendricks": "hendricks-small-batch-3793p.html",
+  "captain-morgan": "captain-morgan-original-1388p.html",
+  "havana-3": "havana-club-anejo-635p.html",
+  "havana-7": "havana-club-7-767p.html",
+  "diplomatico": "diplomatico-reserva-exclusiva-8682p.html",
+  "grey-goose": "grey-goose-french-3093p.html",
+  "aalborg-taffel": "aalborg-taffel-dansk-10691p.html",
+  "aalborg-jubilaeum": "aalborg-jubilaeums-dansk-10730p.html",
+  "disaronno": "disaronno-amaretto-sirup-8127p.html",
+  "campari": "campari-bitter-italien-7092p.html",
+  "hennessy-vs": "hennessy-vs-fransk-7717p.html",
+  "jose-cuervo": "jose-cuervo-especial-7983p.html",
+  "patron-silver": "patron-silver-tequila-10055p.html"
+ }
+}

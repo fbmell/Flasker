@@ -1,0 +1,28 @@
+jw-red|229||1|70|https://www.whisky.dk/shop/johnnie-walker-red-1396p.html|Johnnie Walker Red Label Blended Whisky 70 cl 40%
+jw-black|449||1|70|https://www.whisky.dk/shop/johnnie-walker-black-411p.html|Johnnie Walker Black Label 12 år Blended Scotch Whisky 70 cl 40%
+famous-grouse|179||1|70|https://www.whisky.dk/shop/famous-grouse-blended-817p.html|Famous Grouse Blended Whisky 40%
+ballantines|199||1|70|https://www.whisky.dk/shop/ballantines-finest-blended-10082p.html|Ballantines Finest Blended Scotch Whisky 70 cl 40%
+monkey-shoulder|359.1||1|70|https://www.whisky.dk/shop/monkey-shoulder-blended-666p.html|Monkey Shoulder Blended Malt Scotch Whisky 70 cl 40%
+glenfiddich-12|449||1|70|https://www.whisky.dk/shop/glenfiddich-12-aar-11180p.html|Glenfiddich 12 år Our Original Twelve 70 cl 40%
+glenlivet-12|599||1|70|https://www.whisky.dk/shop/glenlivet-12-aar-11102p.html|Glenlivet 12 år Double Oak 70 cl 40%
+laphroaig-10|549||1|70|https://www.whisky.dk/shop/laphroaig-10-aar-21716p.html|Laphroaig 10 år Islay Single Malt Scotch Whisky 40%
+lagavulin-16|895||1|70|https://www.whisky.dk/shop/lagavulin-16-aar-806p.html|Lagavulin 16 år Single Islay Malt Whisky 43%
+ardbeg-10|499||1|70|https://www.whisky.dk/shop/ardbeg-ten-10-3419p.html|Ardbeg Ten 10 år 70 cl 46%
+jameson|299||1|70|https://www.whisky.dk/shop/jameson-triple-distilled-845p.html|Jameson Triple Distilled Blended Irish Whiskey 40%
+jim-beam|229||1|70|https://www.whisky.dk/shop/jim-beam-white-840p.html|Jim Beam White Kentucky Straight Bourbon Whiskey 70 cl 40%
+bulleit|349||1|70|https://www.whisky.dk/shop/bulleit-bourbon-kentucky-821p.html|Bulleit Bourbon Kentucky Straight Bourbon Whiskey 70 cl 45%
+buffalo-trace|299||0|70|https://www.whisky.dk/shop/buffalo-trace-kentucky-214p.html|Buffalo Trace Kentucky Straight Bourbon Whiskey 40%
+tanqueray|239||1|70|https://www.whisky.dk/shop/tanqueray-premium-london-3806p.html|Tanqueray Premium London Dry Gin 70 cl 43,1%
+hendricks|399||1|70|https://www.whisky.dk/shop/hendricks-small-batch-3793p.html|Hendricks Small Batch Gin 70 cl 41,4%
+captain-morgan|149||1|70|https://www.whisky.dk/shop/captain-morgan-original-1388p.html|Captain Morgan Original Spiced 70 cl 35%
+havana-3|229||1|70|https://www.whisky.dk/shop/havana-club-anejo-635p.html|Havana Club Anejo 3 år 37,5%
+havana-7|399||1|70|https://www.whisky.dk/shop/havana-club-7-767p.html|Havana Club 7 år 40%
+diplomatico|349||1|70|https://www.whisky.dk/shop/diplomatico-reserva-exclusiva-8682p.html|Diplomatico Reserva Exclusiva 70 cl 40%
+grey-goose|499||0|70|https://www.whisky.dk/shop/grey-goose-french-3093p.html|Grey Goose French Ultra Premium Vodka 70 cl 40%
+aalborg-taffel|199||1|70|https://www.whisky.dk/shop/aalborg-taffel-dansk-10691p.html|Aalborg Taffel Dansk Akvavit 70 cl 41%
+aalborg-jubilaeum|199||1|70|https://www.whisky.dk/shop/aalborg-jubilaeums-dansk-10730p.html|Aalborg Jubilæums Dansk Akvavit 70 cl 40%
+disaronno|199||1|70|https://www.whisky.dk/shop/disaronno-amaretto-sirup-8127p.html|Disaronno Amaretto Likør 70 cl 28%
+campari|229||1|70|https://www.whisky.dk/shop/campari-bitter-italien-7092p.html|Campari Bitter 70 cl 25%
+hennessy-vs|499||1|70|https://www.whisky.dk/shop/hennessy-vs-fransk-7717p.html|Hennessy VS Cognac 70 cl 40%
+jose-cuervo|249||1|70|https://www.whisky.dk/shop/jose-cuervo-especial-7983p.html|Jose Cuervo Especial Gold Tequila 70 cl 38%
+patron-silver|699||1|70|https://www.whisky.dk/shop/patron-silver-tequila-10055p.html|Patron Silver Tequila 70 cl 40%

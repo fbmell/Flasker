@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flasker – billigste spiritus inkl. fragt</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%A5%83%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Vælg flasker og se den billigste måde at købe dem online i Danmark – inkl. fragt, også fordelt på flere butikker.">
+<style>
+  :root {
+    --bg: #f7f4ee; --card: #ffffff; --ink: #1f1a14; --muted: #6b6257; --line: #e6dfd3;
+    --accent: #9a5b13; --accent-soft: #f6e8d4; --good: #1d7a46; --good-soft: #e3f3e9; --warn: #a23b1b; --warn-soft: #fbe9e3;
+    --radius: 14px; --shadow: 0 1px 2px rgba(40,30,10,.06), 0 4px 16px rgba(40,30,10,.05);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  a { color: var(--accent); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 20px 16px 56px; }
+  header h1 { font-size: 2rem; margin: 8px 0 2px; letter-spacing: -.02em; }
+  header h1 span { color: var(--accent); }
+  header p { margin: 0; color: var(--muted); }
+  .updated { display: inline-block; margin-top: 10px; font-size: .85rem; background: var(--accent-soft); color: #6d3f0b; padding: 3px 10px; border-radius: 999px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px; margin-top: 18px; }
+  .card h2 { font-size: 1.15rem; margin: 0 0 12px; }
+  .search { position: relative; }
+  .search input { width: 100%; font-size: 1.05rem; padding: 13px 14px; border: 1.5px solid var(--line); border-radius: 12px; background: #fffdf9; outline: none; }
+  .search input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .suggest { position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + 4px); background: #fff; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 28px rgba(40,30,10,.14); list-style: none; margin: 0; padding: 4px; max-height: 340px; overflow: auto; }
+  .suggest li { display: flex; justify-content: space-between; gap: 10px; padding: 10px 10px; border-radius: 8px; cursor: pointer; }
+  .suggest li[aria-selected="true"], .suggest li:hover { background: var(--accent-soft); }
+  .suggest .meta { color: var(--muted); font-size: .85rem; white-space: nowrap; }
+  .suggest .none { color: var(--muted); cursor: default; }
+  .basket { list-style: none; padding: 0; margin: 14px 0 0; }
+  .basket li { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); }
+  .basket li:first-child { border-top: 0; }
+  .basket .nm { font-weight: 600; }
+  .basket .sub { color: var(--muted); font-size: .85rem; }
+  .qty { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .qty button { width: 36px; height: 36px; border: 0; background: #fbf8f3; font-size: 1.15rem; cursor: pointer; color: var(--ink); }
+  .qty button:active { background: var(--accent-soft); }
+  .qty input { width: 42px; height: 36px; border: 0; text-align: center; font-size: 1rem; -moz-appearance: textfield; }
+  .qty input::-webkit-outer-spin-button, .qty input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  .rm { border: 0; background: none; color: var(--muted); font-size: 1.4rem; cursor: pointer; padding: 4px 8px; border-radius: 8px; }
+  .rm:hover { background: var(--warn-soft); color: var(--warn); }
+  .empty { color: var(--muted); margin: 12px 0 0; }
+  .tools { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 12px; font-size: .9rem; }
+  .linkbtn { border: 0; background: none; color: var(--accent); cursor: pointer; padding: 0; font: inherit; text-decoration: underline; }
+  details.browse { margin-top: 14px; }
+  details.browse summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+  .cat { margin-top: 12px; }
+  .cat h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { border: 1px solid var(--line); background: #fffdf9; border-radius: 999px; padding: 6px 11px; font-size: .9rem; cursor: pointer; color: var(--ink); }
+  .chip:hover { border-color: var(--accent); }
+  .chip.in { background: var(--accent-soft); border-color: #e3c79f; }
+  .hero { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; }
+  .hero .total { font-size: 2.3rem; font-weight: 800; letter-spacing: -.02em; }
+  .hero .lbl { color: var(--muted); }
+  .save { display: inline-block; background: var(--good-soft); color: var(--good); font-weight: 600; padding: 4px 10px; border-radius: 999px; font-size: .95rem; }
+  .note { color: var(--muted); font-size: .9rem; margin: 8px 0 0; }
+  .warn { background: var(--warn-soft); color: var(--warn); border-radius: 10px; padding: 10px 12px; margin-top: 12px; font-size: .95rem; }
+  .shopblock { border: 1px solid var(--line); border-radius: 12px; margin-top: 14px; overflow: hidden; }
+  .shophead { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; background: #fbf8f3; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  .shophead b { font-size: 1.05rem; }
+  .shophead .t { font-weight: 700; white-space: nowrap; }
+  .lines { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  .lines td { padding: 8px 14px; border-top: 1px solid var(--line); vertical-align: top; }
+  .lines tr:first-child td { border-top: 0; }
+  .lines td.num { text-align: right; white-space: nowrap; }
+  .lines .muted, .muted { color: var(--muted); font-size: .85rem; }
+  .lines tr.fee td { background: #fffdf9; }
+  table.cmp { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  table.cmp th, table.cmp td { padding: 9px 8px; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+  table.cmp th { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); border-top: 0; }
+  table.cmp td.num, table.cmp th.num { text-align: right; white-space: nowrap; }
+  table.cmp tr.best td { background: var(--good-soft); }
+  table.cmp tr.na td { color: var(--muted); }
+  .method { font-size: .95rem; }
+  .method summary { cursor: pointer; font-weight: 700; font-size: 1.1rem; }
+  .method h3 { font-size: 1rem; margin: 18px 0 6px; }
+  .method ul { padding-left: 20px; margin: 6px 0; }
+  .method li { margin: 4px 0; }
+  footer { color: var(--muted); font-size: .85rem; margin-top: 28px; text-align: center; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  @media (max-width: 560px) {
+    header h1 { font-size: 1.7rem; }
+    .card { padding: 14px; }
+    .hero .total { font-size: 1.9rem; }
+    .lines td { padding: 8px 10px; }
+    table.cmp .hide-sm { display: none; }
+    .basket li { grid-template-columns: 1fr auto; }
+    .basket li .rm { grid-column: 2; grid-row: 1; }
+    .basket li .qty { grid-column: 1 / -1; justify-self: start; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Flask<span>er</span></h1>
+    <p>Vælg flasker – se den billigste måde at få dem leveret, inkl. fragt. Gerne fordelt på flere butikker, hvis det kan betale sig.</p>
+    <span class="updated" id="updated">Henter priser …</span>
+  </header>
+
+  <section class="card" aria-labelledby="h-kurv">
+    <h2 id="h-kurv">Din kurv</h2>
+    <div class="search">
+      <label class="sr" for="q">Søg efter en flaske</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Søg fx “bull”, “jäger”, “gin” …" role="combobox" aria-expanded="false" aria-controls="sug" aria-autocomplete="list">
+      <ul class="suggest" id="sug" role="listbox" hidden></ul>
+    </div>
+    <ul class="basket" id="basket"></ul>
+    <p class="empty" id="empty">Kurven er tom. Søg ovenfor, eller vælg fra listen.</p>
+    <div class="tools" id="tools" hidden>
+      <button class="linkbtn" id="share" type="button">Kopiér link til kurven</button>
+      <button class="linkbtn" id="clear" type="button">Tøm kurven</button>
+      <span class="muted" id="shared" aria-live="polite"></span>
+    </div>
+    <details class="browse">
+      <summary>Se alle flasker</summary>
+      <div id="browse"></div>
+    </details>
+  </section>
+
+  <section class="card" id="result" aria-labelledby="h-res" hidden>
+    <h2 id="h-res">Billigste løsning</h2>
+    <div id="best"></div>
+  </section>
+
+  <section class="card" id="compare" aria-labelledby="h-cmp" hidden>
+    <h2 id="h-cmp">Hele kurven i én butik</h2>
+    <div id="cmp"></div>
+  </section>
+
+  <section class="card">
+    <details class="method" id="method">
+      <summary>Metode, butikker og fragt</summary>
+      <div id="methodBody"></div>
+    </details>
+  </section>
+
+  <footer>
+    Priser hentet fra butikkernes egne hjemmesider. Tjek altid prisen i butikken, før du bestiller.<br>
+    Data: <a href="products.json">products.json</a> · <a href="shops.json">shops.json</a> · <a href="prices.json">prices.json</a> · <a href="https://github.com/fbmell/Flasker">GitHub</a>
+  </footer>
+</div>
+
+<script>
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const kr = new Intl.NumberFormat('da-DK', { style: 'currency', currency: 'DKK', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const fmt = v => kr.format(Math.round(v * 100) / 100);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const norm = s => (s || '').toLowerCase().replace(/æ/g, 'ae').replace(/ø/g, 'o').replace(/å/g, 'a')
+    .normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/['’`´.]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+
+  let PRODUCTS = [], PMAP = {}, SHOPS = [], SMAP = {}, EXCLUDED = [], OFFERS = {}, UPDATED = '';
+  let basket = []; // [{id, qty}]
+
+  // ---------- Data ----------
+  async function load() {
+    const get = f => fetch(f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); });
+    const [p, s, pr] = await Promise.all([get('products.json'), get('shops.json'), get('prices.json')]);
+    PRODUCTS = p.products; PRODUCTS.forEach(x => { PMAP[x.id] = x; x._n = norm([x.name, x.brand, ...(x.aliases || [])].join(' ')); });
+    SHOPS = s.shops; SHOPS.forEach(x => SMAP[x.id] = x); EXCLUDED = s.excluded || [];
+    UPDATED = pr.updated;
+    for (const o of pr.prices) {
+      if (!PMAP[o.product] || !SMAP[o.shop]) continue;
+      (OFFERS[o.product] = OFFERS[o.product] || {})[o.shop] = o;
+    }
+    PRODUCTS.forEach(x => {
+      const av = Object.values(OFFERS[x.id] || {}).filter(o => o.in_stock);
+      x._min = av.length ? Math.min(...av.map(o => o.price)) : null;
+      x._n_shops = av.length;
+    });
+  }
+
+  // ---------- Pris og fragt ----------
+  function unitPrice(o, qty) {
+    let u = o.price;
+    for (const t of o.tiers || []) if (qty >= t.min && t.price < u) u = t.price;
+    return u;
+  }
+  function shopFee(s, subtotal, bottles) {
+    let fee = s.fee || 0;
+    if (s.fee_by_bottles) { const row = s.fee_by_bottles.find(r => bottles <= r[0]) || s.fee_by_bottles[s.fee_by_bottles.length - 1]; fee = row[1]; }
+    if (s.free_from != null && subtotal >= s.free_from) fee = s.fee_when_free || 0;
+    return fee + (s.extra_fees || 0);
+  }
+  function minOk(s, subtotal, fee) {
+    if (!s.min_order) return true;
+    return (s.min_order_includes_fees ? subtotal + fee : subtotal) >= s.min_order - 1e-9;
+  }
+  // Pris for en gruppe varer i én butik: {subtotal, fee, total, ok}
+  function shopCost(sid, items) {
+    const s = SMAP[sid]; let sub = 0, bottles = 0;
+    for (const it of items) { const o = OFFERS[it.id][sid]; sub += unitPrice(o, it.qty) * it.qty; bottles += it.qty; }
+    sub = Math.round(sub * 100) / 100;
+    const fee = shopFee(s, sub, bottles);
+    return { subtotal: sub, fee, total: sub + fee, ok: minOk(s, sub, fee), bottles };
+  }
+
+  // ---------- Optimering ----------
+  // Prøver alle fordelinger af varer på butikker (hver vare købes samlet i én butik) med branch-and-bound.
+  function optimize(items, ignoreMin) {
+    const cands = items.map(it => SHOPS.map(s => s.id).filter(sid => OFFERS[it.id] && OFFERS[it.id][sid] && OFFERS[it.id][sid].in_stock)
+      .map(sid => ({ sid, cost: unitPrice(OFFERS[it.id][sid], it.qty) * it.qty })).sort((a, b) => a.cost - b.cost));
+    const order = items.map((_, i) => i).sort((a, b) => cands[a].length - cands[b].length || (cands[b][cands[b].length - 1].cost - cands[b][0].cost) - (cands[a][cands[a].length - 1].cost - cands[a][0].cost));
+    const minRest = new Array(order.length + 1).fill(0);
+    for (let k = order.length - 1; k >= 0; k--) minRest[k] = minRest[k + 1] + cands[order[k]][0].cost;
+    let best = null, bestTotal = Infinity, nodes = 0;
+    const assign = new Array(items.length);
+    function evalLeaf() {
+      const groups = {};
+      items.forEach((it, i) => (groups[assign[i]] = groups[assign[i]] || []).push(it));
+      let total = 0; const parts = [];
+      for (const sid of Object.keys(groups)) {
+        const c = shopCost(sid, groups[sid]);
+        if (!c.ok && !ignoreMin) return;
+        total += c.total; parts.push({ sid, items: groups[sid], ...c });
+      }
+      if (total < bestTotal - 1e-9 || (Math.abs(total - bestTotal) < 1e-9 && parts.length < best.length)) { bestTotal = total; best = parts; }
+    }
+    function dfs(k, partial) {
+      if (++nodes > 3e6) return;
+      if (partial + minRest[k] >= bestTotal - 1e-9 && best) return;
+      if (k === order.length) { evalLeaf(); return; }
+      const i = order[k];
+      for (const c of cands[i]) { assign[i] = c.sid; dfs(k + 1, partial + c.cost); }
+    }
+    dfs(0, 0);
+    if (best) best.sort((a, b) => b.total - a.total);
+    return best ? { parts: best, total: bestTotal, exhaustive: nodes <= 3e6 } : null;
+  }
+
+  // ---------- Kurv ----------
+  function save() {
+    const h = basket.map(b => b.id + (b.qty > 1 ? '*' + b.qty : '')).join(',');
+    try { history.replaceState(null, '', h ? '#k=' + h : location.pathname + location.search); } catch (e) { }
+    try { localStorage.setItem('flasker-kurv', h); } catch (e) { }
+  }
+  function restore() {
+    let h = (location.hash.match(/k=([^&]*)/) || [])[1];
+    if (h == null) { try { h = localStorage.getItem('flasker-kurv') || ''; } catch (e) { h = ''; } }
+    basket = decodeURIComponent(h).split(',').filter(Boolean).map(x => { const [id, q] = x.split('*'); return { id, qty: Math.max(1, Math.min(99, parseInt(q || '1', 10) || 1)) }; }).filter(b => PMAP[b.id]);
+  }
+  function add(id) {
+    const b = basket.find(x => x.id === id);
+    if (b) b.qty = Math.min(99, b.qty + 1); else basket.push({ id, qty: 1 });
+    update();
+  }
+
+  function renderBasket() {
+    const ul = $('basket');
+    ul.innerHTML = basket.map(b => {
+      const p = PMAP[b.id];
+      const sub = p._min != null ? `fra ${fmt(p._min)} · ${p._n_shops} butik${p._n_shops === 1 ? '' : 'ker'}` : 'ikke på lager i nogen butik lige nu';
+      return `<li data-id="${b.id}">
+        <div><div class="nm">${esc(p.name)} <span class="muted">${p.size_cl} cl</span></div><div class="sub">${sub}</div></div>
+        <div class="qty"><button type="button" data-act="dec" aria-label="Færre">−</button><input type="number" inputmode="numeric" min="1" max="99" value="${b.qty}" aria-label="Antal ${esc(p.name)}"><button type="button" data-act="inc" aria-label="Flere">+</button></div>
+        <button class="rm" type="button" data-act="rm" aria-label="Fjern ${esc(p.name)}">×</button>
+      </li>`;
+    }).join('');
+    $('empty').hidden = basket.length > 0;
+    $('tools').hidden = basket.length === 0;
+    document.querySelectorAll('.chip').forEach(c => c.classList.toggle('in', basket.some(b => b.id === c.dataset.id)));
+  }
+
+  function renderBrowse() {
+    const cats = [...new Set(PRODUCTS.map(p => p.category))];
+    $('browse').innerHTML = cats.map(c => `<div class="cat"><h3>${esc(c)}</h3><div class="chips">${PRODUCTS.filter(p => p.category === c)
+      .map(p => `<button type="button" class="chip" data-id="${p.id}" title="${p._min != null ? 'fra ' + fmt(p._min) : 'ikke på lager'}">${esc(p.name)}</button>`).join('')}</div></div>`).join('');
+  }
+
+  // ---------- Resultat ----------
+  function renderResult() {
+    const has = basket.length > 0;
+    $('result').hidden = !has; $('compare').hidden = !has;
+    if (!has) return;
+    const avail = basket.filter(b => Object.values(OFFERS[b.id] || {}).some(o => o.in_stock));
+    const missing = basket.filter(b => !avail.includes(b));
+    let html = '';
+    if (missing.length) html += `<div class="warn">Ikke på lager i nogen af butikkerne lige nu: ${missing.map(b => esc(PMAP[b.id].name)).join(', ')}. Resten er beregnet uden.</div>`;
+    let best = avail.length ? optimize(avail, false) : null, relaxed = false;
+    if (avail.length && !best) { best = optimize(avail, true); relaxed = true; }
+
+    // Enkelt-butikker
+    const singles = SHOPS.map(s => {
+      const lacks = basket.filter(b => !(OFFERS[b.id] && OFFERS[b.id][s.id] && OFFERS[b.id][s.id].in_stock));
+      if (lacks.length) return { s, lacks };
+      const c = shopCost(s.id, basket);
+      return { s, lacks, ...c };
+    });
+    const okSingles = singles.filter(x => !x.lacks.length && x.ok).sort((a, b) => a.total - b.total);
+    const bestSingle = okSingles[0];
+
+    if (best) {
+      const nShops = best.parts.length;
+      html += `<div class="hero"><span class="total">${fmt(best.total)}</span><span class="lbl">i alt inkl. fragt · ${nShops === 1 ? 'én butik' : nShops + ' butikker'} · ${(n => n + (n === 1 ? ' flaske' : ' flasker'))(avail.reduce((a, b) => a + b.qty, 0))}</span></div>`;
+      if (bestSingle && !missing.length) {
+        const diff = bestSingle.total - best.total;
+        html += diff > 0.005
+          ? `<p><span class="save">Du sparer ${fmt(diff)}</span> <span class="muted">i forhold til billigste enkelt-butik (${esc(bestSingle.s.name)}, ${fmt(bestSingle.total)})</span></p>`
+          : `<p class="note">Det er også den billigste enkelt-butik.</p>`;
+      } else if (!missing.length) {
+        html += `<p class="note">Ingen enkelt butik kan levere hele kurven, så den skal deles.</p>`;
+      }
+      if (relaxed) html += `<div class="warn">Kurven når ikke minimumskøbet i de butikker, der fører varerne. Beregningen herunder ignorerer minimumskøb – du skal købe for mere for at kunne bestille.</div>`;
+      for (const part of best.parts) {
+        const s = SMAP[part.sid];
+        const rows = part.items.map(it => {
+          const o = OFFERS[it.id][part.sid]; const u = unitPrice(o, it.qty);
+          const tierNote = u < o.price ? ` <span class="muted">(mængdepris, normalt ${fmt(o.price)})</span>` : '';
+          return `<tr><td>${it.qty} × <a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(PMAP[it.id].name)}</a><div class="muted">${fmt(u)} pr. flaske${tierNote}</div></td><td class="num">${fmt(u * it.qty)}</td></tr>`;
+        }).join('');
+        const feeTxt = feeExplain(s, part.subtotal, part.fee);
+        html += `<div class="shopblock"><div class="shophead"><b><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></b><span class="t">${fmt(part.total)}</span></div>
+          <table class="lines">${rows}<tr class="fee"><td>Fragt <span class="muted">${feeTxt}</span>${part.ok ? '' : ' <span class="muted" style="color:var(--warn)">– under minimumskøb</span>'}</td><td class="num">${part.fee ? fmt(part.fee) : 'Gratis'}</td></tr></table></div>`;
+      }
+      if (!best.exhaustive) html += `<p class="note">Stor kurv: beregningen blev stoppet efter 3 mio. kombinationer og viser den bedste fundne.</p>`;
+    } else if (!missing.length) {
+      html += `<p>Ingen løsning fundet.</p>`;
+    }
+    $('best').innerHTML = html;
+
+    // Sammenligningstabel
+    const rows = singles.slice().sort((a, b) => (a.lacks.length - b.lacks.length) || ((a.ok === false) - (b.ok === false)) || ((a.total || 1e9) - (b.total || 1e9)));
+    $('cmp').innerHTML = `<table class="cmp"><thead><tr><th>Butik</th><th class="num hide-sm">Varer</th><th class="num hide-sm">Fragt</th><th class="num">I alt</th></tr></thead><tbody>${rows.map(x => {
+      if (x.lacks.length) return `<tr class="na"><td>${esc(x.s.name)}<div class="muted">Mangler: ${x.lacks.map(b => esc(PMAP[b.id].name)).join(', ')}</div></td><td class="num hide-sm">–</td><td class="num hide-sm">–</td><td class="num">–</td></tr>`;
+      const cls = bestSingle && x.s.id === bestSingle.s.id ? 'best' : (!x.ok ? 'na' : '');
+      const status = !x.ok ? `<div class="muted">Under minimumskøb (${fmt(x.s.min_order)}${x.s.min_order_includes_fees ? ' inkl. gebyrer' : ''})</div>` : '';
+      return `<tr class="${cls}"><td>${esc(x.s.name)}${status}</td><td class="num hide-sm">${fmt(x.subtotal)}</td><td class="num hide-sm">${x.fee ? fmt(x.fee) : 'Gratis'}</td><td class="num"><b>${fmt(x.total)}</b></td></tr>`;
+    }).join('')}</tbody></table>`;
+  }
+
+  function feeExplain(s, sub, fee) {
+    const bits = [];
+    if (s.free_from != null) bits.push(sub >= s.free_from ? `gratis fra ${fmt(s.free_from)}${s.fee_when_free ? ', dog omdelingstillæg' : ''}` : `gratis fra ${fmt(s.free_from)}`);
+    if (s.extra_fees) bits.push(`inkl. gebyr ${fmt(s.extra_fees)}`);
+    if (s.min_order) bits.push(`min. køb ${fmt(s.min_order)}`);
+    return bits.length ? '(' + bits.join(', ') + ')' : '';
+  }
+
+  function renderMethod() {
+    const d = new Date(UPDATED + 'T12:00:00');
+    $('updated').textContent = 'Priser opdateret ' + d.toLocaleDateString('da-DK', { day: 'numeric', month: 'long', year: 'numeric' });
+    const cnt = sid => Object.values(OFFERS).filter(o => o[sid] && o[sid].in_stock).length;
+    $('methodBody').innerHTML = `
+      <p>Siden finder den billigste måde at få hele kurven leveret til døren. Den prøver alle måder at fordele varerne på de medtagne butikker (hver vare købes samlet i én butik) og lægger fragt til for hver butik, der bruges. Afhentning i butik og click &amp; collect er ikke med.</p>
+      <h3>Butikker med (${SHOPS.length})</h3>
+      <ul>${SHOPS.map(s => `<li><b><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></b> (${esc(s.type)}, ${cnt(s.id)} af ${PRODUCTS.length} flasker på lager) – ${esc(s.delivery_note)}</li>`).join('')}</ul>
+      <h3>Fravalgt</h3>
+      <ul>${EXCLUDED.map(x => `<li><b>${esc(x.name)}</b>: ${esc(x.reason)}</li>`).join('')}</ul>
+      <h3>Priser</h3>
+      <ul>
+        <li>Prisen er den, en kunde betaler for én flaske uden login, inkl. aktuelle tilbud. Har butikken mængdepris (fx “pr. fl. v/ 2”), bruges den, når du køber det antal af samme vare.</li>
+        <li>Kun standardstørrelsen 70 cl. Miniaturer, gaveæsker med glas, bundter og smagsvarianter er sorteret fra.</li>
+        <li>Udsolgte varer bruges ikke i beregningen.</li>
+        <li>Priserne hentes ca. én gang om ugen og kan have ændret sig. Tjek prisen i butikken, før du bestiller.</li>
+        <li>Fragten er butikkens almindelige hjemmelevering. Nemlig.com's pris afhænger af tidspunkt og postnummer, så her er brugt et typisk beløb.</li>
+      </ul>
+      <h3>Produktlisten</h3>
+      <p>Der findes ingen offentlig salgsstatistik for spiritus i Danmark. Listen er bygget ud fra butikkernes bestseller- og kampagnelister plus klassikerne på tværs af whisky, bourbon, gin, rom, vodka, akvavit, likør, cognac og tequila. Billigt lavkvalitetssprut er udeladt.</p>`;
+  }
+
+  function update() { save(); renderBasket(); renderResult(); }
+
+  // ---------- Søgning ----------
+  let sugIdx = -1, sugList = [];
+  function search(q) {
+    const n = norm(q); if (!n) return [];
+    const words = n.split(' ');
+    const scored = [];
+    for (const p of PRODUCTS) {
+      const toks = p._n.split(' ');
+      if (!words.every(w => toks.some(t => t.startsWith(w)) || p._n.includes(w))) continue;
+      let sc = 0;
+      if (norm(p.name).startsWith(n)) sc += 10;
+      if (norm(p.brand).startsWith(words[0])) sc += 5;
+      sc += words.filter(w => toks.some(t => t.startsWith(w))).length;
+      if (p._min == null) sc -= 3;
+      scored.push([sc, p]);
+    }
+    return scored.sort((a, b) => b[0] - a[0] || a[1].name.localeCompare(b[1].name, 'da')).slice(0, 8).map(x => x[1]);
+  }
+  function showSug() {
+    const q = $('q').value; const ul = $('sug');
+    sugList = search(q); sugIdx = sugList.length ? 0 : -1;
+    if (!q.trim()) { ul.hidden = true; $('q').setAttribute('aria-expanded', 'false'); return; }
+    ul.innerHTML = sugList.length ? sugList.map((p, i) => `<li role="option" id="opt-${i}" data-id="${p.id}" aria-selected="${i === sugIdx}"><span>${esc(p.name)} <span class="meta">${p.size_cl} cl</span></span><span class="meta">${p._min != null ? 'fra ' + fmt(p._min) : 'udsolgt'}</span></li>`).join('')
+      : `<li class="none" aria-disabled="true">Ingen flasker matcher “${esc(q)}”</li>`;
+    ul.hidden = false; $('q').setAttribute('aria-expanded', 'true');
+  }
+  function moveSug(d) {
+    if (!sugList.length) return;
+    sugIdx = (sugIdx + d + sugList.length) % sugList.length;
+    [...$('sug').children].forEach((li, i) => li.setAttribute('aria-selected', i === sugIdx));
+    $('q').setAttribute('aria-activedescendant', 'opt-' + sugIdx);
+  }
+  function pick(id) { add(id); $('q').value = ''; $('sug').hidden = true; $('q').setAttribute('aria-expanded', 'false'); $('q').focus(); }
+
+  // ---------- Events ----------
+  function bind() {
+    const q = $('q');
+    q.addEventListener('input', showSug);
+    q.addEventListener('keydown', e => {
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveSug(1); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); moveSug(-1); }
+      else if (e.key === 'Enter') { e.preventDefault(); if (sugIdx >= 0) pick(sugList[sugIdx].id); }
+      else if (e.key === 'Escape') { $('sug').hidden = true; }
+    });
+    $('sug').addEventListener('mousedown', e => { const li = e.target.closest('li[data-id]'); if (li) { e.preventDefault(); pick(li.dataset.id); } });
+    document.addEventListener('click', e => { if (!e.target.closest('.search')) $('sug').hidden = true; });
+    $('basket').addEventListener('click', e => {
+      const btn = e.target.closest('button[data-act]'); if (!btn) return;
+      const id = btn.closest('li').dataset.id; const b = basket.find(x => x.id === id);
+      if (btn.dataset.act === 'rm') basket = basket.filter(x => x.id !== id);
+      else if (btn.dataset.act === 'inc') b.qty = Math.min(99, b.qty + 1);
+      else if (btn.dataset.act === 'dec') { b.qty -= 1; if (b.qty < 1) basket = basket.filter(x => x.id !== id); }
+      update();
+    });
+    $('basket').addEventListener('change', e => {
+      if (e.target.tagName !== 'INPUT') return;
+      const id = e.target.closest('li').dataset.id; const b = basket.find(x => x.id === id);
+      const v = parseInt(e.target.value, 10);
+      if (!v || v < 1) basket = basket.filter(x => x.id !== id); else b.qty = Math.min(99, v);
+      update();
+    });
+    $('browse').addEventListener('click', e => { const c = e.target.closest('.chip'); if (c) add(c.dataset.id); });
+    $('clear').addEventListener('click', () => { basket = []; update(); });
+    $('share').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(location.href); $('shared').textContent = 'Link kopieret.'; }
+      catch (e) { $('shared').textContent = 'Kopiér adressen fra adresselinjen.'; }
+      setTimeout(() => $('shared').textContent = '', 3000);
+    });
+    window.addEventListener('hashchange', () => { restore(); renderBasket(); renderResult(); });
+  }
+
+  load().then(() => {
+    restore(); renderBrowse(); renderMethod(); bind(); renderBasket(); renderResult();
+    window.__flasker = { optimize, shopCost, OFFERS, SHOPS, PMAP }; // til test
+  }).catch(err => {
+    $('updated').textContent = 'Kunne ikke hente data';
+    $('empty').textContent = 'Fejl ved indlæsning af data: ' + err.message;
+  });
+})();
+</script>
+</body>
+</html>

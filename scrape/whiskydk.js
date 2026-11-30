@@ -1,0 +1,33 @@
+// Whisky.dk — køres på https://www.whisky.dk. Søgesiden /shop/search-1.html?keyword= er server-renderet (DanDomain).
+// Søgningen giver meget støj (vandkander, askebægre, uafhængige aftapninger), så kendte varer er låst i data/pins/whiskydk.json.
+window.flaskerRun = async function () {
+  const res = {};
+  for (const r of RULES) for (const q of flaskerQueries(r)) {
+    const html = await (await fetch('/shop/search-1.html?keyword=' + encodeURIComponent(q))).text();
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    for (const f of doc.querySelectorAll('form[name^="myform"]')) {
+      const a = f.querySelector('.name a'); if (!a) continue;
+      const name = (a.getAttribute('title') || a.textContent).trim();
+      const z = flaskerSize(name);
+      const href = a.getAttribute('href') || '';
+      // Låste varer (data/pins/whiskydk.json) genkendes på produktsiden; ellers matches navnet.
+      let pid = Object.keys(window.PINS || {}).find(k => href.endsWith(window.PINS[k]));
+      if (!pid) { pid = flaskerMatch(name, z); if (!pid || (window.PINS || {})[pid]) continue; }
+      const tiers = [];
+      let unit = null;
+      for (const li of f.querySelectorAll('ul.Prices_Custom_UL li')) {
+        const amt = +((li.querySelector('.amount') || {}).textContent || 1);
+        const pe = li.querySelector('[data-unitprice]');
+        if (!pe) continue;
+        const pr = parseFloat(pe.getAttribute('data-unitprice'));
+        if (amt <= 1) unit = unit == null ? pr : Math.min(unit, pr); else tiers.push([amt, pr]);
+      }
+      if (unit == null) continue;
+      const txt = f.textContent.replace(/\s+/g, ' ');
+      const soldout = /udsolgt|ikke p[åa] lager|forventes|bestillingsvare|sold out/i.test(txt) || !f.querySelector('input[type=image], .BuyButton_ProductList');
+      flaskerAdd(res, pid, { n: name, p: unit, t: tiers, s: !soldout, u: new URL(a.getAttribute('href'), location.origin).href, z });
+    }
+  }
+  return flaskerCompact(res);
+};
+flaskerStart();
