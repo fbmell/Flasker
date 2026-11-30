@@ -1,0 +1,1397 @@
+{
+ "_comment": "Produktliste. Fjern et produkt ved at slette dets objekt. 'match' bruges af scraperne (scrape/match.js): alle 'must'-mønstre skal findes og ingen 'not'-mønstre i det normaliserede produktnavn (små bogstaver, æ->ae, ø->o, å->a, accenter og apostroffer fjernet). Mønstre er regulære udtryk.",
+ "default_size_cl": 70,
+ "products": [
+  {
+   "id": "jw-red",
+   "name": "Johnnie Walker Red Label",
+   "brand": "Johnnie Walker",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "jw red",
+    "johnny walker red",
+    "red label"
+   ],
+   "match": {
+    "query": "johnnie walker red",
+    "must": [
+     "johnnie walker",
+     "red"
+    ],
+    "not": []
+   }
+  },
+  {
+   "id": "jw-black",
+   "name": "Johnnie Walker Black Label 12 år",
+   "brand": "Johnnie Walker",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "jw black",
+    "johnny walker black",
+    "black label"
+   ],
+   "match": {
+    "query": "johnnie walker black",
+    "must": [
+     "johnnie walker",
+     "black"
+    ],
+    "not": [
+     "double black",
+     "triple",
+     "sherry",
+     "ruby",
+     "blue",
+     "gold",
+     "green"
+    ]
+   }
+  },
+  {
+   "id": "famous-grouse",
+   "name": "The Famous Grouse",
+   "brand": "The Famous Grouse",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "grouse"
+   ],
+   "match": {
+    "query": "famous grouse",
+    "must": [
+     "famous grouse"
+    ],
+    "not": [
+     "smoky",
+     "naked",
+     "black",
+     "ruby",
+     "winter",
+     "bourbon",
+     "sherry",
+     "\\b(12|16|18|21)\\b"
+    ]
+   }
+  },
+  {
+   "id": "ballantines",
+   "name": "Ballantine's Finest",
+   "brand": "Ballantine's",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "ballantines"
+   ],
+   "match": {
+    "query": "ballantines",
+    "must": [
+     "ballantine"
+    ],
+    "not": [
+     "\\b(7|10|12|17|21|30)\\b",
+     "bourbon",
+     "brasil",
+     "passion",
+     "light",
+     "barrel"
+    ]
+   }
+  },
+  {
+   "id": "chivas-12",
+   "name": "Chivas Regal 12 år",
+   "brand": "Chivas Regal",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "chivas"
+   ],
+   "match": {
+    "query": "chivas regal 12",
+    "must": [
+     "chivas",
+     "\\b12\\b"
+    ],
+    "not": [
+     "extra",
+     "mizunara",
+     "\\b(13|15|18|25)\\b",
+     "xv",
+     "mirage"
+    ]
+   }
+  },
+  {
+   "id": "monkey-shoulder",
+   "name": "Monkey Shoulder",
+   "brand": "Monkey Shoulder",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "monkey"
+   ],
+   "match": {
+    "query": "monkey shoulder",
+    "must": [
+     "monkey shoulder"
+    ],
+    "not": [
+     "smokey",
+     "lazy peat",
+     "peat"
+    ]
+   }
+  },
+  {
+   "id": "glenfiddich-12",
+   "name": "Glenfiddich 12 år",
+   "brand": "Glenfiddich",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "glenfiddich"
+   ],
+   "match": {
+    "query": "glenfiddich 12",
+    "must": [
+     "glenfiddich",
+     "\\b12\\b"
+    ],
+    "not": [
+     "\\b(14|15|18|21|23|26|30|40)\\b",
+     "fire",
+     "cane",
+     "ice",
+     "sherry",
+     "perpetual",
+     "bourbon"
+    ]
+   }
+  },
+  {
+   "id": "glenlivet-12",
+   "name": "The Glenlivet 12 år",
+   "brand": "The Glenlivet",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "glenlivet"
+   ],
+   "match": {
+    "query": "glenlivet 12",
+    "must": [
+     "glenlivet",
+     "\\b12\\b"
+    ],
+    "not": [
+     "\\b(14|15|18|21|25)\\b",
+     "illicit",
+     "caribbean",
+     "nadurra",
+     "founder",
+     "fusion"
+    ]
+   }
+  },
+  {
+   "id": "talisker-10",
+   "name": "Talisker 10 år",
+   "brand": "Talisker",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "talisker"
+   ],
+   "match": {
+    "query": "talisker 10",
+    "must": [
+     "talisker",
+     "\\b10\\b"
+    ],
+    "not": [
+     "\\b(8|18|25|30)\\b",
+     "storm",
+     "skye",
+     "port ruighe",
+     "distillers"
+    ]
+   }
+  },
+  {
+   "id": "laphroaig-10",
+   "name": "Laphroaig 10 år",
+   "brand": "Laphroaig",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "laphroaig"
+   ],
+   "match": {
+    "query": "laphroaig 10",
+    "must": [
+     "laphroaig",
+     "\\b10\\b"
+    ],
+    "not": [
+     "cask strength",
+     "sherry",
+     "batch",
+     "\\bcs\\b",
+     "\\b(25|30)\\b",
+     "quarter",
+     "select",
+     "triple"
+    ]
+   }
+  },
+  {
+   "id": "lagavulin-16",
+   "name": "Lagavulin 16 år",
+   "brand": "Lagavulin",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "lagavulin"
+   ],
+   "match": {
+    "query": "lagavulin 16",
+    "must": [
+     "lagavulin",
+     "\\b16\\b"
+    ],
+    "not": [
+     "distillers",
+     "offerman",
+     "\\b(8|9|10|11|12)\\b"
+    ]
+   }
+  },
+  {
+   "id": "highland-park-12",
+   "name": "Highland Park 12 år Viking Honour",
+   "brand": "Highland Park",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "highland park",
+    "viking honour"
+   ],
+   "match": {
+    "query": "highland park 12",
+    "must": [
+     "highland park",
+     "\\b12\\b"
+    ],
+    "not": [
+     "\\b(15|18|21|25)\\b",
+     "cask strength",
+     "sherry"
+    ]
+   }
+  },
+  {
+   "id": "ardbeg-10",
+   "name": "Ardbeg 10 år (Ten)",
+   "brand": "Ardbeg",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "ardbeg",
+    "ardbeg ten"
+   ],
+   "match": {
+    "query": "ardbeg 10",
+    "must": [
+     "ardbeg",
+     "\\b(10|ten)\\b"
+    ],
+    "not": [
+     "wee beastie",
+     "uigeadail",
+     "corryvreckan",
+     "an oa",
+     "\\b(5|8|17|19|25)\\b"
+    ]
+   }
+  },
+  {
+   "id": "jameson",
+   "name": "Jameson Irish Whiskey",
+   "brand": "Jameson",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "jamesons"
+   ],
+   "match": {
+    "query": "jameson",
+    "must": [
+     "jameson"
+    ],
+    "not": [
+     "black barrel",
+     "caskmates",
+     "\\b(12|18)\\b",
+     "crested",
+     "orange",
+     "stout",
+     "ipa",
+     "select",
+     "triple triple",
+     "cold brew",
+     "gold",
+     "bow street",
+     "distillery edition"
+    ]
+   }
+  },
+  {
+   "id": "jack-daniels",
+   "name": "Jack Daniel's Old No. 7",
+   "brand": "Jack Daniel's",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "jd",
+    "jack",
+    "jack daniel",
+    "old no 7"
+   ],
+   "match": {
+    "query": "jack daniels",
+    "must": [
+     "jack daniel"
+    ],
+    "not": [
+     "honey",
+     "fire",
+     "apple",
+     "aeble",
+     "honning",
+     "gentleman",
+     "single barrel",
+     "rye",
+     "blackberry",
+     "bonded",
+     "triple mash",
+     "\\b(10|12|14)\\b",
+     "sinatra",
+     "master",
+     "bottled",
+     "winter",
+     "sour",
+     "cola",
+     "coca",
+     "likor",
+     "bourbon",
+     "barrel proof"
+    ]
+   }
+  },
+  {
+   "id": "jim-beam",
+   "name": "Jim Beam White",
+   "brand": "Jim Beam",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "beam"
+   ],
+   "match": {
+    "query": "jim beam",
+    "must": [
+     "jim beam"
+    ],
+    "not": [
+     "black",
+     "double oak",
+     "devil",
+     "honey",
+     "apple",
+     "red stag",
+     "rye",
+     "vanilla",
+     "peach",
+     "orange",
+     "\\b(7|8)\\b",
+     "bonded",
+     "signature",
+     "distiller",
+     "fire",
+     "cola",
+     "highball",
+     "choice"
+    ]
+   }
+  },
+  {
+   "id": "bulleit",
+   "name": "Bulleit Bourbon",
+   "brand": "Bulleit",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "bulleit bourbon"
+   ],
+   "match": {
+    "query": "bulleit bourbon",
+    "must": [
+     "bulleit"
+    ],
+    "not": [
+     "rye",
+     "\\b(10|12)\\b",
+     "frontier",
+     "cocktail",
+     "barrel strength",
+     "sour",
+     "old fashioned",
+     "smash",
+     "blenders"
+    ]
+   }
+  },
+  {
+   "id": "makers-mark",
+   "name": "Maker's Mark",
+   "brand": "Maker's Mark",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "makers",
+    "maker s mark"
+   ],
+   "match": {
+    "query": "makers mark",
+    "must": [
+     "makers mark"
+    ],
+    "not": [
+     "\\b46\\b",
+     "cask strength",
+     "\\b101\\b",
+     "private",
+     "wood finish",
+     "kentucky mule"
+    ]
+   }
+  },
+  {
+   "id": "woodford-reserve",
+   "name": "Woodford Reserve Distiller's Select",
+   "brand": "Woodford Reserve",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "woodford"
+   ],
+   "match": {
+    "query": "woodford reserve",
+    "must": [
+     "woodford"
+    ],
+    "not": [
+     "double oaked",
+     "rye",
+     "wheat",
+     "malt",
+     "master",
+     "baccarat",
+     "batch proof",
+     "kentucky derby"
+    ]
+   }
+  },
+  {
+   "id": "buffalo-trace",
+   "name": "Buffalo Trace",
+   "brand": "Buffalo Trace",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "buffalo"
+   ],
+   "match": {
+    "query": "buffalo trace",
+    "must": [
+     "buffalo trace"
+    ],
+    "not": [
+     "cream",
+     "white",
+     "kosher"
+    ]
+   }
+  },
+  {
+   "id": "gordons",
+   "name": "Gordon's London Dry Gin",
+   "brand": "Gordon's",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "gordons"
+   ],
+   "match": {
+    "query": "gordons gin",
+    "must": [
+     "gordon"
+    ],
+    "not": [
+     "pink",
+     "sicilian",
+     "premium",
+     "alkoholfri",
+     "alcohol free",
+     "0 0",
+     "citrus",
+     "peach",
+     "orange",
+     "tonic",
+     "spritz",
+     "ferskeni"
+    ]
+   }
+  },
+  {
+   "id": "tanqueray",
+   "name": "Tanqueray London Dry Gin",
+   "brand": "Tanqueray",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "tanqueray gin"
+   ],
+   "match": {
+    "query": "tanqueray",
+    "must": [
+     "tanqueray"
+    ],
+    "not": [
+     "\\bten\\b",
+     "\\bno\\b",
+     "\\b10\\b",
+     "sevilla",
+     "rangpur",
+     "royale",
+     "0 0",
+     "alcohol free",
+     "alkoholfri",
+     "flor",
+     "blackcurrant",
+     "lovage",
+     "tonic",
+     "nordic"
+    ]
+   }
+  },
+  {
+   "id": "bombay-sapphire",
+   "name": "Bombay Sapphire",
+   "brand": "Bombay",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "bombay",
+    "sapphire"
+   ],
+   "match": {
+    "query": "bombay sapphire",
+    "must": [
+     "bombay"
+    ],
+    "not": [
+     "bramble",
+     "premier cru",
+     "east",
+     "citron",
+     "sunset",
+     "tonic",
+     "dry gin original",
+     "original"
+    ]
+   }
+  },
+  {
+   "id": "hendricks",
+   "name": "Hendrick's Gin",
+   "brand": "Hendrick's",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "hendricks",
+    "hendrix"
+   ],
+   "match": {
+    "query": "hendricks",
+    "must": [
+     "hendrick"
+    ],
+    "not": [
+     "orbium",
+     "lunar",
+     "flora",
+     "neptunia",
+     "cabaret",
+     "amazonia",
+     "oasium",
+     "midsummer",
+     "tonic"
+    ]
+   }
+  },
+  {
+   "id": "beefeater",
+   "name": "Beefeater London Dry Gin",
+   "brand": "Beefeater",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "beefeater gin"
+   ],
+   "match": {
+    "query": "beefeater",
+    "must": [
+     "beefeater"
+    ],
+    "not": [
+     "\\b24\\b",
+     "pink",
+     "blood orange",
+     "zesty",
+     "peach",
+     "black",
+     "crown",
+     "0 0",
+     "alkoholfri"
+    ]
+   }
+  },
+  {
+   "id": "gin-mare",
+   "name": "Gin Mare",
+   "brand": "Gin Mare",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "mare"
+   ],
+   "match": {
+    "query": "gin mare",
+    "must": [
+     "gin mare"
+    ],
+    "not": [
+     "capri",
+     "tonic"
+    ]
+   }
+  },
+  {
+   "id": "captain-morgan",
+   "name": "Captain Morgan Spiced Gold",
+   "brand": "Captain Morgan",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "captain",
+    "captain morgan",
+    "spiced rum"
+   ],
+   "match": {
+    "query": "captain morgan spiced",
+    "must": [
+     "captain morgan"
+    ],
+    "not": [
+     "black",
+     "white",
+     "tiki",
+     "private stock",
+     "jamaica",
+     "original rum",
+     "0 0",
+     "sliced",
+     "dark",
+     "cola",
+     "mango",
+     "pineapple",
+     "1671",
+     "100"
+    ]
+   }
+  },
+  {
+   "id": "bacardi",
+   "name": "Bacardi Carta Blanca",
+   "brand": "Bacardi",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "bacardi hvid",
+    "bacardi blanca",
+    "carta blanca"
+   ],
+   "match": {
+    "query": "bacardi carta blanca",
+    "must": [
+     "bacardi"
+    ],
+    "not": [
+     "spiced",
+     "negra",
+     "oro",
+     "gold",
+     "black",
+     "razz",
+     "coconut",
+     "mango",
+     "\\b8\\b",
+     "ocho",
+     "cuatro",
+     "reserva",
+     "limon",
+     "mojito",
+     "\\b4\\b",
+     "\\b10\\b",
+     "añejo",
+     "anejo",
+     "caribbean"
+    ]
+   }
+  },
+  {
+   "id": "havana-3",
+   "name": "Havana Club 3 Años",
+   "brand": "Havana Club",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "havana 3",
+    "havana club 3"
+   ],
+   "match": {
+    "query": "havana club 3",
+    "must": [
+     "havana club",
+     "\\b3\\b"
+    ],
+    "not": [
+     "\\b7\\b",
+     "especial",
+     "cuban smoky",
+     "spiced"
+    ]
+   }
+  },
+  {
+   "id": "havana-7",
+   "name": "Havana Club 7 Años",
+   "brand": "Havana Club",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "havana 7",
+    "havana club 7"
+   ],
+   "match": {
+    "query": "havana club 7",
+    "must": [
+     "havana club",
+     "\\b7\\b"
+    ],
+    "not": [
+     "\\b3\\b",
+     "especial",
+     "cuban smoky",
+     "spiced",
+     "selección",
+     "seleccion"
+    ]
+   }
+  },
+  {
+   "id": "diplomatico",
+   "name": "Diplomático Reserva Exclusiva",
+   "brand": "Diplomático",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "diplomatico",
+    "reserva exclusiva"
+   ],
+   "match": {
+    "query": "diplomatico reserva exclusiva",
+    "must": [
+     "diplomatico"
+    ],
+    "not": [
+     "mantuano",
+     "planas",
+     "ambassador",
+     "seleccion",
+     "single vintage",
+     "distillery collection",
+     "no 1",
+     "no 2",
+     "no 3"
+    ]
+   }
+  },
+  {
+   "id": "kraken",
+   "name": "Kraken Black Spiced Rum",
+   "brand": "Kraken",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "kraken rum"
+   ],
+   "match": {
+    "query": "kraken",
+    "must": [
+     "kraken"
+    ],
+    "not": [
+     "gold",
+     "white",
+     "coffee",
+     "cola"
+    ]
+   }
+  },
+  {
+   "id": "absolut",
+   "name": "Absolut Vodka",
+   "brand": "Absolut",
+   "category": "Vodka",
+   "size_cl": 70,
+   "aliases": [
+    "absolut",
+    "absolut vodka"
+   ],
+   "match": {
+    "query": "absolut vodka",
+    "must": [
+     "absolut"
+    ],
+    "not": [
+     "citron",
+     "vanilia",
+     "raspberri",
+     "mango",
+     "kurant",
+     "pears",
+     "peppar",
+     "elyx",
+     "lime",
+     "watermelon",
+     "extrakt",
+     "apeach",
+     "grapefruit",
+     "hibiscus",
+     "berri",
+     "juice",
+     "\\b100\\b",
+     "lemon",
+     "passionfruit",
+     "cherrys",
+     "ruby",
+     "oak",
+     "nectarine",
+     "wild",
+     "mandrin",
+     "sense",
+     "espresso",
+     "sparkling",
+     "comeback"
+    ]
+   }
+  },
+  {
+   "id": "smirnoff",
+   "name": "Smirnoff Red No. 21",
+   "brand": "Smirnoff",
+   "category": "Vodka",
+   "size_cl": 70,
+   "aliases": [
+    "smirnoff red",
+    "smirnoff vodka"
+   ],
+   "match": {
+    "query": "smirnoff",
+    "must": [
+     "smirnoff"
+    ],
+    "not": [
+     "ice",
+     "black",
+     "raspberry",
+     "espresso",
+     "flavour",
+     "north",
+     "mule",
+     "blue",
+     "\\b(no 57|57)\\b",
+     "citrus",
+     "green apple",
+     "vanilla",
+     "passion",
+     "mango",
+     "sours",
+     "seltzer",
+     "lime",
+     "zero",
+     "berry",
+     "pineapple",
+     "watermelon"
+    ]
+   }
+  },
+  {
+   "id": "grey-goose",
+   "name": "Grey Goose",
+   "brand": "Grey Goose",
+   "category": "Vodka",
+   "size_cl": 70,
+   "aliases": [
+    "grey goose vodka"
+   ],
+   "match": {
+    "query": "grey goose",
+    "must": [
+     "grey goose"
+    ],
+    "not": [
+     "poire",
+     "orange",
+     "citron",
+     "essences",
+     "altius",
+     "ducasse",
+     "ambrée",
+     "ambree",
+     "vx",
+     "interpreted",
+     "melon"
+    ]
+   }
+  },
+  {
+   "id": "danzka",
+   "name": "Danzka Vodka",
+   "brand": "Danzka",
+   "category": "Vodka",
+   "size_cl": 70,
+   "aliases": [
+    "danzka vodka"
+   ],
+   "match": {
+    "query": "danzka",
+    "must": [
+     "danzka"
+    ],
+    "not": [
+     "citron",
+     "grapefruit",
+     "currant",
+     "cranraz",
+     "\\b50\\b",
+     "fifty",
+     "red",
+     "vanilla",
+     "juice"
+    ]
+   }
+  },
+  {
+   "id": "aalborg-taffel",
+   "name": "Aalborg Taffel Akvavit",
+   "brand": "Aalborg",
+   "category": "Akvavit & bitter",
+   "size_cl": 70,
+   "aliases": [
+    "rød aalborg",
+    "rod aalborg",
+    "taffel",
+    "snaps"
+   ],
+   "match": {
+    "query": "aalborg taffel",
+    "must": [
+     "aalborg",
+     "taffel"
+    ],
+    "not": []
+   }
+  },
+  {
+   "id": "aalborg-jubilaeum",
+   "name": "Aalborg Jubilæums Akvavit",
+   "brand": "Aalborg",
+   "category": "Akvavit & bitter",
+   "size_cl": 70,
+   "aliases": [
+    "jubilæums",
+    "jubilaeums",
+    "jubi"
+   ],
+   "match": {
+    "query": "aalborg jubilæum",
+    "must": [
+     "aalborg",
+     "jubil"
+    ],
+    "not": []
+   }
+  },
+  {
+   "id": "gammel-dansk",
+   "name": "Gammel Dansk",
+   "brand": "Gammel Dansk",
+   "category": "Akvavit & bitter",
+   "size_cl": 70,
+   "aliases": [
+    "gl dansk",
+    "gammel dansk bitter"
+   ],
+   "match": {
+    "query": "gammel dansk",
+    "must": [
+     "gammel dansk"
+    ],
+    "not": [
+     "lys",
+     "yellow",
+     "rose",
+     "rosé",
+     "bitter dram rose"
+    ]
+   }
+  },
+  {
+   "id": "jagermeister",
+   "name": "Jägermeister",
+   "brand": "Jägermeister",
+   "category": "Akvavit & bitter",
+   "size_cl": 70,
+   "aliases": [
+    "jäger",
+    "jager",
+    "jagermeister"
+   ],
+   "match": {
+    "query": "jägermeister",
+    "must": [
+     "jagermeister"
+    ],
+    "not": [
+     "manifest",
+     "cold brew",
+     "scharf",
+     "orange",
+     "shots",
+     "tube"
+    ]
+   }
+  },
+  {
+   "id": "baileys",
+   "name": "Baileys Original Irish Cream",
+   "brand": "Baileys",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "baileys original",
+    "irish cream"
+   ],
+   "match": {
+    "query": "baileys",
+    "must": [
+     "baileys"
+    ],
+    "not": [
+     "salted",
+     "caramel",
+     "strawberry",
+     "chocolate",
+     "almande",
+     "pistachio",
+     "apple",
+     "vanilla",
+     "colada",
+     "espresso",
+     "light",
+     "tiramisu",
+     "velvet",
+     "coffee",
+     "cookie",
+     "churro",
+     "flavours",
+     "pumpkin"
+    ]
+   }
+  },
+  {
+   "id": "kahlua",
+   "name": "Kahlúa",
+   "brand": "Kahlúa",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "kahlua",
+    "kaffelikør"
+   ],
+   "match": {
+    "query": "kahlua",
+    "must": [
+     "kahlua"
+    ],
+    "not": [
+     "salted",
+     "vanilla",
+     "mint",
+     "espresso martini",
+     "ready",
+     "rtd",
+     "cream"
+    ]
+   }
+  },
+  {
+   "id": "cointreau",
+   "name": "Cointreau",
+   "brand": "Cointreau",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "triple sec"
+   ],
+   "match": {
+    "query": "cointreau",
+    "must": [
+     "cointreau"
+    ],
+    "not": [
+     "noir",
+     "blood orange",
+     "fizz",
+     "spritz"
+    ]
+   }
+  },
+  {
+   "id": "licor-43",
+   "name": "Licor 43",
+   "brand": "Licor 43",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "43",
+    "licor43"
+   ],
+   "match": {
+    "query": "licor 43",
+    "must": [
+     "licor 43|cuarenta"
+    ],
+    "not": [
+     "orochata",
+     "chocolate",
+     "baristo",
+     "horchata",
+     "blanco",
+     "negro",
+     "coffee"
+    ]
+   }
+  },
+  {
+   "id": "disaronno",
+   "name": "Disaronno Originale",
+   "brand": "Disaronno",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "amaretto",
+    "disaronno amaretto"
+   ],
+   "match": {
+    "query": "disaronno",
+    "must": [
+     "disaronno"
+    ],
+    "not": [
+     "velvet",
+     "sour",
+     "fizz",
+     "riserva"
+    ]
+   }
+  },
+  {
+   "id": "aperol",
+   "name": "Aperol",
+   "brand": "Aperol",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "aperol aperitivo"
+   ],
+   "match": {
+    "query": "aperol",
+    "must": [
+     "aperol"
+    ],
+    "not": [
+     "spritz",
+     "seltz",
+     "daase",
+     "dase",
+     "can",
+     "sprizz"
+    ]
+   }
+  },
+  {
+   "id": "campari",
+   "name": "Campari Bitter",
+   "brand": "Campari",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "campari bitter"
+   ],
+   "match": {
+    "query": "campari",
+    "must": [
+     "campari"
+    ],
+    "not": [
+     "soda",
+     "spritz",
+     "cask tales",
+     "daase",
+     "dase",
+     "can",
+     "orange passion"
+    ]
+   }
+  },
+  {
+   "id": "hennessy-vs",
+   "name": "Hennessy VS",
+   "brand": "Hennessy",
+   "category": "Cognac",
+   "size_cl": 70,
+   "aliases": [
+    "hennessy",
+    "hennessy cognac"
+   ],
+   "match": {
+    "query": "hennessy vs",
+    "must": [
+     "hennessy",
+     "\\b(vs|v s|very special)\\b"
+    ],
+    "not": [
+     "vsop",
+     "v s o p",
+     "\\bxo\\b",
+     "paradis",
+     "fine de cognac",
+     "black",
+     "pure white",
+     "master blender"
+    ]
+   }
+  },
+  {
+   "id": "remy-vsop",
+   "name": "Rémy Martin VSOP",
+   "brand": "Rémy Martin",
+   "category": "Cognac",
+   "size_cl": 70,
+   "aliases": [
+    "remy",
+    "rémy martin",
+    "remy vsop"
+   ],
+   "match": {
+    "query": "remy martin vsop",
+    "must": [
+     "remy martin",
+     "vsop"
+    ],
+    "not": [
+     "1738",
+     "\\bxo\\b",
+     "club",
+     "mature cask",
+     "tercet",
+     "louis"
+    ]
+   }
+  },
+  {
+   "id": "jose-cuervo",
+   "name": "Jose Cuervo Especial Gold",
+   "brand": "Jose Cuervo",
+   "category": "Tequila",
+   "size_cl": 70,
+   "aliases": [
+    "cuervo",
+    "jose cuervo",
+    "tequila gold"
+   ],
+   "match": {
+    "query": "jose cuervo especial",
+    "must": [
+     "cuervo"
+    ],
+    "not": [
+     "silver",
+     "blanco",
+     "1800",
+     "tradicional",
+     "reserva",
+     "margarita",
+     "plata",
+     "platino"
+    ]
+   }
+  },
+  {
+   "id": "patron-silver",
+   "name": "Patrón Silver",
+   "brand": "Patrón",
+   "category": "Tequila",
+   "size_cl": 70,
+   "aliases": [
+    "patron",
+    "patrón",
+    "patron blanco"
+   ],
+   "match": {
+    "query": "patron silver",
+    "must": [
+     "patron",
+     "silver"
+    ],
+    "not": [
+     "xo",
+     "cafe",
+     "reposado",
+     "anejo",
+     "añejo",
+     "el cielo",
+     "el alto",
+     "citronge"
+    ]
+   }
+  }
+ ]
+}
