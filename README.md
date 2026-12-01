@@ -26,4 +26,6 @@ Kun hjemmelevering (ingen afhentning/click & collect) – undtagen Force Majeure
 | `data/raw/` | Rå scraper-output pr. butik; `data/pins/` låste produktsider |
 | `SCRAPING.md` | Fremgangsmåde for prisopdatering |
 
+Under kurven er en **sortliste**: mærker, flasker og butikker på den bruges aldrig i beregningen – heller ikke når siden vælger den billigste af en type (der er også et “aldrig …”-link ved flasker, som siden har valgt for en type). Sortlisten gemmes i browseren (localStorage).
+
 Kurven gemmes i adressen (`#k=bulleit*2,absolut,@gin`; `@` = en type), så et link kan deles.
