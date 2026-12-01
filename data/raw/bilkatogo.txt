@@ -49,3 +49,24 @@ fernet-branca|159.95||1|70|https://www.bilkatogo.dk/produkt/fernet-branca-bitter
 angostura-aromatic|130||1|20|https://www.bilkatogo.dk/produkt/angostura-bitter/57860/|Bitter Angostura20 cl650,00/L. 130,-
 olmeca-blanco|149||1|70|https://www.bilkatogo.dk/produkt/olmeca-olmeca-silver-35/121016/|SKARP PRIS Olmeca Silver 35% Olmeca70 cl212,86/L. 149,-
 martell-vs|279||1|70|https://www.bilkatogo.dk/produkt/martell-cognac-vs/19239/|Cognac V.S. Martell70 cl398,57/L. 279,-
+four-roses|140||1|70|https://www.bilkatogo.dk/produkt/four-roses-bourbon/105068/|Bourbon Four Roses70 cl200,00/L. 140,-
+roku|299||1|70|https://www.bilkatogo.dk/produkt/suntory-roku-gin/83889/|Gin Suntory roku70 cl427,14/L. 299,-
+the-botanist|70||0|70|https://www.bilkatogo.dk/produkt/the-botanist-dry-gin/69772/|SKARP PRIS BILKA AVISEN Dry gin The Botanist70 cl284,29/L. UDSOLGT SE LIGN.
+malfy|179||1|70|https://www.bilkatogo.dk/produkt/malfy-gin-m-citron/75604/|SE HER Gin m. citron Malfy70 cl255,71/L. 179,-
+malfy|179||1|70|https://www.bilkatogo.dk/produkt/malfy-gin/79288/|SE HER Gin Malfy70 cl255,71/L. 179,-
+malfy|179||1|70|https://www.bilkatogo.dk/produkt/malfy-gin-m-blodappelsin/75603/|SE HER Gin m. blodappelsin Malfy70 cl255,71/L. 179,-
+bulldog|32||1||https://www.bilkatogo.dk/produkt/bulldog-ogp-bulldog-blink-7g/90103/|Spar 32.- OGP Bulldog Blink - 7g Bulldog1 stk32,00/Stk. Pris gældende 01/12 - 23/12 | før 64,00 32,-
+bulldog|32||1||https://www.bilkatogo.dk/produkt/bulldog-ogp-bulldog-blink-10g/89210/|Spar 32.- OGP Bulldog Blink - 10g Bulldog1 stk32,00/Stk. Pris gældende 01/12 - 23/12 | før 64,00 32,-
+bulldog|32||1||https://www.bilkatogo.dk/produkt/bulldog-ogp-bulldog-blink-10g/84543/|Spar 32.- OGP Bulldog Blink - 10g Bulldog1 stk32,00/Stk. Pris gældende 01/12 - 23/12 | før 64,00 32,-
+bulldog|32||1||https://www.bilkatogo.dk/produkt/bulldog-ogp-bulldog-blink-7g/84542/|Spar 32.- OGP Bulldog Blink - 7g Bulldog1 stk32,00/Stk. Pris gældende 01/12 - 23/12 | før 64,00 32,-
+bulldog|32||1||https://www.bilkatogo.dk/produkt/bulldog-ogp-bulldog-blink-10g/84079/|Spar 32.- OGP Bulldog Blink - 10g Bulldog1 stk32,00/Stk. Pris gældende 01/12 - 23/12 | før 64,00 32,-
+bulldog|32||1||https://www.bilkatogo.dk/produkt/bulldog-ogp-bulldog-blink-7g/87549/|Spar 32.- OGP Bulldog Blink - 7g Bulldog1 stk32,00/Stk. Pris gældende 01/12 - 23/12 | før 64,00 32,-
+bulldog|37||1||https://www.bilkatogo.dk/produkt/bulldog-ogp-bulldog-blink-7g/84035/|Spar 37.- OGP Bulldog Blink - 7g Bulldog1 stk37,00/Stk. Pris gældende 01/12 - 23/12 | før 74,00 37,-
+bulldog|199||1|70|https://www.bilkatogo.dk/produkt/bulldog-london-dry-gin/33654/|London Dry gin Bulldog70 cl284,29/L. 199,-
+bulldog|203||0||https://www.bilkatogo.dk/produkt/kinetic-bulc-203-bulldog-333-cm-4-g-brown-pellet-agn/204464/|Bulc-203 bulldog 3,33 cm 4 g brown pellet - agn Kinetic1 stk74,00/Stk. UDSOLGT
+aviation|199||1|70|https://www.bilkatogo.dk/produkt/aviation-gin/69771/|Gin Aviation70 cl284,29/L. 199,-
+zacapa-23|379||1|70|https://www.bilkatogo.dk/produkt/ron-zacapa-gylden-rom-23-gran-reserva/19225/|Gylden rom 23 Gran Reserva Ron Zacapa70 cl541,43/L. 379,-
+don-papa|319||1|70|https://www.bilkatogo.dk/produkt/don-papa-gylden-spiritus/85058/|Gylden spiritus Don papa70 cl455,71/L. 319,-
+diplomatico-mantuano|229||1|70|https://www.bilkatogo.dk/produkt/diplomatico-mantuano-rom/88016/|Mantuano rom Diplomatico70 cl327,14/L. 229,-
+bumbu|299||1|70|https://www.bilkatogo.dk/produkt/bumbu-gylden-spiritus/121074/|Gylden spiritus Bumbu70 cl427,14/L. 299,-
+bumbu|349||1|70|https://www.bilkatogo.dk/produkt/bumbu-gylden-spiritus/134129/|Gylden spiritus Bumbu70 cl498,57/L. 349,-

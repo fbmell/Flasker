@@ -58,3 +58,17 @@ don-julio-blanco|519.95||1|70|https://www.hjhansen-vin.dk/spiritus/tequila/don-j
 don-julio-reposado|579.95||1|70|https://www.hjhansen-vin.dk/spiritus/tequila/don-julio-reposado-38-70-cl|Don Julio Reposado 38%, 70 cl
 don-julio-anejo|639.95||1|70|https://www.hjhansen-vin.dk/spiritus/tequila/don-julio-anejo-38-70-cl|Don Julio Anejo 38%, 70 cl
 martell-vs|379.95||1|70|https://www.hjhansen-vin.dk/spiritus/cognac/martell-vs-40-70-cl|Martell VS 40%, 70 cl
+four-roses-small-batch|419.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/four-roses-small-batch-45-70-cl|Four Roses Small Batch 45%, 70 cl
+four-roses|239.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/four-roses-40-70-cl|Four Roses 40%, 70 cl
+four-roses|2319.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/four-roses-ltd-2022-545-70-cl|Four Roses LTD 2022 54,5%, 70 cl
+eagle-rare-10|499.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/eagle-rare-single-barrel-10-years-45-70-cl|Eagle Rare Single Barrel 10 Years 45%, 70 cl
+blantons|699.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/blantons-original-465-70-cl|Blantons Original 46,5%, 70 cl
+blantons|1099.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/blantons-sftb-6515-70-cl|Blantons SFTB 65,15%, 70 cl
+rittenhouse-rye|419.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/rittenhouse-straight-rye-50-70-cl|Rittenhouse Straight Rye 50%, 70 cl
+malfy|259.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/malfy-original-gin-41-70-cl|Malfy Original Gin 41%, 70 cl
+malfy|259.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/malfy-blodappelsin-41-70-cl|Malfy Blodappelsin 41%, 70 cl
+geranium|349.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/geranium-premium-london-gin-44-70-cl|Geranium Premium London Gin 44%, 70 cl
+geranium|449.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/geranium-gin-55-70-cl|Geranium Gin 55%, 70 cl
+monkey-47|499.95||1|50|https://www.hjhansen-vin.dk/spiritus/gin/monkey-47-gin-47-50-cl|Monkey 47 Gin 47%, 50 cl
+zacapa-23|569.95||1|70|https://www.hjhansen-vin.dk/spiritus/rom/ron-zacapa-23-solera-40-70-cl|Ron zacapa 23 Solera 40%, 70 cl
+goslings|275.95||1|70|https://www.hjhansen-vin.dk/spiritus/anden-spiritus/gosling-black-seal-40-70-cl|Gosling Black Seal 40%, 70 cl

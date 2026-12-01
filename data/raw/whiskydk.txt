@@ -73,3 +73,38 @@ martell-vs|469||1|70|https://www.whisky.dk/shop/martell-vs-single-1287p.html|Mar
 vittore-reserva|179||1|75|https://www.whisky.dk/shop/vittore-vermouth-reserva-23126p.html|Vittore Vermouth Reserva Spansk Vermouth 75 cl 15%
 vittore-rojo|179||1|75|https://www.whisky.dk/shop/vittore-vermouth-red-23125p.html|Vittore Vermouth Red Spansk Vermouth 75 cl 15%
 vittore-blanco|179||1|75|https://www.whisky.dk/shop/vittore-vermouth-white-23124p.html|Vittore Vermouth White Spansk Vermouth 75 cl 15%
+four-roses-small-batch|399||1||https://www.whisky.dk/shop/four-roses-small-263p.html|Four Roses Small Batch Kentucky Straight Bourbon Whiskey 45%
+four-roses|299||1||https://www.whisky.dk/shop/four-roses-kentucky-264p.html|Four Roses Kentucky Straight Bourbon Whiskey 40%
+woodford-double-oaked|489||1|70|https://www.whisky.dk/shop/woodford-double-oaked-8427p.html|Woodford Double Oaked Kentucky Straight Bourbon Whiskey 70 cl 43,2%
+woodford-rye|499||1|70|https://www.whisky.dk/shop/woodford-rye-distillers-5377p.html|Woodford Rye Distillers Select Kentucky Straight Rye Whiskey 70 cl 45,2%
+eagle-rare-10|499||1||https://www.whisky.dk/shop/eagle-rare-10-2423p.html|Eagle Rare 10 år Kentucky Straight Bourbon Whiskey 45%
+elijah-craig|399||1||https://www.whisky.dk/shop/elijah-craig-small-7394p.html|Elijah Craig Small Batch 94 Proof Kentucky Straight Bourbon Whiskey 47%
+knob-creek-9|599||1|70|https://www.whisky.dk/shop/knob-creek-9-17058p.html|Knob Creek 9 år Kentucky Straight Bourbon Whiskey 70 cl 50%
+jim-beam-black|259||1|70|https://www.whisky.dk/shop/jim-beam-black-10169p.html|Jim Beam Black Extra Aged Kentucky Bourbon Whiskey 70 cl 43%
+jim-beam-rye|249||1|70|https://www.whisky.dk/shop/jim-beam-pre-prohibition-5460p.html|Jim Beam Pre-prohibition Rye Whiskey 70 cl 40%
+wild-turkey-81|299||1||https://www.whisky.dk/shop/wild-turkey-bourbon-10757p.html|Wild Turkey Bourbon Whiskey Kentucky Straight Whiskey 40,5%
+wild-turkey-rye|349||1||https://www.whisky.dk/shop/wild-turkey-kentucky-2635p.html|Wild Turkey Kentucky Straight Rye Whisky 40,5%
+michters-bourbon|599||1|70|https://www.whisky.dk/shop/michters-us-1-5221p.html|Michters US 1 Small Batch Kentucky Straight Bourbon Whiskey 70 cl 45,7%
+blantons|649||1||https://www.whisky.dk/shop/blantons-single-barrel-8532p.html|Blantons Single Barrel 93 proof Kentucky Straight Bourbon Whiskey 46,5%
+rittenhouse-rye|449||1||https://www.whisky.dk/shop/rittenhouse-rye-kentucky-1804p.html|Rittenhouse Rye Kentucky Straight Rye Whiskey 50%
+sazerac-rye|429||1|70|https://www.whisky.dk/shop/sazerac-rye-kentucky-948p.html|Sazerac Rye Kentucky Straight Rye Whiskey 70 cl 45%
+high-west-double-rye|499||1||https://www.whisky.dk/shop/high-west-whiskey-2409p.html|High West Whiskey Double Rye Small Batch USA 46%
+roku|349||1|70|https://www.whisky.dk/shop/roku-gin-suntory-10563p.html|Roku Gin Suntory Japan 70 cl 43%
+the-botanist|399||1|70|https://www.whisky.dk/shop/the-botanist-small-3787p.html|The Botanist Small Batch Islay Dry Gin 70 cl 46%
+sipsmith|399||1|70|https://www.whisky.dk/shop/sipsmith-small-batch-6540p.html|Sipsmith Small Batch London Dry Gin 70 cl 41,6%
+malfy|349||1|70|https://www.whisky.dk/shop/malfy-gin-originale-7309p.html|Malfy Gin Originale Italien 70 cl 41%
+bulldog|299||1|70|https://www.whisky.dk/shop/bulldog-engelsk-premium-3807p.html|Bulldog Engelsk Premium London Dry Gin 70 cl 40%
+aviation|389||1|70|https://www.whisky.dk/shop/aviation-gin-american-3786p.html|Aviation Gin American Batch Distilled USA 70 cl 42%
+monkey-47|459||1|50|https://www.whisky.dk/shop/monkey-47-gin-schwarzwald-dry-gin-3775p.html|Monkey 47 Schwarzwald Dry Gin Tyskland 50 cl 47%
+zacapa-23|699||1|70|https://www.whisky.dk/shop/ron-zacapa-23-853p.html|Ron Zacapa 23 Guatemala Solera Rom 70 cl 40%
+don-papa|419||1||https://www.whisky.dk/shop/don-papa-mount-3471p.html|Don Papa Mount Kanlaon Small Batch Filippinerne Rom 40%
+planteray-xo|449||1|70|https://www.whisky.dk/shop/planteray-xo-20th-2025p.html|Planteray XO 20th Anniversary Ekstra Old Barbados Rom 70 cl 40%
+planteray-xo|549||1|70|https://www.whisky.dk/shop/planteray-xo-20th-21581p.html|Planteray XO 20th Anniversary PXXO Sherry Finish Barbados Rom 70 cl 40%
+mount-gay-eclipse|229||1|70|https://www.whisky.dk/shop/mount-gay-eclipse-771p.html|Mount Gay Eclipse Barbados Rom 70 cl 40%
+appleton-8|329||1|70|https://www.whisky.dk/shop/appleton-estate-8-15657p.html|Appleton Estate 8 år Reserve Blend Jamaica Rom 70 cl 43%
+diplomatico-mantuano|299||1|70|https://www.whisky.dk/shop/diplomatico-mantuano-8625p.html|Diplomatico Mantuano Venezuela Rom 70 cl 40%
+goslings|259||1||https://www.whisky.dk/shop/goslings-black-seal-1934p.html|Goslings Black Seal Bermuda Rom 40%
+diplomatico-planas|299||1||https://www.whisky.dk/shop/diplomatico-planas-aged-6001p.html|Diplomatico Planas Aged Sipping Venezuela Rom 47%
+smith-cross|369||1||https://www.whisky.dk/shop/smith-cross-traditional-973p.html|Smith & Cross Traditional Jamaica Rum Hayman´s Rom 57%
+sailor-jerry|259||1||https://www.whisky.dk/shop/sailor-jerry-spiced-776p.html|Sailor Jerry Spiced Caribbean spirit drink 40%
+bumbu|449||1|70|https://www.whisky.dk/shop/bumbu-barbados-spirit-6751p.html|Bumbu Barbados Spirit Drink Rom 70 cl 40%

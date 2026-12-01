@@ -52,3 +52,18 @@ cocchi-americano-rosa|211.65||1|75|https://bottlehero.dk/products/cocchi-america
 bordiga-rosso|249||1|75|https://bottlehero.dk/products/vermouth-di-torino-rosso-bordiga-18-75cl-1|Vermouth di Torino Rosso Bordiga 18% 75cl [75 cl, navn] – Bordiga
 bordiga-extra-dry|249||1|75|https://bottlehero.dk/products/bordiga-extra-dry-vermouth-18-75cl|Bordiga Extra Dry Vermouth 18% 75cl [75 cl, navn] – Bordiga
 bordiga-bianco|249||1|75|https://bottlehero.dk/products/vermouth-di-torino-bianco-bordiga-18-75cl-1|Vermouth di Torino Bianco Bordiga 18% 75cl [75 cl, navn] – Bordiga
+four-roses-small-batch|399||1|70|https://bottlehero.dk/products/four-roses-small-batch-kentucky-straight-bourbon-whiskey-70cl-45|Four Roses Small Batch Kentucky Straight Bourbon Whiskey 70cl 45% [70 cl, navn] – Four Roses
+four-roses|279||1|70|https://bottlehero.dk/products/four-roses-kentucky-bourbon-70cl-40|Four Roses Kentucky Bourbon 70cl 40% [70 cl, navn] – Four Roses
+eagle-rare-10|549||1|70|https://bottlehero.dk/products/eagle-rare-bourbon-70-cl|Eagle Rare Bourbon 70 cl. [70 cl, navn] – Buffalo Trace Distillery
+michters-bourbon|629||1|70|https://bottlehero.dk/products/michter-s-us1-kentucky-straight-bourbon-whiskey-45-7-70-cl|Michter’s US1 Kentucky Straight Bourbon Whiskey 45.7% 70 cl [70 cl, navn] – Mitcher's
+michters-rye|629||1|70|https://bottlehero.dk/products/michter-s-us1-kentucky-single-barrel-straight-rye-whiskey-42-2-70-cl|Michter’s US1 Kentucky Single Barrel Straight Rye Whiskey 42.2% 70 cl [70 cl, navn] – Mitcher's
+roku|295||1|70|https://bottlehero.dk/products/roku-gin-suntory-07l|Roku Gin Suntory 0.7L [70 cl, navn] – Bottle Hero
+roku|299||1|70|https://bottlehero.dk/products/roku-gin-43|Roku Gin 43% [70 cl, vægt 1250 g] – Suntory
+nordes|310||1|70|https://bottlehero.dk/products/nordes-gin-the-taste-of-atlantic-spain-07l|Nordes Gin The Taste Of Atlantic Spain 0.7L [70 cl, navn] – Bottle Hero
+monkey-47|370||1|50|https://bottlehero.dk/products/monkey-47-schwarzwald-dry-gin-05l|Monkey 47 Schwarzwald Dry Gin 0.5L [50 cl, navn] – Bottle Hero
+monkey-47|469||1|50|https://bottlehero.dk/products/monkey-47-schwarzwald-dry-gin-50-cl|Monkey 47 Schwarzwald Dry Gin, 50 Cl [50 cl, navn] – Monkey 47
+zacapa-23|499||1|70|https://bottlehero.dk/products/ron-zacapa-cent-23-years-40|Ron Zacapa Cent 23 Years 40% [70 cl, side] – Ron Zacapa
+don-papa|375.06||1||https://bottlehero.dk/products/don-papa-alm-canister|Don Papa - Alm. Canister [størrelse ukendt] – Don Papa
+planteray-xo|499||1|70|https://bottlehero.dk/products/planteray-xo-20th-anniversary-px-sherry-finish|Planteray XO 20th Anniversary PX Sherry Finish [70 cl, side] – Planteray
+goslings|269||1|70|https://bottlehero.dk/products/goslings-black-seal|Goslings Black Seal Rum, 40% [70 cl, side] – Goslings
+goslings|289||1|70|https://bottlehero.dk/products/goslings-black-seal-rum-70cl|Goslings Black Seal Rum 70cl [70 cl, navn] – Goslings

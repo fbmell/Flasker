@@ -13,3 +13,4 @@ bordiga-bianco|250||1|75|https://www.forcemajeureaarhus.dk/vare/bordiga-bianco-v
 bordiga-extra-dry|250||1|75|https://www.forcemajeureaarhus.dk/vare/bordiga-extra-dry-vermouth-70cl/|Bordiga Extra Dry Vermouth [75 cl]
 luxardo-maraschino|269||1|70|https://www.forcemajeureaarhus.dk/vare/luxardo-maraschino-70cl/|Luxardo Maraschino 70cl [70 cl]
 angostura-aromatic|199||1|20|https://www.forcemajeureaarhus.dk/vare/angostura-bitter-200ml/|Angostura Bitter 200ml [20 cl]
+wild-turkey-rye|399||1|70|https://www.forcemajeureaarhus.dk/vare/wild-turkey-rye/|Wild Turkey Rye 70cl [70 cl]

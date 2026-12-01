@@ -35,3 +35,4 @@ martini-extra-dry|74.95||1|75|https://www.nemlig.com/produkt/5601447|Martini Ext
 noilly-prat|93.5||1|75|https://www.nemlig.com/produkt/101698|Noilly Prat Original Dry (18%) (0,75 l / Hedvin)
 fernet-branca|167.95||1|70|https://www.nemlig.com/produkt/100090|Fernet-Branca (39%) (0,70 l / Bitter)
 espolon-blanco|299.95||1|70|https://www.nemlig.com/produkt/5069135|Tequila Espolon Blanco (0,70 l / Tequila)
+malfy|209.25||1|70|https://www.nemlig.com/produkt/5044020|Malfy gin originale (41%) (0,70 l / Gin)

@@ -1,5 +1,5 @@
 {
- "_comment": "Produktliste. Fjern et produkt ved at slette dets objekt. 'match' bruges af scraperne (scrape/match.js): alle 'must'-mønstre skal findes og ingen 'not'-mønstre i det normaliserede produktnavn (små bogstaver, æ->ae, ø->o, å->a, accenter og apostroffer fjernet). Mønstre er regulære udtryk. size_cl er standardstørrelsen; alt_sizes_cl er andre størrelser, der også accepteres (vises med butikkens størrelse).",
+ "_comment": "Produktliste. Fjern et produkt ved at slette dets objekt. 'match' bruges af scraperne (scrape/match.js): alle 'must'-mønstre skal findes og ingen 'not'-mønstre i det normaliserede produktnavn (små bogstaver, æ->ae, ø->o, å->a, accenter og apostroffer fjernet). Mønstre er regulære udtryk. size_cl er standardstørrelsen; alt_sizes_cl er andre størrelser, der også accepteres (vises med butikkens størrelse). Et 'not'-mønster, der starter med 'raw:', testes mod butikkens rå navn (fx 'raw:\\\\b55\\\\s?%' for alkoholprocent, som ellers fjernes ved normaliseringen).",
  "default_size_cl": 70,
  "products": [
   {
@@ -1522,7 +1522,9 @@
      "single barrel",
      "select",
      "limited",
-     "\\b(10|12)\\b"
+     "\\b(10|12)\\b",
+     "\\bltd\\b",
+     "\\b20[12]\\d\\b"
     ]
    }
   },
@@ -1545,7 +1547,9 @@
     "not": [
      "select",
      "limited",
-     "barrel strength"
+     "barrel strength",
+     "\\bltd\\b",
+     "\\b20[12]\\d\\b"
     ]
    }
   },
@@ -1751,29 +1755,6 @@
    }
   },
   {
-   "id": "russells-10",
-   "name": "Russell's Reserve 10 år Bourbon",
-   "brand": "Russell's Reserve",
-   "category": "Whisky",
-   "size_cl": 70,
-   "aliases": [
-    "russells reserve",
-    "bourbon"
-   ],
-   "match": {
-    "query": "russell reserve 10",
-    "must": [
-     "russell",
-     "\\b10\\b"
-    ],
-    "not": [
-     "rye",
-     "single barrel",
-     "\\b13\\b"
-    ]
-   }
-  },
-  {
    "id": "blantons",
    "name": "Blanton's Original Single Barrel",
    "brand": "Blanton's",
@@ -1792,7 +1773,7 @@
      "gold",
      "straight from",
      "special reserve",
-     "sfthb",
+     "\\bsftb\\b",
      "black",
      "takara"
     ]
@@ -2159,7 +2140,7 @@
    "match": {
     "query": "roku gin",
     "must": [
-     "\\broku\\b"
+     "\\broku"
     ],
     "not": [
      "sakura",
@@ -2214,7 +2195,9 @@
      "vjop",
      "sipping",
      "zesty",
-     "chilli"
+     "chilli",
+     "v j o p",
+     "raw:\\b5\\d([.,]\\d)?\\s?%"
     ]
    }
   },
@@ -2266,7 +2249,13 @@
      "bergamotto",
      "\\bcon\\b",
      "blood",
-     "pink"
+     "pink",
+     "blodappelsin",
+     "citron",
+     "appelsin",
+     "lemon",
+     "grapefru",
+     "\\bm\\b"
     ]
    }
   },
@@ -2286,7 +2275,13 @@
     ],
     "not": [
      "pink",
-     "tonic"
+     "tonic",
+     "blink",
+     "pellet",
+     "\\bagn\\b",
+     "\\bogp\\b",
+     "kinetic",
+     "snus"
     ]
    }
   },
@@ -2351,7 +2346,8 @@
      "old tom",
      "zero",
      "alkoholfri",
-     "pink"
+     "pink",
+     "raw:\\b55\\s?%"
     ]
    }
   },
@@ -2619,7 +2615,12 @@
      "gayuma",
      "rare",
      "single cask",
-     "canas"
+     "canas",
+     "alon",
+     "rye",
+     "cask",
+     "smagekass",
+     "ice cube"
     ]
    }
   },
@@ -2641,7 +2642,10 @@
     ],
     "not": [
      "cut",
-     "barbados 2"
+     "barbados 2",
+     "\\bpx\\b",
+     "sherry",
+     "pxxo"
     ]
    }
   },
@@ -2732,7 +2736,9 @@
      "onyx",
      "porto",
      "maderas",
-     "\\b30\\b"
+     "\\b30\\b",
+     "maple",
+     "aniversario"
     ]
    }
   },
@@ -5017,7 +5023,6 @@
     "jim-beam-black",
     "wild-turkey-81",
     "michters-bourbon",
-    "russells-10",
     "blantons",
     "rittenhouse-rye",
     "sazerac-rye",
@@ -5099,7 +5104,6 @@
     "jim-beam-black",
     "wild-turkey-81",
     "michters-bourbon",
-    "russells-10",
     "blantons"
    ]
   },

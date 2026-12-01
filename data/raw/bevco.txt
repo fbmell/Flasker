@@ -84,3 +84,21 @@ don-julio-blanco|399||0|70|https://www.bevco.dk/products/don-julio-blanco-tequil
 patron-anejo|499||1|70|https://www.bevco.dk/products/patron-anejo-tequila-10423|Patrón Anejo Tequila [70 cl, vægt 1580 g] – Carlsberg Danmark A/S
 casamigos-mezcal|686||1|70|https://www.bevco.dk/products/casamigos-mezcal-54135|Casamigos Mezcal [70 cl, vægt 1300 g] – Diageo Denmark A/S
 martell-vs|379||1|70|https://www.bevco.dk/products/martell-single-distillery-vs-cognac-10070|Martell Single Distillery VS Cognac [70 cl, vægt 1180 g] – Bevco
+four-roses-small-batch|299||1|70|https://www.bevco.dk/products/four-roses-small-batch-kentucky-straight-bourbon-whiskey-10606|Four Roses Small Batch Kentucky Straight Bourbon Whiskey [70 cl, vægt 1400 g] – Pernod Ricard Denmark A/S
+woodford-rye|389||0|70|https://www.bevco.dk/products/woodford-reserve-distillers-select-kentucky-straight-rye-whiskey-11449|Woodford Reserve Distillers Select Kentucky Straight Rye Whiskey [70 cl, vægt 1270 g] – Anker Amsterdam Spirits B. V.
+eagle-rare-10|379||1|70|https://www.bevco.dk/products/eagle-rare-10-ars-kentucky-straight-bourbon-whiskey-11442|Eagle Rare 10 års Kentucky Straight Bourbon Whiskey [70 cl, vægt 1400 g] – Anker Amsterdam Spirits B. V.
+rittenhouse-rye|349||1|70|https://www.bevco.dk/products/rittenhouse-bottled-in-bond-straight-rye-whiskey-11445|Rittenhouse Bottled In Bond Straight Rye Whiskey [70 cl, vægt 1100 g] – Interbrands Denmark ApS
+roku|249||0|70|https://www.bevco.dk/products/roku-gin-the-japanese-craft-gin-11819|Roku Gin The Japanese Craft Gin [70 cl, vægt 1230 g] – Anker Amsterdam Spirits B. V.
+sipsmith|279||1|70|https://www.bevco.dk/products/sipsmith-london-dry-gin-11550|Sipsmith London Dry Gin, 70 cl. [70 cl, navn] – Anker Amsterdam Spirits B. V.
+nordes|259||1|70|https://www.bevco.dk/products/nordes-gin-56614|Nordés Gin [70 cl, vægt 1150 g] – Anker Amsterdam Spirits B. V.
+malfy|249||0|70|https://www.bevco.dk/products/malfy-originale-gin-11853|Malfy Originale Gin [70 cl, vægt 1500 g] – Anker Amsterdam Spirits B. V.
+bulldog|189||1|70|https://www.bevco.dk/products/bulldog-london-dry-gin-10083|Bulldog London Dry Gin [70 cl, vægt 1300 g] – Just Drinks A/S
+aviation|229||1|70|https://www.bevco.dk/products/aviation-american-gin-11459|Aviation American Gin [70 cl, vægt 1540 g] – Spivi Danmark ApS
+monkey-47|325||0|50|https://www.bevco.dk/products/monkey-47-schwarzwald-dry-gin-10660|Monkey 47 Schwarzwald Dry Gin [50 cl, vægt 900 g] – Anker Amsterdam Spirits B. V.
+mount-gay-eclipse|199||1|70|https://www.bevco.dk/products/mount-gay-eclipse-rom-10350|Mount Gay Eclipse Rom [70 cl, vægt 1270 g] – Hans Just A/S
+appleton-8|299||1|70|https://www.bevco.dk/products/appleton-estate-8-ars-reserve-blend-rom-11180|Appleton Estate 8 Års Reserve Blend Rom [70 cl, vægt 1220 g] – Anker Amsterdam Spirits B. V.
+diplomatico-mantuano|239||0|70|https://www.bevco.dk/products/diplomatico-mantuano-extra-anejo-rom-11273|Diplomatico Mantuano Extra Anejo Rom [70 cl, vægt 1160 g] – Anker Amsterdam Spirits B. V.
+diplomatico-planas|294||0|70|https://www.bevco.dk/products/diplomatico-planas-extra-anejo-blanco-rom-11274|Diplomatico Planas Extra Anejo Blanco Rom [70 cl, vægt 1200 g] – Anker Amsterdam Spirits B. V.
+goslings|239||1|70|https://www.bevco.dk/products/goslings-black-seal-rom-10337|Gosling's Black Seal Rom [70 cl, vægt 1220 g] – Anker Amsterdam Spirits B. V.
+smith-cross|269||1|70|https://www.bevco.dk/products/smith-cross-traditional-jamaica-rom-11578|Smith & Cross Traditional Jamaica Rom [70 cl, vægt 1000 g] – Sprit & Co ApS
+sailor-jerry|189||1|70|https://www.bevco.dk/products/sailor-jerry-spiced-caribbean-rom-10368|Sailor Jerry Spiced Caribbean Rom [70 cl, vægt 1060 g] – Anker Amsterdam Spirits B. V.
