@@ -1,24 +1,25 @@
 // Shopify-butikker (Bevco, Bottle Hero) — køres på butikkens forside. Bruger butikkens egen
 // søge-forslag-JSON (/search/suggest.json) og produkt-JSON (/products/<handle>.js).
 // Størrelse: fra titel/handle; ellers fra produktsidens "Størrelse"/"Indhold"; ellers anslået ud fra variantens vægt.
+// Svarer butikken 429 (for mange forespørgsler), ventes der og prøves igen.
 // Varianter kaldet "Kasse"/"Pakke" springes over (det er kasser, ikke enkeltflasker).
 window.flaskerRun = async function () {
   const res = {};
   const seen = new Set();
   const sizeOf = t => flaskerSize(t);
   for (const r of RULES) for (const q of flaskerQueries(r)) {
-    let j; try { j = await (await fetch('/search/suggest.json?q=' + encodeURIComponent(q) + '&resources[type]=product&resources[limit]=10&resources[options][unavailable_products]=last')).json(); } catch (e) { continue; }
+    let j; try { j = await (await flaskerFetch('/search/suggest.json?q=' + encodeURIComponent(q) + '&resources[type]=product&resources[limit]=10&resources[options][unavailable_products]=last')).json(); } catch (e) { continue; }
     for (const p of ((j.resources || {}).results || {}).products || []) {
       if (seen.has(p.handle)) continue; seen.add(p.handle);
       let z = sizeOf(p.title) ?? sizeOf(p.handle.replace(/-/g, ' '));
       if (!flaskerMatch(p.title, z)) continue;
-      let pj; try { pj = await (await fetch('/products/' + p.handle + '.js')).json(); } catch (e) { continue; }
+      let pj; try { pj = await (await flaskerFetch('/products/' + p.handle + '.js')).json(); } catch (e) { continue; }
       const v = (pj.variants || []).find(x => !/kasse|pakke|\d+\s*x|\bstk\b/i.test(x.title)) ;
       if (!v) continue;
       let how = z != null ? 'navn' : '';
       if (z == null) {
         try {
-          const html = await (await fetch('/products/' + p.handle)).text();
+          const html = await (await flaskerFetch('/products/' + p.handle)).text();
           const main = (new DOMParser().parseFromString(html, 'text/html').querySelector('main') || {}).innerText || '';
           const m = main.replace(/\s+/g, ' ').match(/(størrelse|indhold|volumen|flaskestørrelse)\s*:?\s*(\d+(?:[.,]\d+)?\s?(cl|ml|liter|ltr|l))\b/i);
           if (m) { z = sizeOf(m[2]); how = 'side'; }

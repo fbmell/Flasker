@@ -14,7 +14,8 @@ window.flaskerRun = async function () {
       if (!a) continue;
       const url = a.href.split('?')[0];
       if (seen.has(url)) continue; seen.add(url);
-      const name = ((e.querySelector('a[title]') || {}).title || a.textContent).replace(/\s+/g, ' ').trim();
+      const ps = a.querySelectorAll('p'); // Hyvä-tema: mærke og navn i hver sin <p>
+      const name = (ps.length ? ps[ps.length - 1].textContent : a.textContent).replace(/\s+/g, ' ').trim();
       let z = flaskerSize(name);
       if (!flaskerMatch(name, z)) continue;
       const txt = e.textContent.replace(/\s+/g, ' ');
