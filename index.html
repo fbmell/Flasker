@@ -70,6 +70,10 @@
   .tchip { font-size: .85rem; padding: 5px 10px; }
   .tag { display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; background: var(--accent-soft); color: #6d3f0b; border-radius: 6px; padding: 1px 6px; vertical-align: 2px; }
   .pick { font-size: .85rem; color: var(--good); margin-top: 2px; }
+  .cartrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 10px 14px; border-top: 1px solid var(--line); background: #fbf8f3; font-size: .9rem; }
+  .cartbtn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; padding: 7px 14px; border-radius: 999px; }
+  .cartbtn:hover { filter: brightness(1.1); }
+  .addlink { font-size: .8rem; margin-left: 6px; white-space: nowrap; }
   .hero { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; }
   .hero .total { font-size: 2.3rem; font-weight: 800; letter-spacing: -.02em; }
   .hero .lbl { color: var(--muted); }
@@ -407,6 +411,29 @@
       .map(p => `<button type="button" class="chip" data-id="${p.id}" title="${p._min != null ? 'fra ' + fmt(p._min) : 'ikke på lager'}">${esc(p.name)}</button>`).join('')}</div></div>`).join('');
   }
 
+  // ---------- Kurv-links ----------
+  // Shopify: ét link, der åbner kassen med alle varer (/cart/<variant>:<antal>,…).
+  // WooCommerce: ét link pr. vare (?add-to-cart=<id>&quantity=<antal>); varerne samles i samme kurv.
+  // Andre butikker understøtter ikke at lægge varer i kurven via et link.
+  function cartLinks(s, part) {
+    const cfg = s.cart || {};
+    const lines = part.items.map(it => ({ it, o: OFFERS[it.pid][part.sid] }));
+    const origin = (() => { try { return new URL(lines[0].o.url).origin; } catch (e) { return s.url.replace(/\/$/, ''); } })();
+    if (cfg.type === 'shopify') {
+      const ok = lines.filter(l => l.o.cart_id);
+      if (!ok.length) return { row: '' };
+      const href = origin + '/cart/' + ok.map(l => l.o.cart_id + ':' + l.it.qty).join(',');
+      const miss = lines.length - ok.length;
+      return { row: `<div class="cartrow"><a class="cartbtn" href="${esc(href)}" target="_blank" rel="noopener">Åbn kurven hos ${esc(s.name)} med ${ok.length === lines.length ? 'alle varerne' : ok.length + ' af varerne'} →</a><span class="muted">Går direkte til kassen hos butikken${miss ? ` – ${miss} vare${miss > 1 ? 'r' : ''} skal lægges i kurven selv` : ''}.</span></div>` };
+    }
+    if (cfg.type === 'woocommerce') {
+      const per = {};
+      for (const l of lines) if (l.o.cart_id) per[l.it.pid] = origin + (cfg.path || '/') + '?add-to-cart=' + encodeURIComponent(l.o.cart_id) + '&quantity=' + l.it.qty;
+      return { per, row: Object.keys(per).length ? `<div class="cartrow"><span class="muted">Klik på “læg i kurv” ved hver vare – de samles i samme kurv hos ${esc(s.name)}.</span></div>` : '' };
+    }
+    return { row: '' };
+  }
+
   // ---------- Resultat ----------
   function renderResult() {
     const has = basket.length > 0;
@@ -447,6 +474,7 @@
       if (relaxed) html += `<div class="warn">Kurven når ikke minimumskøbet i de butikker, der fører varerne. Beregningen herunder ignorerer minimumskøb – du skal købe for mere for at kunne bestille.</div>`;
       for (const part of best.parts) {
         const s = SMAP[part.sid];
+        const cl_ = cartLinks(s, part);
         const rows = part.items.map(it => {
           const o = OFFERS[it.pid][part.sid]; const u = unitPrice(o, it.qty);
           const tierNote = u < o.price ? ` <span class="muted">(mængdepris, normalt ${fmt(o.price)})</span>` : '';
@@ -459,11 +487,12 @@
               + (cheapestHere.pid !== it.pid ? ` – ${esc(PMAP[cheapestHere.pid].name)} er ${fmt(u * it.qty - cheapestHere.cost)} billigere her, men denne giver den laveste samlede pris (fx gratis fragt)` : '')
               + `<button type="button" class="linkbtn blkbtn" data-blk="${esc(brandKey(PMAP[it.pid]))}" title="Sæt ${esc(PMAP[it.pid].brand)} på sortlisten">aldrig ${esc(PMAP[it.pid].brand)}</button></div>`;
           }
-          return `<tr><td>${it.qty} × <a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(PMAP[it.pid].name)}</a>${sz}<div class="muted">${fmt(u)} pr. flaske${tierNote}</div>${why}</td><td class="num">${fmt(u * it.qty)}</td></tr>`;
+          const add = cl_.per && cl_.per[it.pid] ? `<a class="addlink" href="${esc(cl_.per[it.pid])}" target="_blank" rel="noopener">læg i kurv →</a>` : '';
+          return `<tr><td>${it.qty} × <a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(PMAP[it.pid].name)}</a>${sz}${add}<div class="muted">${fmt(u)} pr. flaske${tierNote}</div>${why}</td><td class="num">${fmt(u * it.qty)}</td></tr>`;
         }).join('');
         const feeTxt = feeExplain(s, part.subtotal, part.fee);
         html += `<div class="shopblock"><div class="shophead"><b><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></b><span class="t">${fmt(part.total)}</span></div>
-          <table class="lines">${rows}<tr class="fee"><td>Fragt <span class="muted">${feeTxt}</span>${part.ok ? '' : ' <span class="muted" style="color:var(--warn)">– under minimumskøb</span>'}</td><td class="num">${part.fee ? fmt(part.fee) : 'Gratis'}</td></tr></table></div>`;
+          <table class="lines">${rows}<tr class="fee"><td>Fragt <span class="muted">${feeTxt}</span>${part.ok ? '' : ' <span class="muted" style="color:var(--warn)">– under minimumskøb</span>'}</td><td class="num">${part.fee ? fmt(part.fee) : 'Gratis'}</td></tr></table>${cl_.row}</div>`;
       }
       if (!best.exhaustive) html += `<p class="note">Stor kurv: alle kombinationer kunne ikke afprøves; der vises den bedste fundne løsning.</p>`;
     } else if (!missing.length) {

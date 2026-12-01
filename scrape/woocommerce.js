@@ -18,7 +18,7 @@ window.flaskerRun = async function () {
       if (!pid) continue;
       const mu = Math.pow(10, (p.prices && p.prices.currency_minor_unit) || 2);
       if (+p.prices.price / mu < 1) continue; // fx arrangementer til 0,01 kr.
-      flaskerAdd(res, pid, { n: name + (z ? ' [' + z + ' cl]' : ''), p: +p.prices.price / mu, t: [], s: !!p.is_in_stock && p.is_purchasable !== false, u: p.permalink, z });
+      flaskerAdd(res, pid, { n: name + (z ? ' [' + z + ' cl]' : ''), p: +p.prices.price / mu, t: [], s: !!p.is_in_stock && p.is_purchasable !== false, u: p.permalink, z, k: p.id }); // k = produkt-id til kurv-link (?add-to-cart=<id>)
     }
   }
   return flaskerCompact(res);

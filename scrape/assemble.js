@@ -23,7 +23,7 @@ for (const s of shops) {
   const pins = fs.existsSync(pf) ? JSON.parse(fs.readFileSync(pf, 'utf8')).pins : {};
   for (const line of fs.readFileSync(f, 'utf8').split('\n')) {
     if (!line.trim() || line.startsWith('#')) continue;
-    const [id, price, tiers, stock, size, url, name, lineDate] = line.split('|'); // valgfri 8. kolonne: dato for en linje overført fra en tidligere kørsel
+    const [id, price, tiers, stock, size, url, name, lineDate, cartId] = line.split('|'); // 9. kolonne: kurv-id (Shopify-variant / WooCommerce-produkt) // valgfri 8. kolonne: dato for en linje overført fra en tidligere kørsel
     if (!ids.has(id)) continue; // produktet er fjernet fra products.json
     // Låst vare: kun linjen fra det faste produkt-id bruges, navnet kontrolleres ikke.
     const pinned = pins[id] && [].concat(pins[id]).some(p => url.includes(p)); // en låst vare kan have flere varenumre
@@ -40,7 +40,7 @@ for (const s of shops) {
       shop: s.id, product: id, price: dkk(+price),
       ...(fx !== 1 ? { price_orig: +price, currency_orig: s.currency } : {}),
       tiers: (tiers || '').split(';').filter(Boolean).map(t => { const [m, p] = t.split(':'); return { min: +m, price: dkk(+p) }; }),
-      in_stock: stock === '1', url, name, size_cl: size ? +size : (byId[id].size_cl || 70), fetched: lineDate || date
+      in_stock: stock === '1', url, name, ...(cartId ? { cart_id: cartId } : {}), size_cl: size ? +size : (byId[id].size_cl || 70), fetched: lineDate || date
     } });
   }
 }

@@ -33,7 +33,7 @@ window.flaskerRun = async function () {
       }
       const pid = flaskerMatch(p.title, z);
       if (!pid) continue;
-      flaskerAdd(res, pid, { n: p.title + (z ? ' [' + z + ' cl, ' + how + ']' : ' [størrelse ukendt]') + (p.vendor ? ' – ' + p.vendor : ''), p: v.price / 100, t: [], s: !!v.available, u: location.origin + '/products/' + p.handle, z });
+      flaskerAdd(res, pid, { n: p.title + (z ? ' [' + z + ' cl, ' + how + ']' : ' [størrelse ukendt]') + (p.vendor ? ' – ' + p.vendor : ''), p: v.price / 100, t: [], s: !!v.available, u: location.origin + '/products/' + p.handle, z, k: v.id }); // k = variant-id til kurv-link (/cart/<id>:<antal>)
     }
   }
   return flaskerCompact(res);

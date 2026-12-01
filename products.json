@@ -3064,6 +3064,29 @@
    }
   },
   {
+   "id": "la-chica-blanco",
+   "name": "La Chica Tequila Blanco",
+   "brand": "La Chica",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "la chica",
+    "tequila"
+   ],
+   "match": {
+    "query": "la chica tequila",
+    "must": [
+     "\\bla chica\\b",
+     "\\b(blanco|silver|plata)\\b"
+    ],
+    "not": [
+     "gold",
+     "reposado",
+     "anejo"
+    ]
+   }
+  },
+  {
    "id": "el-jimador-blanco",
    "name": "El Jimador Blanco",
    "brand": "El Jimador",
@@ -5306,7 +5329,8 @@
     "olmeca-altos-plata",
     "olmeca-altos-reposado",
     "fortaleza-blanco",
-    "clase-azul-reposado"
+    "clase-azul-reposado",
+    "la-chica-blanco"
    ]
   },
   {
@@ -5334,7 +5358,8 @@
     "herradura-plata",
     "cazadores-blanco",
     "olmeca-altos-plata",
-    "fortaleza-blanco"
+    "fortaleza-blanco",
+    "la-chica-blanco"
    ]
   },
   {

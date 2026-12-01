@@ -83,7 +83,10 @@
    "per_bottle_fee": 0.9,
    "extra_fees": 0,
    "min_order": null,
-   "delivery_note": "Levering til adresse 59 kr., gratis fragt over 499 kr. Miljøtillæg 0,69 kr. pr. kg (ca. 0,90 kr. pr. flaske). Størrelse anslås ud fra produktets vægt, når navnet ikke angiver den."
+   "delivery_note": "Levering til adresse 59 kr., gratis fragt over 499 kr. Miljøtillæg 0,69 kr. pr. kg (ca. 0,90 kr. pr. flaske). Størrelse anslås ud fra produktets vægt, når navnet ikke angiver den.",
+   "cart": {
+    "type": "shopify"
+   }
   },
   {
    "id": "topdrinks",
@@ -115,7 +118,10 @@
    "free_from": null,
    "extra_fees": 0,
    "min_order": null,
-   "delivery_note": "Gratis levering til adresse på alle ordrer. Varerne sendes fra partnerbutikker, evt. i flere pakker."
+   "delivery_note": "Gratis levering til adresse på alle ordrer. Varerne sendes fra partnerbutikker, evt. i flere pakker.",
+   "cart": {
+    "type": "shopify"
+   }
   },
   {
    "id": "spitus",
@@ -126,7 +132,10 @@
    "free_from": 999,
    "extra_fees": 0,
    "min_order": null,
-   "delivery_note": "Danske Fragtmænd til privatadresse 69 kr. (GLS 79 kr.), gratis hjemmelevering fra 999 kr."
+   "delivery_note": "Danske Fragtmænd til privatadresse 69 kr. (GLS 79 kr.), gratis hjemmelevering fra 999 kr.",
+   "cart": {
+    "type": "woocommerce"
+   }
   },
   {
    "id": "barlife",
@@ -182,7 +191,10 @@
    "free_from": null,
    "extra_fees": 0,
    "min_order": null,
-   "delivery_note": "Gratis hjemmelevering i Danmark på alle ordrer (fragtsiden og kurven 1/12-2026)."
+   "delivery_note": "Gratis hjemmelevering i Danmark på alle ordrer (fragtsiden og kurven 1/12-2026).",
+   "cart": {
+    "type": "shopify"
+   }
   },
   {
    "id": "rombo",
@@ -193,7 +205,10 @@
    "free_from": 750,
    "extra_fees": 0,
    "min_order": null,
-   "delivery_note": "Hjemmelevering (GLS/PostNord) 79 kr.; gratis fra 750 kr. (afprøvet i kurven 1/12-2026: 79 kr. ved 749 kr., gratis ved 750 kr.). Gratis levering til udleveringssted allerede fra 600 kr."
+   "delivery_note": "Hjemmelevering (GLS/PostNord) 79 kr.; gratis fra 750 kr. (afprøvet i kurven 1/12-2026: 79 kr. ved 749 kr., gratis ved 750 kr.). Gratis levering til udleveringssted allerede fra 600 kr.",
+   "cart": {
+    "type": "shopify"
+   }
   },
   {
    "id": "romdeluxe",
@@ -216,7 +231,10 @@
    "extra_fees": 0,
    "min_order": null,
    "pickup_point_only": true,
-   "delivery_note": "Sender kun til GLS Pakkeshop – ikke til døren: 59 kr., gratis fra 950 kr. (tjekket i kurven 1/12). Med postnummer 8000 tilbydes kun afhentning i butikken i Borggade."
+   "delivery_note": "Sender kun til GLS Pakkeshop – ikke til døren: 59 kr., gratis fra 950 kr. (tjekket i kurven 1/12). Med postnummer 8000 tilbydes kun afhentning i butikken i Borggade.",
+   "cart": {
+    "type": "woocommerce"
+   }
   },
   {
    "id": "foetex",
