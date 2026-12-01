@@ -217,6 +217,18 @@
    "min_order": null,
    "pickup_point_only": true,
    "delivery_note": "Sender kun til GLS Pakkeshop – ikke til døren: 59 kr., gratis fra 950 kr. (tjekket i kurven 1/12). Med postnummer 8000 tilbydes kun afhentning i butikken i Borggade."
+  },
+  {
+   "id": "foetex",
+   "name": "føtex",
+   "url": "https://www.foetex.dk",
+   "type": "Supermarked (uden fragt)",
+   "fee": 0,
+   "free_from": null,
+   "extra_fees": 0,
+   "min_order": null,
+   "no_delivery_fee": true,
+   "delivery_note": "Regnet uden fragt efter ønske – du køber i butikken eller henter selv. Online koster Klik & Hent 29 kr. (gratis over 500 kr.), og levering koster ekstra. Prisen er føtex' onlinepris; en vare tæller som på lager, hvis den er på lager online eller i mindst ét varehus."
   }
  ],
  "excluded": [
