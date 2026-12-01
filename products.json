@@ -1,5 +1,5 @@
 {
- "_comment": "Produktliste. Fjern et produkt ved at slette dets objekt. 'match' bruges af scraperne (scrape/match.js): alle 'must'-mønstre skal findes og ingen 'not'-mønstre i det normaliserede produktnavn (små bogstaver, æ->ae, ø->o, å->a, accenter og apostroffer fjernet). Mønstre er regulære udtryk. size_cl er standardstørrelsen; alt_sizes_cl er andre størrelser, der også accepteres (vises med butikkens størrelse). Et 'not'-mønster, der starter med 'raw:', testes mod butikkens rå navn (fx 'raw:\\\\b55\\\\s?%' for alkoholprocent, som ellers fjernes ved normaliseringen).",
+ "_comment": "Produktliste. Fjern et produkt ved at slette dets objekt. 'match' bruges af scraperne (scrape/match.js): alle 'must'-mønstre skal findes og ingen 'not'-mønstre i det normaliserede produktnavn (små bogstaver, æ->ae, ø->o, å->a, accenter og apostroffer fjernet). Mønstre er regulære udtryk. size_cl er standardstørrelsen; alt_sizes_cl er andre størrelser, der også accepteres (vises med butikkens størrelse). Et 'must'- eller 'not'-mønster, der starter med 'raw:', testes mod butikkens rå navn (fx 'raw:\\\\b55\\\\s?%' for alkoholprocent, som ellers fjernes ved normaliseringen).",
  "default_size_cl": 70,
  "products": [
   {
@@ -2342,12 +2342,35 @@
      "geranium"
     ],
     "not": [
-     "\\b55\\b",
      "old tom",
      "zero",
      "alkoholfri",
      "pink",
-     "raw:\\b55\\s?%"
+     "raw:\\b55\\b"
+    ]
+   }
+  },
+  {
+   "id": "geranium-55",
+   "name": "Geranium 55 Gin",
+   "brand": "Geranium",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "geranium 55",
+    "navy strength gin"
+   ],
+   "match": {
+    "query": "geranium 55",
+    "must": [
+     "geranium",
+     "raw:\\b55\\b"
+    ],
+    "not": [
+     "old tom",
+     "zero",
+     "alkoholfri",
+     "pink"
     ]
    }
   },
@@ -4860,7 +4883,8 @@
     "bulldog",
     "fords",
     "aviation",
-    "geranium"
+    "geranium",
+    "geranium-55"
    ],
    "note": "Elg Gin No. 1 (50 cl) er ikke med, fordi den sælges i en mindre flaske."
   },

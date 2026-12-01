@@ -26,7 +26,7 @@ Siden (`index.html`) læser kun `products.json`, `shops.json` og `prices.json`. 
    ```
    node scrape/assemble.js YYYY-MM-DD
    ```
-   Et `not`-mønster i `products.json`, der starter med `raw:`, testes mod butikkens rå navn – fx `raw:\b55\s?%` for at skille Geranium 55 % fra den almindelige, da alkoholprocenter ellers fjernes ved normaliseringen.
+   Et `must`- eller `not`-mønster i `products.json`, der starter med `raw:`, testes mod butikkens rå navn – fx `raw:\b55\s?%` for at skille Geranium 55 % fra den almindelige, da alkoholprocenter ellers fjernes ved normaliseringen.
    Den vælger pr. butik og produkt den billigste linje på lager, kontrollerer navnet og størrelsen mod reglerne i `products.json` og skriver, hvad den har droppet. Priser under 35 % af produktets medianpris på tværs af butikkerne droppes også (det er næsten altid tilbehør eller miniaturer). Butikker med `currency` ≠ DKK i `shops.json` (ingen lige nu) omregnes med `rate` og indgår ikke i medianen.
 6. Test siden i en headless browser (fx `python3 -m http.server` + Playwright): læg nogle varer i kurven, tjek at der ikke er konsolfejl, og at totaler ser rimelige ud.
 7. Commit og push til `main`. GitHub Pages opdaterer selv.

@@ -48,7 +48,7 @@ nordes|279||1|70|https://spitus.dk/product/nordes-atlantic-galician-gin/|Nordes 
 malfy|219||1|70|https://spitus.dk/product/malfy-originale/|Malfy Originale [70 cl]
 aviation|279||1|70|https://spitus.dk/product/aviation/|Aviation American Gin [70 cl]
 geranium|279||1|70|https://spitus.dk/product/geranium/|Geranium [70 cl]
-geranium|399||0|70|https://spitus.dk/product/geranium-premium-gin-55/|Geranium Premium Gin, 55% [70 cl]
+geranium-55|399||0|70|https://spitus.dk/product/geranium-premium-gin-55/|Geranium Premium Gin, 55% [70 cl]
 zacapa-23|469||1|70|https://spitus.dk/product/zacapa-23-y-o-40-70-cl-gaveaeske/|Ron Zacapa Centenario 23 SISTEMA SOLERA Gran Reserva [70 cl]
 planteray-xo|399||1|70|https://spitus.dk/product/planteray-rum-barbados-xo-20th-anniversary/|Planteray Rum BARBADOS XO 20th Anniversary [70 cl]
 appleton-8|299||1|70|https://spitus.dk/product/appleton-estate-12-years-old-rare-casks-jamaica-rum-i-gaveaeske-med-2-glas/|Appleton Estate Reserve 8 Years Jamaica Rum [70 cl]

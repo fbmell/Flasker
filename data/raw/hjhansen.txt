@@ -68,7 +68,7 @@ rittenhouse-rye|419.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/rittenh
 malfy|259.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/malfy-original-gin-41-70-cl|Malfy Original Gin 41%, 70 cl
 malfy|259.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/malfy-blodappelsin-41-70-cl|Malfy Blodappelsin 41%, 70 cl
 geranium|349.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/geranium-premium-london-gin-44-70-cl|Geranium Premium London Gin 44%, 70 cl
-geranium|449.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/geranium-gin-55-70-cl|Geranium Gin 55%, 70 cl
+geranium-55|449.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/geranium-gin-55-70-cl|Geranium Gin 55%, 70 cl
 monkey-47|499.95||1|50|https://www.hjhansen-vin.dk/spiritus/gin/monkey-47-gin-47-50-cl|Monkey 47 Gin 47%, 50 cl
 zacapa-23|569.95||1|70|https://www.hjhansen-vin.dk/spiritus/rom/ron-zacapa-23-solera-40-70-cl|Ron zacapa 23 Solera 40%, 70 cl
 goslings|275.95||1|70|https://www.hjhansen-vin.dk/spiritus/anden-spiritus/gosling-black-seal-40-70-cl|Gosling Black Seal 40%, 70 cl

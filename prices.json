@@ -6097,6 +6097,61 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "hjhansen",
+   "product": "geranium-55",
+   "price": 449.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.hjhansen-vin.dk/spiritus/gin/geranium-gin-55-70-cl",
+   "name": "Geranium Gin 55%, 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "rombo",
+   "product": "geranium-55",
+   "price": 399,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://rombo.dk/products/geranium-gin-55",
+   "name": "Geranium 55% Gin [70 cl, side] – Hammer & Son",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "spitus",
+   "product": "geranium-55",
+   "price": 399,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://spitus.dk/product/geranium-premium-gin-55/",
+   "name": "Geranium Premium Gin, 55% [70 cl]",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "uhrskov",
+   "product": "geranium-55",
+   "price": 425,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.uhrskov-vine.dk/geranium-premium-london-dry-gin-55",
+   "name": "Geranium Premium London Dry Gin 55% [70 cl, side]",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "vildmedvin",
+   "product": "geranium-55",
+   "price": 399,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.vildmedvin.dk/geranium-gin-55-70-cl",
+   "name": "Hammer & Son, Geranium Gin 55% 70 cl [70 cl]",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "bevco",
    "product": "gin-mare",
    "price": 329,

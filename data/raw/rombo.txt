@@ -47,7 +47,7 @@ rittenhouse-rye|349||1|70|https://rombo.dk/products/rittenhouse-straight-rye-whi
 sazerac-rye|499||1|70|https://rombo.dk/products/sazerac-straight-rye-whiskey|Sazerac Straight Rye Whiskey [70 cl, side] – Sazerac
 roku|299||1|70|https://rombo.dk/products/roku-gin|Roku Gin [70 cl, side] – Suntory
 geranium|275||1|70|https://rombo.dk/products/geranium-gin|Geranium Gin [70 cl, side] – Hammer & Son
-geranium|399||1|70|https://rombo.dk/products/geranium-gin-55|Geranium 55% Gin [70 cl, side] – Hammer & Son
+geranium-55|399||1|70|https://rombo.dk/products/geranium-gin-55|Geranium 55% Gin [70 cl, side] – Hammer & Son
 the-botanist|349||1|70|https://rombo.dk/products/the-botanist-islay-dry-gin|The Botanist Islay Dry Gin [70 cl, side] – Bruichladdich Distillery
 monkey-47|375||1|50|https://rombo.dk/products/monkey-47-schwarzwald-dry-gin|Monkey 47 Schwarzwald Dry Gin [50 cl, side] – Monkey 47
 sipsmith|349||1|70|https://rombo.dk/products/sipsmith-london-dry-gin|Sipsmith London Dry Gin [70 cl, side] – Sipsmith
