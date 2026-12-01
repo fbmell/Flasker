@@ -22,43 +22,61 @@ window.flaskerAdd = function (res, id, c) { (res[id] = res[id] || []).push(c); }
 window.flaskerCompact = function (res) { const lines = []; for (const id of Object.keys(res)) { const seen = new Set(); res[id].sort((a, b) => a.p - b.p).forEach(c => { const k = c.u + c.p; if (seen.has(k)) return; seen.add(k); lines.push([id, c.p, (c.t || []).map(x => x[0] + ':' + x[1]).join(';'), c.s ? 1 : 0, c.z == null ? '' : c.z, c.u, c.n].join('|')); }); } return lines.join('\n') || '(ingen)'; };
 window.flaskerStart = function () { window.__flRes = null; window.__flQ = new Set(); window.flaskerRun().then(r => window.__flRes = r).catch(e => window.__flRes = 'ERR ' + e); return 'startet'; };
 
-// føtex — køres på https://www.foetex.dk/search/?q=gin
-// Søgningen kører i browseren; vi skifter søgeord via sidens egen router (/search/?q=…) og læser produktdata
-// fra produktkortenes egne Vue-komponenter (mærke, navn, kort beskrivelse, indhold, pris og lager).
-// Lager: på lager online eller i mindst ét varehus (føtex regnes uden fragt – man henter selv).
+// føtex.dk — køres på https://www.foetex.dk (en hvilken som helst side).
+// Søgningen kører i browseren (sidens egen søgning), så vi skifter søgeord med sidens router
+// ($nuxt.$router.push('/search/?q=…')) og læser produktkortene. Kortenes navne er generiske
+// ("Irish Whisky"), så hver ny vare slås op på sin produktside, hvis server-renderede
+// schema.org-data giver mærke, navn, beskrivelse (land – % – størrelse), pris og lagerstatus.
+// Matchning: "mærke + navn + beskrivelse", ellers første sætning af varebeskrivelsen
+// (fx "Johnnie Walker Red Label er …"). Kendte varer kan låses i data/pins/foetex.json (produkt-id -> varenummer).
+// Lager: kortets tekst "På lager online" / "Få på lager online"; "Sælges ikke online" og udsolgt = ikke på lager.
 window.flaskerRun = async function () {
   const res = {};
   const sleep = ms => new Promise(r => setTimeout(r, ms));
-  const done = new Set(), seen = new Set();
-  const read = () => [...document.querySelectorAll('.product-card')].map(el => {
-    let vm = el.__vue__; for (let i = 0; i < 6 && vm; i++) { if (vm.$props && vm.$props.product) return vm.$props.product; vm = vm.$parent; }
-    return null;
-  }).filter(Boolean);
+  const pinById = {}; for (const [pid, p] of Object.entries(window.PINS || {})) pinById[String(p)] = pid;
+  const seen = new Set(), done = new Set();
+  const qs = r => [...new Set([r[1], r[5]])];
+  const cardsNow = () => [...document.querySelectorAll('a.product-card')];
   const search = async q => {
-    if (done.has(q)) return; done.add(q);
+    if (done.has(q)) return []; done.add(q);
     try { const pr = window.$nuxt.$router.push({ path: '/search/', query: { q } }); if (pr && pr.catch) await pr.catch(() => {}); } catch (e) { }
     let prev = null, stable = 0;
-    for (let i = 0; i < 30 && stable < 2; i++) {
-      await sleep(400);
+    for (let i = 0; i < 40 && stable < 3; i++) {
+      await sleep(350);
       const ok = new URLSearchParams(location.search).get('q') === q;
-      const sig = ok + read().map(p => p.id).join();
+      const sig = ok + '|' + cardsNow().map(a => a.getAttribute('href')).join();
       stable = (sig === prev && ok) ? stable + 1 : 0; prev = sig;
     }
-    for (const p of read()) {
-      if (seen.has(p.id)) continue; seen.add(p.id);
-      const summary = (p.summary || '').replace(/<[^>]+>/g, ' ');
-      const name = [p.brand, p.name, summary].filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
-      const unit = (p.net_content_unit_of_measure || '').toLowerCase();
-      const z = p.net_content && /^(cl|ml|l)$/.test(unit) ? flaskerSize(p.net_content + ' ' + unit) : flaskerSize(summary);
-      const pid = flaskerMatch(name, z);
-      if (!pid) continue;
-      const price = +p.sales_price;
-      if (!price) continue;
-      const inStock = !!p.is_in_stock_online || (p.in_stock_stores_count || 0) > 0;
-      flaskerAdd(res, pid, { n: name.slice(0, 110), p: price, t: [], s: inStock, u: 'https://www.foetex.dk' + (p.canonical_url || '/produkter/x/' + p.id + '/'), z });
-    }
+    return cardsNow().map(a => ({ href: a.getAttribute('href'), txt: a.innerText.replace(/\s+/g, ' ').trim() }));
   };
-  for (const r of flaskerRules()) for (const q of [...new Set([r[1], r[5]])]) await search(q);
+  const firstSentence = t => (t || '').replace(/\s+/g, ' ').split(/(?<=[a-zæøå0-9])\.\s/i)[0].slice(0, 160);
+  const look = async (card) => {
+    const id = (card.href.match(/\/(\d+)\/?$/) || [])[1] || '';
+    let d; try { d = new DOMParser().parseFromString(await (await flaskerFetch(card.href)).text(), 'text/html'); } catch (e) { return; }
+    const p = [...d.querySelectorAll('script[type="application/ld+json"]')].map(s => { try { return JSON.parse(s.textContent); } catch (e) { return null; } }).find(x => x && x['@type'] === 'Product');
+    if (!p) return;
+    const desc = String(p.description || '').split(/<br\s*\/?>/i)[0].replace(/<[^>]+>/g, ' ').trim();
+    const main = ((d.querySelector('main') || d.body).textContent || '').replace(/\s+/g, ' ');
+    const lang = (main.match(/Beskrivelse\s+Specifikationer\s+Beskrivelse\s+(.+)/) || [])[1] || '';
+    const z = flaskerSize(desc) ?? flaskerSize(card.txt);
+    const base = `${p.brand || ''} ${p.name || ''}`.trim();
+    let pid = pinById[id];
+    let n = base + (desc ? ' – ' + desc : '');
+    if (!pid) {
+      pid = flaskerMatch(`${base} ${desc}`, z);
+      if (!pid) { const s1 = firstSentence(lang); pid = flaskerMatch(`${base} ${s1}`, z); if (pid) n += ' [' + s1 + ']'; }
+      if (!pid || (window.PINS || {})[pid]) return; // låste varer tages kun fra deres eget varenummer
+    }
+    const price = +((p.offers || {}).price);
+    if (!price) return;
+    const online = /p[åa] lager online/i.test(card.txt) && !/s[æa]lges ikke online|udsolgt online|ikke p[åa] lager online/i.test(card.txt);
+    flaskerAdd(res, pid, { n: n.slice(0, 150), p: price, t: [], s: online, u: 'https://www.foetex.dk' + card.href, z });
+  };
+  for (const r of flaskerRules()) {
+    for (const q of qs(r)) {
+      for (const c of await search(q)) { if (seen.has(c.href)) continue; seen.add(c.href); await look(c); }
+    }
+  }
   return flaskerCompact(res);
 };
 flaskerStart();
