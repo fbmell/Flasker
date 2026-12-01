@@ -217,94 +217,6 @@
    "min_order": null,
    "pickup_point_only": true,
    "delivery_note": "Sender kun til GLS Pakkeshop – ikke til døren: 59 kr., gratis fra 950 kr. (tjekket i kurven 1/12). Med postnummer 8000 tilbydes kun afhentning i butikken i Borggade."
-  },
-  {
-   "id": "bebevino",
-   "name": "Bebevino (Spanien)",
-   "url": "https://www.bebevino.es",
-   "type": "Vin & vermouth, sender fra Spanien",
-   "currency": "EUR",
-   "rate": 7.46,
-   "fee": 20,
-   "fee_by_bottles": [
-    [
-     1,
-     20
-    ],
-    [
-     3,
-     25
-    ],
-    [
-     6,
-     35
-    ],
-    [
-     12,
-     50
-    ],
-    [
-     18,
-     70
-    ],
-    [
-     24,
-     90
-    ],
-    [
-     36,
-     125
-    ],
-    [
-     48,
-     160
-    ]
-   ],
-   "free_from": null,
-   "extra_fees": 0,
-   "min_order": 30,
-   "max_bottles": 48,
-   "max_abv": 15,
-   "delivery_note": "UPS til døren fra Spanien (5–9 dage): 20 € for 1 flaske, 25 € for 2–3, 35 € for 4–6, 50 € for 7–12, 70 € for 13–18, 90 € for 19–24 og 125 € for 25–36 (25–30 mangler i deres tabel), 160 € for 37–48. Minimumskøb 30 €, højst 48 flasker. Sender ikke noget over 15 % til Danmark, så kun vermouth og aperitiffer op til 15 %. Euro er omregnet til kroner med kurs 7,46; dansk punktafgift er ikke regnet med (ifølge Skattestyrelsen skal den betales af alkohol, der sendes hertil fra et andet EU-land – spørg evt. butikken, om den er betalt)."
-  },
-  {
-   "id": "drinkology",
-   "name": "Drinkology (Tyskland)",
-   "url": "https://www.drinkology.de/en/",
-   "type": "Spiritus, sender fra Tyskland",
-   "currency": "EUR",
-   "rate": 7.46,
-   "fee": 20,
-   "fee_by_bottles": [
-    [
-     6,
-     20
-    ],
-    [
-     12,
-     25
-    ],
-    [
-     24,
-     50
-    ],
-    [
-     36,
-     75
-    ],
-    [
-     48,
-     100
-    ],
-    [
-     999,
-     125
-    ]
-   ],
-   "free_from": null,
-   "extra_fees": 0,
-   "min_order": null,
-   "delivery_note": "UPS til døren fra Tyskland (2–4 hverdage): 20 € for op til 6 flasker, 25 € for 7–12 og 25 € mere for hver yderligere 12 (afprøvet i kurven 1/12: samme varepris til Danmark, 20 € fragt). Euro er omregnet til kroner med kurs 7,46; dansk punktafgift er ikke regnet med (ifølge Skattestyrelsen skal den betales af alkohol, der sendes hertil fra et andet EU-land – spørg evt. butikken, om den er betalt)."
   }
  ],
  "excluded": [
@@ -356,6 +268,16 @@
    "name": "Rum & Co (via RumX)",
    "url": "https://rumx.com/en/shops/rum-co/",
    "reason": "Sender kun inden for Tyskland; RumX viser 'currently no delivery to this country' for Danmark (tjekket 1/12)."
+  },
+  {
+   "name": "Bebevino (Spanien)",
+   "url": "https://www.bebevino.es",
+   "reason": "Fravalgt: udenlandsk webshop (euro, dansk afgift ikke med, sender kun op til 15 % til Danmark)."
+  },
+  {
+   "name": "Drinkology (Tyskland)",
+   "url": "https://www.drinkology.de",
+   "reason": "Fravalgt: udenlandsk webshop (euro, dansk afgift ikke med)."
   }
  ]
 }

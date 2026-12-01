@@ -33,7 +33,7 @@ for (const s of shops) {
     const chk = flaskerMatch(clean, size ? +size : null);
     if (!pinned && chk && chk !== id) { console.warn(`[${s.id}] matcher ${chk}, ikke ${id}: ${name}`); continue; }
     if (!pinned && !chk) { console.warn(`[${s.id}] droppet (matcher ikke reglerne): ${name}`); continue; }
-    // Udenlandsk butik (fx Bebevino i euro): prisen omregnes til kroner med kursen i shops.json; originalprisen gemmes.
+    // Udenlandsk butik (currency ≠ DKK i shops.json): prisen omregnes til kroner med kursen i shops.json; originalprisen gemmes.
     const fx = s.currency && s.currency !== 'DKK' ? s.rate : 1;
     const dkk = v => Math.round(v * fx * 100) / 100;
     valid.push({ s, rec: {

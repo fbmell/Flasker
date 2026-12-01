@@ -10,9 +10,9 @@ Vælg flasker (søg fx "bull" → Bulleit Bourbon) – eller en type som "Gin", 
 - billigste enkelt-butik og besparelsen i forhold til den
 - hvad hver butik ville koste for hele kurven (hvis de har alle varer)
 
-147 flasker (klassikere + cocktailbar: amari, likører, bitters, 35 vermouths og aperitiffer og 34 tequilaer og mezcaler) og 19 butikker: Nemlig.com, BilkaToGo, Philipson Wine, Juul's, Whisky.dk, Bevco, Topdrinks, Bottle Hero, Spitus, Barlife, H.J. Hansen Vin, VildMedVin, Uhrskov Vine, Whiskystack, Rombo, Romdeluxe, Force Majeure (Aarhus), Bebevino (Spanien) og Drinkology (Tyskland).
+147 flasker (klassikere + cocktailbar: amari, likører, bitters, 35 vermouths og aperitiffer og 34 tequilaer og mezcaler) og 17 butikker: Nemlig.com, BilkaToGo, Philipson Wine, Juul's, Whisky.dk, Bevco, Topdrinks, Bottle Hero, Spitus, Barlife, H.J. Hansen Vin, VildMedVin, Uhrskov Vine, Whiskystack, Rombo, Romdeluxe og Force Majeure (Aarhus).
 
-Kun hjemmelevering (ingen afhentning/click & collect) – undtagen Force Majeure, der kun sender til GLS Pakkeshop. Bebevino (Spanien) sender kun drikke op til 15 %; Bebevino og Drinkology (Tyskland) sælger i euro (omregnet med kurs 7,46), og dansk punktafgift ved køb fra udlandet er ikke regnet med. Kun standardstørrelsen (70 cl for spiritus, 75 cl for vermouth osv.) – ingen miniaturer, sæt med glas eller bundter. Udsolgte varer bruges ikke.
+Kun hjemmelevering (ingen afhentning/click & collect) – undtagen Force Majeure, der kun sender til GLS Pakkeshop. Kun standardstørrelsen (70 cl for spiritus, 75 cl for vermouth osv.) – ingen miniaturer, sæt med glas eller bundter. Udsolgte varer bruges ikke.
 
 ## Filer
 

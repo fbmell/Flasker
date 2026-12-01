@@ -47,6 +47,7 @@
   .tools { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 12px; font-size: .9rem; }
   .tools .opt { flex-basis: 100%; display: flex; gap: 6px; align-items: flex-start; color: var(--muted, #666); }
   .tools .opt input { margin-top: 3px; }
+  .tools .opt[hidden] { display: none; }
   .linkbtn { border: 0; background: none; color: var(--accent); cursor: pointer; padding: 0; font: inherit; text-decoration: underline; }
   details.browse { margin-top: 14px; }
   details.blk .search { margin-top: 10px; }
@@ -513,7 +514,6 @@
         <li>Sortliste: mærker, flasker og butikker, du sætter på sortlisten (under kurven, eller med “aldrig …” ved en flaske, siden har valgt for en type), bruges aldrig i beregningen. Listen gemmes kun i din browser.</li>
         <li>Priserne hentes ca. én gang om ugen og kan have ændret sig. Tjek prisen i butikken, før du bestiller.</li>
         <li>Fragten er butikkens almindelige hjemmelevering. Nemlig.com's pris afhænger af tidspunkt og postnummer, så her er brugt et typisk beløb.</li>
-        <li>Bebevino (Spanien) og Drinkology (Tyskland) sælger i euro: priser og fragt er omregnet til kroner med kurs 7,46. Bebevino sender kun drikke op til 15 % til Danmark (i praksis Vittore-vermouth). Dansk punktafgift er ikke regnet med – ifølge Skattestyrelsen skal den betales af alkohol, der sendes hertil fra et andet EU-land, så tjek med butikken, om den er betalt, før du bestiller.</li>
       </ul>
       <h3>Produktlisten</h3>
       <p>Der findes ingen offentlig salgsstatistik for spiritus i Danmark. Listen er bygget ud fra butikkernes bestseller- og kampagnelister plus klassikerne på tværs af whisky, bourbon, gin, rom, vodka, akvavit, likør, cognac (Hennessy, Rémy Martin, Martell og Pierre Ferrand) og tequila, suppleret med en tjekliste til cocktailbaren (amari, likører og bitters) et bredt udvalg af vermouth (Martini, Dolin, Noilly Prat, Carpano, Cocchi, Mancino, Belsazar, Bordiga og spanske Vittore) og af tequila og mezcal (blanco, reposado og añejo fra bl.a. Sierra, Olmeca, El Jimador, Espolòn, 1800, Patrón, Don Julio, Casamigos, Herradura og Cazadores samt mezcal fra Del Maguey, Montelobos, Ilegal m.fl.). Billigt lavkvalitetssprut er udeladt.</p>`;
@@ -650,6 +650,7 @@
     $('clear').addEventListener('click', () => { basket = []; update(); });
     $('foreign').checked = USE_FOREIGN;
     $('foreignNames').textContent = SHOPS.filter(isForeign).map(x => x.name).join(', ');
+    $('foreign').closest('label').hidden = !SHOPS.some(isForeign); // vises kun, hvis der er butikker i udlandet
     $('foreign').addEventListener('change', e => { USE_FOREIGN = e.target.checked; try { localStorage.setItem('flasker-udland', USE_FOREIGN ? '1' : '0'); } catch (err) { } stats(); renderBrowse(); renderBasket(); renderResult(); });
     $('share').addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(location.href); $('shared').textContent = 'Link kopieret.'; }
