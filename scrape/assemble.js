@@ -26,7 +26,7 @@ for (const s of shops) {
     const [id, price, tiers, stock, size, url, name, lineDate] = line.split('|'); // valgfri 8. kolonne: dato for en linje overført fra en tidligere kørsel
     if (!ids.has(id)) continue; // produktet er fjernet fra products.json
     // Låst vare: kun linjen fra det faste produkt-id bruges, navnet kontrolleres ikke.
-    const pinned = pins[id] && url.includes(pins[id]);
+    const pinned = pins[id] && [].concat(pins[id]).some(p => url.includes(p)); // en låst vare kan have flere varenumre
     if (pins[id] && !pinned) { console.warn(`[${s.id}] droppet (ikke den låste vare): ${name}`); continue; }
     // Kontrol: navnet (uden butikkens ekstra info) skal stadig matche produktet
     const clean = (name || '').replace(/\s\[[^\]]*\]/g, '').replace(/\s–\s.*$/, '').replace(/\s(max|lager)\s?=?\s?\d+/g, '').replace(/priser=[\d./]+/, '');

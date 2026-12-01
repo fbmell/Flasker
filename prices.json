@@ -224,6 +224,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "aalborg-taffel",
+   "price": 119,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/akvavit/100289378/",
+   "name": "Aalborg Akvavit Akvavit · Taffel Akvavit fra Aalborg Akvavit, eller i folkemunde ’Rød Aalborg’, er en klar, dansk akvavit – Danmark - 41% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "aalborg-taffel",
    "price": 189.95,
@@ -324,6 +335,17 @@
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/absolut-vodka/19271/",
    "name": "SKARP PRIS BILKA AVISEN Vodka Absolut70 cl127,14/L. 89,-",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "absolut",
+   "price": 89,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/vodka/100291415/",
+   "name": "Absolut Vodka – Sverige - 40% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -439,6 +461,17 @@
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/angostura-bitter/57860/",
    "name": "Bitter Angostura20 cl650,00/L. 130,-",
+   "size_cl": 20,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "angostura-aromatic",
+   "price": 130,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/bitter/100533684/",
+   "name": "Angostura Bitter – Trinidad og Tobago - 44,7% - 20 cl",
    "size_cl": 20,
    "fetched": "2026-12-01"
   },
@@ -692,6 +725,17 @@
    "in_stock": true,
    "url": "https://bottlehero.dk/products/aperol-bitter-aperitivo-barbero-1891-11",
    "name": "Aperol Bitter Aperitivo, Barbero 1891, 11% [70 cl, side] – Bottle Hero",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "aperol",
+   "price": 164.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/aperol/100291070/",
+   "name": "Aperol Aperol – Italien - 11% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -1086,6 +1130,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "aviation",
+   "price": 189,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/gin/100482765/",
+   "name": "Aviation Gin – USA - 42% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "juuls",
    "product": "aviation",
    "price": 309,
@@ -1170,6 +1225,17 @@
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/bacardi-hvid-rom/40561/",
    "name": "Hvid rom Bacardi70 cl200,00/L. 140,-",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "bacardi",
+   "price": 99,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.foetex.dk/produkter/hvid-rom/100289417/",
+   "name": "Bacardi Hvid rom – Caribien - 37,5% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -1273,6 +1339,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "baileys",
+   "price": 149.95,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.foetex.dk/produkter/cremelikoer/100292098/",
+   "name": "Baileys Cremelikør – Irland - 17% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "baileys",
    "price": 159.95,
@@ -1351,6 +1428,17 @@
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/ballantines-blended-scotch-whisky/19259/",
    "name": "SKARP PRIS BILKA AVISEN Blended Scotch Whisky Ballantine's70 cl127,14/L. 89,-",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "ballantines",
+   "price": 89,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/blended-scotch-whisky/100291416/",
+   "name": "Ballantine's Blended Scotch Whisky – Skotland - 40% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -1483,6 +1571,17 @@
    "in_stock": true,
    "url": "https://bottlehero.dk/products/beefeater-distillery-beefeater-london-dry-gin",
    "name": "Beefeater Distillery, Beefeater London dry Gin [70 cl, side] – Beefeater Distillery",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "beefeater",
+   "price": 89,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/london-dry-gin/100291417/",
+   "name": "Beefeater London Dry gin – England - 40% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -1828,6 +1927,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "bombay-sapphire",
+   "price": 139,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.foetex.dk/produkter/london-dry-gin/100292102/",
+   "name": "Bombay Sapphire London Dry gin – England - 40% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "bombay-sapphire",
    "price": 239.95,
@@ -2074,6 +2184,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "boulard-pays-dauge",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/aeblebraendevin/200314034/",
+   "name": "Boulard Æblebrændevin – 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "juuls",
    "product": "boulard-pays-dauge",
    "price": 299,
@@ -2250,6 +2371,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "bulldog",
+   "price": 199,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/london-dry-gin/100292116/",
+   "name": "Bulldog London Dry gin – England - 40% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "topdrinks",
    "product": "bulldog",
    "price": 167,
@@ -2301,6 +2433,17 @@
    "in_stock": true,
    "url": "https://bottlehero.dk/products/bulleit-bourbon-kentucky-straight-bourbon-whisky-70cl-45",
    "name": "Bulleit Bourbon Kentucky Straight Bourbon Whisky 70cl 45% [70 cl, navn] – Østerbro Vin & Spiritus",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "bulleit",
+   "price": 219,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/bourbon-whisky/100292194/",
+   "name": "Bulleit Bourbon Whisky – USA - 45% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -2508,6 +2651,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "bumbu",
+   "price": 259,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/gylden-spiritus/200275512/",
+   "name": "Bumbu Gylden spiritus",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "juuls",
    "product": "bumbu",
    "price": 299,
@@ -2630,6 +2784,17 @@
    "in_stock": true,
    "url": "https://bottlehero.dk/products/campari-bitter-25",
    "name": "Campari bitter 25%, 70cl [70 cl, navn] – Campari",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "campari",
+   "price": 139,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/likoer/100291071/",
+   "name": "Campari Likør – Italien - 25% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -2773,6 +2938,17 @@
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/captain-morgan-gylden-spiritus/19261/",
    "name": "SKARP PRIS Gylden spiritus Captain Morgan70 cl155,71/L. 109,-",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "captain-morgan",
+   "price": 159,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/gylden-spiritus/100289420/",
+   "name": "Captain Morgan Gylden spiritus – Caribien - 35% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -3239,6 +3415,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "chivas-12",
+   "price": 289,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/blended-scotch-whisky-12-aar/100291418/",
+   "name": "Chivas Regal Blended Scotch Whisky 12 år – Skotland - 40% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "juuls",
    "product": "chivas-12",
    "price": 289,
@@ -3662,6 +3849,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "cointreau",
+   "price": 209,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/likoer/100291072/",
+   "name": "Cointreau Likør – Frankrig - 40% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "cointreau",
    "price": 269.95,
@@ -3970,6 +4168,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "diplomatico",
+   "price": 289,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/reserva-exclusiva-rom/200097736/",
+   "name": "Diplomatico Reserva Exclusiva Rom",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "diplomatico",
    "price": 379.95,
@@ -4098,6 +4307,17 @@
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/diplomatico-mantuano-rom/88016/",
    "name": "Mantuano rom Diplomatico70 cl327,14/L. 229,-",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "diplomatico-mantuano",
+   "price": 229,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/mantuano-rom/200129443/",
+   "name": "Diplomatico Mantuano rom",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -4285,6 +4505,17 @@
    "in_stock": true,
    "url": "https://bottlehero.dk/products/amaretto-disaronno-originale-28-70cl",
    "name": "Amaretto Disaronno Originale 28% 70cl [70 cl, navn] – Disaronno",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "disaronno",
+   "price": 139,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/likoer/100460741/",
+   "name": "Disaronno Likør – Italien - 28% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -4740,6 +4971,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "don-julio-blanco",
+   "price": 449,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/tequila/200397608/",
+   "name": "Don julio Tequila · Tequila Blanco fra Don Julio er en klar spiritus, skabt af den fineste rå agavejuice",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "don-julio-blanco",
    "price": 519.95,
@@ -4890,6 +5132,17 @@
    "in_stock": true,
    "url": "https://bottlehero.dk/products/don-papa-alm-canister",
    "name": "Don Papa - Alm. Canister [størrelse ukendt] – Don Papa",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "don-papa",
+   "price": 259,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/gylden-spiritus/200060074/",
+   "name": "Don papa Gylden spiritus – 40% phillipinsk rom",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -5422,6 +5675,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "famous-grouse",
+   "price": 89,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/blended-scotch-whisky/100292113/",
+   "name": "The Famous Grouse Blended Scotch Whisky – Skotland - 40% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "juuls",
    "product": "famous-grouse",
    "price": 149,
@@ -5528,6 +5792,17 @@
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/fernet-branca-bitter/19251/",
    "name": "Bitter Fernet-Branca70 cl228,50/L. 159,95",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "fernet-branca",
+   "price": 139,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/bitter/100292101/",
+   "name": "Fernet-Branca Bitter – Italien - 39% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -5779,6 +6054,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "four-roses",
+   "price": 129,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/bourbon/200172536/",
+   "name": "Four Roses Bourbon – USA - 40 % - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "four-roses",
    "price": 239.95,
@@ -5945,6 +6231,17 @@
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/gammel-dansk-bitter/31838/",
    "name": "Bitter Gammel Dansk70 cl212,50/L. 148,75",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "gammel-dansk",
+   "price": 119,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/bitter/100289382/",
+   "name": "Gammel Dansk Bitter – Danmark - 38% - 70 cl.",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -6185,6 +6482,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "gin-mare",
+   "price": 259,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/gin-m-oliven-timian-rosmarin-og-basilikum/100533636/",
+   "name": "Gin Mare Gin m. oliven, timian, rosmarin og basilikum – Spanien - 42,7% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "gin-mare",
    "price": 364.95,
@@ -6300,6 +6608,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "glenfiddich-12",
+   "price": 319,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/single-malt-scotch-whisky-12-aar/100289243/",
+   "name": "Glenfiddich Single Malt Scotch Whisky 12 år – Skotland - 40% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "glenfiddich-12",
    "price": 459.95,
@@ -6399,6 +6718,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "glenlivet-12",
+   "price": 289,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/single-malt-scotch-whisky-12-aar/200121714/",
+   "name": "The Glenlivet Single Malt Scotch Whisky 12 år",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "juuls",
    "product": "glenlivet-12",
    "price": 399,
@@ -6487,6 +6817,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "gordons",
+   "price": 129.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/london-dry-gin/100292096/",
+   "name": "Gordon's London Dry gin – England - 37,5% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "gordons",
    "price": 179.95,
@@ -6571,6 +6912,17 @@
    "in_stock": true,
    "url": "https://bottlehero.dk/products/goslings-black-seal",
    "name": "Goslings Black Seal Rum, 40% [70 cl, side] – Goslings",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "goslings",
+   "price": 219,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/moerk-rom/200189578/",
+   "name": "Goslings Mørk rom · Black Seal Bermuda Black Rum fra Goslings er en afbalanceret mørk rom",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -6707,6 +7059,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "grey-goose",
+   "price": 289,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.foetex.dk/produkter/vodka/100292190/",
+   "name": "Grey Goose Vodka – Frankrig - 40% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "juuls",
    "product": "grey-goose",
    "price": 349,
@@ -6813,6 +7176,17 @@
    "in_stock": true,
    "url": "https://bottlehero.dk/products/ronera-de-santa-cruz-del-norte-ron-havana-club-anejo-3-anos",
    "name": "Ronera de Santa Cruz del Norte, Ron Havana Club Añejo 3 Años [70 cl, side] – Havana Club",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "havana-3",
+   "price": 89,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/hvid-rom-3-aar/100289426/",
+   "name": "Havana Club Hvid rom 3 år – Cuba - 40% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -6939,6 +7313,17 @@
    "in_stock": true,
    "url": "https://bottlehero.dk/products/ronera-de-santa-cruz-del-norte-ron-havana-club-anejo-7-anos-dark",
    "name": "Ronera de Santa Cruz del Norte, Ron Havana Club Añejo 7 Años Dark [70 cl, side] – Havana Club",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "havana-7",
+   "price": 169,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/moerk-rom-7-aar/100289422/",
+   "name": "Havana Club Mørk rom 7 år – Cuba - 40% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -7080,6 +7465,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "hendricks",
+   "price": 279,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/gin/200356051/",
+   "name": "Hendrick's Gin",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "hendricks",
    "price": 399.95,
@@ -7191,6 +7587,17 @@
    "in_stock": false,
    "url": "https://bottlehero.dk/products/hennessy-cognac-very-special-07l",
    "name": "Hennessy Cognac Very Special 0.7L [70 cl, navn] – Hennessy",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "hennessy-vs",
+   "price": 259,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/cognac-v-s/100490644/",
+   "name": "Hennessy Cognac V.S. – Frankrig - 40% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -7525,6 +7932,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "jack-daniels",
+   "price": 185,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/tennessee-whisky/100289924/",
+   "name": "Jack Daniel's Tennessee Whisky – USA - 40% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "jack-daniels",
    "price": 259.95,
@@ -7618,6 +8036,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "jagermeister",
+   "price": 139,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/bitter/100291074/",
+   "name": "Jägermeister Bitter – Tyskland - 35% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "juuls",
    "product": "jagermeister",
    "price": 169,
@@ -7707,6 +8136,17 @@
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/jameson-irish-whisky/19246/",
    "name": "SE HER BILKA AVISEN Irish Whisky Jameson70 cl212,86/L. 149,-",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "jameson",
+   "price": 149,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/irish-whisky/100291432/",
+   "name": "Jameson Irish Whisky – Irland - 40% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -7822,6 +8262,17 @@
    "in_stock": true,
    "url": "https://bottlehero.dk/products/jim-beam-bourbon-whiskey",
    "name": "Jim Beam Bourbon Whiskey [70 cl, side] – Jim Beam",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "jim-beam",
+   "price": 169,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/bourbon-whisky/100292172/",
+   "name": "Jim Beam Bourbon Whisky – USA - 40% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -8068,6 +8519,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "jw-black",
+   "price": 169,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/blended-scotch-whisky-12-aar/100292173/",
+   "name": "Johnnie Walker Blended Scotch Whisky 12 år – Skotland - 40% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "juuls",
    "product": "jw-black",
    "price": 309,
@@ -8141,6 +8603,17 @@
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/johnnie-walker-blended-scotch-whisky/19272/",
    "name": "Blended Scotch Whisky Johnnie Walker70 cl214,21/L. 149,95",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "jw-red",
+   "price": 119,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/blended-scotch-whisky/100289311/",
+   "name": "Johnnie Walker Blended Scotch Whisky · Johnnie Walker Red Label er verdens mest solgte whisky og brandets pionerblend – Skotland - 40% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -8229,6 +8702,17 @@
    "in_stock": true,
    "url": "https://bottlehero.dk/products/kahlua-70-ctl-20",
    "name": "Kahlua - 70 ctl., 20% [70 cl, side] – Bottle Hero",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "kahlua",
+   "price": 99,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/kaffelikoer/200035165/",
+   "name": "Kahlúa Kaffelikør",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -8546,6 +9030,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "lagavulin-16",
+   "price": 699,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/single-malt-scotch-whisky-16-aar/100289244/",
+   "name": "Lagavulin Single Malt Scotch Whisky 16 år – Skotland - 43% - 70cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "lagavulin-16",
    "price": 879.95,
@@ -8855,6 +9350,17 @@
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/lillet-aperitif/44429/",
    "name": "SKARP PRIS BILKA AVISEN Aperitif Lillet75 cl118,67/L. 89,-",
+   "size_cl": 75,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "lillet-blanc",
+   "price": 89,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/aperitif/100265465/",
+   "name": "Lillet Aperitif – Frankrig - 17% - 75 cl",
    "size_cl": 75,
    "fetched": "2026-12-01"
   },
@@ -9259,6 +9765,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "makers-mark",
+   "price": 299,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.foetex.dk/produkter/bourbon-whisky/100289238/",
+   "name": "Maker's Mark Bourbon Whisky – USA - 45% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "makers-mark",
    "price": 299.95,
@@ -9365,6 +9882,17 @@
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/malfy-gin/79288/",
    "name": "SE HER Gin Malfy70 cl255,71/L. 179,-",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "malfy",
+   "price": 199,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/gin/200149656/",
+   "name": "Malfy Gin – Italien - 41 % - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -9519,6 +10047,17 @@
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/martell-cognac-vs/19239/",
    "name": "Cognac V.S. Martell70 cl398,57/L. 279,-",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "martell-vs",
+   "price": 279,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/cognac-v-s/100291433/",
+   "name": "Martell Cognac V.S. – Frankrig - 40% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -10018,6 +10557,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "monkey-47",
+   "price": 309,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/dry-gin/100533677/",
+   "name": "Monkey 47 Dry gin – Tyskland - 47% - 50 cl",
+   "size_cl": 50,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "monkey-47",
    "price": 499.95,
@@ -10146,6 +10696,17 @@
    "in_stock": true,
    "url": "https://bottlehero.dk/products/monkey-shoulder-whisky",
    "name": "Monkey Shoulder Whisky 70 cl [70 cl, navn] – Monkey Shoulder",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "monkey-shoulder",
+   "price": 302.69,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/blended-malt-whisky/100532501/",
+   "name": "Monkey Shoulder Blended Malt Whisky – Skotland - 40% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -10645,6 +11206,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "olmeca-blanco",
+   "price": 199,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/olmeca-silver-35/200267660/",
+   "name": "Olmeca Olmeca Silver 35% – Mexico - 35 % - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "olmeca-blanco",
    "price": 279.95,
@@ -10872,6 +11444,17 @@
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/patron-tequila/69272/",
    "name": "Tequila Patrón70 cl570,00/L. 399,-",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "patron-silver",
+   "price": 399,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.foetex.dk/produkter/tequila/100449400/",
+   "name": "Patrón Tequila · Den krystalklare kvalitetstequila Patron Silver er en af favoritterne for tequila-afficionadoer verden over – Mexico - 40% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -11596,6 +12179,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "remy-vsop",
+   "price": 379.95,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/cognac-v-s-o-p/100289183/",
+   "name": "Rémy Martin Cognac V.S.O.P. – Frankrig - 40% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "juuls",
    "product": "remy-vsop",
    "price": 439,
@@ -11768,6 +12362,17 @@
    "in_stock": true,
    "url": "https://bottlehero.dk/products/roku-gin-suntory-07l",
    "name": "Roku Gin Suntory 0.7L [70 cl, navn] – Bottle Hero",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "roku",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/gin/200149660/",
+   "name": "Suntory roku Gin – Japan - 43 % - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -12201,6 +12806,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "smirnoff",
+   "price": 109,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/vodka/100292099/",
+   "name": "Smirnoff Vodka – 37,5% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "smirnoff",
    "price": 169.95,
@@ -12569,6 +13185,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "foetex",
+   "product": "talisker-10",
+   "price": 419,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/single-malt-scotch-whisky-10-aar/100289412/",
+   "name": "Talisker Single Malt Scotch Whisky 10 år – Skotland - 45,8% - 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "hjhansen",
    "product": "talisker-10",
    "price": 439.95,
@@ -12686,6 +13313,17 @@
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/tanqueray-london-dry-gin/19258/",
    "name": "SKARP PRIS London Dry gin Tanqueray70 cl198,57/L. 139,-",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "tanqueray",
+   "price": 135,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/london-dry-gin/100292097/",
+   "name": "Tanqueray London Dry gin – England - 43,1% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -12861,6 +13499,17 @@
    "in_stock": true,
    "url": "https://www.barlife.dk/the-botanist-islay-dry-gin-fl-70-12769.html",
    "name": "The Botanist Islay Dry Gin 70 cl",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "the-botanist",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/dry-gin/100482795/",
+   "name": "The Botanist Dry gin – England - 46% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -13499,6 +14148,17 @@
    "in_stock": true,
    "url": "https://bottlehero.dk/products/ron-zacapa-cent-23-years-40",
    "name": "Ron Zacapa Cent 23 Years 40% [70 cl, side] – Ron Zacapa",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "foetex",
+   "product": "zacapa-23",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.foetex.dk/produkter/gylden-rom-23-gran-reserva/100289432/",
+   "name": "Ron Zacapa Gylden rom 23 Gran Reserva – Guatemala - 40% - 70 cl",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },

@@ -220,15 +220,14 @@
   },
   {
    "id": "foetex",
-   "name": "føtex",
+   "name": "føtex.dk",
    "url": "https://www.foetex.dk",
-   "type": "Supermarked (uden fragt)",
-   "fee": 0,
+   "type": "Supermarked (onlineshop)",
+   "fee": 49,
    "free_from": null,
    "extra_fees": 0,
    "min_order": null,
-   "no_delivery_fee": true,
-   "delivery_note": "Regnet uden fragt efter ønske – du køber i butikken eller henter selv. Online koster Klik & Hent 29 kr. (gratis over 500 kr.), og levering koster ekstra. Prisen er føtex' onlinepris; en vare tæller som på lager, hvis den er på lager online eller i mindst ét varehus."
+   "delivery_note": "Hjemmelevering med PostNord 49 kr. (vist under \"Se leveringsmuligheder og -priser\" på produktsiden for 8000 Aarhus C den 1/12); ingen fri fragt-grænse fundet. Klik & Hent i butikken er ikke regnet med. Køb af alkohol kræver aldersbekræftelse med MitID."
   }
  ],
  "excluded": [
@@ -239,10 +238,6 @@
   {
    "name": "Rema 1000",
    "reason": "shop.rema1000.dk er kun en indkøbsplanlægger. Ingen hjemmelevering."
-  },
-  {
-   "name": "Føtex, Netto, Salling",
-   "reason": "Salling Groups online-dagligvarer med spiritus går gennem BilkaToGo, som er med."
   },
   {
    "name": "Supervin",
@@ -290,6 +285,10 @@
    "name": "Drinkology (Tyskland)",
    "url": "https://www.drinkology.de",
    "reason": "Fravalgt: udenlandsk webshop (euro, dansk afgift ikke med)."
+  },
+  {
+   "name": "Netto, Salling",
+   "reason": "Salling Groups online-dagligvarer med spiritus går gennem BilkaToGo og føtex.dk, som er med."
   }
  ]
 }

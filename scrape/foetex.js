@@ -49,7 +49,7 @@ window.flaskerRun = async function () {
     let n = base + (desc ? ' – ' + desc : '');
     if (!pid) {
       pid = flaskerMatch(`${base} ${desc}`, z);
-      if (!pid) { const s1 = firstSentence(lang); pid = flaskerMatch(`${base} ${s1}`, z); if (pid) n += ' [' + s1 + ']'; }
+      if (!pid) { const s1 = firstSentence(lang); pid = flaskerMatch(`${base} ${s1}`, z); if (pid) n = base + ' · ' + s1 + (desc ? ' – ' + desc : ''); } // ' · ' bevares af assemble.js' navnekontrol
       if (!pid || (window.PINS || {})[pid]) return; // låste varer tages kun fra deres eget varenummer
     }
     const price = +((p.offers || {}).price);
