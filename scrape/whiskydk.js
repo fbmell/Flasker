@@ -28,6 +28,23 @@ window.flaskerRun = async function () {
       flaskerAdd(res, pid, { n: name, p: unit, t: tiers, s: !soldout, u: new URL(a.getAttribute('href'), location.origin).href, z });
     }
   }
+  // Låste varer, der ikke dukkede op i søgningen (fx skubbet ned af vandkander), hentes direkte fra produktsiden.
+  for (const [pid, slug] of Object.entries(window.PINS || {})) {
+    if ((res[pid] || []).some(c => c.u.endsWith(slug))) continue;
+    let doc; try { doc = new DOMParser().parseFromString(await (await fetch('/shop/' + slug)).text(), 'text/html'); } catch (e) { continue; }
+    const name = ((doc.querySelector('h1') || {}).textContent || doc.title || '').replace(/\s+/g, ' ').trim();
+    const tiers = []; let unit = null;
+    for (const li of doc.querySelectorAll('ul.Prices_Custom_UL li')) {
+      const amt = +((li.querySelector('.amount') || {}).textContent || 1);
+      const pe = li.querySelector('[data-unitprice]'); if (!pe) continue;
+      const pr = parseFloat(pe.getAttribute('data-unitprice'));
+      if (amt <= 1) unit = unit == null ? pr : Math.min(unit, pr); else tiers.push([amt, pr]);
+    }
+    if (unit == null) { const pe = doc.querySelector('[data-unitprice]'); if (pe) unit = parseFloat(pe.getAttribute('data-unitprice')); }
+    if (unit == null) continue;
+    const inStock = /Status:\s*På lager/i.test(doc.body.textContent.replace(/\s+/g, ' '));
+    flaskerAdd(res, pid, { n: name + ' [produktside]', p: unit, t: tiers, s: inStock, u: location.origin + '/shop/' + slug, z: flaskerSize(name) });
+  }
   return flaskerCompact(res);
 };
 flaskerStart();
