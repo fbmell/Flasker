@@ -181,6 +181,14 @@
     const [p, s, pr] = await Promise.all([get('products.json'), get('shops.json'), get('prices.json')]);
     PRODUCTS = p.products; PRODUCTS.forEach(x => { PMAP[x.id] = x; x._n = norm([x.name, x.brand, ...(x.aliases || [])].join(' ')); });
     SHOPS = s.shops; SHOPS.forEach(x => SMAP[x.id] = x); EXCLUDED = s.excluded || [];
+    // Udenlandske butikker: fragt og minimumskøb står i butikkens valuta i shops.json og omregnes her (priserne er omregnet i prices.json).
+    SHOPS.forEach(x => {
+      if (!x.currency || x.currency === 'DKK' || !x.rate) return;
+      const c = v => v == null ? v : Math.round(v * x.rate * 100) / 100;
+      ['fee', 'free_from', 'min_order', 'fee_when_free', 'extra_fees', 'per_bottle_fee'].forEach(k => { if (x[k] != null) x[k] = c(x[k]); });
+      if (x.fee_by_bottles) x.fee_by_bottles = x.fee_by_bottles.map(r => [r[0], c(r[1])]);
+      if (x.fee_by_subtotal) x.fee_by_subtotal = x.fee_by_subtotal.map(r => [c(r[0]), c(r[1])]);
+    });
     UPDATED = pr.updated;
     for (const o of pr.prices) {
       if (!PMAP[o.product] || !SMAP[o.shop]) continue;
@@ -213,7 +221,8 @@
     if (s.free_from != null && subtotal >= s.free_from) fee = s.fee_when_free || 0;
     return Math.round((fee + (s.extra_fees || 0) + (s.per_bottle_fee || 0) * bottles) * 100) / 100;
   }
-  function minOk(s, subtotal, fee) {
+  function minOk(s, subtotal, fee, bottles) {
+    if (s.max_bottles && bottles > s.max_bottles) return false;
     if (!s.min_order) return true;
     return (s.min_order_includes_fees ? subtotal + fee : subtotal) >= s.min_order - 1e-9;
   }
@@ -234,7 +243,7 @@
     for (const it of items) { const o = OFFERS[it.pid || it.id][sid]; sub += unitPrice(o, it.qty) * it.qty; bottles += it.qty; }
     sub = Math.round(sub * 100) / 100;
     const fee = shopFee(s, sub, bottles);
-    return { subtotal: sub, fee, total: sub + fee, ok: minOk(s, sub, fee), bottles };
+    return { subtotal: sub, fee, total: sub + fee, ok: minOk(s, sub, fee, bottles), bottles };
   }
 
   // ---------- Optimering ----------
@@ -380,7 +389,7 @@
       let r = optimize(basket, false, s.id), ok = true;
       if (!r) { r = optimize(basket, true, s.id); ok = false; }
       const part = r.parts[0];
-      return { s, lacks, subtotal: part.subtotal, fee: part.fee, total: part.total, ok: ok && part.ok, part };
+      return { s, lacks, subtotal: part.subtotal, fee: part.fee, total: part.total, ok: ok && part.ok, part, bottles: part.items.reduce((a, it) => a + it.qty, 0) };
     });
     const okSingles = singles.filter(x => !x.lacks.length && x.ok).sort((a, b) => a.total - b.total);
     const bestSingle = okSingles[0];
@@ -428,7 +437,7 @@
     $('cmp').innerHTML = `<table class="cmp"><thead><tr><th>Butik</th><th class="num hide-sm">Varer</th><th class="num hide-sm">Fragt</th><th class="num">I alt</th></tr></thead><tbody>${rows.map(x => {
       if (x.lacks.length) return `<tr class="na"><td>${esc(x.s.name)}<div class="muted">Mangler: ${x.lacks.map(b => esc(lineName(b.id))).join(', ')}</div></td><td class="num hide-sm">–</td><td class="num hide-sm">–</td><td class="num">–</td></tr>`;
       const cls = bestSingle && x.s.id === bestSingle.s.id ? 'best' : (!x.ok ? 'na' : '');
-      const status = !x.ok ? `<div class="muted">Under minimumskøb (${fmt(x.s.min_order)}${x.s.min_order_includes_fees ? ' inkl. gebyrer' : ''})</div>` : '';
+      const status = !x.ok ? (x.s.max_bottles && x.bottles > x.s.max_bottles ? `<div class="muted">Over højst ${x.s.max_bottles} flasker pr. ordre</div>` : `<div class="muted">Under minimumskøb (${fmt(x.s.min_order)}${x.s.min_order_includes_fees ? ' inkl. gebyrer' : ''})</div>`) : '';
       const picks = x.part.items.filter(it => isG(it.id)).map(it => `${esc(grp(it.id).name)}: ${esc(PMAP[it.pid].name)}`).join(' · ');
       return `<tr class="${cls}"><td>${esc(x.s.name)}${status}${picks ? `<div class="muted">${picks}</div>` : ''}</td><td class="num hide-sm">${fmt(x.subtotal)}</td><td class="num hide-sm">${x.fee ? fmt(x.fee) : 'Gratis'}</td><td class="num"><b>${fmt(x.total)}</b></td></tr>`;
     }).join('')}</tbody></table>`;
@@ -441,6 +450,9 @@
     if (s.extra_fees) bits.push(`inkl. gebyr ${fmt(s.extra_fees)}`);
     if (s.per_bottle_fee) bits.push(`inkl. miljøtillæg ${fmt(s.per_bottle_fee)}/fl.`);
     if (s.min_order) bits.push(`min. køb ${fmt(s.min_order)}`);
+    if (s.max_bottles) bits.push(`højst ${s.max_bottles} fl.`);
+    if (s.pickup_point_only) bits.push('kun til pakkeshop');
+    if (s.currency && s.currency !== 'DKK') bits.push(`omregnet fra ${s.currency} til kurs ${String(s.rate).replace('.', ',')}`);
     return bits.length ? '(' + bits.join(', ') + ')' : '';
   }
 

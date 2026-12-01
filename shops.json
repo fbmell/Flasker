@@ -205,6 +205,67 @@
    "extra_fees": 0,
    "min_order": null,
    "delivery_note": "PostNord med omdeling 59 kr. uanset beløb. Den fri fragt over 795 kr. gælder kun levering til pakkeshop/døgnpost (afprøvet i kurven 1/12-2026 ved 728, 837 og 1.674 kr.)."
+  },
+  {
+   "id": "forcemajeure",
+   "name": "Force Majeure",
+   "url": "https://www.forcemajeureaarhus.dk",
+   "type": "Vin, vermouth & aperitif (Aarhus)",
+   "fee": 59,
+   "free_from": 950,
+   "extra_fees": 0,
+   "min_order": null,
+   "pickup_point_only": true,
+   "delivery_note": "Sender kun til GLS Pakkeshop – ikke til døren: 59 kr., gratis fra 950 kr. (tjekket i kurven 1/12). Med postnummer 8000 tilbydes kun afhentning i butikken i Borggade."
+  },
+  {
+   "id": "bebevino",
+   "name": "Bebevino (Spanien)",
+   "url": "https://www.bebevino.es",
+   "type": "Vin & vermouth, sender fra Spanien",
+   "currency": "EUR",
+   "rate": 7.46,
+   "fee": 20,
+   "fee_by_bottles": [
+    [
+     1,
+     20
+    ],
+    [
+     3,
+     25
+    ],
+    [
+     6,
+     35
+    ],
+    [
+     12,
+     50
+    ],
+    [
+     18,
+     70
+    ],
+    [
+     24,
+     90
+    ],
+    [
+     36,
+     125
+    ],
+    [
+     48,
+     160
+    ]
+   ],
+   "free_from": null,
+   "extra_fees": 0,
+   "min_order": 30,
+   "max_bottles": 48,
+   "max_abv": 15,
+   "delivery_note": "UPS til døren fra Spanien (5–9 dage): 20 € for 1 flaske, 25 € for 2–3, 35 € for 4–6, 50 € for 7–12, 70 € for 13–18, 90 € for 19–24 og 125 € for 25–36 (25–30 mangler i deres tabel), 160 € for 37–48. Minimumskøb 30 €, højst 48 flasker. Sender ikke noget over 15 % til Danmark, så kun vermouth og aperitiffer op til 15 %. Euro er omregnet til kroner med kurs 7,46; eventuel dansk afgift ved køb fra udlandet er ikke regnet med."
   }
  ],
  "excluded": [

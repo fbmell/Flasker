@@ -33,9 +33,13 @@ for (const s of shops) {
     const chk = flaskerMatch(clean, size ? +size : null);
     if (!pinned && chk && chk !== id) { console.warn(`[${s.id}] matcher ${chk}, ikke ${id}: ${name}`); continue; }
     if (!pinned && !chk) { console.warn(`[${s.id}] droppet (matcher ikke reglerne): ${name}`); continue; }
+    // Udenlandsk butik (fx Bebevino i euro): prisen omregnes til kroner med kursen i shops.json; originalprisen gemmes.
+    const fx = s.currency && s.currency !== 'DKK' ? s.rate : 1;
+    const dkk = v => Math.round(v * fx * 100) / 100;
     valid.push({ s, rec: {
-      shop: s.id, product: id, price: +price,
-      tiers: (tiers || '').split(';').filter(Boolean).map(t => { const [m, p] = t.split(':'); return { min: +m, price: +p }; }),
+      shop: s.id, product: id, price: dkk(+price),
+      ...(fx !== 1 ? { price_orig: +price, currency_orig: s.currency } : {}),
+      tiers: (tiers || '').split(';').filter(Boolean).map(t => { const [m, p] = t.split(':'); return { min: +m, price: dkk(+p) }; }),
       in_stock: stock === '1', url, name, size_cl: size ? +size : (byId[id].size_cl || 70), fetched: lineDate || date
     } });
   }
@@ -44,14 +48,15 @@ for (const s of shops) {
 // (fx en flaskeprop) eller en miniature – den droppes. Almindelige tilbud (fx 89 kr. mod 160 kr.) går igennem.
 const median = {};
 for (const id of ids) {
-  const ps = valid.filter(v => v.rec.product === id && v.rec.in_stock).map(v => v.rec.price).sort((x, y) => x - y);
+  // Udenlandske butikker indgår ikke i medianen og kontrolleres ikke mod den (andre afgifter, fx spansk vermouth til ca. 55 kr.).
+  const ps = valid.filter(v => v.rec.product === id && v.rec.in_stock && !v.rec.currency_orig).map(v => v.rec.price).sort((x, y) => x - y);
   if (ps.length >= 3) median[id] = ps[Math.floor(ps.length / 2)];
 }
 for (const s of shops) {
   const best = {};
   for (const { s: vs, rec } of valid) {
     if (vs !== s) continue;
-    if (median[rec.product] && rec.price < 0.35 * median[rec.product]) { console.warn(`[${s.id}] droppet (urimeligt lav pris ${rec.price} mod median ${median[rec.product]}): ${rec.name}`); continue; }
+    if (!rec.currency_orig && median[rec.product] && rec.price < 0.35 * median[rec.product]) { console.warn(`[${s.id}] droppet (urimeligt lav pris ${rec.price} mod median ${median[rec.product]}): ${rec.name}`); continue; }
     const cur = best[rec.product];
     const better = !cur || (rec.in_stock && !cur.in_stock) || (rec.in_stock === cur.in_stock && rec.price < cur.price);
     if (better) best[rec.product] = rec;

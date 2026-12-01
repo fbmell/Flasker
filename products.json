@@ -1379,6 +1379,38 @@
    }
   },
   {
+   "id": "martell-vs",
+   "name": "Martell VS",
+   "brand": "Martell",
+   "category": "Cognac & brandy",
+   "size_cl": 70,
+   "aliases": [
+    "martell",
+    "martell cognac",
+    "martell single distillery"
+   ],
+   "match": {
+    "query": "martell vs",
+    "must": [
+     "martell",
+     "\\b(vs|v s|very special)\\b"
+    ],
+    "not": [
+     "vsop",
+     "v s o p",
+     "\\bxo\\b",
+     "cordon",
+     "blue swift",
+     "noblige",
+     "chanteloup",
+     "caractere",
+     "creation",
+     "distillers choice",
+     "\\bl or\\b"
+    ]
+   }
+  },
+  {
    "id": "jose-cuervo",
    "name": "Jose Cuervo Especial Gold",
    "brand": "Jose Cuervo",
@@ -3228,6 +3260,238 @@
    }
   },
   {
+   "id": "cocchi-americano-rosa",
+   "name": "Cocchi Americano Rosa",
+   "brand": "Cocchi",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "cocchi rosa",
+    "americano rosa"
+   ],
+   "match": {
+    "query": "cocchi americano rosa",
+    "must": [
+     "cocchi",
+     "americano",
+     "rosa"
+    ],
+    "not": [
+     "torino",
+     "dopo",
+     "\\bdry\\b"
+    ]
+   }
+  },
+  {
+   "id": "cocchi-extra-dry",
+   "name": "Cocchi Vermouth di Torino Extra Dry",
+   "brand": "Cocchi",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "cocchi dry",
+    "tør vermouth"
+   ],
+   "match": {
+    "query": "cocchi extra dry",
+    "must": [
+     "cocchi",
+     "\\bdry\\b"
+    ],
+    "not": [
+     "americano",
+     "rosa",
+     "dopo",
+     "chinato",
+     "barolo"
+    ]
+   }
+  },
+  {
+   "id": "vittore-rojo",
+   "name": "Vittore Rojo",
+   "brand": "Vittore",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "vittore",
+    "vittore rosso",
+    "vittore red",
+    "spansk vermouth",
+    "rød vermouth"
+   ],
+   "match": {
+    "query": "vittore rojo",
+    "must": [
+     "vittore",
+     "\\b(rojo|roja|rosso|red|rod)\\b"
+    ],
+    "not": [
+     "reserva",
+     "riserva",
+     "orange",
+     "blanco",
+     "bianco",
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "vittore-blanco",
+   "name": "Vittore Blanco",
+   "brand": "Vittore",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "vittore bianco",
+    "vittore white",
+    "hvid vermouth"
+   ],
+   "match": {
+    "query": "vittore blanco",
+    "must": [
+     "vittore",
+     "\\b(blanco|blanca|bianco|white|hvid)\\b"
+    ],
+    "not": [
+     "reserva",
+     "riserva",
+     "orange",
+     "rojo",
+     "rosso",
+     "\\bred\\b"
+    ]
+   }
+  },
+  {
+   "id": "vittore-orange",
+   "name": "Vittore Orange",
+   "brand": "Vittore",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "vittore appelsin",
+    "orange vermouth"
+   ],
+   "match": {
+    "query": "vittore orange",
+    "must": [
+     "vittore",
+     "orange"
+    ],
+    "not": [
+     "reserva",
+     "riserva",
+     "rojo",
+     "rosso",
+     "blanco",
+     "bianco"
+    ]
+   }
+  },
+  {
+   "id": "vittore-reserva",
+   "name": "Vittore Reserva",
+   "brand": "Vittore",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "vittore reserve",
+    "lagret vermouth"
+   ],
+   "match": {
+    "query": "vittore reserva",
+    "must": [
+     "vittore",
+     "\\b(reserva|reserve|riserva)\\b"
+    ],
+    "not": [
+     "orange",
+     "blanco",
+     "bianco",
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "bordiga-rosso",
+   "name": "Bordiga Rosso Vermouth di Torino",
+   "brand": "Bordiga",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "bordiga",
+    "bordiga rød",
+    "rød vermouth"
+   ],
+   "match": {
+    "query": "bordiga rosso",
+    "must": [
+     "bordiga",
+     "rosso"
+    ],
+    "not": [
+     "bitter",
+     "amaro",
+     "aperitivo",
+     "bianco",
+     "\\bdry\\b",
+     "gin"
+    ]
+   }
+  },
+  {
+   "id": "bordiga-bianco",
+   "name": "Bordiga Bianco Vermouth di Torino",
+   "brand": "Bordiga",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "bordiga hvid",
+    "hvid vermouth"
+   ],
+   "match": {
+    "query": "bordiga bianco",
+    "must": [
+     "bordiga",
+     "bianco"
+    ],
+    "not": [
+     "bitter",
+     "amaro",
+     "rosso",
+     "\\bdry\\b",
+     "gin"
+    ]
+   }
+  },
+  {
+   "id": "bordiga-extra-dry",
+   "name": "Bordiga Extra Dry Vermouth di Torino",
+   "brand": "Bordiga",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "bordiga dry",
+    "tør vermouth"
+   ],
+   "match": {
+    "query": "bordiga extra dry",
+    "must": [
+     "bordiga",
+     "\\bdry\\b"
+    ],
+    "not": [
+     "bitter",
+     "amaro",
+     "rosso",
+     "bianco",
+     "gin"
+    ]
+   }
+  },
+  {
    "id": "ferrand-dry-curacao",
    "name": "Pierre Ferrand Dry Curaçao",
    "brand": "Pierre Ferrand",
@@ -3891,7 +4155,8 @@
    "products": [
     "hennessy-vs",
     "remy-vsop",
-    "pierre-ferrand-1840"
+    "pierre-ferrand-1840",
+    "martell-vs"
    ]
   },
   {
@@ -3930,7 +4195,10 @@
     "mancino-rosso",
     "belsazar-red",
     "noilly-prat-rouge",
-    "martini-rubino"
+    "martini-rubino",
+    "vittore-rojo",
+    "vittore-reserva",
+    "bordiga-rosso"
    ],
    "note": "Carpano Antica Formula sælges i 1 l og er derfor ikke med."
   },
@@ -3950,7 +4218,9 @@
     "martini-extra-dry",
     "carpano-dry",
     "mancino-secco",
-    "belsazar-dry"
+    "belsazar-dry",
+    "cocchi-extra-dry",
+    "bordiga-extra-dry"
    ]
   },
   {
@@ -3967,7 +4237,9 @@
     "martini-bianco",
     "dolin-blanc",
     "carpano-bianco",
-    "mancino-bianco"
+    "mancino-bianco",
+    "vittore-blanco",
+    "bordiga-bianco"
    ]
   }
  ],
