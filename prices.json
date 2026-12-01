@@ -158,6 +158,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/aalborg-jubilaeums-aquavit",
    "name": "Aalborg Jubilæums Aquavit (Pr. fl. v/ 1 (70 cl.), lager 21)",
+   "cart_id": "90000008",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -273,22 +274,6 @@
    "fetched": "2026-12-01"
   },
   {
-   "shop": "philipson",
-   "product": "aalborg-taffel",
-   "price": 149.95,
-   "tiers": [
-    {
-     "min": 2,
-     "price": 129.95
-    }
-   ],
-   "in_stock": true,
-   "url": "https://philipsonwine.com/produkter/aalborg-taffel-akvavit",
-   "name": "Aalborg Taffel Akvavit (Pr. fl. v/ 2 (70 cl.), lager 14)",
-   "size_cl": 70,
-   "fetched": "2026-12-01"
-  },
-  {
    "shop": "topdrinks",
    "product": "aalborg-taffel",
    "price": 155,
@@ -400,7 +385,8 @@
    ],
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/absolut-vodka",
-   "name": "Absolut Vodka (Pr. fl. v/ 6 (70 cl.), lager 1297)",
+   "name": "Absolut Vodka (Pr. fl. v/ 6 (70 cl.), lager 1254)",
+   "cart_id": "92920500",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -512,7 +498,8 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/angostura-aromatic-bitter",
-   "name": "Angostura Aromatic Bitter (Pr. fl. v/ 1 (20 cl.), lager 57)",
+   "name": "Angostura Aromatic Bitter (Pr. fl. v/ 1 (20 cl.), lager 52)",
+   "cart_id": "90011368",
    "size_cl": 20,
    "fetched": "2026-12-01"
   },
@@ -625,6 +612,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/angostura-orange-bitter",
    "name": "Angostura Orange Bitter (Pr. fl. v/ 1 (10 cl.), lager 44)",
+   "cart_id": "90011377",
    "size_cl": 10,
    "fetched": "2026-12-01"
   },
@@ -799,6 +787,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/aperol-70-cl",
    "name": "Aperol 70 cl. (Pr. fl. v/ 6 (70 cl.), lager 100)",
+   "cart_id": "91000401",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -1035,7 +1024,8 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/ardbeg-ten-years-old-islay-single-malt",
-   "name": "Ardbeg TEN Years Old Islay Single Malt (Pr. fl. v/ 1 (70 cl.), lager 5)",
+   "name": "Ardbeg TEN Years Old Islay Single Malt (Pr. fl. v/ 1 (70 cl.), lager 4)",
+   "cart_id": "93210418",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -1305,6 +1295,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/bacardi-carta-blanca-rom",
    "name": "Bacardi Carta Blanca Rom (Pr. fl. v/ 1 (70 cl.), lager 6)",
+   "cart_id": "90300400",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -1410,7 +1401,8 @@
    ],
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/baileys-irish-cream-likoer",
-   "name": "Baileys Irish Cream Likør (Pr. fl. v/ 2 (70 cl.), lager 268)",
+   "name": "Baileys Irish Cream Likør (Pr. fl. v/ 2 (70 cl.), lager 258)",
+   "cart_id": "90011323",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -1657,7 +1649,8 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/beefeater-gin",
-   "name": "Beefeater Gin (Pr. fl. v/ 1 (70 cl.), lager 400)",
+   "name": "Beefeater Gin (Pr. fl. v/ 1 (70 cl.), lager 322)",
+   "cart_id": "92900000",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -2056,6 +2049,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/bordiga-vermouth-bianco",
    "name": "Bordiga Vermouth Bianco (Pr. fl. v/ 2 (75 cl.), lager 12)",
+   "cart_id": "92000005",
    "size_cl": 75,
    "fetched": "2026-12-01"
   },
@@ -2107,6 +2101,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/bordiga-vermouth-dry",
    "name": "Bordiga Vermouth Dry (Pr. fl. v/ 2 (75 cl.), lager 9)",
+   "cart_id": "92000006",
    "size_cl": 75,
    "fetched": "2026-12-01"
   },
@@ -2160,15 +2155,11 @@
    "shop": "philipson",
    "product": "bordiga-rosso",
    "price": 249.95,
-   "tiers": [
-    {
-     "min": 2,
-     "price": 199.95
-    }
-   ],
-   "in_stock": true,
+   "tiers": [],
+   "in_stock": false,
    "url": "https://philipsonwine.com/produkter/bordiga-vermouth-rosso",
-   "name": "Bordiga Vermouth Rosso (Pr. fl. v/ 2 (75 cl.), lager 5)",
+   "name": "Bordiga Vermouth Rosso (Pr. fl. v/ 1 (75 cl.), lager 0)",
+   "cart_id": "92000004",
    "size_cl": 75,
    "fetched": "2026-12-01"
   },
@@ -2540,6 +2531,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/bulleit-bourbon",
    "name": "Bulleit Bourbon (Pr. fl. v/ 1 (70 cl.), lager 66)",
+   "cart_id": "90000051",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -2647,6 +2639,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/bulleit-rye",
    "name": "Bulleit Rye (Pr. fl. v/ 2 (70 cl.), lager 23)",
+   "cart_id": "90001151",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -2741,6 +2734,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/bumbu-original-rom",
    "name": "Bumbu Original Rom (Pr. fl. v/ 2 (70 cl.), lager 48)",
+   "cart_id": "92910000",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -2910,6 +2904,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/campari-bitter",
    "name": "Campari Bitter (Pr. fl. v/ 1 (70 cl.), lager 60)",
+   "cart_id": "92000412",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -3055,6 +3050,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/captain-morgan-spiced-gold",
    "name": "Captain Morgan Spiced Gold (Pr. fl. v/ 1 (70 cl.), lager 338)",
+   "cart_id": "90000108",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -3109,7 +3105,8 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/antica-formula-vermouth-carpano",
-   "name": "Antica Formula Vermouth Carpano (Pr. fl. v/ 1 (100 cl.), lager 12)",
+   "name": "Antica Formula Vermouth Carpano (Pr. fl. v/ 1 (100 cl.), lager 10)",
+   "cart_id": "92000000",
    "size_cl": 100,
    "fetched": "2026-12-01"
   },
@@ -3513,6 +3510,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/chivas-regal-12-years-old",
    "name": "Chivas Regal 12 years old (Pr. fl. v/ 1 (70 cl.), lager 12)",
+   "cart_id": "90170400",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -3979,6 +3977,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/cointreau",
    "name": "Cointreau (Pr. fl. v/ 1 (70 cl.), lager 102)",
+   "cart_id": "90100400",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -4172,6 +4171,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/del-maguey-mezcal-vida",
    "name": "Del Maguey Mezcal Vida (Pr. fl. v/ 1 (70 cl.), lager 18)",
+   "cart_id": "91400001",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -4643,6 +4643,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/disaronno-original-likoer",
    "name": "Disaronno Original Likør (Pr. fl. v/ 1 (70 cl.), lager 76)",
+   "cart_id": "92020400",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -5113,6 +5114,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/don-julio-blanco-tequila-3",
    "name": "Don Julio Blanco Tequila (Pr. fl. v/ 1 (70 cl.), lager 77)",
+   "cart_id": "90011331",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -5181,6 +5183,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/don-julio-reposado-tequila",
    "name": "Don Julio Reposado Tequila (Pr. fl. v/ 1 (70 cl.), lager 15)",
+   "cart_id": "92511400",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -5878,6 +5881,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/fee-brothers-bitters-black-walnut",
    "name": "Fee Brothers Bitters - Black Walnut (Pr. fl. v/ 1 (15 cl.), lager 8)",
+   "cart_id": "94600003",
    "size_cl": 15,
    "fetched": "2026-12-01"
   },
@@ -5972,6 +5976,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/fernet-branca",
    "name": "Fernet Branca (Pr. fl. v/ 2 (70 cl.), lager 12)",
+   "cart_id": "92000414",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -6223,6 +6228,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/four-roses-bourbon",
    "name": "Four Roses Bourbon (Pr. fl. v/ 2 (70 cl.), lager 378)",
+   "cart_id": "92920000",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -6313,6 +6319,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/four-roses-small-batch-bourbon",
    "name": "Four Roses Small Batch Bourbon (Pr. fl. v/ 1 (70 cl.), lager 10)",
+   "cart_id": "92940000",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -6413,6 +6420,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/gammel-dansk-bitter",
    "name": "Gammel Dansk Bitter (Pr. fl. v/ 1 (70 cl.), lager 18)",
+   "cart_id": "90250400",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -6473,6 +6481,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/geranium-gin",
    "name": "Geranium Gin  (Pr. fl. v/ 2 (70 cl.), lager 3)",
+   "cart_id": "92650400",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -6660,6 +6669,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/gin-mare",
    "name": "Gin Mare (Pr. fl. v/ 2 (70 cl.), lager 31)",
+   "cart_id": "90000073",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -6782,6 +6792,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/glenfiddich-malt-whisky-12-aars",
    "name": "Glenfiddich Malt whisky 12 års (Pr. fl. v/ 1 (70 cl.), lager 3)",
+   "cart_id": "90510400",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -6883,6 +6894,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/glenlivet-12-years-whisky",
    "name": "Glenlivet 12 Years Whisky (Pr. fl. v/ 1 (70 cl.), lager 8)",
+   "cart_id": "90001250",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -7005,6 +7017,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/gordons-gin",
    "name": "Gordon's Gin (Pr. fl. v/ 1 (70 cl.), lager 61)",
+   "cart_id": "90270400",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -7095,6 +7108,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/goslings-black-seal-rum",
    "name": "Goslings Black Seal Rum (Pr. fl. v/ 1 (70 cl.), lager 1)",
+   "cart_id": "92660400",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -7381,7 +7395,8 @@
    ],
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/havana-club-anejo-3-aars",
-   "name": "Havana Club Anejo 3 års (Pr. fl. v/ 2 (70 cl.), lager 679)",
+   "name": "Havana Club Anejo 3 års (Pr. fl. v/ 2 (70 cl.), lager 661)",
+   "cart_id": "92470401",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -7521,7 +7536,8 @@
    ],
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/havana-club-extra-7-aars",
-   "name": "Havana Club Extra 7 års (Pr. fl. v/ 2 (70 cl.), lager 168)",
+   "name": "Havana Club Extra 7 års (Pr. fl. v/ 2 (70 cl.), lager 150)",
+   "cart_id": "93300403",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -7673,7 +7689,8 @@
    ],
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/hendricks-gin",
-   "name": "Hendricks Gin (Pr. fl. v/ 2 (70 cl.), lager 118)",
+   "name": "Hendricks Gin (Pr. fl. v/ 2 (70 cl.), lager 112)",
+   "cart_id": "90000062",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -7784,7 +7801,8 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/hennessy-very-special-cognac",
-   "name": "Hennessy Very Special Cognac (Pr. fl. v/ 1 (70 cl.), lager 12)",
+   "name": "Hennessy Very Special Cognac (Pr. fl. v/ 1 (70 cl.), lager 10)",
+   "cart_id": "93210423",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -8127,6 +8145,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/jack-daniels-old-no-7-whiskey",
    "name": "Jack Daniels Old No. 7 Whiskey (Pr. fl. v/ 2 (70 cl.), lager 49)",
+   "cart_id": "90160400",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -8232,6 +8251,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/jagermeister",
    "name": "Jägermeister (Pr. fl. v/ 2 (70 cl.), lager 120)",
+   "cart_id": "90230400",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -8347,7 +8367,8 @@
    ],
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/jameson-irish-whiskey",
-   "name": "Jameson Irish Whiskey (Pr. fl. v/ 2 (70 cl.), lager 132)",
+   "name": "Jameson Irish Whiskey (Pr. fl. v/ 2 (70 cl.), lager 126)",
+   "cart_id": "90000044",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -8923,7 +8944,8 @@
    ],
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/kahlua-kaffe-likoer",
-   "name": "Kahlua Kaffe Likør (Pr. fl. v/ 2 (70 cl.), lager 597)",
+   "name": "Kahlua Kaffe Likør (Pr. fl. v/ 2 (70 cl.), lager 579)",
+   "cart_id": "90011308",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -9507,7 +9529,8 @@
    ],
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/licor-43",
-   "name": "Licor 43 (Pr. fl. v/ 2 (70 cl.), lager 84)",
+   "name": "Licor 43 (Pr. fl. v/ 2 (70 cl.), lager 78)",
+   "cart_id": "92930400",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -9613,6 +9636,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/lillet-blanc-aperitif-17",
    "name": "Lillet Blanc Aperitif 17% (Pr. fl. v/ 2 (75 cl.), lager 81)",
+   "cart_id": "92960000",
    "size_cl": 75,
    "fetched": "2026-12-01"
   },
@@ -9691,22 +9715,6 @@
    "in_stock": true,
    "url": "https://www.nemlig.com/produkt/5501948",
    "name": "Lysholm Linie Aquavit (41,5%) (0,70 l /)",
-   "size_cl": 70,
-   "fetched": "2026-12-01"
-  },
-  {
-   "shop": "philipson",
-   "product": "linie",
-   "price": 219.95,
-   "tiers": [
-    {
-     "min": 2,
-     "price": 199.95
-    }
-   ],
-   "in_stock": true,
-   "url": "https://philipsonwine.com/produkter/lysholm-linie-akvavit",
-   "name": "Lysholm Linie Akvavit (Pr. fl. v/ 2 (70 cl.), lager 8)",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -9813,6 +9821,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/luxardo-maraschino",
    "name": "Luxardo Maraschino (Pr. fl. v/ 2 (70 cl.), lager 2)",
+   "cart_id": "90160700",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -10027,7 +10036,8 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/makers-mark-kentucky-bourbon",
-   "name": "Makers Mark Kentucky Bourbon (Pr. fl. v/ 1 (70 cl.), lager 10)",
+   "name": "Makers Mark Kentucky Bourbon (Pr. fl. v/ 1 (70 cl.), lager 9)",
+   "cart_id": "93020400",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -10162,6 +10172,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/malfy-gin-originale",
    "name": "Malfy Gin Originale (Pr. fl. v/ 1 (70 cl.), lager 42)",
+   "cart_id": "92991000",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -10318,6 +10329,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/martell-vs-cognac",
    "name": "Martell VS Cognac (Pr. fl. v/ 1 (70 cl.), lager 12)",
+   "cart_id": "93000000",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -10832,7 +10844,8 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/monkey-47-dry-gin-schwarzwald",
-   "name": "Monkey 47 Dry Gin Schwarzwald (Pr. fl. v/ 1 (50 cl.), lager 218)",
+   "name": "Monkey 47 Dry Gin Schwarzwald (Pr. fl. v/ 1 (50 cl.), lager 212)",
+   "cart_id": "93300400",
    "size_cl": 50,
    "fetched": "2026-12-01"
   },
@@ -10968,6 +10981,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/monkey-shoulder-whisky",
    "name": "Monkey Shoulder Whisky (Pr. fl. v/ 1 (70 cl.), lager 12)",
+   "cart_id": "90000049",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -11069,6 +11083,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/mount-gay-eclipse",
    "name": "Mount Gay Eclipse (Pr. fl. v/ 1 (70 cl.), lager 7)",
+   "cart_id": "90001104",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -11517,6 +11532,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/olmeca-tequila-altos-blanco",
    "name": "Olmeca Tequila Altos Blanco (Pr. fl. v/ 1 (70 cl.), lager 431)",
+   "cart_id": "93300000",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -11561,6 +11577,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/olmeca-tequila-altos-reposado",
    "name": "Olmeca Tequila Altos Reposado (Pr. fl. v/ 1 (70 cl.), lager 41)",
+   "cart_id": "93400000",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -11637,7 +11654,8 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/olmeca-tequila-blanco",
-   "name": "Olmeca Tequila Blanco (Pr. fl. v/ 1 (70 cl.), lager 411)",
+   "name": "Olmeca Tequila Blanco (Pr. fl. v/ 1 (70 cl.), lager 393)",
+   "cart_id": "93500000",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -11952,6 +11970,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/pernod-absinthe",
    "name": "Pernod Absinthe  (Pr. fl. v/ 1 (70 cl.), lager 31)",
+   "cart_id": "90011328",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -12008,6 +12027,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/peychauds-aromatic-cocktail-bitters",
    "name": "Peychaud's Aromatic Cocktail Bitters (Pr. fl. v/ 1 (15 cl.), lager 23)",
+   "cart_id": "94600008",
    "size_cl": 15,
    "fetched": "2026-12-01"
   },
@@ -12488,6 +12508,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/plymouth-gin",
    "name": "Plymouth Gin (Pr. fl. v/ 1 (70 cl.), lager 69)",
+   "cart_id": "93700000",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -12713,6 +12734,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/rittenhouse-straight-rye-whisky-bottled-in-bond",
    "name": "Rittenhouse Straight Rye Whisky Bottled in Bond (Pr. fl. v/ 1 (70 cl.), lager 10)",
+   "cart_id": "90011372",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -12837,6 +12859,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/roku-gin",
    "name": "Roku Gin (Pr. fl. v/ 1 (70 cl.), lager 24)",
+   "cart_id": "92651400",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -13315,6 +13338,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/smirnoff-vodka",
    "name": "Smirnoff Vodka (Pr. fl. v/ 6 (70 cl.), lager 748)",
+   "cart_id": "90000135",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -13839,6 +13863,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/tanqueray-london-dry-gin",
    "name": "Tanqueray London Dry Gin (Pr. fl. v/ 6 (70 cl.), lager 120)",
+   "cart_id": "90260400",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -13933,6 +13958,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/tanqueray-no-ten-gin",
    "name": "Tanqueray No. Ten Gin (Pr. fl. v/ 2 (70 cl.), lager 18)",
+   "cart_id": "90260401",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -14677,6 +14703,7 @@
    "in_stock": true,
    "url": "https://philipsonwine.com/produkter/ron-zacapa-centenario-23-aars",
    "name": "Ron Zacapa Centenario 23 års (Pr. fl. v/ 1 (70 cl.), lager 43)",
+   "cart_id": "90000036",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
