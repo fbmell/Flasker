@@ -83,3 +83,4 @@ corralejo-reposado|325||0|70|https://www.bevco.dk/products/corralejo-reposado-te
 don-julio-blanco|399||0|70|https://www.bevco.dk/products/don-julio-blanco-tequila-10831|Don Julio Blanco Tequila [70 cl, vægt 1450 g] – Anker Amsterdam Spirits B. V.
 patron-anejo|499||1|70|https://www.bevco.dk/products/patron-anejo-tequila-10423|Patrón Anejo Tequila [70 cl, vægt 1580 g] – Carlsberg Danmark A/S
 casamigos-mezcal|686||1|70|https://www.bevco.dk/products/casamigos-mezcal-54135|Casamigos Mezcal [70 cl, vægt 1300 g] – Diageo Denmark A/S
+martell-vs|379||1|70|https://www.bevco.dk/products/martell-single-distillery-vs-cognac-10070|Martell Single Distillery VS Cognac [70 cl, vægt 1180 g] – Bevco

@@ -926,7 +926,7 @@
    "match": {
     "query": "absolut vodka",
     "must": [
-     "absolut"
+     "\\babsolut\\b"
     ],
     "not": [
      "citron",

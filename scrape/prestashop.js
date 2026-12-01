@@ -15,7 +15,7 @@ window.flaskerRun = async function () {
       if (!a) continue;
       const url = a.href.split('?')[0].split('#')[0];
       if (seen.has(url)) continue; seen.add(url);
-      const name = (e.querySelector('.product-name, .product-title') || a).textContent.replace(/\s+/g, ' ').trim();
+      const name = [...e.querySelectorAll('.product-name, .product-title, h3, h2'), a].map(x => x.textContent.replace(/\s+/g, ' ').trim()).find(Boolean) || '';
       const nz = sz(name);
       if (!flaskerMatch(name, nz)) continue;
       let pd; try { pd = new DOMParser().parseFromString(await (await flaskerFetch(url)).text(), 'text/html'); } catch (err) { continue; }

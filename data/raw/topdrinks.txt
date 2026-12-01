@@ -150,3 +150,5 @@ san-cosme|293||0|70|https://www.topdrinks.dk/san-cosme-mezcal-blanco-70cl|San Co
 ilegal-joven|460||1|70|https://www.topdrinks.dk/ilegal-mezcal-joven-0-70-liter|Ilegal Mezcal Joven 0.70 liter
 nucano-espadin|281||1|70|https://www.topdrinks.dk/nucano-espadin-joven-70cl|Nucano Espadin Joven 70cl
 ojo-de-tigre|485||1|70|https://www.topdrinks.dk/ojo-de-tigre-joven-70cl|Ojo de Tigre Joven 70cl
+martell-vs|243||1|70|https://www.topdrinks.dk/martell-vs-70cl|Martell VS 70cl
+cocchi-americano-rosa|250||0|75|https://www.topdrinks.dk/cocchi-americano-rosa-0-75-liter-l5687600|Cocchi Americano Rosa 0.75 liter

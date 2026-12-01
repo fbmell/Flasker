@@ -50,3 +50,7 @@ don-julio-blanco|400||1|70|https://philipsonwine.com/produkter/don-julio-blanco-
 don-julio-blanco|479.95|2:429.95|1|70|https://philipsonwine.com/produkter/don-julio-blanco-tequila|Don Julio Blanco Tequila                       (Pr. fl. v/ 2 (70 cl.), lager 26)
 olmeca-altos-reposado|400||1|70|https://philipsonwine.com/produkter/olmeca-tequila-altos-reposado|Olmeca Tequila Altos Reposado (Pr. fl. v/ 1 (70 cl.), lager 41)
 don-julio-reposado|489.95||1|70|https://philipsonwine.com/produkter/don-julio-reposado-tequila|Don Julio Reposado Tequila (Pr. fl. v/ 1 (70 cl.), lager 15)
+martell-vs|299.95||1|70|https://philipsonwine.com/produkter/martell-vs-cognac|Martell VS Cognac (Pr. fl. v/ 1 (70 cl.), lager 12)
+bordiga-rosso|249.95|2:199.95|1|75|https://philipsonwine.com/produkter/bordiga-vermouth-rosso|Bordiga Vermouth Rosso (Pr. fl. v/ 2 (75 cl.), lager 5)
+bordiga-bianco|249.95|2:199.95|1|75|https://philipsonwine.com/produkter/bordiga-vermouth-bianco|Bordiga Vermouth Bianco (Pr. fl. v/ 2 (75 cl.), lager 12)
+bordiga-extra-dry|249.95|2:199.95|1|75|https://philipsonwine.com/produkter/bordiga-vermouth-dry|Bordiga Vermouth Dry (Pr. fl. v/ 2 (75 cl.), lager 9)

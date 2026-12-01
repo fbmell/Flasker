@@ -69,3 +69,7 @@ casamigos-mezcal|799||1|70|https://www.whisky.dk/shop/casamigos-mezcal-joven-128
 corralejo-reposado|399||1|70|https://www.whisky.dk/shop/corralejo-tequila-reposado-8493p.html|Corralejo Tequila Reposado Mexico 70 cl 38%
 ilegal-joven|489||0|70|https://www.whisky.dk/shop/ilegal-joven-mezcal-8192p.html|Ilegal Joven Mezcal Mexico 70 cl 40%
 ojo-de-tigre|549||1|70|https://www.whisky.dk/shop/ojo-de-tigre-21072p.html|Ojo de Tigre Joven Mezcal 70 cl 37%
+martell-vs|469||1|70|https://www.whisky.dk/shop/martell-vs-single-1287p.html|Martell VS Single Distillery Fransk Cognac 70 cl 40%
+vittore-reserva|179||1|75|https://www.whisky.dk/shop/vittore-vermouth-reserva-23126p.html|Vittore Vermouth Reserva Spansk Vermouth 75 cl 15%
+vittore-rojo|179||1|75|https://www.whisky.dk/shop/vittore-vermouth-red-23125p.html|Vittore Vermouth Red Spansk Vermouth 75 cl 15%
+vittore-blanco|179||1|75|https://www.whisky.dk/shop/vittore-vermouth-white-23124p.html|Vittore Vermouth White Spansk Vermouth 75 cl 15%

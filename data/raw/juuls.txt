@@ -93,3 +93,6 @@ patron-anejo|599||1|70|https://www.juuls.dk/oevrige-spiritus/varekort/patron-ane
 don-julio-blanco|409||0|70|https://www.juuls.dk/oevrige-spiritus/varekort/don-julio-tequila-blanco|Don Julio Tequila Blanco (Tequila • 70CL • 38%)
 fortaleza-blanco|649||0|70|https://www.juuls.dk/oevrige-spiritus/varekort/fortaleza-blanco|Fortaleza Blanco (Tequila • 70CL • 40%)
 clase-azul-reposado|1950||0|70|https://www.juuls.dk/oevrige-spiritus/varekort/clase-azul-reposado|Clase Azul Reposado (Tequila • 70CL • 40%)
+martell-vs|299||1|70|https://www.juuls.dk/oevrige-spiritus/varekort/martell-vs|Martell VS (Cognac • 70CL • 40%)
+cocchi-americano-rosa|249||1|75|https://www.juuls.dk/oevrige-spiritus/varekort/cocchi-americano-rosa|Cocchi Americano Rosa (Vermouth • 75CL • 16,5%)
+bordiga-rosso|259||1|75|https://www.juuls.dk/oevrige-spiritus/varekort/bordiga-rosso|Bordiga Rosso (Vermouth • 75CL • 18%)
