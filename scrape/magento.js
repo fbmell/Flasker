@@ -9,7 +9,7 @@ window.flaskerRun = async function () {
   if (cfg.default_display_currency_code !== 'DKK') return 'ERR valuta ' + cfg.default_display_currency_code + ' (butikskode ' + store + ')';
   const suf = cfg.product_url_suffix || '';
   const seen = new Set();
-  for (const r of RULES) for (const q of flaskerQueries(r)) {
+  for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
     let d; try { d = await gql('{ products(search: ' + JSON.stringify(q) + ', pageSize: 30) { items { name url_key stock_status price_range { minimum_price { final_price { value } } } price_tiers { quantity final_price { value } } } } }'); } catch (e) { continue; }
     for (const p of (d && d.products && d.products.items) || []) {
       if (seen.has(p.url_key)) continue; seen.add(p.url_key);

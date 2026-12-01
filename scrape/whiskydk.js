@@ -1,10 +1,15 @@
 // Whisky.dk — køres på https://www.whisky.dk. Søgesiden /shop/search-1.html?keyword= er server-renderet (DanDomain).
-// Søgningen giver meget støj (vandkander, askebægre, uafhængige aftapninger), så kendte varer er låst i data/pins/whiskydk.json.
+// Søgningen giver meget støj og svarer tomt ved for mange hurtige søgninger (vandkander, askebægre, uafhængige aftapninger), så kendte varer er låst i data/pins/whiskydk.json.
 window.flaskerRun = async function () {
   const res = {};
-  for (const r of RULES) for (const q of flaskerQueries(r)) {
-    const html = await (await fetch('/shop/search-1.html?keyword=' + encodeURIComponent(q))).text();
-    const doc = new DOMParser().parseFromString(html, 'text/html');
+  for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
+    // Whisky.dk svarer med en tom resultatside, hvis der søges for hurtigt; derfor pause og ét nyt forsøg.
+    let doc;
+    for (let tries = 0; tries < 2; tries++) {
+      await new Promise(ok => setTimeout(ok, tries ? 5000 : 1300));
+      doc = new DOMParser().parseFromString(await (await fetch('/shop/search-1.html?keyword=' + encodeURIComponent(q))).text(), 'text/html');
+      if (doc.querySelector('form[name^="myform"]')) break;
+    }
     for (const f of doc.querySelectorAll('form[name^="myform"]')) {
       const a = f.querySelector('.name a'); if (!a) continue;
       const name = (a.getAttribute('title') || a.textContent).trim();

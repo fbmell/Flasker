@@ -1,7 +1,7 @@
 // Juul's Vin & Spiritus — køres på https://www.juuls.dk. Sidens egen søge-endpoint /system/data/relewise-search?q= returnerer JSON med HTML-kort (max 5 pr. søgning).
 window.flaskerRun = async function () {
   const res = {};
-  for (const r of RULES) for (const q of flaskerQueries(r)) {
+  for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
     const j = await (await fetch('/system/data/relewise-search?q=' + encodeURIComponent(q))).json();
     for (const p of j.products || []) {
       const doc = new DOMParser().parseFromString(p.searchItemHtml, 'text/html');

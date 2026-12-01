@@ -9,6 +9,8 @@ window.FLASKER_EXCL = /\b(gaveset|gavesaet|giftset|gift set|glas|glass|glasses|h
 window.flaskerSize = function (raw) { const t = (raw || '').toLowerCase(); let m = t.match(/(\d+(?:[.,]\d+)?)\s?(cl|ml|ltr|liter|l)\b/); if (!m) { const f = t.match(/\bfl\.?\s?(\d+(?:[.,]\d+)?)\b/); if (f) m = [f[0], f[1], 'cl']; } if (!m) return null; const v = parseFloat(m[1].replace(',', '.')); const u = m[2]; const cl = u === 'cl' ? v : u === 'ml' ? v / 10 : v * 100; return Math.round(cl * 10) / 10; };
 // Produkt-id eller null. sizeCl = butikkens egen størrelse (cl) hvis kendt.
 window.flaskerMatch = function (name, sizeCl) { if (/(^|[^\d.,])0[.,]?0?\s?%|alkoholfri|alcohol[- ]free|non[- ]alcoholic/i.test(name || '')) return null; const n = FLASKER_NORM(name); if (FLASKER_EXCL.test(n)) return null; const s = sizeCl != null ? sizeCl : flaskerSize(name); for (const [id, , must, not, size] of RULES) { if (!must.every(p => new RegExp(p).test(n))) continue; if (not.some(p => new RegExp(p).test(n))) continue; const sizes = Array.isArray(size) ? size : [size || 70]; if (s != null && !sizes.some(x => Math.abs(s - x) <= 0.6)) return null; return id; } return null; };
+// Kun udvalgte produkter (sæt window.FLASKER_ONLY = ['id', ...] før scriptet indlæses) — bruges til at hente enkelte varer igen.
+window.flaskerRules = () => window.FLASKER_ONLY ? RULES.filter(r => window.FLASKER_ONLY.includes(r[0])) : RULES;
 // Hver søgning køres kun én gang pr. kørsel (samme mærke går igen på tværs af produkter).
 window.flaskerQueries = r => [...new Set([r[1], r[5]])].filter(q => { window.__flQ = window.__flQ || new Set(); if (window.__flQ.has(q)) return false; window.__flQ.add(q); return true; });
 // fetch med pause og nye forsøg, hvis butikken svarer 429 (for mange forespørgsler).
@@ -23,7 +25,7 @@ window.flaskerStart = function () { window.__flRes = null; window.__flQ = new Se
 // Juul's Vin & Spiritus — køres på https://www.juuls.dk. Sidens egen søge-endpoint /system/data/relewise-search?q= returnerer JSON med HTML-kort (max 5 pr. søgning).
 window.flaskerRun = async function () {
   const res = {};
-  for (const r of RULES) for (const q of flaskerQueries(r)) {
+  for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
     const j = await (await fetch('/system/data/relewise-search?q=' + encodeURIComponent(q))).json();
     for (const p of j.products || []) {
       const doc = new DOMParser().parseFromString(p.searchItemHtml, 'text/html');

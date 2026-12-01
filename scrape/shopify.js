@@ -7,7 +7,7 @@ window.flaskerRun = async function () {
   const res = {};
   const seen = new Set();
   const sizeOf = t => flaskerSize(t);
-  for (const r of RULES) for (const q of flaskerQueries(r)) {
+  for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
     let j; try { j = await (await flaskerFetch('/search/suggest.json?q=' + encodeURIComponent(q) + '&resources[type]=product&resources[limit]=10&resources[options][unavailable_products]=last')).json(); } catch (e) { continue; }
     for (const p of ((j.resources || {}).results || {}).products || []) {
       if (seen.has(p.handle)) continue; seen.add(p.handle);

@@ -10,7 +10,7 @@ window.flaskerRun = async function () {
   const opts = {};
   for (const h of (attr.hits && attr.hits.hits) || []) for (const o of (h._source.options || [])) opts[o.value] = o.label;
   const seen = new Map();
-  for (const r of RULES) for (const q of flaskerQueries(r)) {
+  for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
     let j; try { j = await post('product/_search?from=0&size=40&_source_include=sku,name,url_path,bottle_size,stock.is_in_stock,status,visibility', { query: { bool: { must: [{ match: { name: { query: q, operator: 'and' } } }], filter: [{ terms: { visibility: [2, 3, 4] } }, { terms: { status: [1] } }] } } }); } catch (e) { continue; }
     for (const h of (j.hits && j.hits.hits) || []) {
       const p = h._source;

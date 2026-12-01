@@ -1,7 +1,7 @@
 // Nemlig.com — køres på https://www.nemlig.com. Søgesiden /soeg?query= er server-renderet; data ligger i <script id="ng-state">.
 window.flaskerRun = async function () {
   const res = {};
-  for (const r of RULES) for (const q of flaskerQueries(r)) {
+  for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
     const html = await (await fetch('/soeg?query=' + encodeURIComponent(q))).text();
     const m = html.match(/<script id="ng-state" type="application\/json">([\s\S]*?)<\/script>/);
     if (!m) continue;

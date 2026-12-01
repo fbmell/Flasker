@@ -5,7 +5,7 @@ window.flaskerRun = async function () {
   const res = {};
   const seen = new Set();
   const getJ = async u => (await fetch(u, { headers: { Accept: 'application/json' }, credentials: 'same-origin' })).json();
-  for (const r of RULES) for (const q of flaskerQueries(r)) {
+  for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
     let j; try { j = await getJ('/internal/search?phrase=' + encodeURIComponent(q)); } catch (e) { continue; }
     for (const p of (j.products || [])) {
       if (seen.has(p.url)) continue; seen.add(p.url);

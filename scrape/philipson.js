@@ -3,7 +3,7 @@
 // pris ved "kolli"-antal (googleImpression.price + quantityDescription "Pr. fl. v/ 2"), lager og flaskestørrelse.
 window.flaskerRun = async function () {
   const res = {};
-  for (const r of RULES) for (const q of flaskerQueries(r)) {
+  for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
     const u = '/Default.aspx?Search=' + encodeURIComponent(q) + '&ID=6301&DefaultSortValues=SpBottleSizePriority,SpCalculatedPrice&DefaultSortDirections=ASC,ASC&DoNotShowVariantsAsSingleProducts=True&feed=true&redirect=false&HideDefaultFacets=True&feedtype=productListOnly&PageSize=48';
     let j; try { j = await flaskerJSON(u); } catch (e) { continue; }
     for (const c of (j[0] && j[0].ProductsContainer) || []) for (const p of c.Product || []) {

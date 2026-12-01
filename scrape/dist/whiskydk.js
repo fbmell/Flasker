@@ -9,6 +9,8 @@ window.FLASKER_EXCL = /\b(gaveset|gavesaet|giftset|gift set|glas|glass|glasses|h
 window.flaskerSize = function (raw) { const t = (raw || '').toLowerCase(); let m = t.match(/(\d+(?:[.,]\d+)?)\s?(cl|ml|ltr|liter|l)\b/); if (!m) { const f = t.match(/\bfl\.?\s?(\d+(?:[.,]\d+)?)\b/); if (f) m = [f[0], f[1], 'cl']; } if (!m) return null; const v = parseFloat(m[1].replace(',', '.')); const u = m[2]; const cl = u === 'cl' ? v : u === 'ml' ? v / 10 : v * 100; return Math.round(cl * 10) / 10; };
 // Produkt-id eller null. sizeCl = butikkens egen størrelse (cl) hvis kendt.
 window.flaskerMatch = function (name, sizeCl) { if (/(^|[^\d.,])0[.,]?0?\s?%|alkoholfri|alcohol[- ]free|non[- ]alcoholic/i.test(name || '')) return null; const n = FLASKER_NORM(name); if (FLASKER_EXCL.test(n)) return null; const s = sizeCl != null ? sizeCl : flaskerSize(name); for (const [id, , must, not, size] of RULES) { if (!must.every(p => new RegExp(p).test(n))) continue; if (not.some(p => new RegExp(p).test(n))) continue; const sizes = Array.isArray(size) ? size : [size || 70]; if (s != null && !sizes.some(x => Math.abs(s - x) <= 0.6)) return null; return id; } return null; };
+// Kun udvalgte produkter (sæt window.FLASKER_ONLY = ['id', ...] før scriptet indlæses) — bruges til at hente enkelte varer igen.
+window.flaskerRules = () => window.FLASKER_ONLY ? RULES.filter(r => window.FLASKER_ONLY.includes(r[0])) : RULES;
 // Hver søgning køres kun én gang pr. kørsel (samme mærke går igen på tværs af produkter).
 window.flaskerQueries = r => [...new Set([r[1], r[5]])].filter(q => { window.__flQ = window.__flQ || new Set(); if (window.__flQ.has(q)) return false; window.__flQ.add(q); return true; });
 // fetch med pause og nye forsøg, hvis butikken svarer 429 (for mange forespørgsler).
@@ -21,12 +23,17 @@ window.flaskerCompact = function (res) { const lines = []; for (const id of Obje
 window.flaskerStart = function () { window.__flRes = null; window.__flQ = new Set(); window.flaskerRun().then(r => window.__flRes = r).catch(e => window.__flRes = 'ERR ' + e); return 'startet'; };
 
 // Whisky.dk — køres på https://www.whisky.dk. Søgesiden /shop/search-1.html?keyword= er server-renderet (DanDomain).
-// Søgningen giver meget støj (vandkander, askebægre, uafhængige aftapninger), så kendte varer er låst i data/pins/whiskydk.json.
+// Søgningen giver meget støj og svarer tomt ved for mange hurtige søgninger (vandkander, askebægre, uafhængige aftapninger), så kendte varer er låst i data/pins/whiskydk.json.
 window.flaskerRun = async function () {
   const res = {};
-  for (const r of RULES) for (const q of flaskerQueries(r)) {
-    const html = await (await fetch('/shop/search-1.html?keyword=' + encodeURIComponent(q))).text();
-    const doc = new DOMParser().parseFromString(html, 'text/html');
+  for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
+    // Whisky.dk svarer med en tom resultatside, hvis der søges for hurtigt; derfor pause og ét nyt forsøg.
+    let doc;
+    for (let tries = 0; tries < 2; tries++) {
+      await new Promise(ok => setTimeout(ok, tries ? 5000 : 1300));
+      doc = new DOMParser().parseFromString(await (await fetch('/shop/search-1.html?keyword=' + encodeURIComponent(q))).text(), 'text/html');
+      if (doc.querySelector('form[name^="myform"]')) break;
+    }
     for (const f of doc.querySelectorAll('form[name^="myform"]')) {
       const a = f.querySelector('.name a'); if (!a) continue;
       const name = (a.getAttribute('title') || a.textContent).trim();

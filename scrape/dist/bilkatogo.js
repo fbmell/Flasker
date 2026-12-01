@@ -9,6 +9,8 @@ window.FLASKER_EXCL = /\b(gaveset|gavesaet|giftset|gift set|glas|glass|glasses|h
 window.flaskerSize = function (raw) { const t = (raw || '').toLowerCase(); let m = t.match(/(\d+(?:[.,]\d+)?)\s?(cl|ml|ltr|liter|l)\b/); if (!m) { const f = t.match(/\bfl\.?\s?(\d+(?:[.,]\d+)?)\b/); if (f) m = [f[0], f[1], 'cl']; } if (!m) return null; const v = parseFloat(m[1].replace(',', '.')); const u = m[2]; const cl = u === 'cl' ? v : u === 'ml' ? v / 10 : v * 100; return Math.round(cl * 10) / 10; };
 // Produkt-id eller null. sizeCl = butikkens egen størrelse (cl) hvis kendt.
 window.flaskerMatch = function (name, sizeCl) { if (/(^|[^\d.,])0[.,]?0?\s?%|alkoholfri|alcohol[- ]free|non[- ]alcoholic/i.test(name || '')) return null; const n = FLASKER_NORM(name); if (FLASKER_EXCL.test(n)) return null; const s = sizeCl != null ? sizeCl : flaskerSize(name); for (const [id, , must, not, size] of RULES) { if (!must.every(p => new RegExp(p).test(n))) continue; if (not.some(p => new RegExp(p).test(n))) continue; const sizes = Array.isArray(size) ? size : [size || 70]; if (s != null && !sizes.some(x => Math.abs(s - x) <= 0.6)) return null; return id; } return null; };
+// Kun udvalgte produkter (sæt window.FLASKER_ONLY = ['id', ...] før scriptet indlæses) — bruges til at hente enkelte varer igen.
+window.flaskerRules = () => window.FLASKER_ONLY ? RULES.filter(r => window.FLASKER_ONLY.includes(r[0])) : RULES;
 // Hver søgning køres kun én gang pr. kørsel (samme mærke går igen på tværs af produkter).
 window.flaskerQueries = r => [...new Set([r[1], r[5]])].filter(q => { window.__flQ = window.__flQ || new Set(); if (window.__flQ.has(q)) return false; window.__flQ.add(q); return true; });
 // fetch med pause og nye forsøg, hvis butikken svarer 429 (for mange forespørgsler).
@@ -32,6 +34,7 @@ window.flaskerRun = async function () {
   const fix = w => ({ aar: 'år', moerk: 'mørk', likoer: 'likør', cremelikoer: 'cremelikør', kaffelikoer: 'kaffelikør', m: '' }[w] ?? w);
   const slugQ = pin => pin.split('/')[0].split('-').map(fix).filter(Boolean).join(' ');
   const found = new Set(), done = new Set();
+  const qs = r => [...new Set([r[1], r[5]])]; // egne søgeord pr. produkt (dubletter fanges af done)
   const search = async q => {
     if (done.has(q)) return; done.add(q);
     try { const pr = window.$nuxt.$router.push({ path: '/s/', query: { query: q } }); if (pr && pr.catch) await pr.catch(() => {}); } catch (e) { }
@@ -67,10 +70,10 @@ window.flaskerRun = async function () {
       flaskerAdd(res, pid, { n: txt.replace(/\s\d+$/, '').slice(0, 110), p: price, t: tiers, s: !/udsolgt|ikke p[åa] lager|midlertidigt/i.test(txt), u: a.href, z });
     }
   };
-  for (const r of RULES) {
+  for (const r of flaskerRules()) {
     const pin = (window.PINS || {})[r[0]];
-    if (pin) { for (const q of [slugQ(pin), ...flaskerQueries(r)]) { if (found.has(r[0])) break; await search(q); } }
-    else for (const q of flaskerQueries(r)) await search(q);
+    if (pin) { for (const q of [slugQ(pin), ...qs(r)]) { if (found.has(r[0])) break; await search(q); } }
+    else for (const q of qs(r)) await search(q);
   }
   return flaskerCompact(res);
 };

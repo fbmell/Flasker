@@ -7,7 +7,7 @@ window.flaskerRun = async function () {
   const res = {};
   const seen = new Set();
   const num = s => parseFloat(s.replace(/\./g, '').replace(',', '.'));
-  for (const r of RULES) for (const q of flaskerQueries(r)) {
+  for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
     let doc; try { doc = new DOMParser().parseFromString(await (await fetch('/catalogsearch/result/?q=' + encodeURIComponent(q) + '&product_list_limit=36')).text(), 'text/html'); } catch (e) { continue; }
     for (const e of doc.querySelectorAll('.product-item')) {
       const a = e.querySelector('a.product-item-link') || e.querySelector('a[href]');
