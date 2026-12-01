@@ -436,7 +436,9 @@
      "cola",
      "highball",
      "choice",
-     "sunshine"
+     "sunshine",
+     "lineage",
+     "\\b1[0-9] (yo|years?|ar)\\b"
     ]
    }
   },
@@ -517,7 +519,11 @@
      "master",
      "baccarat",
      "batch proof",
-     "kentucky derby"
+     "kentucky derby",
+     "sonoma",
+     "historic",
+     "barrel entry",
+     "triple finish"
     ]
    }
   },
@@ -761,7 +767,10 @@
      "pineapple",
      "1671",
      "100",
-     "alkoholfri"
+     "alkoholfri",
+     "cherry",
+     "orange",
+     "twist"
     ]
    }
   },

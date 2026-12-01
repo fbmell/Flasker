@@ -45,6 +45,8 @@
   .rm:hover { background: var(--warn-soft); color: var(--warn); }
   .empty { color: var(--muted); margin: 12px 0 0; }
   .tools { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 12px; font-size: .9rem; }
+  .tools .opt { flex-basis: 100%; display: flex; gap: 6px; align-items: flex-start; color: var(--muted, #666); }
+  .tools .opt input { margin-top: 3px; }
   .linkbtn { border: 0; background: none; color: var(--accent); cursor: pointer; padding: 0; font: inherit; text-decoration: underline; }
   details.browse { margin-top: 14px; }
   details.browse summary { cursor: pointer; color: var(--accent); font-weight: 600; }
@@ -122,6 +124,7 @@
     <ul class="basket" id="basket"></ul>
     <p class="empty" id="empty">Kurven er tom. Søg ovenfor, eller vælg fra listen.</p>
     <div class="tools" id="tools" hidden>
+      <label class="opt"><input type="checkbox" id="foreign" checked><span>Medtag webshops i udlandet (<span id="foreignNames"></span>) – pris i euro, dansk afgift er ikke regnet med</span></label>
       <button class="linkbtn" id="share" type="button">Kopiér link til kurven</button>
       <button class="linkbtn" id="clear" type="button">Tøm kurven</button>
       <span class="muted" id="shared" aria-live="polite"></span>
@@ -166,6 +169,10 @@
     .normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/['’`´.]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 
   let PRODUCTS = [], PMAP = {}, GROUPS = [], GMAP = {}, SHOPS = [], SMAP = {}, EXCLUDED = [], OFFERS = {}, UPDATED = '';
+  // Udenlandske butikker (pris i anden valuta) kan slås fra i kurven; valget huskes i browseren.
+  let USE_FOREIGN = true; try { USE_FOREIGN = localStorage.getItem('flasker-udland') !== '0'; } catch (e) { }
+  const isForeign = s => !!(s && s.currency && s.currency !== 'DKK');
+  const shopOn = sid => USE_FOREIGN || !isForeign(SMAP[sid]);
   let basket = []; // [{id, qty}] – id er et produkt-id eller '@' + gruppe-id (fx '@gin' = billigste gin)
   const isG = id => id.charAt(0) === '@';
   const grp = id => GMAP[id.slice(1)];
@@ -194,17 +201,21 @@
       if (!PMAP[o.product] || !SMAP[o.shop]) continue;
       (OFFERS[o.product] = OFFERS[o.product] || {})[o.shop] = o;
     }
+    GROUPS = (p.groups || []).map(g => ({ ...g, products: g.products.filter(id => PMAP[id]) })).filter(g => g.products.length);
+    GROUPS.forEach(g => { GMAP[g.id] = g; g._n = norm([g.name, g.label, ...(g.aliases || [])].join(' ')); });
+    stats();
+  }
+  // "Fra"-pris og antal butikker pr. flaske og type (kun medtagne butikker).
+  function stats() {
     PRODUCTS.forEach(x => {
-      const av = Object.values(OFFERS[x.id] || {}).filter(o => o.in_stock);
+      const av = Object.entries(OFFERS[x.id] || {}).filter(([sid, o]) => o.in_stock && shopOn(sid)).map(([, o]) => o);
       x._min = av.length ? Math.min(...av.map(o => o.price)) : null;
       x._n_shops = av.length;
     });
-    GROUPS = (p.groups || []).map(g => ({ ...g, products: g.products.filter(id => PMAP[id]) })).filter(g => g.products.length);
     GROUPS.forEach(g => {
-      GMAP[g.id] = g; g._n = norm([g.name, g.label, ...(g.aliases || [])].join(' '));
       const ms = g.products.map(id => PMAP[id]).filter(x => x._min != null);
       g._min = ms.length ? Math.min(...ms.map(x => x._min)) : null; g._n_in = ms.length;
-      g._n_shops = SHOPS.filter(sh => g.products.some(id => OFFERS[id] && OFFERS[id][sh.id] && OFFERS[id][sh.id].in_stock)).length;
+      g._n_shops = SHOPS.filter(sh => shopOn(sh.id) && g.products.some(id => OFFERS[id] && OFFERS[id][sh.id] && OFFERS[id][sh.id].in_stock)).length;
     });
   }
 
@@ -232,6 +243,7 @@
     const out = [];
     for (const pid of members(b.id)) for (const sid in (OFFERS[pid] || {})) {
       if (onlySid && sid !== onlySid) continue;
+      if (!shopOn(sid)) continue;
       const o = OFFERS[pid][sid]; if (!o.in_stock) continue;
       out.push({ sid, pid, cost: unitPrice(o, b.qty) * b.qty });
     }
@@ -271,7 +283,7 @@
       if (r.total < bestTotal - 1e-9 || (Math.abs(r.total - bestTotal) < 1e-9 && best && r.parts.length < best.length)) { bestTotal = r.total; best = r.parts; bestAssign = assign.slice(); }
     }
     // 1) Startgæt: alle kombinationer af 1-3 butikker (billigste valg i kombinationen pr. linje) + lokale forbedringer.
-    const sids = onlySid ? [onlySid] : SHOPS.map(s => s.id), subsets = [];
+    const sids = onlySid ? [onlySid] : SHOPS.filter(s => shopOn(s.id)).map(s => s.id), subsets = [];
     for (let a = 0; a < sids.length; a++) { subsets.push([sids[a]]); for (let b = a + 1; b < sids.length; b++) { subsets.push([sids[a], sids[b]]); for (let c = b + 1; c < sids.length; c++) subsets.push([sids[a], sids[b], sids[c]]); } }
     for (const sub of subsets) {
       const assign = cands.map(cs => cs.find(x => sub.includes(x.sid)));
@@ -378,12 +390,12 @@
     const avail = basket.filter(b => lineCands(b).length);
     const missing = basket.filter(b => !avail.includes(b));
     let html = '';
-    if (missing.length) html += `<div class="warn">Ikke på lager i nogen af butikkerne lige nu: ${missing.map(b => esc(lineName(b.id))).join(', ')}. Resten er beregnet uden.</div>`;
+    if (missing.length) html += `<div class="warn">Ikke på lager i nogen af ${USE_FOREIGN ? '' : 'de danske '}butikkerne lige nu: ${missing.map(b => esc(lineName(b.id))).join(', ')}. Resten er beregnet uden.${USE_FOREIGN ? '' : ' (Webshops i udlandet er slået fra.)'}</div>`;
     let best = avail.length ? optimize(avail, false) : null, relaxed = false;
     if (avail.length && !best) { best = optimize(avail, true); relaxed = true; }
 
     // Enkelt-butikker (for typer vælges den flaske i butikken, der giver den laveste pris)
-    const singles = SHOPS.map(s => {
+    const singles = SHOPS.filter(s => shopOn(s.id)).map(s => {
       const lacks = basket.filter(b => !lineCands(b, s.id).length);
       if (lacks.length) return { s, lacks };
       let r = optimize(basket, false, s.id), ok = true;
@@ -474,7 +486,7 @@
         <li>Vælger du en type (fx “Gin”), prøver siden alle flasker af den type i alle butikker og vælger den, der giver den laveste samlede pris inkl. fragt – normalt den billigste flaske, men en lidt dyrere kan vinde, hvis kurven så når gratis fragt. Alle flasker i en type har samme størrelse.${GROUPS.filter(g => g.note).map(g => ' ' + esc(g.note)).join('')}</li>
         <li>Priserne hentes ca. én gang om ugen og kan have ændret sig. Tjek prisen i butikken, før du bestiller.</li>
         <li>Fragten er butikkens almindelige hjemmelevering. Nemlig.com's pris afhænger af tidspunkt og postnummer, så her er brugt et typisk beløb.</li>
-        <li>Bebevino sender fra Spanien: deres europriser og fragt er omregnet til kroner med kurs 7,46, og de sender kun drikke op til 15 % til Danmark (i praksis Vittore-vermouth). Eventuel dansk afgift ved køb fra udlandet er ikke regnet med.</li>
+        <li>Bebevino (Spanien) og Drinkology (Tyskland) sælger i euro: priser og fragt er omregnet til kroner med kurs 7,46. Bebevino sender kun drikke op til 15 % til Danmark (i praksis Vittore-vermouth). Dansk punktafgift er ikke regnet med – ifølge Skattestyrelsen skal den betales af alkohol, der sendes hertil fra et andet EU-land, så tjek med butikken, om den er betalt, før du bestiller.</li>
       </ul>
       <h3>Produktlisten</h3>
       <p>Der findes ingen offentlig salgsstatistik for spiritus i Danmark. Listen er bygget ud fra butikkernes bestseller- og kampagnelister plus klassikerne på tværs af whisky, bourbon, gin, rom, vodka, akvavit, likør, cognac (Hennessy, Rémy Martin, Martell og Pierre Ferrand) og tequila, suppleret med en tjekliste til cocktailbaren (amari, likører og bitters) et bredt udvalg af vermouth (Martini, Dolin, Noilly Prat, Carpano, Cocchi, Mancino, Belsazar, Bordiga og spanske Vittore) og af tequila og mezcal (blanco, reposado og añejo fra bl.a. Sierra, Olmeca, El Jimador, Espolòn, 1800, Patrón, Don Julio, Casamigos, Herradura og Cazadores samt mezcal fra Del Maguey, Montelobos, Ilegal m.fl.). Billigt lavkvalitetssprut er udeladt.</p>`;
@@ -560,6 +572,9 @@
     $('browse').addEventListener('click', e => { const c = e.target.closest('.chip'); if (c) add(c.dataset.id); });
     $('types').addEventListener('click', e => { const c = e.target.closest('.chip'); if (c) add(c.dataset.id); });
     $('clear').addEventListener('click', () => { basket = []; update(); });
+    $('foreign').checked = USE_FOREIGN;
+    $('foreignNames').textContent = SHOPS.filter(isForeign).map(x => x.name).join(', ');
+    $('foreign').addEventListener('change', e => { USE_FOREIGN = e.target.checked; try { localStorage.setItem('flasker-udland', USE_FOREIGN ? '1' : '0'); } catch (err) { } stats(); renderBrowse(); renderBasket(); renderResult(); });
     $('share').addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(location.href); $('shared').textContent = 'Link kopieret.'; }
       catch (e) { $('shared').textContent = 'Kopiér adressen fra adresselinjen.'; }
