@@ -16,7 +16,7 @@ window.flaskerRun = async function () {
       const kolli = km ? +km[1] : 1;
       const tiers = kolli > 1 && g.price && g.price < unit ? [[kolli, +g.price]] : [];
       const stock = !p.outOfStock && +(p.stockLevel || 0) > 0;
-      flaskerAdd(res, pid, { n: p.name + ' (' + (p.quantityDescription || '') + ', lager ' + p.stockLevel + ')', p: unit, t: tiers, s: stock, u: 'https://philipsonwine.com' + p.link, z });
+      flaskerAdd(res, pid, { n: p.name + ' (' + (p.quantityDescription || '') + ', lager ' + p.stockLevel + ')', p: unit, t: tiers, s: stock, u: 'https://philipsonwine.com' + p.link, z, k: p.productId });
     }
   }
   return flaskerCompact(res);

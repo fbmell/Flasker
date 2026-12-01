@@ -140,3 +140,4 @@ sailor-jerry|229||1|70|https://www.juuls.dk/oevrige-spiritus/varekort/sailor-jer
 bumbu|299||0|70|https://www.juuls.dk/oevrige-spiritus/varekort/bumbu-the-original-1|Bumbu The Original (Spirit Drink • 70CL • 40%)
 ocho-plata|319||1|50|https://www.juuls.dk/oevrige-spiritus/varekort/ocho-blanco-plata-rio-lerma|OCHO Blanco Plata Rio Lerma (• 2026 • 50CL • 40%)
 ocho-reposado|319||1|50|https://www.juuls.dk/oevrige-spiritus/varekort/ocho-reposado-capulin|OCHO Reposado Capulin (• 2025 • 50CL • 40%)
+la-chica-blanco|219||1|70|https://www.juuls.dk/oevrige-spiritus/varekort/la-chica-tequila-blanco-mixto|La Chica Tequila Blanco Mixto (Tequila • 70CL • 38%)

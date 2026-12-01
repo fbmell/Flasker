@@ -10,7 +10,7 @@ Vælg flasker (søg fx "bull" → Bulleit Bourbon) – eller en type som "Gin", 
 - billigste enkelt-butik og besparelsen i forhold til den
 - hvad hver butik ville koste for hele kurven (hvis de har alle varer)
 
-194 flasker (klassikere + cocktailbar: amari, likører, bitters, 17 bourbons, 10 rye, 25 rom, 20 gin, 35 vermouths og aperitiffer og 37 tequilaer og mezcaler) og 18 butikker: Nemlig.com, BilkaToGo, føtex.dk, Philipson Wine, Juul's, Whisky.dk, Bevco, Topdrinks, Bottle Hero, Spitus, Barlife, H.J. Hansen Vin, VildMedVin, Uhrskov Vine, Whiskystack, Rombo, Romdeluxe og Force Majeure (Aarhus).
+195 flasker (klassikere + cocktailbar: amari, likører, bitters, 17 bourbons, 10 rye, 25 rom, 20 gin, 35 vermouths og aperitiffer og 38 tequilaer og mezcaler) og 18 butikker: Nemlig.com, BilkaToGo, føtex.dk, Philipson Wine, Juul's, Whisky.dk, Bevco, Topdrinks, Bottle Hero, Spitus, Barlife, H.J. Hansen Vin, VildMedVin, Uhrskov Vine, Whiskystack, Rombo, Romdeluxe og Force Majeure (Aarhus).
 
 Kun hjemmelevering (ingen afhentning/click & collect) – undtagen Force Majeure, der kun sender til GLS Pakkeshop. Kun standardstørrelsen (70 cl for spiritus, 75 cl for vermouth osv.) – ingen miniaturer, sæt med glas eller bundter. Udsolgte varer bruges ikke.
 
@@ -19,7 +19,7 @@ Kun hjemmelevering (ingen afhentning/click & collect) – undtagen Force Majeure
 | Fil | Indhold |
 |---|---|
 | `index.html` | Hele siden (ren JS, ingen afhængigheder) |
-| `products.json` | De 194 flasker: navn, mærke, kategori, størrelse, søgeord/aliaser og matchregler. Fjern et produkt ved at slette det. Under `groups` står typerne (gin, rom, bourbon, tør vermouth …) og hvilke flasker de omfatter. |
+| `products.json` | De 195 flasker: navn, mærke, kategori, størrelse, søgeord/aliaser og matchregler. Fjern et produkt ved at slette det. Under `groups` står typerne (gin, rom, bourbon, tør vermouth …) og hvilke flasker de omfatter. |
 | `shops.json` | Butikker og fragtregler (ret her, hvis vilkår ændres) + fravalgte butikker med begrundelse |
 | `prices.json` | Priser pr. butik og produkt (pris, mængdepris, url, lager, dato) |
 | `scrape/` | Scrapere til den indbyggede browser i Claude-appen, matcher og `assemble.js` |
@@ -27,5 +27,7 @@ Kun hjemmelevering (ingen afhentning/click & collect) – undtagen Force Majeure
 | `SCRAPING.md` | Fremgangsmåde for prisopdatering |
 
 Under kurven er en **sortliste**: mærker, flasker og butikker på den bruges aldrig i beregningen – heller ikke når siden vælger den billigste af en type (der er også et “aldrig …”-link ved flasker, som siden har valgt for en type). Sortlisten gemmes i browseren (localStorage).
+
+**Kurv-links:** Ved hver butik i resultatet er der, hvor butikken tillader det, et link der lægger varerne i butikkens egen kurv. Shopify-butikkerne (Bevco, Bottle Hero, Whiskystack, Rombo) får én knap, der åbner kassen med alle varerne og antal. Hos Spitus, Force Majeure (WooCommerce) og Philipson Wine er der et “læg i kurv”-link ved hver vare; de samles i samme kurv. De øvrige butikker (Magento-butikkerne, Nemlig, BilkaToGo, føtex med MitID-alderstjek m.fl.) kan ikke fyldes via et link, så der linkes til varesiderne.
 
 Kurven gemmes i adressen (`#k=bulleit*2,absolut,@gin`; `@` = en type), så et link kan deles.

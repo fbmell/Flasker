@@ -34,7 +34,11 @@
    "free_from": 799,
    "extra_fees": 0,
    "min_order": null,
-   "delivery_note": "79 kr. (Burd/Danske Fragtmænd), gratis fra 799 kr. Mængdepriser ('pr. fl. v/ 2' osv.) gælder pr. vare."
+   "delivery_note": "79 kr. (Burd/Danske Fragtmænd), gratis fra 799 kr. Mængdepriser ('pr. fl. v/ 2' osv.) gælder pr. vare.",
+   "cart": {
+    "type": "link",
+    "add": "/kurv?CartCmd=Add&ProductID={id}&Quantity={qty}"
+   }
   },
   {
    "id": "juuls",
@@ -134,7 +138,8 @@
    "min_order": null,
    "delivery_note": "Danske Fragtmænd til privatadresse 69 kr. (GLS 79 kr.), gratis hjemmelevering fra 999 kr.",
    "cart": {
-    "type": "woocommerce"
+    "type": "link",
+    "add": "/kurv/?add-to-cart={id}&quantity={qty}"
    }
   },
   {
@@ -233,7 +238,8 @@
    "pickup_point_only": true,
    "delivery_note": "Sender kun til GLS Pakkeshop – ikke til døren: 59 kr., gratis fra 950 kr. (tjekket i kurven 1/12). Med postnummer 8000 tilbydes kun afhentning i butikken i Borggade.",
    "cart": {
-    "type": "woocommerce"
+    "type": "link",
+    "add": "/kurv/?add-to-cart={id}&quantity={qty}"
    }
   },
   {

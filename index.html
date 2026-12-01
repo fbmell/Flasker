@@ -426,9 +426,10 @@
       const miss = lines.length - ok.length;
       return { row: `<div class="cartrow"><a class="cartbtn" href="${esc(href)}" target="_blank" rel="noopener">Åbn kurven hos ${esc(s.name)} med ${ok.length === lines.length ? 'alle varerne' : ok.length + ' af varerne'} →</a><span class="muted">Går direkte til kassen hos butikken${miss ? ` – ${miss} vare${miss > 1 ? 'r' : ''} skal lægges i kurven selv` : ''}.</span></div>` };
     }
-    if (cfg.type === 'woocommerce') {
+    if (cfg.type === 'link' && cfg.add) {
+      // Én "læg i kurv"-adresse pr. vare (WooCommerce, Dynamicweb …) – varerne samles i samme kurv hos butikken
       const per = {};
-      for (const l of lines) if (l.o.cart_id) per[l.it.pid] = origin + (cfg.path || '/') + '?add-to-cart=' + encodeURIComponent(l.o.cart_id) + '&quantity=' + l.it.qty;
+      for (const l of lines) if (l.o.cart_id) per[l.it.pid] = origin + cfg.add.replace('{id}', encodeURIComponent(l.o.cart_id)).replace('{qty}', l.it.qty);
       return { per, row: Object.keys(per).length ? `<div class="cartrow"><span class="muted">Klik på “læg i kurv” ved hver vare – de samles i samme kurv hos ${esc(s.name)}.</span></div>` : '' };
     }
     return { row: '' };

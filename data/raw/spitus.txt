@@ -1,58 +1,57 @@
-talisker-10|349||1|70|https://spitus.dk/product/talisker-10-y-o/|Talisker 10 Y.O. [70 cl]
-laphroaig-10|389||1|70|https://spitus.dk/product/laphroaig-10-y-o/|Laphroaig 10 Y.O. [70 cl]
-lagavulin-16|729||1|70|https://spitus.dk/product/lagavulin-16-y-o/|Lagavulin 16 Y.O. [70 cl]
-highland-park-12|419||1|70|https://spitus.dk/product/highland-park-12-y-o-spicy-well-rounded/|Highland Park 12 Y.O. Spicy & Well-Rounded whisky [70 cl]
-ardbeg-10|449||1|70|https://spitus.dk/product/ardbeg-ten-years-old-islay-whisky/|Ardbeg TEN Years Old Islay Whisky [70 cl]
-woodford-reserve|299||1|70|https://spitus.dk/product/woodford-reserve-distillers-select/|Woodford Reserve Distillers Select [70 cl]
-buffalo-trace|249||1|70|https://spitus.dk/product/buffalo-trace/|Buffalo Trace [70 cl]
-gin-mare|299||1|70|https://spitus.dk/product/gin-mare-70-cl/|Gin Mare, 70 cl [70 cl]
-havana-7|249||1|70|https://spitus.dk/product/havana-club-anejo-7-y-o/|Havana Club Anejo 7 Y.O. [70 cl]
-diplomatico|329||1|70|https://spitus.dk/product/diplomatico-reserva-exclusiva-ron-antiguo-i-gaveroer/|Diplomático Reserva Exclusiva Ron Antiguo i gaverør [70 cl]
-diplomatico|329||1|70|https://spitus.dk/product/diplomatico-reserva-exclusiva-ron-antiguo/|Diplomatico Reserva Exclusiva Ron Antiguo [70 cl]
-grey-goose|349||1|70|https://spitus.dk/product/grey-goose-40-70-cl/|Grey Goose [70 cl]
-kahlua|159||1|70|https://spitus.dk/product/kahlua-kaffe-likoer/|Kahlúa Kaffe likør [70 cl]
-cointreau|195||1|70|https://spitus.dk/product/cointreau/|Cointreau [70 cl]
-jose-cuervo|249||1|70|https://spitus.dk/product/jose-cuervo-especial-gold/|Jose Cuervo Especial Gold Tequila [70 cl]
-patron-silver|449||1|70|https://spitus.dk/product/patron-silver/|Patron Silver [70 cl]
-pierre-ferrand-1840|399||1|70|https://spitus.dk/product/pierre-ferrand-grande-champagne/|Pierre Ferrand 1840 Formula 1er Cru Grande Champagne Cognac [70 cl]
-plymouth|259||1|70|https://spitus.dk/product/plymouth/|Plymouth [70 cl]
-elg-gin-1|249||0|50|https://spitus.dk/product/elg-no-1/|ELG No.1 [50 cl]
-ketel-one|218||1|70|https://spitus.dk/product/ketel-one-vodka/|Ketel One Vodka [70 cl]
-el-dorado-12|349||1|70|https://spitus.dk/product/el-dorado-12-y-o/|El Dorado 12 Y.O. [70 cl]
-luxardo-maraschino|219||1|70|https://spitus.dk/product/luxardo-maraschino/|Luxardo Maraschino [70 cl]
-angostura-aromatic|139||1|20|https://spitus.dk/product/angostura-bitter-20cl/|Angostura Bitter 20cl [20 cl]
-angostura-orange|109||1|10|https://spitus.dk/product/angostura-bitter-orange-10-cl/|Angostura Bitter Orange, 10 cl [10 cl]
-1800-reposado|329||1|70|https://spitus.dk/product/1800-tequila-reserva-reposado/|1800 Tequila Reserva Reposado [70 cl]
-patron-anejo|595||1|70|https://spitus.dk/product/patron-anejo-tequila/|Patron Anejo Tequila [70 cl]
-patron-reposado|439||1|70|https://spitus.dk/product/patron-tequila-reposado/|Patrón Tequila Reposado [70 cl]
-don-julio-blanco|449||1|70|https://spitus.dk/product/don-julio-blanco/|Don Julio Blanco [70 cl]
-don-julio-reposado|495||1|70|https://spitus.dk/product/don-julio-tequila-reposado-100-agave-uden-gaveaeske/|Don Julio Tequila Reposado 100% Agave (uden gaveæske) [70 cl]
-don-julio-reposado|539||0|70|https://spitus.dk/product/don-julio-tequila-reposado-100-agave/|Don Julio Tequila Reposado 100% Agave [70 cl]
-don-julio-reposado|1295||1|70|https://spitus.dk/product/don-julio-rosado-reposado-tequila-100-agave/|Don Julio Rosado Reposado Tequila 100% Agave [70 cl]
-don-julio-anejo|549||1|70|https://spitus.dk/product/don-julio-anejo/|Don Julio Anejo Tequila [70 cl]
-casamigos-mezcal|699||1|70|https://spitus.dk/product/casamigos-mezcal-joven-100-agave-espadin/|Casamigos Mezcal Joven 100% Agave Espadín [70 cl]
-casamigos-reposado|619||1|70|https://spitus.dk/product/casamigos-tequila-reposado-100-agave-azul/|Casamigos Tequila Reposado 100% Agave Azul [70 cl]
-casamigos-blanco|499||1|70|https://spitus.dk/product/casamigos-tequila-blanco-100-agave-azul/|Casamigos Tequila Blanco 100% Agave Azul [70 cl]
-clase-azul-reposado|2295||1|70|https://spitus.dk/product/clase-azul-reposado/|Clase Azul Reposado Tequila [70 cl]
-makers-46|425||1|70|https://spitus.dk/product/makers-mark-46/|Makers Mark 46 [70 cl]
-woodford-double-oaked|449||1|70|https://spitus.dk/product/woodford-reserve-double-oaked/|Woodford Reserve Double Oaked [70 cl]
-woodford-rye|345||1|70|https://spitus.dk/product/woodford-reserve-rye-whiskey-outlet/|Woodford Reserve Rye Whiskey – Outlet [70 cl]
-woodford-rye|363||1|70|https://spitus.dk/product/woodford-reserve-rye/|Woodford Reserve Rye Whiskey [70 cl]
-knob-creek-rye|419||1|70|https://spitus.dk/product/knob-creek-kentucky-straight-rye-whiskey/|Knob Creek Kentucky Straight Rye Whiskey [70 cl]
-knob-creek-9|469||1|70|https://spitus.dk/product/knob-creek-9-years-old-kentucky-straight-bourbon/|Knob Creek 9 Years Old Kentucky Straight Bourbon [70 cl]
-roku|279||1|70|https://spitus.dk/product/roku-gin/|Suntory Roku Gin [70 cl]
-the-botanist|339||1|70|https://spitus.dk/product/the-botanist/|The Botanist [70 cl]
-sipsmith|299||1|70|https://spitus.dk/product/sipsmith-london-dry-gin-2/|Sipsmith London Dry Gin [70 cl]
-sipsmith|399||1|70|https://spitus.dk/product/sipsmith-v-j-o-p-dry-gin/|Sipsmith V.J.O.P. London dry Gin [70 cl]
-nordes|279||1|70|https://spitus.dk/product/nordes-atlantic-galician-gin/|Nordes Atlantic Galician Gin [70 cl]
-malfy|219||1|70|https://spitus.dk/product/malfy-originale/|Malfy Originale [70 cl]
-aviation|279||1|70|https://spitus.dk/product/aviation/|Aviation American Gin [70 cl]
-geranium|279||1|70|https://spitus.dk/product/geranium/|Geranium [70 cl]
-geranium-55|399||0|70|https://spitus.dk/product/geranium-premium-gin-55/|Geranium Premium Gin, 55% [70 cl]
-zacapa-23|469||1|70|https://spitus.dk/product/zacapa-23-y-o-40-70-cl-gaveaeske/|Ron Zacapa Centenario 23 SISTEMA SOLERA Gran Reserva [70 cl]
-planteray-xo|399||1|70|https://spitus.dk/product/planteray-rum-barbados-xo-20th-anniversary/|Planteray Rum BARBADOS XO 20th Anniversary [70 cl]
-appleton-8|299||1|70|https://spitus.dk/product/appleton-estate-12-years-old-rare-casks-jamaica-rum-i-gaveaeske-med-2-glas/|Appleton Estate Reserve 8 Years Jamaica Rum [70 cl]
-diplomatico-mantuano|245||1|70|https://spitus.dk/product/diplomatico-mantuano-ron-extra-anejo/|Diplomatico Mantuano Ron Extra Anejo [70 cl]
-barcelo-imperial|249||1|70|https://spitus.dk/product/barcelo-imperial/|Barcelo Imperial [70 cl]
-goslings|249||1|70|https://spitus.dk/product/goslings-black-seal-rom/|Goslings Black Seal Rom [70 cl]
-bumbu|319||1|70|https://spitus.dk/product/bumbu-original/|Bumbu Original [70 cl]
+talisker-10|349||1|70|https://spitus.dk/product/talisker-10-y-o/|Talisker 10 Y.O. [70 cl]||2635
+laphroaig-10|389||1|70|https://spitus.dk/product/laphroaig-10-y-o/|Laphroaig 10 Y.O. [70 cl]||20825
+lagavulin-16|729||1|70|https://spitus.dk/product/lagavulin-16-y-o/|Lagavulin 16 Y.O. [70 cl]||15054
+highland-park-12|419||1|70|https://spitus.dk/product/highland-park-12-y-o-spicy-well-rounded/|Highland Park 12 Y.O. Spicy & Well-Rounded whisky [70 cl]||21533
+ardbeg-10|449||1|70|https://spitus.dk/product/ardbeg-ten-years-old-islay-whisky/|Ardbeg TEN Years Old Islay Whisky [70 cl]||23301
+makers-46|425||1|70|https://spitus.dk/product/makers-mark-46/|Makers Mark 46 [70 cl]||13391
+woodford-rye|345||1|70|https://spitus.dk/product/woodford-reserve-rye-whiskey-outlet/|Woodford Reserve Rye Whiskey – Outlet [70 cl]||30125
+woodford-rye|363||1|70|https://spitus.dk/product/woodford-reserve-rye/|Woodford Reserve Rye Whiskey [70 cl]||17756
+woodford-reserve|299||1|70|https://spitus.dk/product/woodford-reserve-distillers-select/|Woodford Reserve Distillers Select [70 cl]||14374
+woodford-double-oaked|449||1|70|https://spitus.dk/product/woodford-reserve-double-oaked/|Woodford Reserve Double Oaked [70 cl]||14375
+buffalo-trace|249||1|70|https://spitus.dk/product/buffalo-trace/|Buffalo Trace [70 cl]||2625
+gin-mare|299||1|70|https://spitus.dk/product/gin-mare-70-cl/|Gin Mare, 70 cl [70 cl]||7467
+havana-7|249||1|70|https://spitus.dk/product/havana-club-anejo-7-y-o/|Havana Club Anejo 7 Y.O. [70 cl]||2602
+diplomatico|329||1|70|https://spitus.dk/product/diplomatico-reserva-exclusiva-ron-antiguo-i-gaveroer/|Diplomático Reserva Exclusiva Ron Antiguo i gaverør [70 cl]||18946
+diplomatico|329||1|70|https://spitus.dk/product/diplomatico-reserva-exclusiva-ron-antiguo/|Diplomatico Reserva Exclusiva Ron Antiguo [70 cl]||2672
+diplomatico-mantuano|245||1|70|https://spitus.dk/product/diplomatico-mantuano-ron-extra-anejo/|Diplomatico Mantuano Ron Extra Anejo [70 cl]||6908
+grey-goose|349||1|70|https://spitus.dk/product/grey-goose-40-70-cl/|Grey Goose [70 cl]||2618
+kahlua|159||1|70|https://spitus.dk/product/kahlua-kaffe-likoer/|Kahlúa Kaffe likør [70 cl]||26080
+cointreau|195||1|70|https://spitus.dk/product/cointreau/|Cointreau [70 cl]||2649
+jose-cuervo|249||1|70|https://spitus.dk/product/jose-cuervo-especial-gold/|Jose Cuervo Especial Gold Tequila [70 cl]||17749
+patron-silver|449||1|70|https://spitus.dk/product/patron-silver/|Patron Silver [70 cl]||12130
+patron-anejo|595||1|70|https://spitus.dk/product/patron-anejo-tequila/|Patron Anejo Tequila [70 cl]||25755
+patron-reposado|439||1|70|https://spitus.dk/product/patron-tequila-reposado/|Patrón Tequila Reposado [70 cl]||12132
+knob-creek-rye|419||1|70|https://spitus.dk/product/knob-creek-kentucky-straight-rye-whiskey/|Knob Creek Kentucky Straight Rye Whiskey [70 cl]||20724
+knob-creek-9|469||1|70|https://spitus.dk/product/knob-creek-9-years-old-kentucky-straight-bourbon/|Knob Creek 9 Years Old Kentucky Straight Bourbon [70 cl]||16262
+pierre-ferrand-1840|399||1|70|https://spitus.dk/product/pierre-ferrand-grande-champagne/|Pierre Ferrand 1840 Formula 1er Cru Grande Champagne Cognac [70 cl]||20204
+plymouth|259||1|70|https://spitus.dk/product/plymouth/|Plymouth [70 cl]||2585
+roku|279||1|70|https://spitus.dk/product/roku-gin/|Suntory Roku Gin [70 cl]||6572
+the-botanist|339||1|70|https://spitus.dk/product/the-botanist/|The Botanist [70 cl]||2572
+sipsmith|299||1|70|https://spitus.dk/product/sipsmith-london-dry-gin-2/|Sipsmith London Dry Gin [70 cl]||2595
+nordes|279||1|70|https://spitus.dk/product/nordes-atlantic-galician-gin/|Nordes Atlantic Galician Gin [70 cl]||2583
+malfy|219||1|70|https://spitus.dk/product/malfy-originale/|Malfy Originale [70 cl]||4788
+aviation|279||1|70|https://spitus.dk/product/aviation/|Aviation American Gin [70 cl]||2571
+geranium-55|399||0|70|https://spitus.dk/product/geranium-premium-gin-55/|Geranium Premium Gin, 55% [70 cl]||6513
+geranium|279||1|70|https://spitus.dk/product/geranium/|Geranium [70 cl]||4758
+elg-gin-1|249||0|50|https://spitus.dk/product/elg-no-1/|ELG No.1 [50 cl]||4818
+ketel-one|218||1|70|https://spitus.dk/product/ketel-one-vodka/|Ketel One Vodka [70 cl]||2619
+planteray-xo|399||1|70|https://spitus.dk/product/planteray-rum-barbados-xo-20th-anniversary/|Planteray Rum BARBADOS XO 20th Anniversary [70 cl]||31732
+appleton-8|299||1|70|https://spitus.dk/product/appleton-estate-12-years-old-rare-casks-jamaica-rum-i-gaveaeske-med-2-glas/|Appleton Estate Reserve 8 Years Jamaica Rum [70 cl]||28386
+el-dorado-12|349||1|70|https://spitus.dk/product/el-dorado-12-y-o/|El Dorado 12 Y.O. [70 cl]||2603
+zacapa-23|469||1|70|https://spitus.dk/product/zacapa-23-y-o-40-70-cl-gaveaeske/|Ron Zacapa Centenario 23 SISTEMA SOLERA Gran Reserva [70 cl]||2599
+barcelo-imperial|249||1|70|https://spitus.dk/product/barcelo-imperial/|Barcelo Imperial [70 cl]||6424
+goslings|249||1|70|https://spitus.dk/product/goslings-black-seal-rom/|Goslings Black Seal Rom [70 cl]||11297
+bumbu|319||1|70|https://spitus.dk/product/bumbu-original/|Bumbu Original [70 cl]||4731
+1800-reposado|329||1|70|https://spitus.dk/product/1800-tequila-reserva-reposado/|1800 Tequila Reserva Reposado [70 cl]||33707
+don-julio-blanco|449||1|70|https://spitus.dk/product/don-julio-blanco/|Don Julio Blanco [70 cl]||12090
+don-julio-reposado|495||1|70|https://spitus.dk/product/don-julio-tequila-reposado-100-agave-uden-gaveaeske/|Don Julio Tequila Reposado 100% Agave (uden gaveæske) [70 cl]||25740
+don-julio-reposado|539||0|70|https://spitus.dk/product/don-julio-tequila-reposado-100-agave/|Don Julio Tequila Reposado 100% Agave [70 cl]||12082
+don-julio-reposado|1295||1|70|https://spitus.dk/product/don-julio-rosado-reposado-tequila-100-agave/|Don Julio Rosado Reposado Tequila 100% Agave [70 cl]||34034
+don-julio-anejo|549||1|70|https://spitus.dk/product/don-julio-anejo/|Don Julio Anejo Tequila [70 cl]||17747
+casamigos-mezcal|699||1|70|https://spitus.dk/product/casamigos-mezcal-joven-100-agave-espadin/|Casamigos Mezcal Joven 100% Agave Espadín [70 cl]||17465
+casamigos-reposado|619||1|70|https://spitus.dk/product/casamigos-tequila-reposado-100-agave-azul/|Casamigos Tequila Reposado 100% Agave Azul [70 cl]||17468
+casamigos-blanco|499||1|70|https://spitus.dk/product/casamigos-tequila-blanco-100-agave-azul/|Casamigos Tequila Blanco 100% Agave Azul [70 cl]||17467
+clase-azul-reposado|2295||1|70|https://spitus.dk/product/clase-azul-reposado/|Clase Azul Reposado Tequila [70 cl]||21569
+luxardo-maraschino|219||1|70|https://spitus.dk/product/luxardo-maraschino/|Luxardo Maraschino [70 cl]||22558
+angostura-aromatic|139||1|20|https://spitus.dk/product/angostura-bitter-20cl/|Angostura Bitter 20cl [20 cl]||25681
+angostura-orange|109||1|10|https://spitus.dk/product/angostura-bitter-orange-10-cl/|Angostura Bitter Orange, 10 cl [10 cl]||8764

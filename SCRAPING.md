@@ -20,7 +20,7 @@ Siden (`index.html`) læser kun `products.json`, `shops.json` og `prices.json`. 
    ```js
    for (let i = 0; i < 40 && window.__flRes == null; i++) await new Promise(r => setTimeout(r, 1000)); window.__flRes == null ? 'pending' : window.__flRes
    ```
-   Hver linje er `produkt-id|enhedspris|mængdepris (antal:stykpris;…)|på lager (1/0)|størrelse cl|url|navn hos butikken`. En valgfri 8. kolonne med en dato (`…|navn|2026-11-30`) bruges, hvis en linje overføres fra en tidligere kørsel – så står den rigtige hentedato i `prices.json`.
+   Hver linje er `produkt-id|enhedspris|mængdepris (antal:stykpris;…)|på lager (1/0)|størrelse cl|url|navn hos butikken`. En valgfri 8. kolonne med en dato (`…|navn|2026-11-30`) bruges, hvis en linje overføres fra en tidligere kørsel – så står den rigtige hentedato i `prices.json`. En valgfri 9. kolonne er butikkens kurv-id (Shopify-variant-id, WooCommerce-produkt-id eller Philipsons produkt-id) – den udfylder scraperne selv og bliver til `cart_id` i `prices.json`. Hvordan kurv-id'et bruges, står under `cart` i `shops.json`: `{"type":"shopify"}` giver ét link `/cart/<variant>:<antal>,…` direkte til kassen; `{"type":"link","add":"/kurv/?add-to-cart={id}&quantity={qty}"}` giver et “læg i kurv”-link pr. vare.
 4. Gem resultatet som `data/raw/<butik>.txt`. Tip: returnér `'FLASKERDATA_<BUTIK>\n' + window.__flRes + '\nFLASKERDATA_END\n' + 'x'.repeat(330000)` – så bliver værktøjssvaret for stort og gemmes som fil i sandkassen, og blokken kan klippes ud derfra uden at skrive data af.
 5. Kig linjerne igennem (forkerte varianter, specialudgaver, forkert størrelse, udsolgt), ret evt. reglerne i `products.json`, og byg `prices.json`:
    ```
