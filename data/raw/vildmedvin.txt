@@ -46,3 +46,7 @@ don-julio-anejo|549||0|70|https://www.vildmedvin.dk/don-julio-anejo|Don Julio An
 casamigos-blanco|459||0|70|https://www.vildmedvin.dk/casamigos-blanco-40-70-cl|Casamigos Blanco 40% 70 cl. [70 cl]
 casamigos-reposado|495||0|70|https://www.vildmedvin.dk/casamigos-reposado-40-70-cl|Casamigos Reposado 40% 70 cl. [70 cl]
 corralejo-reposado|349||0|70|https://www.vildmedvin.dk/tequila-corralejo-reposado-encino-oak-38-70-cl|Tequila Corralejo Reposado Encino Oak 38% 70 cl. [70 cl]
+cocchi-americano-rosa|229||1|75|https://www.vildmedvin.dk/cocchi-americano-rosa|Cocchi Americano Rosa [75 cl]
+bordiga-rosso|250||1|75|https://www.vildmedvin.dk/bordiga-rosso-vermouth|Bordiga Rosso Vermouth [75 cl]
+bordiga-bianco|250||1|75|https://www.vildmedvin.dk/bordiga-bianco-vermouth|Bordiga Bianco Vermouth [75 cl]
+bordiga-extra-dry|250||1|75|https://www.vildmedvin.dk/bordiga-extra-dry-vermouth|Bordiga Extra dry Vermouth [75 cl]

@@ -26,7 +26,7 @@ Siden (`index.html`) læser kun `products.json`, `shops.json` og `prices.json`. 
    ```
    node scrape/assemble.js YYYY-MM-DD
    ```
-   Den vælger pr. butik og produkt den billigste linje på lager, kontrollerer navnet og størrelsen mod reglerne i `products.json` og skriver, hvad den har droppet. Priser under 35 % af produktets medianpris på tværs af butikkerne droppes også (det er næsten altid tilbehør eller miniaturer).
+   Den vælger pr. butik og produkt den billigste linje på lager, kontrollerer navnet og størrelsen mod reglerne i `products.json` og skriver, hvad den har droppet. Priser under 35 % af produktets medianpris på tværs af butikkerne droppes også (det er næsten altid tilbehør eller miniaturer). Udenlandske butikker (fx Bebevino) indgår ikke i medianen og kontrolleres ikke mod den; deres priser omregnes til kroner med `rate` i `shops.json` (fragt og minimumskøb står i butikkens valuta og omregnes af siden).
 6. Test siden i en headless browser (fx `python3 -m http.server` + Playwright): læg nogle varer i kurven, tjek at der ikke er konsolfejl, og at totaler ser rimelige ud.
 7. Commit og push til `main`. GitHub Pages opdaterer selv.
 
@@ -48,6 +48,8 @@ Siden (`index.html`) læser kun `products.json`, `shops.json` og `prices.json`. 
 | Barlife | `magento.js` | https://www.barlife.dk | Magento GraphQL `/graphql` (`Store: default`) | Navne som "FL 70" = 70 cl. Barudstyr/merchandise filtreres fra. |
 | Uhrskov Vine | `magentohtml.js` | https://www.uhrskov-vine.dk | Magento-søgeside `/catalogsearch/result/?q=…` (GraphQL er lukket) | Blokerer eksterne scripts: indsæt bundtet. Prisen står som "159,00 DKK ved 1 stk." (evt. flere trin). |
 | Romdeluxe | `magentohtml.js` | https://romdeluxe.dk | Magento-søgeside `/catalogsearch/result/?q=…` | Rom-specialist; kun få af listens flasker. |
+| Force Majeure | `woocommerce.js` | https://www.forcemajeureaarhus.dk | WooCommerce' butiks-API `/wp-json/wc/store/v1/products?search=…` | Størrelsen står i egenskaben "Indhold". Arrangementer til 0,01 kr. springes over. Sender kun til GLS Pakkeshop (59 kr., gratis fra 950 kr.). |
+| Bebevino (Spanien) | `prestashop.js` | https://www.bebevino.es/es/ | Søgesiden `/es/jolisearch?s=…` + produktsiden (pris i euro, "Botella de", "Graduación alcohólica", "Agotado") | Sender ikke over 15 % til Danmark, så varer over 15 % springes over. Priserne gemmes i euro; `assemble.js` omregner med `rate` i `shops.json`. Fragt efter antal flasker. |
 | H.J. Hansen Vin | `hjhansen.js` | https://www.hjhansen-vin.dk | Sidens egen søgning `/internal/search?phrase=…` (JSON) | Mængdepriser i `prices[].fromQuantity`. Mangler størrelsen i navnet, hentes produktsiden som JSON (`bottleSize`). |
 | VildMedVin | `vildmedvin.js` | https://www.vildmedvin.dk | Katalog-API `/api/catalog/vue_storefront_magento_1/product/_search` + aktuelle priser fra `/api/product/prices` | Størrelse fra attributten `bottle_size`. Medlemspriser bruges ikke. |
 

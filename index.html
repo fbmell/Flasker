@@ -461,7 +461,7 @@
     $('updated').textContent = 'Priser opdateret ' + d.toLocaleDateString('da-DK', { day: 'numeric', month: 'long', year: 'numeric' });
     const cnt = sid => Object.values(OFFERS).filter(o => o[sid] && o[sid].in_stock).length;
     $('methodBody').innerHTML = `
-      <p>Siden finder den billigste måde at få hele kurven leveret til døren. Den prøver alle måder at fordele varerne på de medtagne butikker (hver vare købes samlet i én butik) og lægger fragt til for hver butik, der bruges. Afhentning i butik og click &amp; collect er ikke med.</p>
+      <p>Siden finder den billigste måde at få hele kurven leveret til døren. Den prøver alle måder at fordele varerne på de medtagne butikker (hver vare købes samlet i én butik) og lægger fragt til for hver butik, der bruges. Afhentning i butik og click &amp; collect er ikke med. Undtagelse: Force Majeure sender kun til GLS Pakkeshop, så deres fragt er pakkeshop-prisen (står ved butikken).</p>
       <h3>Butikker med (${SHOPS.length})</h3>
       <ul>${SHOPS.map(s => `<li><b><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></b> (${esc(s.type)}, ${cnt(s.id)} af ${PRODUCTS.length} flasker på lager) – ${esc(s.delivery_note)}</li>`).join('')}</ul>
       <h3>Fravalgt</h3>
@@ -474,9 +474,10 @@
         <li>Vælger du en type (fx “Gin”), prøver siden alle flasker af den type i alle butikker og vælger den, der giver den laveste samlede pris inkl. fragt – normalt den billigste flaske, men en lidt dyrere kan vinde, hvis kurven så når gratis fragt. Alle flasker i en type har samme størrelse.${GROUPS.filter(g => g.note).map(g => ' ' + esc(g.note)).join('')}</li>
         <li>Priserne hentes ca. én gang om ugen og kan have ændret sig. Tjek prisen i butikken, før du bestiller.</li>
         <li>Fragten er butikkens almindelige hjemmelevering. Nemlig.com's pris afhænger af tidspunkt og postnummer, så her er brugt et typisk beløb.</li>
+        <li>Bebevino sender fra Spanien: deres europriser og fragt er omregnet til kroner med kurs 7,46, og de sender kun drikke op til 15 % til Danmark (i praksis Vittore-vermouth). Eventuel dansk afgift ved køb fra udlandet er ikke regnet med.</li>
       </ul>
       <h3>Produktlisten</h3>
-      <p>Der findes ingen offentlig salgsstatistik for spiritus i Danmark. Listen er bygget ud fra butikkernes bestseller- og kampagnelister plus klassikerne på tværs af whisky, bourbon, gin, rom, vodka, akvavit, likør, cognac og tequila, suppleret med en tjekliste til cocktailbaren (amari, likører og bitters) et bredt udvalg af vermouth (Martini, Dolin, Noilly Prat, Carpano, Cocchi, Mancino og Belsazar) og af tequila og mezcal (blanco, reposado og añejo fra bl.a. Sierra, Olmeca, El Jimador, Espolòn, 1800, Patrón, Don Julio, Casamigos, Herradura og Cazadores samt mezcal fra Del Maguey, Montelobos, Ilegal m.fl.). Billigt lavkvalitetssprut er udeladt.</p>`;
+      <p>Der findes ingen offentlig salgsstatistik for spiritus i Danmark. Listen er bygget ud fra butikkernes bestseller- og kampagnelister plus klassikerne på tværs af whisky, bourbon, gin, rom, vodka, akvavit, likør, cognac (Hennessy, Rémy Martin, Martell og Pierre Ferrand) og tequila, suppleret med en tjekliste til cocktailbaren (amari, likører og bitters) et bredt udvalg af vermouth (Martini, Dolin, Noilly Prat, Carpano, Cocchi, Mancino, Belsazar, Bordiga og spanske Vittore) og af tequila og mezcal (blanco, reposado og añejo fra bl.a. Sierra, Olmeca, El Jimador, Espolòn, 1800, Patrón, Don Julio, Casamigos, Herradura og Cazadores samt mezcal fra Del Maguey, Montelobos, Ilegal m.fl.). Billigt lavkvalitetssprut er udeladt.</p>`;
   }
 
   function update() { save(); renderBasket(); renderResult(); }

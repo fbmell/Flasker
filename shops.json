@@ -266,6 +266,45 @@
    "max_bottles": 48,
    "max_abv": 15,
    "delivery_note": "UPS til døren fra Spanien (5–9 dage): 20 € for 1 flaske, 25 € for 2–3, 35 € for 4–6, 50 € for 7–12, 70 € for 13–18, 90 € for 19–24 og 125 € for 25–36 (25–30 mangler i deres tabel), 160 € for 37–48. Minimumskøb 30 €, højst 48 flasker. Sender ikke noget over 15 % til Danmark, så kun vermouth og aperitiffer op til 15 %. Euro er omregnet til kroner med kurs 7,46; eventuel dansk afgift ved køb fra udlandet er ikke regnet med."
+  },
+  {
+   "id": "drinkology",
+   "name": "Drinkology (Tyskland)",
+   "url": "https://www.drinkology.de/en/",
+   "type": "Spiritus, sender fra Tyskland",
+   "currency": "EUR",
+   "rate": 7.46,
+   "fee": 20,
+   "fee_by_bottles": [
+    [
+     6,
+     20
+    ],
+    [
+     12,
+     25
+    ],
+    [
+     24,
+     50
+    ],
+    [
+     36,
+     75
+    ],
+    [
+     48,
+     100
+    ],
+    [
+     999,
+     125
+    ]
+   ],
+   "free_from": null,
+   "extra_fees": 0,
+   "min_order": null,
+   "delivery_note": "UPS til døren fra Tyskland (2–4 hverdage): 20 € for op til 6 flasker, 25 € for 7–12 og 25 € mere for hver yderligere 12 (afprøvet i kurven 1/12: samme varepris til Danmark, 20 € fragt). Euro er omregnet til kroner med kurs 7,46; eventuel dansk afgift ved køb fra udlandet er ikke regnet med."
   }
  ],
  "excluded": [
@@ -312,6 +351,11 @@
   {
    "name": "Vinspecialisten",
    "reason": "Kæde af lokale butikker uden fælles webshop med levering."
+  },
+  {
+   "name": "Rum & Co (via RumX)",
+   "url": "https://rumx.com/en/shops/rum-co/",
+   "reason": "Sender kun inden for Tyskland; RumX viser 'currently no delivery to this country' for Danmark (tjekket 1/12)."
   }
  ]
 }

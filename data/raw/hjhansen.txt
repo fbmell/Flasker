@@ -57,3 +57,4 @@ olmeca-altos-reposado|489.95||1|70|https://www.hjhansen-vin.dk/spiritus/tequila/
 don-julio-blanco|519.95||1|70|https://www.hjhansen-vin.dk/spiritus/tequila/don-julio-blanco-38-70-cl|Don Julio Blanco 38%, 70 cl
 don-julio-reposado|579.95||1|70|https://www.hjhansen-vin.dk/spiritus/tequila/don-julio-reposado-38-70-cl|Don Julio Reposado 38%, 70 cl
 don-julio-anejo|639.95||1|70|https://www.hjhansen-vin.dk/spiritus/tequila/don-julio-anejo-38-70-cl|Don Julio Anejo 38%, 70 cl
+martell-vs|379.95||1|70|https://www.hjhansen-vin.dk/spiritus/cognac/martell-vs-40-70-cl|Martell VS 40%, 70 cl

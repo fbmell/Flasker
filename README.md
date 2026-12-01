@@ -10,16 +10,16 @@ Vælg flasker (søg fx "bull" → Bulleit Bourbon) – eller en type som "Gin", 
 - billigste enkelt-butik og besparelsen i forhold til den
 - hvad hver butik ville koste for hele kurven (hvis de har alle varer)
 
-137 flasker (klassikere + cocktailbar: amari, likører, bitters, 26 vermouths og aperitiffer og 34 tequilaer og mezcaler) og 16 butikker: Nemlig.com, BilkaToGo, Philipson Wine, Juul's, Whisky.dk, Bevco, Topdrinks, Bottle Hero, Spitus, Barlife, H.J. Hansen Vin, VildMedVin, Uhrskov Vine, Whiskystack, Rombo og Romdeluxe.
+147 flasker (klassikere + cocktailbar: amari, likører, bitters, 35 vermouths og aperitiffer og 34 tequilaer og mezcaler) og 18 butikker: Nemlig.com, BilkaToGo, Philipson Wine, Juul's, Whisky.dk, Bevco, Topdrinks, Bottle Hero, Spitus, Barlife, H.J. Hansen Vin, VildMedVin, Uhrskov Vine, Whiskystack, Rombo, Romdeluxe, Force Majeure (Aarhus) og Bebevino (Spanien).
 
-Kun hjemmelevering (ingen afhentning/click & collect). Kun standardstørrelsen (70 cl for spiritus, 75 cl for vermouth osv.) – ingen miniaturer, sæt med glas eller bundter. Udsolgte varer bruges ikke.
+Kun hjemmelevering (ingen afhentning/click & collect) – undtagen Force Majeure, der kun sender til GLS Pakkeshop. Bebevino sender fra Spanien og kun drikke op til 15 % (europriser omregnet med kurs 7,46). Kun standardstørrelsen (70 cl for spiritus, 75 cl for vermouth osv.) – ingen miniaturer, sæt med glas eller bundter. Udsolgte varer bruges ikke.
 
 ## Filer
 
 | Fil | Indhold |
 |---|---|
 | `index.html` | Hele siden (ren JS, ingen afhængigheder) |
-| `products.json` | De 137 flasker: navn, mærke, kategori, størrelse, søgeord/aliaser og matchregler. Fjern et produkt ved at slette det. Under `groups` står typerne (gin, rom, bourbon, tør vermouth …) og hvilke flasker de omfatter. |
+| `products.json` | De 147 flasker: navn, mærke, kategori, størrelse, søgeord/aliaser og matchregler. Fjern et produkt ved at slette det. Under `groups` står typerne (gin, rom, bourbon, tør vermouth …) og hvilke flasker de omfatter. |
 | `shops.json` | Butikker og fragtregler (ret her, hvis vilkår ændres) + fravalgte butikker med begrundelse |
 | `prices.json` | Priser pr. butik og produkt (pris, mængdepris, url, lager, dato) |
 | `scrape/` | Scrapere til den indbyggede browser i Claude-appen, matcher og `assemble.js` |

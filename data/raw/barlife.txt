@@ -108,3 +108,4 @@ don-julio-anejo|499||1|70|https://www.barlife.dk/don-julio-tequila-anejo-fl-70-1
 don-julio-reposado|579||0|70|https://www.barlife.dk/don-julio-tequila-reposado-fl-70-17080.html|Don Julio Tequila Reposado FL 70
 ojo-de-tigre|375||1|70|https://www.barlife.dk/ojo-de-tigre-mezcal-joven-fl-70-673162.html|Ojo De Tigre Mezcal Joven 70 cl
 del-maguey-vida|335||1|70|https://www.barlife.dk/mezcal-del-maguey-vida-fl-70-15025.html|Mezcal Del Maguey Vida FL 70
+cocchi-americano-rosa|199||0|75|https://www.barlife.dk/cocchi-aperitivo-americano-rosa-fl-75-15049.html|Cocchi Aperitivo Americano Rosa FL 75

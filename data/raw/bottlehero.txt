@@ -48,3 +48,7 @@ luxardo-maraschino|279||1|70|https://bottlehero.dk/products/luxardo-maraschino|L
 chartreuse-green|450||0|70|https://bottlehero.dk/products/chartreuse-verte-07l|Chartreuse Verte 0.7L [70 cl, navn] – Bottle Hero
 peychauds|169||1|14.5|https://bottlehero.dk/products/peychaud-s-aromatic-cocktail-bitters-35-14-5cl|Peychaud´s Aromatic Cocktail Bitters 35% 14,5cl [14.5 cl, navn] – Østerbro Vin & Spiritus
 jose-cuervo-silver|275||1|70|https://bottlehero.dk/products/jose-cuervo-silver-tequila-mexico-38-70-cl|Jose Cuervo Silver Tequila Mexico 38% 70 cl [70 cl, navn] – José Cuervo
+cocchi-americano-rosa|211.65||1|75|https://bottlehero.dk/products/cocchi-americano-rosa|Cocchi Americano Rosa [75 cl, side] – Giulio Cocchi
+bordiga-rosso|249||1|75|https://bottlehero.dk/products/vermouth-di-torino-rosso-bordiga-18-75cl-1|Vermouth di Torino Rosso Bordiga 18% 75cl [75 cl, navn] – Bordiga
+bordiga-extra-dry|249||1|75|https://bottlehero.dk/products/bordiga-extra-dry-vermouth-18-75cl|Bordiga Extra Dry Vermouth 18% 75cl [75 cl, navn] – Bordiga
+bordiga-bianco|249||1|75|https://bottlehero.dk/products/vermouth-di-torino-bianco-bordiga-18-75cl-1|Vermouth di Torino Bianco Bordiga 18% 75cl [75 cl, navn] – Bordiga
