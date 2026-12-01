@@ -107,3 +107,4 @@ patron-anejo|559||1|70|https://www.barlife.dk/patron-tequila-anejo-fl-70-9459.ht
 don-julio-anejo|499||1|70|https://www.barlife.dk/don-julio-tequila-anejo-fl-70-17078.html|Don Julio Tequila Anejo 70 cl
 don-julio-reposado|579||0|70|https://www.barlife.dk/don-julio-tequila-reposado-fl-70-17080.html|Don Julio Tequila Reposado FL 70
 ojo-de-tigre|375||1|70|https://www.barlife.dk/ojo-de-tigre-mezcal-joven-fl-70-673162.html|Ojo De Tigre Mezcal Joven 70 cl
+del-maguey-vida|335||1|70|https://www.barlife.dk/mezcal-del-maguey-vida-fl-70-15025.html|Mezcal Del Maguey Vida FL 70

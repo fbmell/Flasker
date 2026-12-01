@@ -3103,6 +3103,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "barlife",
+   "product": "del-maguey-vida",
+   "price": 335,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.barlife.dk/mezcal-del-maguey-vida-fl-70-15025.html",
+   "name": "Mezcal Del Maguey Vida FL 70",
+   "size_cl": 70,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "bevco",
    "product": "del-maguey-vida",
    "price": 399,
