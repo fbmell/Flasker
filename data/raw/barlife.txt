@@ -88,3 +88,22 @@ chambord|169||0|50|https://www.barlife.dk/chambord-liqueur-fl-50-16558.html|Cham
 pernod-absinthe|609||1|70|https://www.barlife.dk/pernod-absinthe-fl-70-16298.html|Pernod Absinthe 70 cl
 peychauds|109||1|14.8|https://www.barlife.dk/peychaud-s-aromatic-cocktail-bitter-fl-14-8-14529.html|Peychaud's Aromatic Cocktail Bitter FL 14,8
 fee-black-walnut|179||1|15|https://www.barlife.dk/fee-brothers-black-walnut-bitters-fl-15-1324466.html|Fee Brothers Black Walnut Bitters FL 15
+olmeca-blanco|199||1|70|https://www.barlife.dk/olmeca-tequila-blanco-fl-70-17102.html|Olmeca Tequila Blanco 70 cl
+el-jimador-blanco|199||1|70|https://www.barlife.dk/el-jimador-tequila-blanco-fl-70-10667.html|El Jimador Tequila Blanco FL 70
+sierra-silver|169||1|70|https://www.barlife.dk/sierra-tequila-silver-fl-70-15036.html|SIERRA Tequila Silver 70 cl
+espolon-blanco|299||1|70|https://www.barlife.dk/espolon-tequila-blanco-fl-70-850492.html|Espolon Tequila Blanco 70 cl
+1800-blanco|279||1|70|https://www.barlife.dk/1800-silver-reserva-fl-70-690870.html|1800 Silver Reserva Tequila 70 cl
+jose-cuervo-silver|235||1|70|https://www.barlife.dk/jose-cuervo-tequila-especial-silver-fl-70-17084.html|José Cuervo Tequila Especial Silver FL 70
+patron-reposado|545||1|70|https://www.barlife.dk/patron-tequila-reposado-fl-70-53006.html|Patron Tequila Reposado FL 70
+fortaleza-blanco|645||1|70|https://www.barlife.dk/fortaleza-tequila-blanco-fl-70-15023.html|Fortaleza Tequila Blanco FL 70
+el-jimador-reposado|259||1|70|https://www.barlife.dk/el-jimador-tequila-reposado-fl-70-10668.html|El Jimador Tequila Reposado FL 70
+cazadores-blanco|255||1|70|https://www.barlife.dk/cazadores-tequila-blanco-70-cl-537480.html|Cazadores Tequila Blanco 70 cl.
+1800-reposado|349||1|70|https://www.barlife.dk/1800-tequila-reposado-fl-70-10673.html|1800 Tequila Reposado 70 cl
+don-julio-blanco|519||1|70|https://www.barlife.dk/don-julio-tequila-blanco-fl-70-17079.html|Don Julio Tequila Blanco 70 cl
+herradura-reposado|559||1|70|https://www.barlife.dk/herradura-tequila-reposado-fl-70-17082.html|Herradura Tequila Reposado FL 70
+clase-azul-reposado|2749||1|70|https://www.barlife.dk/clase-azul-reposado-gb-659643.html|Clase Azul Reposado Tequila 70 cl
+corralejo-reposado|339||1|70|https://www.barlife.dk/corralejo-tequila-reposado-fl-70-17073.html|Corralejo Tequila Reposado FL 70
+patron-anejo|559||1|70|https://www.barlife.dk/patron-tequila-anejo-fl-70-9459.html|Patron Tequila Anejo FL 70
+don-julio-anejo|499||1|70|https://www.barlife.dk/don-julio-tequila-anejo-fl-70-17078.html|Don Julio Tequila Anejo 70 cl
+don-julio-reposado|579||0|70|https://www.barlife.dk/don-julio-tequila-reposado-fl-70-17080.html|Don Julio Tequila Reposado FL 70
+ojo-de-tigre|375||1|70|https://www.barlife.dk/ojo-de-tigre-mezcal-joven-fl-70-673162.html|Ojo De Tigre Mezcal Joven 70 cl

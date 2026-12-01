@@ -54,3 +54,18 @@ campari|229||1|70|https://www.whisky.dk/shop/campari-bitter-italien-7092p.html|C
 hennessy-vs|499||1|70|https://www.whisky.dk/shop/hennessy-vs-fransk-7717p.html|Hennessy VS Fransk Cognac 70 cl 40% [produktside]
 jose-cuervo|249||1|70|https://www.whisky.dk/shop/jose-cuervo-especial-7983p.html|Jose Cuervo Especial Gold Tequila Mexico 70 cl 38% [produktside]
 patron-silver|699||1|70|https://www.whisky.dk/shop/patron-silver-tequila-10055p.html|Patron Silver Tequila Mexico 70 cl 40% [produktside]
+sierra-silver|219||1|70|https://www.whisky.dk/shop/sierra-silver-tequila-8014p.html|Sierra Silver Tequila Mexico 70 cl 38%
+olmeca-blanco|239||1|70|https://www.whisky.dk/shop/olmeca-silver-tequila-8001p.html|Olmeca Silver Tequila Mexico 70 cl 35%
+olmeca-altos-reposado|399||1|70|https://www.whisky.dk/shop/olmeca-altos-reposado-8003p.html|Olmeca Altos Reposado Tequila Mexico 70 cl 38%
+jose-cuervo-silver|249||1|70|https://www.whisky.dk/shop/jose-cuervo-especial-7984p.html|Jose Cuervo Especial Silver Tequila Mexico José Cuervo 70 cl 38%
+1800-reposado|349||0|70|https://www.whisky.dk/shop/1800-reposado-mexicansk-8198p.html|1800 Reposado Mexicansk Tequila 70 cl 38%
+patron-anejo|849||1|70|https://www.whisky.dk/shop/patron-anejo-tequila-7963p.html|Patron Anejo Tequila Mexico 70 cl 40%
+patron-reposado|749||1|70|https://www.whisky.dk/shop/patron-reposado-tequila-7962p.html|Patron Reposado Tequila Mexico 70 cl 40%
+fortaleza-blanco|869||0|70|https://www.whisky.dk/shop/fortaleza-mexico-blanco-11127p.html|Fortaleza Mexico Blanco Tequila 70 cl 40%
+clase-azul-reposado|3449||0|70|https://www.whisky.dk/shop/clase-azul-reposado-18619p.html|Clase Azul Reposado 100% Agave Mexican Tequila 70 cl 40%
+don-julio-anejo|649||1|70|https://www.whisky.dk/shop/don-julio-anejo-7999p.html|Don Julio Anejo Tequila Mexico 70 cl 38%
+casamigos-blanco|799||0|70|https://www.whisky.dk/shop/casamigos-blanco-tequila-9117p.html|Casamigos Blanco Tequila Mexico 70 cl 40%
+casamigos-mezcal|799||1|70|https://www.whisky.dk/shop/casamigos-mezcal-joven-12878p.html|Casamigos Mezcal Joven Mexico 70 cl 40%
+corralejo-reposado|399||1|70|https://www.whisky.dk/shop/corralejo-tequila-reposado-8493p.html|Corralejo Tequila Reposado Mexico 70 cl 38%
+ilegal-joven|489||0|70|https://www.whisky.dk/shop/ilegal-joven-mezcal-8192p.html|Ilegal Joven Mezcal Mexico 70 cl 40%
+ojo-de-tigre|549||1|70|https://www.whisky.dk/shop/ojo-de-tigre-21072p.html|Ojo de Tigre Joven Mezcal 70 cl 37%

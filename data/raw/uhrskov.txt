@@ -43,3 +43,4 @@ chartreuse-green|419||0|70|https://www.uhrskov-vine.dk/chartreuse-likor-gron-55|
 fernet-branca|195||0|70|https://www.uhrskov-vine.dk/fernet-branca-bitter-39|Fernet Branca Bitter 39% [70 cl, side]
 chambord|199||0|50|https://www.uhrskov-vine.dk/chambord-liqueur-royale-de-france-16-5pct-50cl|Chambord Hindbær Likør, Royale de France 16,5% 50cl
 angostura-orange|135||1|10|https://www.uhrskov-vine.dk/angostura-aromatic-bitters-orange|Angostura Aromatic Orange Bitters 28% 10cl
+patron-reposado|349||0|70|https://www.uhrskov-vine.dk/patron-tequila-reposado-de-agave-mexico-70cl|Patron Tequila Reposado, De Agave, Mexico 40% [70 cl, side]

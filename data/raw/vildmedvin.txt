@@ -39,3 +39,10 @@ amaro-nonino|369.95||1|70|https://www.vildmedvin.dk/nonino-amaro|Nonino, Amaro B
 st-germain|399||1|70|https://www.vildmedvin.dk/st-germain-elderflower|St. Germain Elderflower [70 cl]
 angostura-aromatic|149||1|20|https://www.vildmedvin.dk/angostura-aromatic-bitters-44-7-20cl|Angostura Aromatic Bitters, 44,7%, 20cl [20 cl]
 angostura-orange|129||1|10|https://www.vildmedvin.dk/angostura-orange-bitters-28-10cl|Angostura Orange Bitters 28% 10cl (100ml) [10 cl]
+olmeca-blanco|238||0|70|https://www.vildmedvin.dk/olmeca-blanco-tequila|Olmeca Blanco Tequila [70 cl]
+espolon-blanco|299||0|70|https://www.vildmedvin.dk/tequila-espolon-blanco-38-70-cl-handcraft|Tequila Espolon Blanco 40% 70 cl. [70 cl]
+patron-reposado|599||0||https://www.vildmedvin.dk/patron-reposado-tequila-100-de-agave|Patron Reposado, Tequila 100% de Agave
+don-julio-anejo|549||0|70|https://www.vildmedvin.dk/don-julio-anejo|Don Julio Anejo [70 cl]
+casamigos-blanco|459||0|70|https://www.vildmedvin.dk/casamigos-blanco-40-70-cl|Casamigos Blanco 40% 70 cl. [70 cl]
+casamigos-reposado|495||0|70|https://www.vildmedvin.dk/casamigos-reposado-40-70-cl|Casamigos Reposado 40% 70 cl. [70 cl]
+corralejo-reposado|349||0|70|https://www.vildmedvin.dk/tequila-corralejo-reposado-encino-oak-38-70-cl|Tequila Corralejo Reposado Encino Oak 38% 70 cl. [70 cl]

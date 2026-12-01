@@ -117,3 +117,36 @@ pernod-absinthe|320||1|70|https://www.topdrinks.dk/pernod-68-absinthe-70cl|Perno
 angostura-aromatic|102||1|20|https://www.topdrinks.dk/angostura-bitter-20cl|Angostura Bitter 20cl
 angostura-orange|85||1|10|https://www.topdrinks.dk/angostura-bitter-orange-10cl|Angostura Bitter Orange 10cl
 peychauds|135||1|14.8|https://www.topdrinks.dk/peychaud-s-bitter-148ml|Peychaud's Bitter 148ml
+sierra-silver|125||1|70|https://www.topdrinks.dk/sierra-tequila-blanco-0-70-liter|Sierra Tequila Blanco 0.70 liter
+sierra-silver|128||0|70|https://www.topdrinks.dk/sierra-silver-70cl|Sierra Silver 70cl
+1800-blanco|210||0|70|https://www.topdrinks.dk/1800-tequila-reserva-silver-l0529200|1800 Tequila Blanco 70cl
+jose-cuervo-silver|135||1|70|https://www.topdrinks.dk/jose-cuervo-especial-silver-0-70-liter|Jose Cuervo Especial Silver 0.70 liter
+olmeca-blanco|239||1|70|https://www.topdrinks.dk/olmeca-blanco-0-7-liter|Olmeca Blanco 70cl
+espolon-blanco|210||0|70|https://www.topdrinks.dk/espolon-tequila-blanco-70cl|Espolon Tequila Blanco 70cl
+olmeca-altos-reposado|264||0|70|https://www.topdrinks.dk/olmeca-altos-reposado-70cl|Olmeca Altos Reposado 70cl
+fortaleza-blanco|650||0|70|https://www.topdrinks.dk/fortaleza-blanco-70cl|Fortaleza Blanco 70cl
+cazadores-blanco|185||1|70|https://www.topdrinks.dk/cazadores-blanco-70cl|Cazadores Blanco 70cl
+casamigos-blanco|218||1|70|https://www.topdrinks.dk/casamigos-blanco-70cl|Casamigos Blanco 70cl
+el-jimador-blanco|175||1|70|https://www.topdrinks.dk/el-jimador-blanco-70cl|El Jimador Blanco 70cl
+el-jimador-reposado|235||1|70|https://www.topdrinks.dk/el-jimador-reposado-70cl|El Jimador Reposado 70cl
+casamigos-reposado|720||1|70|https://www.topdrinks.dk/casamigos-reposado-70cl|Casamigos Reposado 70cl
+cazadores-reposado|190||1|70|https://www.topdrinks.dk/cazadores-reposado-70cl|Cazadores Reposado 70cl
+herradura-reposado|280||0|70|https://www.topdrinks.dk/herradura-reposado-0-7-liter|Herradura Reposado 0.7 liter
+herradura-reposado|350||1|70|https://www.topdrinks.dk/herradura-reposado-70cl|Herradura Reposado 70cl
+patron-reposado|345||1|70|https://www.topdrinks.dk/patron-reposado-70cl|Patron Reposado 70cl
+patron-reposado|385||0|70|https://www.topdrinks.dk/patron-reposado-0-7-liter|Patron Reposado 0.7 liter
+1800-reposado|235||1|70|https://www.topdrinks.dk/1800-reposado-70cl|1800 Reposado 70cl
+don-julio-blanco|352||1|70|https://www.topdrinks.dk/don-julio-blanco-70cl-l0545500|Don Julio Blanco 70cl
+don-julio-blanco|380||0|70|https://www.topdrinks.dk/don-julio-blanco-70cl-l0545400|Don Julio Blanco 70cl
+corralejo-reposado|269||1|70|https://www.topdrinks.dk/corralejo-tequila-reposado-70cl|Corralejo Tequila Reposado 70cl
+patron-anejo|381||1|70|https://www.topdrinks.dk/patron-anejo-70cl|Patron Anejo 70cl
+don-julio-anejo|408||1|70|https://www.topdrinks.dk/don-julio-anejo-0-7-liter|Don Julio Anejo 70cl
+don-julio-reposado|390||1|70|https://www.topdrinks.dk/don-julio-reposado-70cl-l0545700|Don Julio Reposado 70cl
+casamigos-mezcal|780||1|70|https://www.topdrinks.dk/casamigos-mezcal-70cl|Casamigos Mezcal 70cl
+herradura-plata|325||1|70|https://www.topdrinks.dk/herradura-plata-70cl|Herradura Plata 70cl
+clase-azul-reposado|1602||1|70|https://www.topdrinks.dk/clase-azul-reposado-gb-0-7-liter|Clase Azul Reposado + GB 70cl
+montelobos|319||1|70|https://www.topdrinks.dk/montelobos-mezcal-joven-70cl|Montelobos Mezcal Joven 70cl
+san-cosme|293||0|70|https://www.topdrinks.dk/san-cosme-mezcal-blanco-70cl|San Cosme Mezcal Blanco 70cl
+ilegal-joven|460||1|70|https://www.topdrinks.dk/ilegal-mezcal-joven-0-70-liter|Ilegal Mezcal Joven 0.70 liter
+nucano-espadin|281||1|70|https://www.topdrinks.dk/nucano-espadin-joven-70cl|Nucano Espadin Joven 70cl
+ojo-de-tigre|485||1|70|https://www.topdrinks.dk/ojo-de-tigre-joven-70cl|Ojo de Tigre Joven 70cl

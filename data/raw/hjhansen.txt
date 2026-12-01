@@ -52,3 +52,8 @@ benedictine|279.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/benedictine
 fernet-branca|209.95||1|70|https://www.hjhansen-vin.dk/spiritus/bitter/fernet-branca-39-70-cl|Fernet Branca 39%, 70 cl
 chambord|229.95||1|50|https://www.hjhansen-vin.dk/spiritus/likoer/chambord-liqueur-165-50-cl|Chambord Liqueur 16,5%, 50 cl
 angostura-orange|159.95||1|10|https://www.hjhansen-vin.dk/spiritus/bitter/angostura-orange-bitter-28-10-cl|Angostura Orange Bitter 28%, 10 cl
+olmeca-blanco|279.95||1|70|https://www.hjhansen-vin.dk/spiritus/tequila/olmeca-tequila-blanco-35-70-cl|Olmeca Tequila Blanco 35%, 70 cl
+olmeca-altos-reposado|489.95||1|70|https://www.hjhansen-vin.dk/spiritus/tequila/altos-reposado-tequila-38-70-cl|Altos Reposado Tequila 38%, 70 cl
+don-julio-blanco|519.95||1|70|https://www.hjhansen-vin.dk/spiritus/tequila/don-julio-blanco-38-70-cl|Don Julio Blanco 38%, 70 cl
+don-julio-reposado|579.95||1|70|https://www.hjhansen-vin.dk/spiritus/tequila/don-julio-reposado-38-70-cl|Don Julio Reposado 38%, 70 cl
+don-julio-anejo|639.95||1|70|https://www.hjhansen-vin.dk/spiritus/tequila/don-julio-anejo-38-70-cl|Don Julio Anejo 38%, 70 cl

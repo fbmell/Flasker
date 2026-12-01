@@ -73,3 +73,13 @@ chambord|159||1|50|https://www.bevco.dk/products/chambord-black-raspberry-likor-
 bols-blue|69||1|70|https://www.bevco.dk/products/bols-blue-curacao-likor-55928|Bols Blue Curacao Likør - 70 cl [70 cl, navn] – Anker Amsterdam Spirits B. V.
 pernod-absinthe|359||1|70|https://www.bevco.dk/products/pernod-absinthe-10187|Pernod Absinthe [70 cl, vægt 1320 g] – ginhuset
 angostura-aromatic|129||0|20|https://www.bevco.dk/products/angostura-aromatic-bitter-10002|Angostura Aromatic Bitter [20 cl, vægt 500 g] – Anker Amsterdam Spirits B. V.
+sierra-silver|139||1|70|https://www.bevco.dk/products/sierra-silver-tequila-10433|Sierra Silver Tequila - 35% [70 cl, vægt 1240 g] – Hans Just A/S
+1800-reposado|329||1|70|https://www.bevco.dk/products/jose-cuervo-1800-reposado-reserva-tequila-52436|José Cuervo 1800 Reposado Reserva Tequila [70 cl, vægt 1000 g] – AnorA Danmark Spirits
+san-cosme|373||1|70|https://www.bevco.dk/products/san-cosme-blanco-mezcal-54134|San Cosme Blanco Mezcal [70 cl, vægt 1400 g] – Anker Amsterdam Spirits B. V.
+1800-blanco|269||0|70|https://www.bevco.dk/products/jose-cuervo-1800-silver-reserva-tequila-52435|José Cuervo 1800 Silver Reserva Tequila [70 cl, vægt 1000 g] – Anker Amsterdam Spirits B. V.
+don-julio-reposado|449||0|70|https://www.bevco.dk/products/don-julio-reposado-tequila-10832|Don Julio Reposado Tequila [70 cl, vægt 1500 g] – Anker Amsterdam Spirits B. V.
+patron-reposado|459||0|70|https://www.bevco.dk/products/patron-reposado-tequila-10426|Patrón Reposado Tequila [70 cl, vægt 1540 g] – Anker Amsterdam Spirits B. V.
+corralejo-reposado|325||0|70|https://www.bevco.dk/products/corralejo-reposado-tequila-10855|Corralejo Reposado Tequila [70 cl, vægt 1300 g] – Anker Amsterdam Spirits B. V.
+don-julio-blanco|399||0|70|https://www.bevco.dk/products/don-julio-blanco-tequila-10831|Don Julio Blanco Tequila [70 cl, vægt 1450 g] – Anker Amsterdam Spirits B. V.
+patron-anejo|499||1|70|https://www.bevco.dk/products/patron-anejo-tequila-10423|Patrón Anejo Tequila [70 cl, vægt 1580 g] – Carlsberg Danmark A/S
+casamigos-mezcal|686||1|70|https://www.bevco.dk/products/casamigos-mezcal-54135|Casamigos Mezcal [70 cl, vægt 1300 g] – Diageo Denmark A/S

@@ -32,3 +32,5 @@ dolin-dry|115||1|75|https://rombo.dk/products/dolin-vermouth-dry|Dolin Vermouth 
 luxardo-maraschino|219||1|70|https://rombo.dk/products/luxardo-maraschino-liqueur-originale|Luxardo Maraschino Liqueur Originale [70 cl, side] – Luxardo
 benedictine|265||1|70|https://rombo.dk/products/dom-benedictine|DOM Bénédictine Likør [70 cl, side] – Palais Bénédictine
 angostura-aromatic|149||1|20|https://rombo.dk/products/angostura-aromatic-bitters|Angostura Aromatic Bitters [20 cl, side] – Angostura
+fortaleza-blanco|699||1|70|https://rombo.dk/products/fortaleza-tequila-blanco|Fortaleza Tequila Blanco [70 cl, side] – Fortaleza
+corralejo-reposado|299||1|70|https://rombo.dk/products/tequila-corralejo-reposado-bla|Tequila Corralejo Reposado [70 cl, side] – Corralejo

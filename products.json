@@ -1886,6 +1886,701 @@
    }
   },
   {
+   "id": "sierra-silver",
+   "name": "Sierra Tequila Silver",
+   "brand": "Sierra",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "sierra blanco",
+    "tequila"
+   ],
+   "match": {
+    "query": "sierra tequila silver",
+    "must": [
+     "\\bsierra\\b",
+     "silver|blanco"
+    ],
+    "not": [
+     "reposado",
+     "anejo",
+     "tropical",
+     "chilli",
+     "milenario",
+     "antiguo",
+     "cafe",
+     "cream"
+    ]
+   }
+  },
+  {
+   "id": "olmeca-blanco",
+   "name": "Olmeca Tequila Blanco",
+   "brand": "Olmeca",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "olmeca silver",
+    "tequila"
+   ],
+   "match": {
+    "query": "olmeca tequila blanco",
+    "must": [
+     "olmeca",
+     "blanco|silver"
+    ],
+    "not": [
+     "altos",
+     "gold",
+     "reposado",
+     "anejo"
+    ]
+   }
+  },
+  {
+   "id": "jose-cuervo-silver",
+   "name": "Jose Cuervo Especial Silver",
+   "brand": "Jose Cuervo",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "cuervo silver",
+    "tequila"
+   ],
+   "match": {
+    "query": "jose cuervo especial silver",
+    "must": [
+     "cuervo",
+     "silver|blanco|plata"
+    ],
+    "not": [
+     "tradicional",
+     "reserva",
+     "reposado",
+     "gold",
+     "margarita",
+     "1800"
+    ]
+   }
+  },
+  {
+   "id": "el-jimador-blanco",
+   "name": "El Jimador Blanco",
+   "brand": "El Jimador",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "jimador",
+    "tequila"
+   ],
+   "match": {
+    "query": "el jimador blanco",
+    "must": [
+     "jimador",
+     "blanco|silver"
+    ],
+    "not": [
+     "reposado",
+     "anejo",
+     "new mix",
+     "paloma"
+    ]
+   }
+  },
+  {
+   "id": "el-jimador-reposado",
+   "name": "El Jimador Reposado",
+   "brand": "El Jimador",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "jimador",
+    "tequila"
+   ],
+   "match": {
+    "query": "el jimador reposado",
+    "must": [
+     "jimador",
+     "reposado"
+    ],
+    "not": [
+     "anejo",
+     "new mix",
+     "paloma"
+    ]
+   }
+  },
+  {
+   "id": "espolon-blanco",
+   "name": "Espolòn Blanco",
+   "brand": "Espolòn",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "espolon",
+    "tequila"
+   ],
+   "match": {
+    "query": "espolon blanco",
+    "must": [
+     "espolon",
+     "blanco"
+    ],
+    "not": [
+     "reposado",
+     "anejo"
+    ]
+   }
+  },
+  {
+   "id": "1800-blanco",
+   "name": "1800 Tequila Blanco",
+   "brand": "1800",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "1800 silver",
+    "tequila"
+   ],
+   "match": {
+    "query": "1800 tequila blanco",
+    "must": [
+     "\\b1800\\b",
+     "blanco|silver"
+    ],
+    "not": [
+     "reposado",
+     "milenio",
+     "coconut",
+     "coco",
+     "anejo",
+     "extra anejo",
+     "cristalino"
+    ]
+   }
+  },
+  {
+   "id": "1800-reposado",
+   "name": "1800 Tequila Reposado",
+   "brand": "1800",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "tequila"
+   ],
+   "match": {
+    "query": "1800 tequila reposado",
+    "must": [
+     "\\b1800\\b",
+     "reposado"
+    ],
+    "not": [
+     "milenio",
+     "anejo",
+     "extra anejo",
+     "cristalino"
+    ]
+   }
+  },
+  {
+   "id": "patron-reposado",
+   "name": "Patrón Reposado",
+   "brand": "Patrón",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "patron",
+    "tequila"
+   ],
+   "match": {
+    "query": "patron reposado",
+    "must": [
+     "patron",
+     "reposado"
+    ],
+    "not": [
+     "silver",
+     "el cielo",
+     "anejo",
+     "extra anejo",
+     "cristalino"
+    ]
+   }
+  },
+  {
+   "id": "patron-anejo",
+   "name": "Patrón Añejo",
+   "brand": "Patrón",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "patron",
+    "tequila"
+   ],
+   "match": {
+    "query": "patron anejo",
+    "must": [
+     "patron",
+     "anejo"
+    ],
+    "not": [
+     "extra",
+     "reposado",
+     "cristalino",
+     "silver"
+    ]
+   }
+  },
+  {
+   "id": "don-julio-blanco",
+   "name": "Don Julio Blanco",
+   "brand": "Don Julio",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "tequila"
+   ],
+   "match": {
+    "query": "don julio blanco",
+    "must": [
+     "don julio",
+     "blanco"
+    ],
+    "not": [
+     "1942",
+     "reposado",
+     "primavera",
+     "anejo",
+     "extra anejo",
+     "cristalino"
+    ]
+   }
+  },
+  {
+   "id": "don-julio-reposado",
+   "name": "Don Julio Reposado",
+   "brand": "Don Julio",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "tequila"
+   ],
+   "match": {
+    "query": "don julio reposado",
+    "must": [
+     "don julio",
+     "reposado"
+    ],
+    "not": [
+     "1942",
+     "primavera",
+     "\\b70\\b",
+     "anejo",
+     "extra anejo",
+     "cristalino"
+    ]
+   }
+  },
+  {
+   "id": "don-julio-anejo",
+   "name": "Don Julio Añejo",
+   "brand": "Don Julio",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "tequila"
+   ],
+   "match": {
+    "query": "don julio anejo",
+    "must": [
+     "don julio",
+     "anejo"
+    ],
+    "not": [
+     "1942",
+     "\\b70\\b",
+     "cristalino",
+     "extra",
+     "reposado",
+     "blanco"
+    ]
+   }
+  },
+  {
+   "id": "casamigos-blanco",
+   "name": "Casamigos Blanco",
+   "brand": "Casamigos",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "tequila"
+   ],
+   "match": {
+    "query": "casamigos blanco",
+    "must": [
+     "casamigos",
+     "blanco"
+    ],
+    "not": [
+     "mezcal",
+     "reposado",
+     "anejo",
+     "extra anejo",
+     "cristalino"
+    ]
+   }
+  },
+  {
+   "id": "casamigos-reposado",
+   "name": "Casamigos Reposado",
+   "brand": "Casamigos",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "tequila"
+   ],
+   "match": {
+    "query": "casamigos reposado",
+    "must": [
+     "casamigos",
+     "reposado"
+    ],
+    "not": [
+     "mezcal",
+     "anejo",
+     "extra anejo",
+     "cristalino"
+    ]
+   }
+  },
+  {
+   "id": "herradura-plata",
+   "name": "Herradura Plata",
+   "brand": "Herradura",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "tequila"
+   ],
+   "match": {
+    "query": "herradura plata",
+    "must": [
+     "herradura",
+     "plata|blanco|silver"
+    ],
+    "not": [
+     "reposado",
+     "ultra",
+     "legend",
+     "anejo",
+     "extra anejo",
+     "cristalino"
+    ]
+   }
+  },
+  {
+   "id": "herradura-reposado",
+   "name": "Herradura Reposado",
+   "brand": "Herradura",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "tequila"
+   ],
+   "match": {
+    "query": "herradura reposado",
+    "must": [
+     "herradura",
+     "reposado"
+    ],
+    "not": [
+     "ultra",
+     "legend",
+     "anejo",
+     "extra anejo",
+     "cristalino"
+    ]
+   }
+  },
+  {
+   "id": "cazadores-blanco",
+   "name": "Cazadores Blanco",
+   "brand": "Cazadores",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "tequila"
+   ],
+   "match": {
+    "query": "cazadores blanco",
+    "must": [
+     "cazadores",
+     "blanco"
+    ],
+    "not": [
+     "reposado",
+     "anejo",
+     "extra anejo",
+     "cristalino"
+    ]
+   }
+  },
+  {
+   "id": "cazadores-reposado",
+   "name": "Cazadores Reposado",
+   "brand": "Cazadores",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "tequila"
+   ],
+   "match": {
+    "query": "cazadores reposado",
+    "must": [
+     "cazadores",
+     "reposado"
+    ],
+    "not": [
+     "anejo",
+     "extra anejo",
+     "cristalino"
+    ]
+   }
+  },
+  {
+   "id": "corralejo-reposado",
+   "name": "Corralejo Reposado",
+   "brand": "Corralejo",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "tequila"
+   ],
+   "match": {
+    "query": "corralejo reposado",
+    "must": [
+     "corralejo",
+     "reposado"
+    ],
+    "not": [
+     "triple",
+     "anejo",
+     "extra anejo",
+     "cristalino"
+    ]
+   }
+  },
+  {
+   "id": "olmeca-altos-reposado",
+   "name": "Olmeca Altos Reposado",
+   "brand": "Olmeca Altos",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "tequila"
+   ],
+   "match": {
+    "query": "olmeca altos reposado",
+    "must": [
+     "altos",
+     "reposado"
+    ],
+    "not": [
+     "anejo",
+     "extra anejo",
+     "cristalino"
+    ]
+   }
+  },
+  {
+   "id": "fortaleza-blanco",
+   "name": "Fortaleza Blanco",
+   "brand": "Fortaleza",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "tequila"
+   ],
+   "match": {
+    "query": "fortaleza blanco",
+    "must": [
+     "fortaleza",
+     "blanco"
+    ],
+    "not": [
+     "still strength",
+     "reposado",
+     "anejo",
+     "extra anejo",
+     "cristalino"
+    ]
+   }
+  },
+  {
+   "id": "clase-azul-reposado",
+   "name": "Clase Azul Reposado",
+   "brand": "Clase Azul",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "tequila",
+    "keramikflaske"
+   ],
+   "match": {
+    "query": "clase azul reposado",
+    "must": [
+     "clase azul",
+     "reposado"
+    ],
+    "not": [
+     "mezcal",
+     "plata",
+     "gold",
+     "ultra",
+     "muertos",
+     "ahumado",
+     "anejo",
+     "extra anejo",
+     "cristalino"
+    ]
+   }
+  },
+  {
+   "id": "montelobos",
+   "name": "Montelobos Mezcal Espadín",
+   "brand": "Montelobos",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "mezcal",
+    "espadin"
+   ],
+   "match": {
+    "query": "montelobos mezcal",
+    "must": [
+     "montelobos"
+    ],
+    "not": [
+     "ensamble",
+     "tobala",
+     "pechuga",
+     "cuishe",
+     "barril",
+     "tepeztate",
+     "reposado",
+     "anejo"
+    ]
+   }
+  },
+  {
+   "id": "ilegal-joven",
+   "name": "Ilegal Mezcal Joven",
+   "brand": "Ilegal",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "mezcal"
+   ],
+   "match": {
+    "query": "ilegal mezcal joven",
+    "must": [
+     "ilegal",
+     "joven"
+    ],
+    "not": [
+     "reposado",
+     "anejo"
+    ]
+   }
+  },
+  {
+   "id": "ojo-de-tigre",
+   "name": "Ojo de Tigre Mezcal Joven",
+   "brand": "Ojo de Tigre",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "mezcal"
+   ],
+   "match": {
+    "query": "ojo de tigre mezcal",
+    "must": [
+     "ojo de tigre",
+     "joven"
+    ],
+    "not": [
+     "reposado"
+    ]
+   }
+  },
+  {
+   "id": "nucano-espadin",
+   "name": "Nucano Mezcal Espadín Joven",
+   "brand": "Nucano",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "mezcal",
+    "espadin"
+   ],
+   "match": {
+    "query": "nucano espadin",
+    "must": [
+     "nucano",
+     "espadin"
+    ],
+    "not": [
+     "anejo",
+     "reposado",
+     "tobala",
+     "cuishe",
+     "barril",
+     "arroqueno"
+    ]
+   }
+  },
+  {
+   "id": "casamigos-mezcal",
+   "name": "Casamigos Mezcal Joven",
+   "brand": "Casamigos",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "mezcal"
+   ],
+   "match": {
+    "query": "casamigos mezcal",
+    "must": [
+     "casamigos",
+     "mezcal"
+    ],
+    "not": [
+     "reposado",
+     "anejo"
+    ]
+   }
+  },
+  {
+   "id": "san-cosme",
+   "name": "San Cosme Mezcal Blanco",
+   "brand": "San Cosme",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "mezcal"
+   ],
+   "match": {
+    "query": "san cosme mezcal",
+    "must": [
+     "san cosme"
+    ],
+    "not": [
+     "reposado",
+     "anejo"
+    ]
+   }
+  },
+  {
    "id": "carpano-antica",
    "name": "Carpano Antica Formula",
    "brand": "Carpano",
@@ -3086,9 +3781,103 @@
    "size_cl": 70,
    "products": [
     "jose-cuervo",
+    "jose-cuervo-silver",
+    "sierra-silver",
+    "olmeca-blanco",
+    "el-jimador-blanco",
+    "el-jimador-reposado",
+    "espolon-blanco",
+    "espolon-reposado",
+    "1800-blanco",
+    "1800-reposado",
     "patron-silver",
+    "patron-reposado",
+    "patron-anejo",
+    "don-julio-blanco",
+    "don-julio-reposado",
+    "don-julio-anejo",
+    "casamigos-blanco",
+    "casamigos-reposado",
+    "herradura-plata",
+    "herradura-reposado",
+    "cazadores-blanco",
+    "cazadores-reposado",
+    "corralejo-reposado",
     "olmeca-altos-plata",
-    "espolon-reposado"
+    "olmeca-altos-reposado",
+    "fortaleza-blanco",
+    "clase-azul-reposado"
+   ]
+  },
+  {
+   "id": "tequila-blanco",
+   "name": "Tequila blanco",
+   "label": "Billigste tequila blanco",
+   "aliases": [
+    "blanco",
+    "silver",
+    "plata",
+    "hvid tequila",
+    "margarita"
+   ],
+   "size_cl": 70,
+   "products": [
+    "jose-cuervo-silver",
+    "sierra-silver",
+    "olmeca-blanco",
+    "el-jimador-blanco",
+    "espolon-blanco",
+    "1800-blanco",
+    "patron-silver",
+    "don-julio-blanco",
+    "casamigos-blanco",
+    "herradura-plata",
+    "cazadores-blanco",
+    "olmeca-altos-plata",
+    "fortaleza-blanco"
+   ]
+  },
+  {
+   "id": "tequila-reposado",
+   "name": "Tequila reposado",
+   "label": "Billigste tequila reposado",
+   "aliases": [
+    "reposado",
+    "lagret tequila"
+   ],
+   "size_cl": 70,
+   "products": [
+    "el-jimador-reposado",
+    "espolon-reposado",
+    "1800-reposado",
+    "patron-reposado",
+    "don-julio-reposado",
+    "casamigos-reposado",
+    "herradura-reposado",
+    "cazadores-reposado",
+    "corralejo-reposado",
+    "olmeca-altos-reposado",
+    "clase-azul-reposado"
+   ]
+  },
+  {
+   "id": "mezcal",
+   "name": "Mezcal",
+   "label": "Billigste mezcal",
+   "aliases": [
+    "mezcal",
+    "mescal",
+    "espadin"
+   ],
+   "size_cl": 70,
+   "products": [
+    "del-maguey-vida",
+    "montelobos",
+    "ilegal-joven",
+    "ojo-de-tigre",
+    "nucano-espadin",
+    "casamigos-mezcal",
+    "san-cosme"
    ]
   },
   {

@@ -47,3 +47,4 @@ noilly-prat|89||1|75|https://www.bilkatogo.dk/produkt/noilly-prat-dry/19072/|Dry
 lillet-blanc|89||1|75|https://www.bilkatogo.dk/produkt/lillet-aperitif/44429/|SKARP PRIS BILKA AVISEN Aperitif Lillet75 cl118,67/L. 89,-
 fernet-branca|159.95||1|70|https://www.bilkatogo.dk/produkt/fernet-branca-bitter/19251/|Bitter Fernet-Branca70 cl228,50/L. 159,95
 angostura-aromatic|130||1|20|https://www.bilkatogo.dk/produkt/angostura-bitter/57860/|Bitter Angostura20 cl650,00/L. 130,-
+olmeca-blanco|149||1|70|https://www.bilkatogo.dk/produkt/olmeca-olmeca-silver-35/121016/|SKARP PRIS Olmeca Silver 35% Olmeca70 cl212,86/L. 149,-
