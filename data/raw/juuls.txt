@@ -138,3 +138,5 @@ smith-cross|279||1|70|https://www.juuls.dk/rom/varekort/smith-cross-traditional-
 wray-nephew|259||1|70|https://www.juuls.dk/rom/varekort/j-wray-and-nephew-white-overproof|J Wray and Nephew White Overproof (Rom • 70CL • 63%)
 sailor-jerry|229||1|70|https://www.juuls.dk/oevrige-spiritus/varekort/sailor-jerry-spiced-rum|Sailor Jerry Spiced Rum (Spirit Drink • 70CL • 40%)
 bumbu|299||0|70|https://www.juuls.dk/oevrige-spiritus/varekort/bumbu-the-original-1|Bumbu The Original (Spirit Drink • 70CL • 40%)
+ocho-plata|319||1|50|https://www.juuls.dk/oevrige-spiritus/varekort/ocho-blanco-plata-rio-lerma|OCHO Blanco Plata Rio Lerma (• 2026 • 50CL • 40%)
+ocho-reposado|319||1|50|https://www.juuls.dk/oevrige-spiritus/varekort/ocho-reposado-capulin|OCHO Reposado Capulin (• 2025 • 50CL • 40%)

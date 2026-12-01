@@ -108,3 +108,4 @@ diplomatico-planas|299||1||https://www.whisky.dk/shop/diplomatico-planas-aged-60
 smith-cross|369||1||https://www.whisky.dk/shop/smith-cross-traditional-973p.html|Smith & Cross Traditional Jamaica Rum Hayman´s Rom 57%
 sailor-jerry|259||1||https://www.whisky.dk/shop/sailor-jerry-spiced-776p.html|Sailor Jerry Spiced Caribbean spirit drink 40%
 bumbu|449||1|70|https://www.whisky.dk/shop/bumbu-barbados-spirit-6751p.html|Bumbu Barbados Spirit Drink Rom 70 cl 40%
+ocho-plata|299||0|50|https://www.whisky.dk/shop/ocho-potrero-grande-23621p.html|OCHO Potrero Grande 100% Agave Single Estate Blanco Tequila 50 cl 40%

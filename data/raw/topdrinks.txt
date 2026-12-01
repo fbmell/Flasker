@@ -200,3 +200,6 @@ smith-cross|250||1|70|https://www.topdrinks.dk/smith-cross-traditional-jamaica-7
 wray-nephew|172||1|70|https://www.topdrinks.dk/wray-nephew-white-overproof-rum-nrf|Wray & Nephew White Overproof Rum 70cl
 sailor-jerry|142||1|70|https://www.topdrinks.dk/sailor-jerry-spiced-70cl|Sailor Jerry Spiced 70cl
 bumbu|230||1|70|https://www.topdrinks.dk/bumbu-70cl|Bumbu 70cl
+ocho-plata|250||1|50|https://www.topdrinks.dk/ocho-tequila-plata-8-0-50-liter|Ocho Tequila Plata 8 0.50 liter
+ocho-reposado|250||1|50|https://www.topdrinks.dk/ocho-reposado-0-5-liter|Ocho Reposado 0.5 liter
+ocho-anejo|505||0|70|https://www.topdrinks.dk/tequila-ocho-anejo-0-70-liter|Tequila Ocho Anejo 0.70 liter

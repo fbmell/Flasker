@@ -72,3 +72,5 @@ geranium-55|449.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/geranium-gin-5
 monkey-47|499.95||1|50|https://www.hjhansen-vin.dk/spiritus/gin/monkey-47-gin-47-50-cl|Monkey 47 Gin 47%, 50 cl
 zacapa-23|569.95||1|70|https://www.hjhansen-vin.dk/spiritus/rom/ron-zacapa-23-solera-40-70-cl|Ron zacapa 23 Solera 40%, 70 cl
 goslings|275.95||1|70|https://www.hjhansen-vin.dk/spiritus/anden-spiritus/gosling-black-seal-40-70-cl|Gosling Black Seal 40%, 70 cl
+ocho-plata|309.95||1|50|https://www.hjhansen-vin.dk/spiritus/tequila/ocho-blanco-plata-rio-lerma-tequila-40-50-cl|Ocho Blanco Plata Rio Lerma Tequila 40%, 50 cl
+ocho-reposado|339.95||1|50|https://www.hjhansen-vin.dk/spiritus/tequila/ocho-reposado-capulin-tequila-40-50-cl-1|Ocho Reposado Capulin Tequila 40%, 50 cl

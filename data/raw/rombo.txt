@@ -64,3 +64,5 @@ barcelo-imperial|1149||1|70|https://rombo.dk/products/barcelo-imperial-40-aniver
 doorlys-xo|325||1|70|https://rombo.dk/products/doorlys-xo-fine-old-rum|Doorly's XO Fine Old Barbados Rum [70 cl, side] – Doorly's
 goslings|225||1|70|https://rombo.dk/products/goslings-black-seal-80-proof-rum|Gosling's Black Seal Rom [70 cl, side] – Gosling's
 smith-cross|275||1|70|https://rombo.dk/products/smith-cross-traditional-jamaica-rum|Smith & Cross Traditional Jamaica Rum [70 cl, side] – Smith & Cross
+ocho-plata|299||1|50|https://rombo.dk/products/tequila-ocho-blanco-plata|OCHO Tequila Blanco Plata [50 cl, side] – OCHO
+ocho-reposado|299||1|50|https://rombo.dk/products/ocho-tequila-reposado|OCHO Tequila Reposado [50 cl, side] – OCHO

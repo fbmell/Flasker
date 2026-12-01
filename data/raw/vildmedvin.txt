@@ -76,3 +76,4 @@ goslings|269||0|70|https://www.vildmedvin.dk/goslings-black-seal-rum|Goslings Bl
 diplomatico-planas|249||0|70|https://www.vildmedvin.dk/diplomatico-planas-blanco-47-70-cl|Diplomatico, Planas Blanco 47% 70 cl. [70 cl]
 smith-cross|279||1|70|https://www.vildmedvin.dk/smith-cross-traditional-jamaica-rum-57-70-cl|Smith & Cross Traditional Jamaica Rum 57% 70 cl. [70 cl]
 bumbu|325||0|70|https://www.vildmedvin.dk/bumbu-original-35-70-cl|Bumbu Original 40% 70 cl. [70 cl]
+ocho-plata|299||0|50|https://www.vildmedvin.dk/ocho-blanco-tequila|OCHO Blanco Tequila [50 cl]
