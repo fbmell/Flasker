@@ -13,6 +13,8 @@ window.flaskerMatch = function (name, sizeCl) { if (/(^|[^\d.,])0[.,]?0?\s?%|alk
 window.flaskerQueries = r => [...new Set([r[1], r[5]])].filter(q => { window.__flQ = window.__flQ || new Set(); if (window.__flQ.has(q)) return false; window.__flQ.add(q); return true; });
 // fetch med pause og nye forsøg, hvis butikken svarer 429 (for mange forespørgsler).
 window.flaskerFetch = async function (u, opt) { for (let i = 0; i < 5; i++) { const r = await fetch(u, opt); if (r.status !== 429) return r; await new Promise(ok => setTimeout(ok, 1500 * (i + 1))); } return fetch(u, opt); };
+// JSON med nye forsøg: hvis svaret ikke kan læses (fx en midlertidig fejlside), ventes der og prøves igen.
+window.flaskerJSON = async function (u, opt) { for (let i = 0; i < 4; i++) { try { const r = await flaskerFetch(u, opt); return JSON.parse((await r.text()).trim()); } catch (e) { await new Promise(ok => setTimeout(ok, 2000 * (i + 1))); } } throw new Error('JSON fejlede: ' + u); };
 window.flaskerAdd = function (res, id, c) { (res[id] = res[id] || []).push(c); };
 // Én linje pr. kandidat: id|enhedspris|trin(antal:stykpris;...)|lager(1/0)|størrelse|url|navn
 window.flaskerCompact = function (res) { const lines = []; for (const id of Object.keys(res)) { const seen = new Set(); res[id].sort((a, b) => a.p - b.p).forEach(c => { const k = c.u + c.p; if (seen.has(k)) return; seen.add(k); lines.push([id, c.p, (c.t || []).map(x => x[0] + ':' + x[1]).join(';'), c.s ? 1 : 0, c.z == null ? '' : c.z, c.u, c.n].join('|')); }); } return lines.join('\n') || '(ingen)'; };
@@ -25,7 +27,7 @@ window.flaskerRun = async function () {
   const res = {};
   for (const r of RULES) for (const q of flaskerQueries(r)) {
     const u = '/Default.aspx?Search=' + encodeURIComponent(q) + '&ID=6301&DefaultSortValues=SpBottleSizePriority,SpCalculatedPrice&DefaultSortDirections=ASC,ASC&DoNotShowVariantsAsSingleProducts=True&feed=true&redirect=false&HideDefaultFacets=True&feedtype=productListOnly&PageSize=48';
-    let j; try { j = JSON.parse((await (await fetch(u)).text()).trim()); } catch (e) { continue; }
+    let j; try { j = await flaskerJSON(u); } catch (e) { continue; }
     for (const c of (j[0] && j[0].ProductsContainer) || []) for (const p of c.Product || []) {
       let g = {}; try { g = JSON.parse(p.googleImpression || '{}'); } catch (e) { }
       const z = g.bottleSize ? +g.bottleSize : flaskerSize(p.quantityDescription || '');

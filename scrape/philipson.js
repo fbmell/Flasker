@@ -5,7 +5,7 @@ window.flaskerRun = async function () {
   const res = {};
   for (const r of RULES) for (const q of flaskerQueries(r)) {
     const u = '/Default.aspx?Search=' + encodeURIComponent(q) + '&ID=6301&DefaultSortValues=SpBottleSizePriority,SpCalculatedPrice&DefaultSortDirections=ASC,ASC&DoNotShowVariantsAsSingleProducts=True&feed=true&redirect=false&HideDefaultFacets=True&feedtype=productListOnly&PageSize=48';
-    let j; try { j = JSON.parse((await (await fetch(u)).text()).trim()); } catch (e) { continue; }
+    let j; try { j = await flaskerJSON(u); } catch (e) { continue; }
     for (const c of (j[0] && j[0].ProductsContainer) || []) for (const p of c.Product || []) {
       let g = {}; try { g = JSON.parse(p.googleImpression || '{}'); } catch (e) { }
       const z = g.bottleSize ? +g.bottleSize : flaskerSize(p.quantityDescription || '');
