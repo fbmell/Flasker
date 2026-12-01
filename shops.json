@@ -190,10 +190,10 @@
    "url": "https://rombo.dk",
    "type": "Rom-specialist",
    "fee": 79,
-   "free_from": 800,
+   "free_from": 750,
    "extra_fees": 0,
    "min_order": null,
-   "delivery_note": "Hjemmelevering (GLS/PostNord) 79 kr.; gratis fra ca. 800 kr. (afprøvet i kurven: 79 kr. ved 745 kr., gratis ved 894 kr.)."
+   "delivery_note": "Hjemmelevering (GLS/PostNord) 79 kr.; gratis fra 750 kr. (afprøvet i kurven 1/12-2026: 79 kr. ved 749 kr., gratis ved 750 kr.). Gratis levering til udleveringssted allerede fra 600 kr."
   },
   {
    "id": "romdeluxe",
@@ -201,10 +201,10 @@
    "url": "https://romdeluxe.dk",
    "type": "Rom-specialist",
    "fee": 59,
-   "free_from": 795,
+   "free_from": null,
    "extra_fees": 0,
    "min_order": null,
-   "delivery_note": "PostNord med omdeling 59 kr.; fri fragt over 795 kr."
+   "delivery_note": "PostNord med omdeling 59 kr. uanset beløb. Den fri fragt over 795 kr. gælder kun levering til pakkeshop/døgnpost (afprøvet i kurven 1/12-2026 ved 728, 837 og 1.674 kr.)."
   }
  ],
  "excluded": [

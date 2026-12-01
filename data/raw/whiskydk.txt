@@ -1,25 +1,34 @@
-jw-red|229||1|70|https://www.whisky.dk/shop/johnnie-walker-red-1396p.html|Johnnie Walker Red Label Blended Whisky 70 cl 40%
-jw-black|449||1|70|https://www.whisky.dk/shop/johnnie-walker-black-411p.html|Johnnie Walker Black Label 12 år Blended Scotch Whisky 70 cl 40%
 highland-park-12|399||0|70|https://www.whisky.dk/shop/highland-park-12-21742p.html|Highland Park 12 år (2024 Re-design) Single Orkney Malt Whisky 70 cl 40%
+gordons|699||1|70|https://www.whisky.dk/shop/gordons-dry-gin-22455p.html|Gordons Dry Gin 70 cl 40% Vintage Flaske #8
+baileys|199||1|70|https://www.whisky.dk/shop/baileys-irish-cream-1887p.html|Baileys Irish Cream Whiskylikør Liqueur 70cl 17%
+wild-turkey-101|339||1||https://www.whisky.dk/shop/wild-turkey-101-1096p.html|Wild Turkey 101 proof Kentucky Straight Bourbon Whiskey 50,5%
 bulleit-rye|399||1|70|https://www.whisky.dk/shop/bulleit-95-rye-2506p.html|Bulleit 95 Rye Small Batch American Whiskey 70 cl 45%
 bulleit|349||1|70|https://www.whisky.dk/shop/bulleit-bourbon-kentucky-821p.html|Bulleit Bourbon Kentucky Straight Bourbon Whiskey 70 cl 45%
-tanqueray|239||1|70|https://www.whisky.dk/shop/tanqueray-premium-london-3806p.html|Tanqueray Premium London Dry Gin England 70 cl 43,1%
-captain-morgan|149||1|70|https://www.whisky.dk/shop/captain-morgan-original-1388p.html|Captain Morgan Original Spiced Spirit Drink Rom 70 cl 35%
-diplomatico|349||1|70|https://www.whisky.dk/shop/diplomatico-reserva-exclusiva-8682p.html|Diplomatico Reserva Exclusiva Venezuela Rom 70 cl 40%
-aalborg-jubilaeum|199||1|70|https://www.whisky.dk/shop/aalborg-jubilaeums-dansk-10730p.html|Aalborg Jubilæums Dansk Akvavit 70 cl 40%
-aalborg-taffel|199||1|70|https://www.whisky.dk/shop/aalborg-taffel-dansk-10691p.html|Aalborg Taffel Dansk Akvavit 70 cl 41%
-campari|229||1|70|https://www.whisky.dk/shop/campari-bitter-italien-7092p.html|Campari Bitter Italien 70 cl 25%
-jose-cuervo|249||1|70|https://www.whisky.dk/shop/jose-cuervo-especial-7983p.html|Jose Cuervo Especial Gold Tequila Mexico 70 cl 38%
 stauning-rye|499||1|70|https://www.whisky.dk/shop/stauning-rye-dansk-23711p.html|Stauning Rye Dansk Rug Whisky 70 cl 48%
+pierre-ferrand-1840|499||1|70|https://www.whisky.dk/shop/pierre-ferrand-1840-12993p.html|Pierre Ferrand 1840 Formula 1er Cru de Fransk Cognac 70 cl 45%
+ferrand-dry-curacao|299||1|70|https://www.whisky.dk/shop/pierre-ferrand-dry-7562p.html|Pierre Ferrand Dry Curacao Triple Sec 70 cl 40%
+plymouth|389||1|70|https://www.whisky.dk/shop/plymouth-gin-black-3808p.html|Plymouth Gin Black Friars Distillery 70 cl 41,2%
+linie|249||1|70|https://www.whisky.dk/shop/lysholm-linie-matured-10729p.html|Lysholm Linie Matured at Sea in Sherr Casks Norsk Akvavit 70 cl 41,5%
+planteray-3-stars|229||1||https://www.whisky.dk/shop/planteray-3-stars-5193p.html|Planteray 3 Stars Original Jamaica Barbados Trinidad Rom 41,2%
+planteray-original-dark|229||1||https://www.whisky.dk/shop/planteray-original-dark-22413p.html|Planteray Original Dark Rom 40%
+planteray-oftd|369||1||https://www.whisky.dk/shop/planteray-oftd-overproof-6315p.html|Planteray OFTD Overproof Dark Rom 69%
 el-dorado-12|569||1||https://www.whisky.dk/shop/el-dorado-12-225p.html|El Dorado 12 år Guyana Rom 40%
+olmeca-altos-plata|399||0|70|https://www.whisky.dk/shop/olmeca-altos-plata-8004p.html|Olmeca Altos Plata Blanco Tequila Mexico 70 cl 38%
 del-maguey-vida|389||1|70|https://www.whisky.dk/shop/del-maguey-mezcal-11348p.html|Del Maguey Mezcal Vida Mexico Single Village Mezcal 70 cl 42%
+carpano-antica|349||1|100|https://www.whisky.dk/shop/carpano-antica-formula-21075p.html|Carpano Antica Formula Italiensk Vermouth 100 cl 16,5%
+punt-e-mes|199||1|75|https://www.whisky.dk/shop/carpano-punt-e-21076p.html|Carpano Punt e Mes Italiensk Vermouth 75 cl 16%
 dolin-dry|159||1||https://www.whisky.dk/shop/dolin-vermouth-dry-7105p.html|Dolin Vermouth Dry Frankrig 16%
 dolin-blanc|159||1|75|https://www.whisky.dk/shop/dolin-french-blanc-7107p.html|Dolin French Blanc Vermouth 75 cl 16%
 dolin-rouge|159||0||https://www.whisky.dk/shop/dolin-vermouth-rouge-7106p.html|Dolin Vermouth Rouge Rød Vermouth Frankrig 16%
+noilly-prat|199||1||https://www.whisky.dk/shop/noilly-prat-vermouth-7360p.html|Noilly Prat Vermouth Dry Frankrig 18%
+cocchi-americano|299||1|75|https://www.whisky.dk/shop/cocchi-americano-bianco-19083p.html|Cocchi Americano Bianco Vermouth 75 cl 16,5%
+lillet-blanc|249||1||https://www.whisky.dk/shop/lillet-blanc-vermouth-7860p.html|Lillet Blanc Vermouth Frankrig Lillet Freres 17%
 belsazar-red|299||1||https://www.whisky.dk/shop/belsazar-vermouth-red-7104p.html|Belsazar Vermouth Red Tyskland 18%
 belsazar-dry|249||1||https://www.whisky.dk/shop/belsazar-vermouth-dry-7102p.html|Belsazar Vermouth Dry Tyskland 19%
 benedictine|299||1|70|https://www.whisky.dk/shop/dom-benedictine-fransk-21931p.html|DOM Benedictine Fransk Likør 70 cl 40%
 st-germain|329||1|70|https://www.whisky.dk/shop/st-germain-elderflower-7330p.html|St Germain Elderflower Likør 70 cl 20%
+jw-red|229||1|70|https://www.whisky.dk/shop/johnnie-walker-red-1396p.html|Johnnie Walker Red Label Blended Whisky 70 cl 40% [produktside]
+jw-black|449||1|70|https://www.whisky.dk/shop/johnnie-walker-black-411p.html|Johnnie Walker Black Label 12 år Blended Scotch Whisky 70 cl 40% [produktside]
 famous-grouse|179||1||https://www.whisky.dk/shop/famous-grouse-blended-817p.html|Famous Grouse Blended Whisky 40% [produktside]
 ballantines|199||1|70|https://www.whisky.dk/shop/ballantines-finest-blended-10082p.html|Ballantines Finest Blended Scotch Whisky 70 cl 40% [produktside]
 monkey-shoulder|359.1||1|70|https://www.whisky.dk/shop/monkey-shoulder-blended-666p.html|Monkey Shoulder Blended Malt Scotch Whisky 70 cl 40% [produktside]
@@ -31,22 +40,17 @@ ardbeg-10|499||1|70|https://www.whisky.dk/shop/ardbeg-ten-10-3419p.html|Ardbeg T
 jameson|299||1||https://www.whisky.dk/shop/jameson-triple-distilled-845p.html|Jameson Triple Distilled Blended Irish Whiskey 40% [produktside]
 jim-beam|229||1|70|https://www.whisky.dk/shop/jim-beam-white-840p.html|Jim Beam White Kentucky Straight Bourbon Whiskey 70 cl 40% [produktside]
 buffalo-trace|299||0||https://www.whisky.dk/shop/buffalo-trace-kentucky-214p.html|Buffalo Trace Kentucky Straight Bourbon Whiskey 40% [produktside]
+tanqueray|239||1|70|https://www.whisky.dk/shop/tanqueray-premium-london-3806p.html|Tanqueray Premium London Dry Gin England 70 cl 43,1% [produktside]
 hendricks|399||1|70|https://www.whisky.dk/shop/hendricks-small-batch-3793p.html|Hendricks Small Batch Scottish Premium Gin 70 cl 41,4% [produktside]
+captain-morgan|149||1|70|https://www.whisky.dk/shop/captain-morgan-original-1388p.html|Captain Morgan Original Spiced Spirit Drink Rom 70 cl 35% [produktside]
 havana-3|229||1||https://www.whisky.dk/shop/havana-club-anejo-635p.html|Havana Club Anejo 3 år Anos El Ron de Cuba Rom 37,5% [produktside]
 havana-7|399||1||https://www.whisky.dk/shop/havana-club-7-767p.html|Havana Club 7 år El ron de Cuba Rom 40% [produktside]
+diplomatico|349||1|70|https://www.whisky.dk/shop/diplomatico-reserva-exclusiva-8682p.html|Diplomatico Reserva Exclusiva Venezuela Rom 70 cl 40% [produktside]
 grey-goose|499||0|70|https://www.whisky.dk/shop/grey-goose-french-3093p.html|Grey Goose French Ultra Premium Vodka 70 cl 40% [produktside]
+aalborg-taffel|199||1|70|https://www.whisky.dk/shop/aalborg-taffel-dansk-10691p.html|Aalborg Taffel Dansk Akvavit 70 cl 41% [produktside]
+aalborg-jubilaeum|199||1|70|https://www.whisky.dk/shop/aalborg-jubilaeums-dansk-10730p.html|Aalborg Jubilæums Dansk Akvavit 70 cl 40% [produktside]
 disaronno|199||1|70|https://www.whisky.dk/shop/disaronno-amaretto-sirup-8127p.html|Disaronno Amaretto Sirup Likør 70 cl 28% [produktside]
+campari|229||1|70|https://www.whisky.dk/shop/campari-bitter-italien-7092p.html|Campari Bitter Italien 70 cl 25% [produktside]
 hennessy-vs|499||1|70|https://www.whisky.dk/shop/hennessy-vs-fransk-7717p.html|Hennessy VS Fransk Cognac 70 cl 40% [produktside]
+jose-cuervo|249||1|70|https://www.whisky.dk/shop/jose-cuervo-especial-7983p.html|Jose Cuervo Especial Gold Tequila Mexico 70 cl 38% [produktside]
 patron-silver|699||1|70|https://www.whisky.dk/shop/patron-silver-tequila-10055p.html|Patron Silver Tequila Mexico 70 cl 40% [produktside]
-baileys|199||1|70|https://www.whisky.dk/shop/baileys-irish-cream-1887p.html|Baileys Irish Cream Whiskylikør Liqueur 70cl 17%|2026-11-30
-wild-turkey-101|339||1||https://www.whisky.dk/shop/wild-turkey-101-1096p.html|Wild Turkey 101 proof Kentucky Straight Bourbon Whiskey 50,5%|2026-11-30
-ferrand-dry-curacao|299||1|70|https://www.whisky.dk/shop/pierre-ferrand-dry-7562p.html|Pierre Ferrand Dry Curacao Triple Sec 70 cl 40%|2026-11-30
-ferrand-dry-curacao|349||1|70|https://www.whisky.dk/shop/pierre-ferrand-dry-23340p.html|Pierre Ferrand Dry Curacao Tropical Fransk Likør 70 cl 40%|2026-11-30
-pierre-ferrand-1840|499||1|70|https://www.whisky.dk/shop/pierre-ferrand-1840-12993p.html|Pierre Ferrand 1840 Formula 1er Cru de Fransk Cognac 70 cl 45%|2026-11-30
-plymouth|389||1|70|https://www.whisky.dk/shop/plymouth-gin-black-3808p.html|Plymouth Gin Black Friars Distillery 70 cl 41,2%|2026-11-30
-linie|249||1|70|https://www.whisky.dk/shop/lysholm-linie-matured-10729p.html|Lysholm Linie Matured at Sea in Sherr Casks Norsk Akvavit 70 cl 41,5%|2026-11-30
-planteray-original-dark|229||1||https://www.whisky.dk/shop/planteray-original-dark-22413p.html|Planteray Original Dark Rom 40%|2026-11-30
-planteray-oftd|369||1||https://www.whisky.dk/shop/planteray-oftd-overproof-6315p.html|Planteray OFTD Overproof Dark Rom 69%|2026-11-30
-planteray-3-stars|229||1||https://www.whisky.dk/shop/planteray-3-stars-5193p.html|Planteray 3 Stars Original Jamaica Barbados Trinidad Rom 41,2%|2026-11-30
-olmeca-altos-plata|399||0|70|https://www.whisky.dk/shop/olmeca-altos-plata-8004p.html|Olmeca Altos Plata Blanco Tequila Mexico 70 cl 38%|2026-11-30
-carpano-antica|349||1|100|https://www.whisky.dk/shop/carpano-antica-formula-21075p.html|Carpano Antica Formula Italiensk Vermouth 100 cl 16,5%|2026-11-30

@@ -87,7 +87,7 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/aalborg-jubilaeums-dansk-10730p.html",
-   "name": "Aalborg Jubilæums Dansk Akvavit 70 cl 40%",
+   "name": "Aalborg Jubilæums Dansk Akvavit 70 cl 40% [produktside]",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -191,7 +191,7 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/aalborg-taffel-dansk-10691p.html",
-   "name": "Aalborg Taffel Dansk Akvavit 70 cl 41%",
+   "name": "Aalborg Taffel Dansk Akvavit 70 cl 41% [produktside]",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -1055,7 +1055,7 @@
    "url": "https://www.whisky.dk/shop/baileys-irish-cream-1887p.html",
    "name": "Baileys Irish Cream Whiskylikør Liqueur 70cl 17%",
    "size_cl": 70,
-   "fetched": "2026-11-30"
+   "fetched": "2026-12-01"
   },
   {
    "shop": "bevco",
@@ -2026,7 +2026,7 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/campari-bitter-italien-7092p.html",
-   "name": "Campari Bitter Italien 70 cl 25%",
+   "name": "Campari Bitter Italien 70 cl 25% [produktside]",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -2136,7 +2136,7 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/captain-morgan-original-1388p.html",
-   "name": "Captain Morgan Original Spiced Spirit Drink Rom 70 cl 35%",
+   "name": "Captain Morgan Original Spiced Spirit Drink Rom 70 cl 35% [produktside]",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -2182,7 +2182,7 @@
    "url": "https://www.whisky.dk/shop/carpano-antica-formula-21075p.html",
    "name": "Carpano Antica Formula Italiensk Vermouth 100 cl 16,5%",
    "size_cl": 100,
-   "fetched": "2026-11-30"
+   "fetched": "2026-12-01"
   },
   {
    "shop": "barlife",
@@ -2456,6 +2456,17 @@
    "in_stock": true,
    "url": "https://www.vildmedvin.dk/cocchi-americano-bianco",
    "name": "Cocchi Americano Bianco [75 cl]",
+   "size_cl": 75,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "cocchi-americano",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/cocchi-americano-bianco-19083p.html",
+   "name": "Cocchi Americano Bianco Vermouth 75 cl 16,5%",
    "size_cl": 75,
    "fetched": "2026-12-01"
   },
@@ -2944,7 +2955,7 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/diplomatico-reserva-exclusiva-8682p.html",
-   "name": "Diplomatico Reserva Exclusiva Venezuela Rom 70 cl 40%",
+   "name": "Diplomatico Reserva Exclusiva Venezuela Rom 70 cl 40% [produktside]",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -3776,7 +3787,7 @@
    "url": "https://www.whisky.dk/shop/pierre-ferrand-dry-7562p.html",
    "name": "Pierre Ferrand Dry Curacao Triple Sec 70 cl 40%",
    "size_cl": 70,
-   "fetched": "2026-11-30"
+   "fetched": "2026-12-01"
   },
   {
    "shop": "bevco",
@@ -5404,7 +5415,7 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/jose-cuervo-especial-7983p.html",
-   "name": "Jose Cuervo Especial Gold Tequila Mexico 70 cl 38%",
+   "name": "Jose Cuervo Especial Gold Tequila Mexico 70 cl 38% [produktside]",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -5481,7 +5492,7 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/johnnie-walker-black-411p.html",
-   "name": "Johnnie Walker Black Label 12 år Blended Scotch Whisky 70 cl 40%",
+   "name": "Johnnie Walker Black Label 12 år Blended Scotch Whisky 70 cl 40% [produktside]",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -5558,7 +5569,7 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/johnnie-walker-red-1396p.html",
-   "name": "Johnnie Walker Red Label Blended Whisky 70 cl 40%",
+   "name": "Johnnie Walker Red Label Blended Whisky 70 cl 40% [produktside]",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -6172,6 +6183,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "whiskydk",
+   "product": "lillet-blanc",
+   "price": 249,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/lillet-blanc-vermouth-7860p.html",
+   "name": "Lillet Blanc Vermouth Frankrig Lillet Freres 17%",
+   "size_cl": 75,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "barlife",
    "product": "linie",
    "price": 209,
@@ -6273,7 +6295,7 @@
    "url": "https://www.whisky.dk/shop/lysholm-linie-matured-10729p.html",
    "name": "Lysholm Linie Matured at Sea in Sherr Casks Norsk Akvavit 70 cl 41,5%",
    "size_cl": 70,
-   "fetched": "2026-11-30"
+   "fetched": "2026-12-01"
   },
   {
    "shop": "barlife",
@@ -6985,6 +7007,17 @@
    "fetched": "2026-12-01"
   },
   {
+   "shop": "whiskydk",
+   "product": "noilly-prat",
+   "price": 199,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/noilly-prat-vermouth-7360p.html",
+   "name": "Noilly Prat Vermouth Dry Frankrig 18%",
+   "size_cl": 75,
+   "fetched": "2026-12-01"
+  },
+  {
    "shop": "topdrinks",
    "product": "noilly-prat-rouge",
    "price": 125,
@@ -7070,7 +7103,7 @@
    "url": "https://www.whisky.dk/shop/olmeca-altos-plata-8004p.html",
    "name": "Olmeca Altos Plata Blanco Tequila Mexico 70 cl 38%",
    "size_cl": 70,
-   "fetched": "2026-11-30"
+   "fetched": "2026-12-01"
   },
   {
    "shop": "barlife",
@@ -7323,7 +7356,7 @@
    "url": "https://www.whisky.dk/shop/pierre-ferrand-1840-12993p.html",
    "name": "Pierre Ferrand 1840 Formula 1er Cru de Fransk Cognac 70 cl 45%",
    "size_cl": 70,
-   "fetched": "2026-11-30"
+   "fetched": "2026-12-01"
   },
   {
    "shop": "barlife",
@@ -7405,7 +7438,7 @@
    "url": "https://www.whisky.dk/shop/planteray-3-stars-5193p.html",
    "name": "Planteray 3 Stars Original Jamaica Barbados Trinidad Rom 41,2%",
    "size_cl": 70,
-   "fetched": "2026-11-30"
+   "fetched": "2026-12-01"
   },
   {
    "shop": "barlife",
@@ -7482,7 +7515,7 @@
    "url": "https://www.whisky.dk/shop/planteray-oftd-overproof-6315p.html",
    "name": "Planteray OFTD Overproof Dark Rom 69%",
    "size_cl": 70,
-   "fetched": "2026-11-30"
+   "fetched": "2026-12-01"
   },
   {
    "shop": "barlife",
@@ -7570,7 +7603,7 @@
    "url": "https://www.whisky.dk/shop/planteray-original-dark-22413p.html",
    "name": "Planteray Original Dark Rom 40%",
    "size_cl": 70,
-   "fetched": "2026-11-30"
+   "fetched": "2026-12-01"
   },
   {
    "shop": "barlife",
@@ -7647,7 +7680,7 @@
    "url": "https://www.whisky.dk/shop/plymouth-gin-black-3808p.html",
    "name": "Plymouth Gin Black Friars Distillery 70 cl 41,2%",
    "size_cl": 70,
-   "fetched": "2026-11-30"
+   "fetched": "2026-12-01"
   },
   {
    "shop": "barlife",
@@ -7701,6 +7734,17 @@
    "in_stock": true,
    "url": "https://www.topdrinks.dk/punt-e-mes-75cl",
    "name": "Punt E Mes 75cl",
+   "size_cl": 75,
+   "fetched": "2026-12-01"
+  },
+  {
+   "shop": "whiskydk",
+   "product": "punt-e-mes",
+   "price": 199,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whisky.dk/shop/carpano-punt-e-21076p.html",
+   "name": "Carpano Punt e Mes Italiensk Vermouth 75 cl 16%",
    "size_cl": 75,
    "fetched": "2026-12-01"
   },
@@ -8282,7 +8326,7 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/tanqueray-premium-london-3806p.html",
-   "name": "Tanqueray Premium London Dry Gin England 70 cl 43,1%",
+   "name": "Tanqueray Premium London Dry Gin England 70 cl 43,1% [produktside]",
    "size_cl": 70,
    "fetched": "2026-12-01"
   },
@@ -8465,7 +8509,7 @@
    "url": "https://www.whisky.dk/shop/wild-turkey-101-1096p.html",
    "name": "Wild Turkey 101 proof Kentucky Straight Bourbon Whiskey 50,5%",
    "size_cl": 70,
-   "fetched": "2026-11-30"
+   "fetched": "2026-12-01"
   },
   {
    "shop": "barlife",

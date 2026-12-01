@@ -75,8 +75,8 @@ Fragtregler står i `shops.json` (beløb, trin efter varebeløb, gratis-grænse,
 - VildMedVin: privatlevering 59 kr.; gratis over 599 kr.
 - Uhrskov Vine: privatadresse 79 kr.; gratis over 599 kr.
 - Whiskystack: gratis hjemmelevering på alle ordrer.
-- Rombo: hjemmelevering 79 kr.; gratis fra ca. 800 kr. (79 kr. ved 745 kr., gratis ved 894 kr. i kurven).
-- Romdeluxe: PostNord med omdeling 59 kr.; fri fragt over 795 kr.
+- Rombo: hjemmelevering 79 kr.; gratis fra 750 kr. (afprøvet i kurven: 79 kr. ved 749 kr., gratis ved 750 kr.).
+- Romdeluxe: PostNord med omdeling 59 kr. uanset beløb; fri fragt over 795 kr. gælder kun pakkeshop/døgnpost (afprøvet i kurven).
 
 ## Produktlisten
 
