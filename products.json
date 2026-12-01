@@ -1503,6 +1503,302 @@
    }
   },
   {
+   "id": "four-roses",
+   "name": "Four Roses Bourbon",
+   "brand": "Four Roses",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "four roses",
+    "bourbon"
+   ],
+   "match": {
+    "query": "four roses bourbon",
+    "must": [
+     "four roses"
+    ],
+    "not": [
+     "small batch",
+     "single barrel",
+     "select",
+     "limited",
+     "\\b(10|12)\\b"
+    ]
+   }
+  },
+  {
+   "id": "four-roses-small-batch",
+   "name": "Four Roses Small Batch",
+   "brand": "Four Roses",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "four roses small batch",
+    "bourbon"
+   ],
+   "match": {
+    "query": "four roses small batch",
+    "must": [
+     "four roses",
+     "small batch"
+    ],
+    "not": [
+     "select",
+     "limited",
+     "barrel strength"
+    ]
+   }
+  },
+  {
+   "id": "makers-46",
+   "name": "Maker's Mark 46",
+   "brand": "Maker's Mark",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "makers 46",
+    "bourbon"
+   ],
+   "match": {
+    "query": "makers mark 46",
+    "must": [
+     "makers mark",
+     "\\b46\\b"
+    ],
+    "not": [
+     "cask strength",
+     "private",
+     "wood finish"
+    ]
+   }
+  },
+  {
+   "id": "woodford-double-oaked",
+   "name": "Woodford Reserve Double Oaked",
+   "brand": "Woodford Reserve",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "woodford double",
+    "bourbon"
+   ],
+   "match": {
+    "query": "woodford reserve double oaked",
+    "must": [
+     "woodford",
+     "double oak"
+    ],
+    "not": [
+     "rye",
+     "malt",
+     "wheat",
+     "master",
+     "\\bdistillery\\b"
+    ]
+   }
+  },
+  {
+   "id": "eagle-rare-10",
+   "name": "Eagle Rare 10 år",
+   "brand": "Eagle Rare",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "eagle rare",
+    "bourbon"
+   ],
+   "match": {
+    "query": "eagle rare 10",
+    "must": [
+     "eagle rare"
+    ],
+    "not": [
+     "\\b17\\b",
+     "single barrel select"
+    ]
+   }
+  },
+  {
+   "id": "elijah-craig",
+   "name": "Elijah Craig Small Batch",
+   "brand": "Elijah Craig",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "elijah craig",
+    "bourbon"
+   ],
+   "match": {
+    "query": "elijah craig small batch",
+    "must": [
+     "elijah craig"
+    ],
+    "not": [
+     "barrel proof",
+     "toasted",
+     "rye",
+     "\\b(18|23)\\b",
+     "single barrel",
+     "bottled in bond"
+    ]
+   }
+  },
+  {
+   "id": "knob-creek-9",
+   "name": "Knob Creek 9 år Small Batch",
+   "brand": "Knob Creek",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "knob creek",
+    "bourbon"
+   ],
+   "match": {
+    "query": "knob creek bourbon",
+    "must": [
+     "knob creek"
+    ],
+    "not": [
+     "rye",
+     "single barrel",
+     "\\b(12|15|18)\\b",
+     "maple",
+     "smoked"
+    ]
+   }
+  },
+  {
+   "id": "jim-beam-black",
+   "name": "Jim Beam Black Extra-Aged",
+   "brand": "Jim Beam",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "jim beam black",
+    "bourbon"
+   ],
+   "match": {
+    "query": "jim beam black",
+    "must": [
+     "jim beam",
+     "black"
+    ],
+    "not": [
+     "cherry",
+     "rye",
+     "double oak",
+     "honey",
+     "apple",
+     "\\b12\\b"
+    ]
+   }
+  },
+  {
+   "id": "wild-turkey-81",
+   "name": "Wild Turkey 81 Bourbon",
+   "brand": "Wild Turkey",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "wild turkey",
+    "bourbon"
+   ],
+   "match": {
+    "query": "wild turkey bourbon",
+    "must": [
+     "wild turkey"
+    ],
+    "not": [
+     "\\b101\\b",
+     "rye",
+     "rare breed",
+     "kentucky spirit",
+     "longbranch",
+     "honey",
+     "master",
+     "russell",
+     "generations",
+     "\\b(8|12|13|17)\\b",
+     "single barrel"
+    ]
+   }
+  },
+  {
+   "id": "michters-bourbon",
+   "name": "Michter's US*1 Small Batch Bourbon",
+   "brand": "Michter's",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "michters",
+    "bourbon"
+   ],
+   "match": {
+    "query": "michter bourbon",
+    "must": [
+     "michter",
+     "bourbon"
+    ],
+    "not": [
+     "rye",
+     "\\b(10|20|25)\\b",
+     "toasted",
+     "sour mash",
+     "american whiskey",
+     "barrel strength",
+     "single barrel"
+    ]
+   }
+  },
+  {
+   "id": "russells-10",
+   "name": "Russell's Reserve 10 år Bourbon",
+   "brand": "Russell's Reserve",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "russells reserve",
+    "bourbon"
+   ],
+   "match": {
+    "query": "russell reserve 10",
+    "must": [
+     "russell",
+     "\\b10\\b"
+    ],
+    "not": [
+     "rye",
+     "single barrel",
+     "\\b13\\b"
+    ]
+   }
+  },
+  {
+   "id": "blantons",
+   "name": "Blanton's Original Single Barrel",
+   "brand": "Blanton's",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "blantons",
+    "bourbon"
+   ],
+   "match": {
+    "query": "blanton bourbon",
+    "must": [
+     "blanton"
+    ],
+    "not": [
+     "gold",
+     "straight from",
+     "special reserve",
+     "sfthb",
+     "black",
+     "takara"
+    ]
+   }
+  },
+  {
    "id": "bulleit-rye",
    "name": "Bulleit 95 Rye",
    "brand": "Bulleit",
@@ -1569,6 +1865,187 @@
      "sirup",
      "\\bhost\\b",
      "clasico"
+    ]
+   }
+  },
+  {
+   "id": "rittenhouse-rye",
+   "name": "Rittenhouse Rye Bottled in Bond",
+   "brand": "Rittenhouse",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "rittenhouse",
+    "rye whiskey"
+   ],
+   "match": {
+    "query": "rittenhouse rye",
+    "must": [
+     "rittenhouse"
+    ],
+    "not": []
+   }
+  },
+  {
+   "id": "sazerac-rye",
+   "name": "Sazerac Rye",
+   "brand": "Sazerac",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "sazerac",
+    "rye whiskey"
+   ],
+   "match": {
+    "query": "sazerac rye",
+    "must": [
+     "sazerac",
+     "\\brye\\b"
+    ],
+    "not": [
+     "\\b18\\b",
+     "thomas",
+     "single barrel"
+    ]
+   }
+  },
+  {
+   "id": "michters-rye",
+   "name": "Michter's US*1 Single Barrel Rye",
+   "brand": "Michter's",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "michters rye",
+    "rye whiskey"
+   ],
+   "match": {
+    "query": "michter rye",
+    "must": [
+     "michter",
+     "\\brye\\b"
+    ],
+    "not": [
+     "\\b10\\b",
+     "toasted",
+     "barrel strength"
+    ]
+   }
+  },
+  {
+   "id": "woodford-rye",
+   "name": "Woodford Reserve Rye",
+   "brand": "Woodford Reserve",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "woodford rye",
+    "rye whiskey"
+   ],
+   "match": {
+    "query": "woodford reserve rye",
+    "must": [
+     "woodford",
+     "\\brye\\b"
+    ],
+    "not": [
+     "malt",
+     "double",
+     "wheat",
+     "master"
+    ]
+   }
+  },
+  {
+   "id": "knob-creek-rye",
+   "name": "Knob Creek Rye",
+   "brand": "Knob Creek",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "knob creek rye",
+    "rye whiskey"
+   ],
+   "match": {
+    "query": "knob creek rye",
+    "must": [
+     "knob creek",
+     "\\brye\\b"
+    ],
+    "not": [
+     "single barrel",
+     "\\b(7|10)\\b",
+     "maple",
+     "smoked"
+    ]
+   }
+  },
+  {
+   "id": "wild-turkey-rye",
+   "name": "Wild Turkey Rye",
+   "brand": "Wild Turkey",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "wild turkey rye",
+    "rye whiskey"
+   ],
+   "match": {
+    "query": "wild turkey rye",
+    "must": [
+     "wild turkey",
+     "\\brye\\b"
+    ],
+    "not": [
+     "rare breed",
+     "russell",
+     "master",
+     "single barrel"
+    ]
+   }
+  },
+  {
+   "id": "jim-beam-rye",
+   "name": "Jim Beam Rye",
+   "brand": "Jim Beam",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "jim beam rye",
+    "rye whiskey"
+   ],
+   "match": {
+    "query": "jim beam rye",
+    "must": [
+     "jim beam",
+     "\\brye\\b"
+    ],
+    "not": [
+     "black",
+     "double oak",
+     "single barrel"
+    ]
+   }
+  },
+  {
+   "id": "high-west-double-rye",
+   "name": "High West Double Rye",
+   "brand": "High West",
+   "category": "Whisky",
+   "size_cl": 70,
+   "aliases": [
+    "high west",
+    "rye whiskey"
+   ],
+   "match": {
+    "query": "high west double rye",
+    "must": [
+     "high west",
+     "double rye"
+    ],
+    "not": [
+     "barrel",
+     "limited"
     ]
    }
   },
@@ -1666,6 +2143,237 @@
      "sloe",
      "strength",
      "fruit cup"
+    ]
+   }
+  },
+  {
+   "id": "roku",
+   "name": "Roku Gin",
+   "brand": "Roku",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "roku",
+    "japansk gin"
+   ],
+   "match": {
+    "query": "roku gin",
+    "must": [
+     "\\broku\\b"
+    ],
+    "not": [
+     "sakura",
+     "select",
+     "bloom",
+     "yuzu"
+    ]
+   }
+  },
+  {
+   "id": "the-botanist",
+   "name": "The Botanist Islay Dry Gin",
+   "brand": "The Botanist",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "botanist",
+    "islay gin"
+   ],
+   "match": {
+    "query": "botanist gin",
+    "must": [
+     "botanist"
+    ],
+    "not": [
+     "cask",
+     "rum"
+    ]
+   }
+  },
+  {
+   "id": "sipsmith",
+   "name": "Sipsmith London Dry Gin",
+   "brand": "Sipsmith",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "sipsmith"
+   ],
+   "match": {
+    "query": "sipsmith london dry",
+    "must": [
+     "sipsmith",
+     "london dry"
+    ],
+    "not": [
+     "sloe",
+     "lemon",
+     "strawberry",
+     "orange",
+     "very junipery",
+     "vjop",
+     "sipping",
+     "zesty",
+     "chilli"
+    ]
+   }
+  },
+  {
+   "id": "nordes",
+   "name": "Nordés Gin",
+   "brand": "Nordés",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "nordes",
+    "galicisk gin"
+   ],
+   "match": {
+    "query": "nordes gin",
+    "must": [
+     "nordes"
+    ],
+    "not": [
+     "rosa",
+     "rose",
+     "zero",
+     "0 0",
+     "pink",
+     "oro"
+    ]
+   }
+  },
+  {
+   "id": "malfy",
+   "name": "Malfy Gin Originale",
+   "brand": "Malfy",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "malfy",
+    "italiensk gin"
+   ],
+   "match": {
+    "query": "malfy gin",
+    "must": [
+     "malfy"
+    ],
+    "not": [
+     "limone",
+     "arancia",
+     "rosa",
+     "pompelmo",
+     "bergamotto",
+     "\\bcon\\b",
+     "blood",
+     "pink"
+    ]
+   }
+  },
+  {
+   "id": "bulldog",
+   "name": "Bulldog London Dry Gin",
+   "brand": "Bulldog",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "bulldog"
+   ],
+   "match": {
+    "query": "bulldog gin",
+    "must": [
+     "bulldog"
+    ],
+    "not": [
+     "pink",
+     "tonic"
+    ]
+   }
+  },
+  {
+   "id": "fords",
+   "name": "Fords Gin",
+   "brand": "Fords",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "fords gin"
+   ],
+   "match": {
+    "query": "fords gin",
+    "must": [
+     "\\bfords\\b",
+     "\\bgin\\b"
+    ],
+    "not": [
+     "officers",
+     "reserve",
+     "sloe"
+    ]
+   }
+  },
+  {
+   "id": "aviation",
+   "name": "Aviation American Gin",
+   "brand": "Aviation",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "aviation"
+   ],
+   "match": {
+    "query": "aviation gin",
+    "must": [
+     "aviation",
+     "\\bgin\\b"
+    ],
+    "not": [
+     "cocktail"
+    ]
+   }
+  },
+  {
+   "id": "geranium",
+   "name": "Geranium Gin",
+   "brand": "Geranium",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "geranium"
+   ],
+   "match": {
+    "query": "geranium gin",
+    "must": [
+     "geranium"
+    ],
+    "not": [
+     "\\b55\\b",
+     "old tom",
+     "zero",
+     "alkoholfri",
+     "pink"
+    ]
+   }
+  },
+  {
+   "id": "monkey-47",
+   "name": "Monkey 47 Schwarzwald Dry Gin",
+   "brand": "Monkey 47",
+   "category": "Gin",
+   "size_cl": 50,
+   "aliases": [
+    "monkey 47",
+    "monkey"
+   ],
+   "match": {
+    "query": "monkey 47",
+    "must": [
+     "monkey 47"
+    ],
+    "not": [
+     "sloe",
+     "distiller",
+     "barrel"
     ]
    }
   },
@@ -1858,6 +2566,320 @@
      "o f t d|oftd|old fashioned traditional"
     ],
     "not": []
+   }
+  },
+  {
+   "id": "zacapa-23",
+   "name": "Ron Zacapa 23 Sistema Solera",
+   "brand": "Ron Zacapa",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "zacapa",
+    "lagret rom"
+   ],
+   "match": {
+    "query": "zacapa 23",
+    "must": [
+     "zacapa",
+     "\\b23\\b"
+    ],
+    "not": [
+     "\\bxo\\b",
+     "edicion",
+     "heavenly",
+     "royal",
+     "reserva limitada"
+    ]
+   }
+  },
+  {
+   "id": "don-papa",
+   "name": "Don Papa 7 år",
+   "brand": "Don Papa",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "don papa",
+    "rom"
+   ],
+   "match": {
+    "query": "don papa rum",
+    "must": [
+     "don papa"
+    ],
+    "not": [
+     "baroko",
+     "masskara",
+     "\\b(10|12)\\b",
+     "sherry",
+     "port",
+     "cognac",
+     "sevillana",
+     "gayuma",
+     "rare",
+     "single cask",
+     "canas"
+    ]
+   }
+  },
+  {
+   "id": "planteray-xo",
+   "name": "Planteray XO 20th Anniversary",
+   "brand": "Planteray",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "plantation xo",
+    "lagret rom"
+   ],
+   "match": {
+    "query": "planteray xo",
+    "must": [
+     "planteray|plantation",
+     "\\bxo\\b"
+    ],
+    "not": [
+     "cut",
+     "barbados 2"
+    ]
+   }
+  },
+  {
+   "id": "mount-gay-eclipse",
+   "name": "Mount Gay Eclipse",
+   "brand": "Mount Gay",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "mount gay",
+    "lagret rom"
+   ],
+   "match": {
+    "query": "mount gay eclipse",
+    "must": [
+     "mount gay",
+     "eclipse"
+    ],
+    "not": [
+     "black barrel",
+     "\\bxo\\b",
+     "1703",
+     "silver",
+     "pot still"
+    ]
+   }
+  },
+  {
+   "id": "appleton-8",
+   "name": "Appleton Estate 8 år Reserve",
+   "brand": "Appleton Estate",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "appleton 8",
+    "lagret rom"
+   ],
+   "match": {
+    "query": "appleton 8",
+    "must": [
+     "appleton",
+     "\\b8\\b"
+    ],
+    "not": [
+     "signature",
+     "\\b(12|15|17|21)\\b"
+    ]
+   }
+  },
+  {
+   "id": "diplomatico-mantuano",
+   "name": "Diplomático Mantuano",
+   "brand": "Diplomático",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "mantuano",
+    "lagret rom"
+   ],
+   "match": {
+    "query": "diplomatico mantuano",
+    "must": [
+     "diplomatico",
+     "mantuano"
+    ],
+    "not": []
+   }
+  },
+  {
+   "id": "barcelo-imperial",
+   "name": "Ron Barceló Imperial",
+   "brand": "Ron Barceló",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "barcelo",
+    "lagret rom"
+   ],
+   "match": {
+    "query": "barcelo imperial",
+    "must": [
+     "barcelo",
+     "imperial"
+    ],
+    "not": [
+     "premium blend",
+     "onyx",
+     "porto",
+     "maderas",
+     "\\b30\\b"
+    ]
+   }
+  },
+  {
+   "id": "doorlys-xo",
+   "name": "Doorly's XO",
+   "brand": "Doorly's",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "doorlys",
+    "lagret rom"
+   ],
+   "match": {
+    "query": "doorlys xo",
+    "must": [
+     "doorly",
+     "\\bxo\\b"
+    ],
+    "not": [
+     "\\b(12|14)\\b"
+    ]
+   }
+  },
+  {
+   "id": "goslings",
+   "name": "Gosling's Black Seal",
+   "brand": "Gosling's",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "goslings",
+    "mørk rom"
+   ],
+   "match": {
+    "query": "goslings black seal",
+    "must": [
+     "gosling",
+     "black seal"
+    ],
+    "not": [
+     "\\b151\\b",
+     "ginger",
+     "family",
+     "stormy",
+     "gold"
+    ]
+   }
+  },
+  {
+   "id": "diplomatico-planas",
+   "name": "Diplomático Planas",
+   "brand": "Diplomático",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "planas",
+    "hvid rom"
+   ],
+   "match": {
+    "query": "diplomatico planas",
+    "must": [
+     "diplomatico",
+     "planas"
+    ],
+    "not": []
+   }
+  },
+  {
+   "id": "smith-cross",
+   "name": "Smith & Cross Navy Strength",
+   "brand": "Smith & Cross",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "smith and cross",
+    "jamaica rom"
+   ],
+   "match": {
+    "query": "smith cross rum",
+    "must": [
+     "smith",
+     "cross"
+    ],
+    "not": []
+   }
+  },
+  {
+   "id": "wray-nephew",
+   "name": "Wray & Nephew White Overproof",
+   "brand": "Wray & Nephew",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "wray and nephew",
+    "overproof"
+   ],
+   "match": {
+    "query": "wray nephew",
+    "must": [
+     "wray",
+     "nephew"
+    ],
+    "not": []
+   }
+  },
+  {
+   "id": "sailor-jerry",
+   "name": "Sailor Jerry Spiced",
+   "brand": "Sailor Jerry",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "sailor jerry",
+    "spiced rom"
+   ],
+   "match": {
+    "query": "sailor jerry",
+    "must": [
+     "sailor jerry"
+    ],
+    "not": [
+     "apple",
+     "savage"
+    ]
+   }
+  },
+  {
+   "id": "bumbu",
+   "name": "Bumbu The Original",
+   "brand": "Bumbu",
+   "category": "Rom",
+   "size_cl": 70,
+   "aliases": [
+    "bumbu",
+    "spiced rom"
+   ],
+   "match": {
+    "query": "bumbu",
+    "must": [
+     "bumbu"
+    ],
+    "not": [
+     "\\bxo\\b",
+     "creme",
+     "cream"
+    ]
    }
   },
   {
@@ -3823,7 +4845,16 @@
     "hendricks",
     "gin-mare",
     "tanqueray-ten",
-    "plymouth"
+    "plymouth",
+    "roku",
+    "the-botanist",
+    "sipsmith",
+    "nordes",
+    "malfy",
+    "bulldog",
+    "fords",
+    "aviation",
+    "geranium"
    ],
    "note": "Elg Gin No. 1 (50 cl) er ikke med, fordi den sælges i en mindre flaske."
   },
@@ -3864,7 +4895,21 @@
     "appleton-signature",
     "planteray-original-dark",
     "el-dorado-12",
-    "planteray-oftd"
+    "planteray-oftd",
+    "zacapa-23",
+    "don-papa",
+    "planteray-xo",
+    "mount-gay-eclipse",
+    "appleton-8",
+    "diplomatico-mantuano",
+    "barcelo-imperial",
+    "doorlys-xo",
+    "goslings",
+    "diplomatico-planas",
+    "smith-cross",
+    "wray-nephew",
+    "sailor-jerry",
+    "bumbu"
    ]
   },
   {
@@ -3882,7 +4927,8 @@
    "products": [
     "bacardi",
     "havana-3",
-    "planteray-3-stars"
+    "planteray-3-stars",
+    "diplomatico-planas"
    ]
   },
   {
@@ -3901,7 +4947,15 @@
     "diplomatico",
     "appleton-signature",
     "planteray-original-dark",
-    "el-dorado-12"
+    "el-dorado-12",
+    "zacapa-23",
+    "planteray-xo",
+    "mount-gay-eclipse",
+    "appleton-8",
+    "diplomatico-mantuano",
+    "barcelo-imperial",
+    "doorlys-xo",
+    "goslings"
    ]
   },
   {
@@ -3915,7 +4969,9 @@
    "size_cl": 70,
    "products": [
     "captain-morgan",
-    "kraken"
+    "kraken",
+    "sailor-jerry",
+    "bumbu"
    ]
   },
   {
@@ -3950,7 +5006,27 @@
     "buffalo-trace",
     "wild-turkey-101",
     "bulleit-rye",
-    "stauning-rye"
+    "stauning-rye",
+    "four-roses",
+    "four-roses-small-batch",
+    "makers-46",
+    "woodford-double-oaked",
+    "eagle-rare-10",
+    "elijah-craig",
+    "knob-creek-9",
+    "jim-beam-black",
+    "wild-turkey-81",
+    "michters-bourbon",
+    "russells-10",
+    "blantons",
+    "rittenhouse-rye",
+    "sazerac-rye",
+    "michters-rye",
+    "woodford-rye",
+    "knob-creek-rye",
+    "wild-turkey-rye",
+    "jim-beam-rye",
+    "high-west-double-rye"
    ]
   },
   {
@@ -4012,7 +5088,19 @@
     "makers-mark",
     "woodford-reserve",
     "buffalo-trace",
-    "wild-turkey-101"
+    "wild-turkey-101",
+    "four-roses",
+    "four-roses-small-batch",
+    "makers-46",
+    "woodford-double-oaked",
+    "eagle-rare-10",
+    "elijah-craig",
+    "knob-creek-9",
+    "jim-beam-black",
+    "wild-turkey-81",
+    "michters-bourbon",
+    "russells-10",
+    "blantons"
    ]
   },
   {
@@ -4025,7 +5113,15 @@
    "size_cl": 70,
    "products": [
     "bulleit-rye",
-    "stauning-rye"
+    "stauning-rye",
+    "rittenhouse-rye",
+    "sazerac-rye",
+    "michters-rye",
+    "woodford-rye",
+    "knob-creek-rye",
+    "wild-turkey-rye",
+    "jim-beam-rye",
+    "high-west-double-rye"
    ]
   },
   {
