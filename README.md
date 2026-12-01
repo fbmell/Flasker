@@ -4,7 +4,7 @@ Find den billigste måde at købe en kurv spiritus online i Danmark – inkl. fr
 
 **Siden:** https://fbmell.github.io/Flasker/
 
-Vælg flasker (søg fx "bull" → Bulleit Bourbon), angiv antal, og siden viser:
+Vælg flasker (søg fx "bull" → Bulleit Bourbon) – eller en type som "Gin", "Rom", "Bourbon" eller "Tør vermouth", hvis du bare vil have den billigste af slagsen – angiv antal, og siden viser:
 
 - den billigste løsning inkl. fragt – gerne fordelt på flere butikker, hvis det kan betale sig trods flere fragtbetalinger
 - billigste enkelt-butik og besparelsen i forhold til den
@@ -19,11 +19,11 @@ Kun hjemmelevering (ingen afhentning/click & collect). Kun standardstørrelsen (
 | Fil | Indhold |
 |---|---|
 | `index.html` | Hele siden (ren JS, ingen afhængigheder) |
-| `products.json` | De 108 flasker: navn, mærke, kategori, størrelse, søgeord/aliaser og matchregler. Fjern et produkt ved at slette det. |
+| `products.json` | De 108 flasker: navn, mærke, kategori, størrelse, søgeord/aliaser og matchregler. Fjern et produkt ved at slette det. Under `groups` står typerne (gin, rom, bourbon, tør vermouth …) og hvilke flasker de omfatter. |
 | `shops.json` | Butikker og fragtregler (ret her, hvis vilkår ændres) + fravalgte butikker med begrundelse |
 | `prices.json` | Priser pr. butik og produkt (pris, mængdepris, url, lager, dato) |
 | `scrape/` | Scrapere til den indbyggede browser i Claude-appen, matcher og `assemble.js` |
 | `data/raw/` | Rå scraper-output pr. butik; `data/pins/` låste produktsider |
 | `SCRAPING.md` | Fremgangsmåde for prisopdatering |
 
-Kurven gemmes i adressen (`#k=bulleit*2,absolut`), så et link kan deles.
+Kurven gemmes i adressen (`#k=bulleit*2,absolut,@gin`; `@` = en type), så et link kan deles.

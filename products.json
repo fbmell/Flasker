@@ -2836,5 +2836,351 @@
     14.2
    ]
   }
- ]
+ ],
+ "groups": [
+  {
+   "id": "gin",
+   "name": "Gin",
+   "label": "Billigste gin",
+   "aliases": [
+    "gin",
+    "london dry"
+   ],
+   "size_cl": 70,
+   "products": [
+    "gordons",
+    "tanqueray",
+    "bombay-sapphire",
+    "beefeater",
+    "hendricks",
+    "gin-mare",
+    "tanqueray-ten",
+    "plymouth"
+   ],
+   "note": "Elg Gin No. 1 (50 cl) er ikke med, fordi den sælges i en mindre flaske."
+  },
+  {
+   "id": "vodka",
+   "name": "Vodka",
+   "label": "Billigste vodka",
+   "aliases": [
+    "vodka"
+   ],
+   "size_cl": 70,
+   "products": [
+    "absolut",
+    "smirnoff",
+    "grey-goose",
+    "ketel-one"
+   ]
+  },
+  {
+   "id": "rom",
+   "name": "Rom",
+   "label": "Billigste rom",
+   "aliases": [
+    "rom",
+    "rum",
+    "ron",
+    "rhum"
+   ],
+   "size_cl": 70,
+   "products": [
+    "captain-morgan",
+    "bacardi",
+    "havana-3",
+    "havana-7",
+    "diplomatico",
+    "kraken",
+    "planteray-3-stars",
+    "appleton-signature",
+    "planteray-original-dark",
+    "el-dorado-12",
+    "planteray-oftd"
+   ]
+  },
+  {
+   "id": "hvid-rom",
+   "name": "Hvid rom",
+   "label": "Billigste hvide rom",
+   "aliases": [
+    "hvid rom",
+    "lys rom",
+    "white rum",
+    "blanco",
+    "mojito"
+   ],
+   "size_cl": 70,
+   "products": [
+    "bacardi",
+    "havana-3",
+    "planteray-3-stars"
+   ]
+  },
+  {
+   "id": "lagret-rom",
+   "name": "Mørk/lagret rom",
+   "label": "Billigste mørke/lagrede rom",
+   "aliases": [
+    "mork rom",
+    "lagret rom",
+    "dark rum",
+    "aged rum"
+   ],
+   "size_cl": 70,
+   "products": [
+    "havana-7",
+    "diplomatico",
+    "appleton-signature",
+    "planteray-original-dark",
+    "el-dorado-12"
+   ]
+  },
+  {
+   "id": "spiced-rom",
+   "name": "Spiced rom",
+   "label": "Billigste spiced rom",
+   "aliases": [
+    "spiced",
+    "krydret rom"
+   ],
+   "size_cl": 70,
+   "products": [
+    "captain-morgan",
+    "kraken"
+   ]
+  },
+  {
+   "id": "whisky",
+   "name": "Whisky",
+   "label": "Billigste whisky",
+   "aliases": [
+    "whisky",
+    "whiskey"
+   ],
+   "size_cl": 70,
+   "products": [
+    "jw-red",
+    "jw-black",
+    "famous-grouse",
+    "ballantines",
+    "chivas-12",
+    "monkey-shoulder",
+    "glenfiddich-12",
+    "glenlivet-12",
+    "talisker-10",
+    "laphroaig-10",
+    "lagavulin-16",
+    "highland-park-12",
+    "ardbeg-10",
+    "jameson",
+    "jack-daniels",
+    "jim-beam",
+    "bulleit",
+    "makers-mark",
+    "woodford-reserve",
+    "buffalo-trace",
+    "wild-turkey-101",
+    "bulleit-rye",
+    "stauning-rye"
+   ]
+  },
+  {
+   "id": "skotsk-whisky",
+   "name": "Skotsk whisky",
+   "label": "Billigste skotske whisky",
+   "aliases": [
+    "skotsk",
+    "scotch"
+   ],
+   "size_cl": 70,
+   "products": [
+    "jw-red",
+    "jw-black",
+    "famous-grouse",
+    "ballantines",
+    "chivas-12",
+    "monkey-shoulder",
+    "glenfiddich-12",
+    "glenlivet-12",
+    "talisker-10",
+    "laphroaig-10",
+    "lagavulin-16",
+    "highland-park-12",
+    "ardbeg-10"
+   ]
+  },
+  {
+   "id": "single-malt",
+   "name": "Single malt",
+   "label": "Billigste single malt",
+   "aliases": [
+    "single malt",
+    "maltwhisky"
+   ],
+   "size_cl": 70,
+   "products": [
+    "glenfiddich-12",
+    "glenlivet-12",
+    "talisker-10",
+    "laphroaig-10",
+    "lagavulin-16",
+    "highland-park-12",
+    "ardbeg-10"
+   ]
+  },
+  {
+   "id": "bourbon",
+   "name": "Bourbon",
+   "label": "Billigste bourbon",
+   "aliases": [
+    "bourbon",
+    "amerikansk whiskey"
+   ],
+   "size_cl": 70,
+   "products": [
+    "jim-beam",
+    "bulleit",
+    "makers-mark",
+    "woodford-reserve",
+    "buffalo-trace",
+    "wild-turkey-101"
+   ]
+  },
+  {
+   "id": "rye",
+   "name": "Rye whiskey",
+   "label": "Billigste rye whiskey",
+   "aliases": [
+    "rye"
+   ],
+   "size_cl": 70,
+   "products": [
+    "bulleit-rye",
+    "stauning-rye"
+   ]
+  },
+  {
+   "id": "akvavit",
+   "name": "Akvavit",
+   "label": "Billigste akvavit",
+   "aliases": [
+    "akvavit",
+    "snaps",
+    "aquavit"
+   ],
+   "size_cl": 70,
+   "products": [
+    "aalborg-taffel",
+    "aalborg-jubilaeum",
+    "linie"
+   ]
+  },
+  {
+   "id": "tequila",
+   "name": "Tequila",
+   "label": "Billigste tequila",
+   "aliases": [
+    "tequila"
+   ],
+   "size_cl": 70,
+   "products": [
+    "jose-cuervo",
+    "patron-silver",
+    "olmeca-altos-plata",
+    "espolon-reposado"
+   ]
+  },
+  {
+   "id": "cognac",
+   "name": "Cognac",
+   "label": "Billigste cognac",
+   "aliases": [
+    "cognac"
+   ],
+   "size_cl": 70,
+   "products": [
+    "hennessy-vs",
+    "remy-vsop",
+    "pierre-ferrand-1840"
+   ]
+  },
+  {
+   "id": "appelsinlikor",
+   "name": "Appelsinlikør (triple sec)",
+   "label": "Billigste appelsinlikør",
+   "aliases": [
+    "triple sec",
+    "curacao",
+    "appelsinlikor"
+   ],
+   "size_cl": 70,
+   "products": [
+    "cointreau",
+    "ferrand-dry-curacao"
+   ]
+  },
+  {
+   "id": "rod-vermouth",
+   "name": "Rød vermouth",
+   "label": "Billigste røde vermouth",
+   "aliases": [
+    "rod vermouth",
+    "sod vermouth",
+    "rosso",
+    "rouge",
+    "sweet vermouth"
+   ],
+   "size_cl": 75,
+   "products": [
+    "martini-rosso",
+    "dolin-rouge",
+    "punt-e-mes",
+    "carpano-classico",
+    "cocchi-torino",
+    "mancino-rosso",
+    "belsazar-red",
+    "noilly-prat-rouge",
+    "martini-rubino"
+   ],
+   "note": "Carpano Antica Formula sælges i 1 l og er derfor ikke med."
+  },
+  {
+   "id": "tor-vermouth",
+   "name": "Tør vermouth",
+   "label": "Billigste tørre vermouth",
+   "aliases": [
+    "tor vermouth",
+    "dry vermouth",
+    "extra dry"
+   ],
+   "size_cl": 75,
+   "products": [
+    "dolin-dry",
+    "noilly-prat",
+    "martini-extra-dry",
+    "carpano-dry",
+    "mancino-secco",
+    "belsazar-dry"
+   ]
+  },
+  {
+   "id": "hvid-vermouth",
+   "name": "Hvid vermouth (bianco)",
+   "label": "Billigste hvide vermouth",
+   "aliases": [
+    "hvid vermouth",
+    "bianco",
+    "blanc"
+   ],
+   "size_cl": 75,
+   "products": [
+    "martini-bianco",
+    "dolin-blanc",
+    "carpano-bianco",
+    "mancino-bianco"
+   ]
+  }
+ ],
+ "_comment_groups": "groups: typer, man kan vælge i stedet for en bestemt flaske (fx 'Gin'). Siden vælger så den flaske i gruppen, der giver den laveste samlede pris inkl. fragt. Alle flasker i en gruppe har samme størrelse."
 }

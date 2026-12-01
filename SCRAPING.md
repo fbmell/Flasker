@@ -81,3 +81,5 @@ Fragtregler står i `shops.json` (beløb, trin efter varebeløb, gratis-grænse,
 ## Produktlisten
 
 `products.json` – fjern et produkt ved at slette dets objekt. `size_cl` er standardstørrelsen (70 cl for spiritus, 75 cl for vermouth, 100 cl for Carpano Antica, 10–20 cl for bitters); andre størrelser tæller ikke med. `match.must`/`match.not` er regulære udtryk mod det normaliserede navn (små bogstaver, æ→ae, ø→o, å→a, accenter, procenter og volumen fjernet). `aliases` bruges af søgefeltet på siden.
+
+`groups` i `products.json` er de typer, man kan vælge på siden i stedet for en bestemt flaske (fx "Gin"). Hver type har en liste af produkt-id'er, som alle skal have samme størrelse. Siden vælger den flaske i typen, der giver den laveste samlede pris inkl. fragt. Tilføjes et nyt produkt, så husk at sætte det i de relevante typer.
