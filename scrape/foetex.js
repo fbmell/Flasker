@@ -9,7 +9,7 @@
 window.flaskerRun = async function () {
   const res = {};
   const sleep = ms => new Promise(r => setTimeout(r, ms));
-  const pinById = {}; for (const [pid, p] of Object.entries(window.PINS || {})) pinById[String(p)] = pid;
+  const pinById = {}; for (const [pid, p] of Object.entries(window.PINS || {})) for (const v of [].concat(p)) pinById[String(v)] = pid; // en vare kan have flere varenumre
   const seen = new Set(), done = new Set();
   const qs = r => [...new Set([r[1], r[5]])];
   const cardsNow = () => [...document.querySelectorAll('a.product-card')];

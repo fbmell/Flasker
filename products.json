@@ -770,7 +770,10 @@
      "alkoholfri",
      "cherry",
      "orange",
-     "twist"
+     "twist",
+     "hvid",
+     "\\bmork\\b",
+     "\\bsort\\b"
     ]
    }
   },
