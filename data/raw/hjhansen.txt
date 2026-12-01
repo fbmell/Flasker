@@ -1,0 +1,54 @@
+glenfiddich-12|459.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/glenfiddich-12-years-40-70-cl|Glenfiddich 12 Years, 40%, 70 cl
+talisker-10|439.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/talisker-10-years-458-single-malt-70-cl|Talisker 10 Years 45,8%, Single Malt, 70 cl
+laphroaig-10|399.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/laphroaig-10-years-40-single-malt-70-cl|Laphroaig 10 Years 40%, Single Malt, 70 cl
+lagavulin-16|879.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/lagavulin-16-years-43-single-malt-70-cl|Lagavulin 16 Years 43%, Single Malt, 70 cl
+highland-park-12|369.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/highland-park-12-years-40-single-malt-70-cl|Highland Park 12 Years 40%, Single Malt, 70 cl
+ardbeg-10|499.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/ardbeg-10-years-46-single-malt-70-cl|Ardbeg 10 Years 46%, Single Malt, 70 cl
+jameson|279.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/jameson-40-70-cl|Jameson 40%, 70 cl
+jack-daniels|259.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/jack-daniels-old-no-7-brand-40-70-cl|Jack Daniel´s Old No. 7 Brand 40%, 70 cl
+bulleit|289.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/bulleit-bourbon-45-70-cl|Bulleit Bourbon 45%, 70 cl
+bulleit-rye|359.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/bulleit-rye-small-batch-45-70-cl|Bulleit Rye Small Batch 45%, 70 cl
+makers-mark|299.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/makers-mark-whisky-45-70-cl|Maker´s Mark Whisky 45%, 70 cl
+woodford-reserve|369.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/woodford-reserve-bourbon-432-70-cl|Woodford Reserve Bourbon 43,2%, 70 cl
+buffalo-trace|239.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/buffalo-trace-bourbon-40-70-cl|Buffalo Trace Bourbon 40%, 70 cl
+gordons|179.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/gordons-dry-gin-375-70-cl|Gordon´s Dry Gin 37,5%, 70 cl
+tanqueray|239.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/tanqueray-431-70-cl|Tanqueray 43,1%, 70 cl
+tanqueray-ten|319.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/tanqueray-ten-473-70-cl|Tanqueray Ten 47,3%, 70 cl
+bombay-sapphire|239.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/bombay-sapphire-gin-40-70-cl|Bombay Sapphire Gin 40%, 70 cl
+hendricks|399.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/hendricks-gin-4140-70-cl|Hendrick's Gin 41,40%, 70 cl
+beefeater|219.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/beefeater-gin-40-70-cl|Beefeater Gin 40%, 70 cl
+gin-mare|364.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/gin-mare-427-70-cl|Gin Mare 42,7%, 70 cl
+captain-morgan|159.95||1|70|https://www.hjhansen-vin.dk/spiritus/anden-spiritus/captain-morgan-spiced-gold-35-70-cl|Captain Morgan Spiced Gold 35%, 70 cl
+bacardi|179.95||1|70|https://www.hjhansen-vin.dk/spiritus/rom/bacardi-white-375-70-cl|Bacardi White 37,5%, 70 cl
+havana-3|209.95||1|70|https://www.hjhansen-vin.dk/spiritus/rom/havana-club-3-years-375-70-cl|Havana Club 3 Years 37,5%, 70 cl
+havana-7|319.95||1|70|https://www.hjhansen-vin.dk/spiritus/rom/havana-club-7-years-40-70-cl|Havana Club 7 Years 40%, 70 cl
+diplomatico|379.95||1|70|https://www.hjhansen-vin.dk/spiritus/rom/diplomatico-reserva-exclusiva-40-70-cl|Diplomatico Reserva Exclusiva  40%, 70 cl
+absolut|199.95||1|70|https://www.hjhansen-vin.dk/spiritus/vodka/absolut-vodka-blaa-40-70-cl|Absolut Vodka Blå 40%, 70 cl
+smirnoff|169.95||1|70|https://www.hjhansen-vin.dk/spiritus/vodka/smirnoff-vodka-375-70-cl|Smirnoff Vodka 37,5%, 70 cl
+aalborg-taffel|189.95||1|70|https://www.hjhansen-vin.dk/spiritus/snaps/aalborg-taffel-41-70-cl|Aalborg Taffel 41%, 70 cl
+aalborg-jubilaeum|219.95||1|70|https://www.hjhansen-vin.dk/spiritus/snaps/aalborg-jubilaeums-akvavit-40-70-cl|Aalborg Jubilæums Akvavit 40%, 70 cl
+gammel-dansk|199.95||1|70|https://www.hjhansen-vin.dk/spiritus/bitter/gammel-dansk-38-70-cl|Gammel Dansk 38%, 70 cl
+baileys|159.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/baileys-irish-cream-17-70-cl|Baileys Irish Cream 17%, 70 cl
+kahlua|219.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/kahlua-16-70-cl-1|Kahlúa 16%, 70 cl
+cointreau|269.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/cointreau-40-70-cl|Cointreau 40%, 70 cl
+licor-43|269.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/licor-43-31-70-cl|Licor 43 31%, 70 cl
+disaronno|219.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/disaronno-amaretto-28-70-cl|Disaronno Amaretto 28%, 70 cl
+aperol|169.95||1|70|https://www.hjhansen-vin.dk/spiritus/bitter/aperol-11-70-cl|Aperol 11%, 70 cl
+campari|224.95||1|70|https://www.hjhansen-vin.dk/spiritus/bitter/campari-bitter-25-70-cl|Campari Bitter 25%, 70 cl
+hennessy-vs|359.95||1|70|https://www.hjhansen-vin.dk/spiritus/cognac/hennessy-vs-40-70-cl|Hennessy VS 40%, 70 cl
+stauning-rye|499.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/stauning-rye-480-70-cl|Stauning Rye 48,0%, 70 cl
+plymouth|379.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/plymouth-gin-412-70-cl|Plymouth Gin 41,2%, 70 cl
+linie|239.95||1|70|https://www.hjhansen-vin.dk/spiritus/snaps/lysholm-linie-aquavit-415-70-cl|Lysholm Linie Aquavit 41,5%, 70 cl
+olmeca-altos-plata|399.95||1|70|https://www.hjhansen-vin.dk/spiritus/tequila/altos-plata-blanco-tequila-38-70-cl|Altos Plata Blanco Tequila 38%, 70 cl
+del-maguey-vida|484.95||1|70|https://www.hjhansen-vin.dk/spiritus/mezcal/del-maguey-vida-mezcal-42-70-cl|Del Maguey Vida Mezcal 42%, 70 cl
+martini-extra-dry|529.9||1||https://www.hjhansen-vin.dk/gaver/dry-martini-pakken|Dry Martini-pakken
+dolin-dry|149.95||1|75|https://www.hjhansen-vin.dk/andre-vintyper/vermouth/dolin-dry|Dolin Dry [75 cl]
+dolin-blanc|149.95||1|75|https://www.hjhansen-vin.dk/andre-vintyper/vermouth/dolin-bianco|Dolin Bianco [75 cl]
+dolin-rouge|149.95||1|75|https://www.hjhansen-vin.dk/andre-vintyper/vermouth/dolin-rouge|Dolin Rouge [75 cl]
+noilly-prat|159.95||1|75|https://www.hjhansen-vin.dk/andre-vintyper/vermouth/noilly-prat-original-dry|Noilly Prat Original Dry [75 cl]
+lillet-blanc|169.95||1|75|https://www.hjhansen-vin.dk/andre-vintyper/vermouth/lillet-blanc|Lillet Blanc [75 cl]
+luxardo-maraschino|209.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/luxardo-maraschino-32-70-cl|Luxardo Maraschino 32%, 70 cl
+benedictine|279.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/benedictine-dom-40-70-cl|Benedictine D.O.M. 40%, 70 cl
+fernet-branca|209.95||1|70|https://www.hjhansen-vin.dk/spiritus/bitter/fernet-branca-39-70-cl|Fernet Branca 39%, 70 cl
+chambord|229.95||1|50|https://www.hjhansen-vin.dk/spiritus/likoer/chambord-liqueur-165-50-cl|Chambord Liqueur 16,5%, 50 cl
+angostura-orange|159.95||1|10|https://www.hjhansen-vin.dk/spiritus/bitter/angostura-orange-bitter-28-10-cl|Angostura Orange Bitter 28%, 10 cl

@@ -139,6 +139,72 @@
    "extra_fees": 0,
    "min_order": null,
    "delivery_note": "Levering til privatadresse fra 59 kr.; over 699 kr. falder hjemmeleveringen til 29 kr."
+  },
+  {
+   "id": "hjhansen",
+   "name": "H.J. Hansen Vin",
+   "url": "https://www.hjhansen-vin.dk",
+   "type": "Vinhandel",
+   "fee": 99.95,
+   "free_from": 699.95,
+   "extra_fees": 0,
+   "min_order": null,
+   "delivery_note": "Levering til privatadresse (PostNord eller Danske Fragtmænd) 99,95 kr.; gratis fra 699,95 kr."
+  },
+  {
+   "id": "vildmedvin",
+   "name": "VildMedVin",
+   "url": "https://www.vildmedvin.dk",
+   "type": "Vinhandel",
+   "fee": 59,
+   "free_from": 599,
+   "extra_fees": 0,
+   "min_order": null,
+   "delivery_note": "Privatlevering 59 kr.; gratis over 599 kr."
+  },
+  {
+   "id": "uhrskov",
+   "name": "Uhrskov Vine",
+   "url": "https://www.uhrskov-vine.dk",
+   "type": "Vinhandel",
+   "fee": 79,
+   "free_from": 599,
+   "extra_fees": 0,
+   "min_order": null,
+   "delivery_note": "Levering til privatadresse 79 kr.; gratis over 599 kr."
+  },
+  {
+   "id": "whiskystack",
+   "name": "Whiskystack",
+   "url": "https://whiskystack.com",
+   "type": "Whisky-specialist",
+   "fee": 0,
+   "free_from": null,
+   "extra_fees": 0,
+   "min_order": null,
+   "delivery_note": "Gratis hjemmelevering i Danmark på alle ordrer (fragtsiden og kurven 1/12-2026)."
+  },
+  {
+   "id": "rombo",
+   "name": "Rombo",
+   "url": "https://rombo.dk",
+   "type": "Rom-specialist",
+   "fee": 79,
+   "free_from": 800,
+   "extra_fees": 0,
+   "min_order": null,
+   "delivery_note": "Hjemmelevering (GLS/PostNord) 79 kr.; gratis fra ca. 800 kr. (afprøvet i kurven: 79 kr. ved 745 kr., gratis ved 894 kr.)."
+  },
+  {
+   "id": "romdeluxe",
+   "name": "Romdeluxe",
+   "url": "https://romdeluxe.dk",
+   "type": "Rom-specialist",
+   "fee": 59,
+   "free_from": 795,
+   "extra_fees": 0,
+   "min_order": null,
+   "delivery_note": "PostNord med omdeling 59 kr.; fri fragt over 795 kr."
   }
  ],
  "excluded": [
@@ -175,8 +241,16 @@
    "reason": "Kunne ikke findes som aktive danske webshops (domænet svarer ikke). Whisky.dk dækker whisky-specialisterne."
   },
   {
-   "name": "Øvrige specialbutikker (fx Whiskystack, VildMedVin, Uhrskov Vin, H.J. Hansen, Rom Deluxe)",
-   "reason": "Set som forhandlere på PriceRunner, men ikke gennemgået endnu. Med de 10 butikker har 87 af 88 flasker mindst én pris; flere butikker kan tilføjes med de generiske scrapere (Shopify, WooCommerce, Magento)."
+   "name": "MENY (shop.meny.dk)",
+   "reason": "MENYs webshop sælger næsten kun vin: 0 hits på fx whisky, Cointreau, Jameson og Martini. Spiritus fra de fysiske MENY-butikker leveres kun via Wolt, hvor pris og gebyr afhænger af butik og adresse."
+  },
+  {
+   "name": "Holte Vinlager",
+   "reason": "Ordrer pakkes og leveres af den lokale butik; fragten afhænger af adresse og butik, så den kan ikke regnes som én fast regel."
+  },
+  {
+   "name": "Vinspecialisten",
+   "reason": "Kæde af lokale butikker uden fælles webshop med levering."
   }
  ]
 }

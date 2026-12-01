@@ -200,7 +200,8 @@
      "caribbean",
      "nadurra",
      "founder",
-     "fusion"
+     "fusion",
+     "first fill"
     ]
    }
   },
@@ -880,7 +881,9 @@
      "distillery collection",
      "no 1",
      "no 2",
-     "no 3"
+     "no 3",
+     "chancellor",
+     "suitcase"
     ]
    }
   },
@@ -1517,7 +1520,13 @@
      "batch",
      "juni",
      "march",
-     "\\b20[12]\\d\\b"
+     "\\b20[12]\\d\\b",
+     "\\bpx\\b",
+     "maple",
+     "syrup",
+     "sirup",
+     "\\bhost\\b",
+     "clasico"
     ]
    }
   },
@@ -1693,7 +1702,9 @@
      "madeira",
      "tawny",
      "cask finish",
-     "jule"
+     "jule",
+     "double",
+     "\\bport\\b"
     ]
    }
   },
@@ -1761,7 +1772,8 @@
     "not": [
      "overproof",
      "o f t d",
-     "oftd"
+     "oftd",
+     "pineapple"
     ]
    }
   },
@@ -2010,6 +2022,512 @@
      "rouge",
      "spritz",
      "tonic"
+    ]
+   }
+  },
+  {
+   "id": "martini-extra-dry",
+   "name": "Martini Extra Dry",
+   "brand": "Martini",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "martini dry",
+    "tør vermouth"
+   ],
+   "match": {
+    "query": "martini extra dry",
+    "must": [
+     "\\bmartini",
+     "\\bdry\\b"
+    ],
+    "not": [
+     "rosso",
+     "bianco",
+     "rosato",
+     "fiero",
+     "riserva",
+     "gin",
+     "vodka",
+     "prosecco",
+     "spumante",
+     "asti",
+     "alkoholfri",
+     "vibrante",
+     "floreale",
+     "spritz",
+     "tonic",
+     "cocktail",
+     "espresso",
+     "martinique"
+    ]
+   }
+  },
+  {
+   "id": "martini-bianco",
+   "name": "Martini Bianco",
+   "brand": "Martini",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "martini hvid",
+    "hvid vermouth",
+    "sød hvid vermouth"
+   ],
+   "match": {
+    "query": "martini bianco",
+    "must": [
+     "\\bmartini",
+     "bianco"
+    ],
+    "not": [
+     "rosso",
+     "\\bdry\\b",
+     "rosato",
+     "fiero",
+     "riserva",
+     "prosecco",
+     "spumante",
+     "asti",
+     "alkoholfri",
+     "vibrante",
+     "floreale",
+     "spritz",
+     "tonic",
+     "cocktail",
+     "espresso",
+     "martinique"
+    ]
+   }
+  },
+  {
+   "id": "martini-rosato",
+   "name": "Martini Rosato",
+   "brand": "Martini",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "rosé vermouth",
+    "martini rosé"
+   ],
+   "match": {
+    "query": "martini rosato",
+    "must": [
+     "\\bmartini",
+     "rosato"
+    ],
+    "not": [
+     "riserva",
+     "prosecco",
+     "spumante",
+     "asti",
+     "alkoholfri",
+     "vibrante",
+     "floreale",
+     "spritz",
+     "tonic",
+     "cocktail",
+     "espresso",
+     "martinique"
+    ]
+   }
+  },
+  {
+   "id": "martini-fiero",
+   "name": "Martini Fiero",
+   "brand": "Martini",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "fiero",
+    "appelsin vermouth"
+   ],
+   "match": {
+    "query": "martini fiero",
+    "must": [
+     "\\bmartini",
+     "fiero"
+    ],
+    "not": [
+     "prosecco",
+     "spumante",
+     "asti",
+     "alkoholfri",
+     "vibrante",
+     "floreale",
+     "spritz",
+     "tonic",
+     "cocktail",
+     "espresso",
+     "martinique"
+    ]
+   }
+  },
+  {
+   "id": "martini-rubino",
+   "name": "Martini Riserva Speciale Rubino",
+   "brand": "Martini",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "rubino",
+    "martini riserva"
+   ],
+   "match": {
+    "query": "martini riserva rubino",
+    "must": [
+     "\\bmartini",
+     "rubino"
+    ],
+    "not": [
+     "ambrato",
+     "bitter",
+     "martinique"
+    ]
+   }
+  },
+  {
+   "id": "martini-ambrato",
+   "name": "Martini Riserva Speciale Ambrato",
+   "brand": "Martini",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "ambrato",
+    "martini riserva"
+   ],
+   "match": {
+    "query": "martini riserva ambrato",
+    "must": [
+     "\\bmartini",
+     "ambrato"
+    ],
+    "not": [
+     "rubino",
+     "bitter",
+     "martinique"
+    ]
+   }
+  },
+  {
+   "id": "dolin-rouge",
+   "name": "Dolin Rouge Vermouth",
+   "brand": "Dolin",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "dolin rød",
+    "rød vermouth"
+   ],
+   "match": {
+    "query": "dolin rouge",
+    "must": [
+     "dolin",
+     "rouge"
+    ],
+    "not": [
+     "blanc",
+     "\\bdry\\b",
+     "genepy",
+     "chamberyzette"
+    ]
+   }
+  },
+  {
+   "id": "dolin-blanc",
+   "name": "Dolin Blanc Vermouth",
+   "brand": "Dolin",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "dolin hvid",
+    "dolin bianco",
+    "hvid vermouth"
+   ],
+   "match": {
+    "query": "dolin blanc",
+    "must": [
+     "dolin",
+     "\\b(blanc|bianco)\\b"
+    ],
+    "not": [
+     "rouge",
+     "\\bdry\\b",
+     "genepy",
+     "chamberyzette"
+    ]
+   }
+  },
+  {
+   "id": "noilly-prat-rouge",
+   "name": "Noilly Prat Rouge",
+   "brand": "Noilly Prat",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "noilly rød",
+    "rød vermouth"
+   ],
+   "match": {
+    "query": "noilly prat rouge",
+    "must": [
+     "noilly",
+     "rouge"
+    ],
+    "not": [
+     "ambre",
+     "amber"
+    ]
+   }
+  },
+  {
+   "id": "punt-e-mes",
+   "name": "Carpano Punt e Mes",
+   "brand": "Carpano",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "punt e mes",
+    "bitter vermouth"
+   ],
+   "match": {
+    "query": "punt e mes",
+    "must": [
+     "punt e mes"
+    ],
+    "not": [
+     "pakke",
+     "yes"
+    ]
+   }
+  },
+  {
+   "id": "carpano-classico",
+   "name": "Carpano Classico",
+   "brand": "Carpano",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "carpano rosso",
+    "rød vermouth"
+   ],
+   "match": {
+    "query": "carpano classico",
+    "must": [
+     "carpano",
+     "classico"
+    ],
+    "not": [
+     "antica",
+     "punt"
+    ]
+   }
+  },
+  {
+   "id": "carpano-bianco",
+   "name": "Carpano Bianco",
+   "brand": "Carpano",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "hvid vermouth"
+   ],
+   "match": {
+    "query": "carpano bianco",
+    "must": [
+     "carpano",
+     "bianco"
+    ],
+    "not": [
+     "antica",
+     "punt",
+     "classico"
+    ]
+   }
+  },
+  {
+   "id": "carpano-dry",
+   "name": "Carpano Dry",
+   "brand": "Carpano",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "tør vermouth"
+   ],
+   "match": {
+    "query": "carpano dry",
+    "must": [
+     "carpano",
+     "\\bdry\\b"
+    ],
+    "not": [
+     "antica",
+     "punt",
+     "classico",
+     "bianco"
+    ]
+   }
+  },
+  {
+   "id": "cocchi-torino",
+   "name": "Cocchi Storico Vermouth di Torino",
+   "brand": "Cocchi",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "cocchi rosso",
+    "vermouth di torino"
+   ],
+   "match": {
+    "query": "cocchi vermouth di torino",
+    "must": [
+     "cocchi",
+     "torino"
+    ],
+    "not": [
+     "dry",
+     "dopo",
+     "americano",
+     "bianco",
+     "riserva",
+     "rosa",
+     "chinato",
+     "barolo"
+    ]
+   }
+  },
+  {
+   "id": "cocchi-dopo-teatro",
+   "name": "Cocchi Dopo Teatro",
+   "brand": "Cocchi",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "vermouth amaro"
+   ],
+   "match": {
+    "query": "cocchi dopo teatro",
+    "must": [
+     "cocchi",
+     "dopo teatro"
+    ],
+    "not": []
+   }
+  },
+  {
+   "id": "mancino-rosso",
+   "name": "Mancino Rosso Amaranto",
+   "brand": "Mancino",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "mancino",
+    "rød vermouth"
+   ],
+   "match": {
+    "query": "mancino rosso",
+    "must": [
+     "mancino",
+     "rosso"
+    ],
+    "not": [
+     "vecchio",
+     "chinato",
+     "sakura",
+     "kopi"
+    ]
+   }
+  },
+  {
+   "id": "mancino-secco",
+   "name": "Mancino Secco",
+   "brand": "Mancino",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "mancino dry",
+    "tør vermouth"
+   ],
+   "match": {
+    "query": "mancino secco",
+    "must": [
+     "mancino",
+     "secco"
+    ],
+    "not": [
+     "vecchio",
+     "chinato",
+     "sakura"
+    ]
+   }
+  },
+  {
+   "id": "mancino-bianco",
+   "name": "Mancino Bianco Ambrato",
+   "brand": "Mancino",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "mancino hvid",
+    "hvid vermouth"
+   ],
+   "match": {
+    "query": "mancino bianco",
+    "must": [
+     "mancino",
+     "bianco"
+    ],
+    "not": [
+     "vecchio",
+     "chinato",
+     "sakura"
+    ]
+   }
+  },
+  {
+   "id": "belsazar-red",
+   "name": "Belsazar Red",
+   "brand": "Belsazar",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "belsazar rød",
+    "rød vermouth"
+   ],
+   "match": {
+    "query": "belsazar red",
+    "must": [
+     "belsazar",
+     "\\b(red|rot|rod)\\b"
+    ],
+    "not": [
+     "rose",
+     "dry",
+     "white",
+     "riesling"
+    ]
+   }
+  },
+  {
+   "id": "belsazar-dry",
+   "name": "Belsazar Dry",
+   "brand": "Belsazar",
+   "category": "Vermouth & aperitif",
+   "size_cl": 75,
+   "aliases": [
+    "tør vermouth"
+   ],
+   "match": {
+    "query": "belsazar dry",
+    "must": [
+     "belsazar",
+     "\\bdry\\b"
+    ],
+    "not": [
+     "rose",
+     "red",
+     "white",
+     "riesling"
     ]
    }
   },

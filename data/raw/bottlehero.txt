@@ -1,12 +1,13 @@
-monkey-shoulder|281.06||1|70|https://bottlehero.dk/products/monkey-shoulder-whisky|Monkey Shoulder Whisky 70 cl [70 cl, navn] – Monkey Shoulder
+hennessy-vs|420||0|70|https://bottlehero.dk/products/hennessy-cognac-very-special-07l|Hennessy Cognac Very Special 0.7L [70 cl, navn] – Hennessy
+monkey-shoulder|299||1|70|https://bottlehero.dk/products/monkey-shoulder-whisky|Monkey Shoulder Whisky 70 cl [70 cl, navn] – Monkey Shoulder
 talisker-10|519||1|70|https://bottlehero.dk/products/talisker-islay-10-ar-70-cl-458|Talisker Islay 10 År 70 cl, 45,8 % [70 cl, navn] – Tallisker Destillery
 laphroaig-10|429||1|70|https://bottlehero.dk/products/laphroaig-10-ar-single-malt-whisky-70cl-40|Laphroaig 10 år Single Malt Whisky 70cl 40% [70 cl, navn] – Laphroaig
-laphroaig-10|469.06||1|70|https://bottlehero.dk/products/laphroaig-10-years-single-malt-40|Laphroaig 10 Years Single Malt 40% [70 cl, side] – Laphroaig
+laphroaig-10|499||1|70|https://bottlehero.dk/products/laphroaig-10-years-single-malt-40|Laphroaig 10 Years Single Malt 40% [70 cl, side] – Laphroaig
 lagavulin-16|1149||1|70|https://bottlehero.dk/products/lagavulin-16-ar-single-malt-whisky-70cl-43|Lagavulin 16 år Single Malt Whisky 70cl 43% [70 cl, navn] – Lagavulin Distillery
 highland-park-12|399||1||https://bottlehero.dk/products/highland-park-single-malt-12-yo-40|Highland Park Single Malt 12 YO 40% [størrelse ukendt] – Highland Park
-highland-park-12|422.06||1|70|https://bottlehero.dk/products/highland-park-12-years-old|Highland Park 12 års Viking Honour [70 cl, side] – Highland Park
+highland-park-12|449||1|70|https://bottlehero.dk/products/highland-park-12-years-old|Highland Park 12 års Viking Honour [70 cl, side] – Highland Park
 jack-daniels|269||1|70|https://bottlehero.dk/products/jack-daniels-old-no-tennessee-whiskey-40|Jack Daniels Old no. Tennessee Whiskey 40% [70 cl, vægt 1100 g] – Jack Daniels
-jim-beam|235||1|70|https://bottlehero.dk/products/jim-beam-bourbon-whiskey|Jim Beam Bourbon Whiskey [70 cl, side] – Jim Beam
+jim-beam|250||1|70|https://bottlehero.dk/products/jim-beam-bourbon-whiskey|Jim Beam Bourbon Whiskey [70 cl, side] – Jim Beam
 bulleit|349||1|70|https://bottlehero.dk/products/bulleit-bourbon-kentucky-straight-bourbon-whisky-70cl-45|Bulleit Bourbon Kentucky Straight Bourbon Whisky 70cl 45% [70 cl, navn] – Østerbro Vin & Spiritus
 bulleit-rye|399||1|70|https://bottlehero.dk/products/bulleit-95-rye-small-batch-american-whiskey-45|Bulleit 95 Rye Small Batch American Whiskey 45% [70 cl, vægt 1100 g] – Bulleit
 makers-mark|299||1|70|https://bottlehero.dk/products/makers-mark-kentucky-straight-bourbon-whisky-45|Makers Mark Kentucky Straight Bourbon Whisky 45% [70 cl, vægt 1250 g] – Maker’s Mark Distillery
@@ -19,28 +20,30 @@ havana-3|161.1||1|70|https://bottlehero.dk/products/ronera-de-santa-cruz-del-nor
 havana-7|251.1||1|70|https://bottlehero.dk/products/ronera-de-santa-cruz-del-norte-ron-havana-club-anejo-7-anos-dark|Ronera de Santa Cruz del Norte, Ron Havana Club Añejo 7 Años Dark [70 cl, side] – Havana Club
 grey-goose|345||1|70|https://bottlehero.dk/products/grey-goose-vodka-original-07l|Grey Goose Vodka Original 0.7L [70 cl, navn] – Grey Goose
 smirnoff|179||1|70|https://bottlehero.dk/products/smirnoff-vodka-smirnoff-no-21-vodka-red|Smirnoff Vodka, Smirnoff No. 21 Vodka Red [70 cl, side] – Smirnoff
-baileys|83.85||1|70|https://bottlehero.dk/products/baileys-irish-cream|Baileys, Irish Cream [70 cl, side] – Bottle Hero
-kahlua|83.85||1|70|https://bottlehero.dk/products/kahlua-70-ctl-20|Kahlua - 70 ctl., 20% [70 cl, side] – Bottle Hero
-kahlua|211.5||1|70|https://bottlehero.dk/products/kahlua-70-cl|Kahlua 70 cl. [70 cl, navn] – Kahlua
+baileys|96.75||1|70|https://bottlehero.dk/products/baileys-irish-cream|Baileys, Irish Cream [70 cl, side] – Bottle Hero
+kahlua|96.75||1|70|https://bottlehero.dk/products/kahlua-70-ctl-20|Kahlua - 70 ctl., 20% [70 cl, side] – Bottle Hero
+kahlua|225||1|70|https://bottlehero.dk/products/kahlua-70-cl|Kahlua 70 cl. [70 cl, navn] – Kahlua
 cointreau|319||1|70|https://bottlehero.dk/products/cointreau-liqeuer-40-70cl|Cointreau Liqeuer 40% 70cl [70 cl, navn] – Rémy Cointreau
 disaronno|239||1|70|https://bottlehero.dk/products/amaretto-disaronno-originale-28-70cl|Amaretto Disaronno Originale 28% 70cl [70 cl, navn] – Disaronno
-aperol|84.47||1|70|https://bottlehero.dk/products/aperol-bitter-aperitivo-barbero-1891-11|Aperol Bitter Aperitivo, Barbero 1891, 11% [70 cl, side] – Bottle Hero
-campari|235||1|70|https://bottlehero.dk/products/campari-bitter-25|Campari bitter 25%, 70cl [70 cl, navn] – Campari
-hennessy-vs|420||1|70|https://bottlehero.dk/products/hennessy-cognac-very-special-07l|Hennessy Cognac Very Special 0.7L [70 cl, navn] – Hennessy
+aperol|97.46||1|70|https://bottlehero.dk/products/aperol-bitter-aperitivo-barbero-1891-11|Aperol Bitter Aperitivo, Barbero 1891, 11% [70 cl, side] – Bottle Hero
+campari|250||1|70|https://bottlehero.dk/products/campari-bitter-25|Campari bitter 25%, 70cl [70 cl, navn] – Campari
 jose-cuervo|275||1|70|https://bottlehero.dk/products/jose-cuervo-especial-gold-tequila-mexico-38-70-cl|Jose Cuervo Especial Gold Tequila Mexico 38% 70 cl [70 cl, navn] – José Cuervo
 wild-turkey-101|349||1|70|https://bottlehero.dk/products/wild-turkey-101-proof-kentucky-straight-bourbon-70cl-50-5|Wild Turkey 101 Proof Kentucky Straight Bourbon 70cl 50,5% [70 cl, navn] – Wild Turkey
 stauning-rye|495||1||https://bottlehero.dk/products/stauning-danish-whisky-rye-48|Stauning Danish Whisky Rye 48% [størrelse ukendt] – Stauning Whisky
-pierre-ferrand-1840|422.06||1|70|https://bottlehero.dk/products/pierre-ferrand-1840-formula|Pierre Ferrand 1840 Formula [70 cl, side] – Pierre Ferrand
-ferrand-dry-curacao|231.75||1|70|https://bottlehero.dk/products/pierre-ferrand-dry-curacao|Pierre Ferrand Dry Curacao [70 cl, side] – Pierre Ferrand
+pierre-ferrand-1840|449||1|70|https://bottlehero.dk/products/pierre-ferrand-1840-formula|Pierre Ferrand 1840 Formula [70 cl, side] – Pierre Ferrand
+ferrand-dry-curacao|262.65||1|70|https://bottlehero.dk/products/pierre-ferrand-dry-curacao|Pierre Ferrand Dry Curacao [70 cl, side] – Pierre Ferrand
 ferrand-dry-curacao|309||1|70|https://bottlehero.dk/products/pierre-ferrand-dry-curacao-1|Pierre Ferrand Dry Curacao [70 cl, side] – Maison Ferrand
 ferrand-dry-curacao|309||1|70|https://bottlehero.dk/products/pierre-ferrand-dry-curacao-2|Pierre Ferrand Dry Curacao [70 cl, side] – Maison Ferrand
-boulard-pays-dauge|281.06||1|70|https://bottlehero.dk/products/calvados-boulard|Calvados Boulard Grand Solage Dom, 40% 70cl [70 cl, navn] – Boulard
+boulard-pays-dauge|299||1|70|https://bottlehero.dk/products/calvados-boulard|Calvados Boulard Grand Solage Dom, 40% 70cl [70 cl, navn] – Boulard
 elg-gin-1|299||1|50|https://bottlehero.dk/products/elg-no-1-premium-danish-gin-47-2-50cl|Elg No. 1 - Premium Danish Gin 47,2% 50cl [50 cl, navn] – Elg
-elg-gin-1|329||1|70|https://bottlehero.dk/products/elg-no-1-premium-danish-gin-47-2-70cl|Elg No. 1 - Premium Danish Gin 47,2% 70cl [70 cl, navn] – Elg
 planteray-original-dark|220||1|70|https://bottlehero.dk/products/plantation-original-dark|Plantation Original Dark [70 cl, side] – Plantation
 el-dorado-12|499||1|70|https://bottlehero.dk/products/el-dorado-12-ar-rom|El Dorado 12 år Rom [70 cl, side] – Demerara Distillers Limited
 del-maguey-vida|351.75||1|70|https://bottlehero.dk/products/del-maguey-vida-clasico|Del Maguey VIDA Clasico [70 cl, side] – Del Maguey
-cocchi-americano|186.75||1|75|https://bottlehero.dk/products/cocchi-americano-bianco|Cocchi Americano Bianco [75 cl, side] – Giulio Cocchi
+punt-e-mes|199||1|75|https://bottlehero.dk/products/carpano-punt-e-mes|Carpano Punt E Mes [75 cl, vægt 1100 g] – Østerbro Vin & Spiritus
+cocchi-americano|211.65||1|75|https://bottlehero.dk/products/cocchi-americano-bianco|Cocchi Americano Bianco [75 cl, side] – Giulio Cocchi
+cocchi-dopo-teatro|209.25||1|75|https://bottlehero.dk/products/cocchi-dopo-teatro-vermouth-amaro|Cocchi Dopo Teatro Vermouth Amaro [75 cl, side] – Giulio Cocchi
+cocchi-torino|195||1|75|https://bottlehero.dk/products/cocchi-storico-vermouth-di-torino-075l|Cocchi Storico Vermouth di Torino 0.75L [75 cl, navn] – Giulio Cocchi
+cocchi-torino|211.65||1|75|https://bottlehero.dk/products/cocchi-storico-vermouth-di-torino|Cocchi Storico Vermouth di Torino [75 cl, side] – Giulio Cocchi
 luxardo-maraschino|279||1|70|https://bottlehero.dk/products/luxardo-maraschino|Luxardo Maraschino [70 cl, vægt 1400 g] – Luxardo
 chartreuse-green|450||0|70|https://bottlehero.dk/products/chartreuse-verte-07l|Chartreuse Verte 0.7L [70 cl, navn] – Bottle Hero
 peychauds|169||1|14.5|https://bottlehero.dk/products/peychaud-s-aromatic-cocktail-bitters-35-14-5cl|Peychaud´s Aromatic Cocktail Bitters 35% 14,5cl [14.5 cl, navn] – Østerbro Vin & Spiritus

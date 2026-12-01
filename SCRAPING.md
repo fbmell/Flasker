@@ -10,22 +10,23 @@ Siden (`index.html`) læser kun `products.json`, `shops.json` og `prices.json`. 
    ```
    python3 scrape/build.py        # laver scrape/dist/<scraper>.js = regler fra products.json + låste varer + matcher + scraper
    ```
-2. Åbn hver butik i den indbyggede browser (én fane pr. butik; højst ca. 10 faner ad gangen) og indlæs scraperen med denne linje i `javascript_tool` (ret `<scraper>`):
+2. Åbn hver butik i den indbyggede browser (én fane pr. butik; højst ca. 10 faner ad gangen – åbn nye faner med `tabs_create` + `navigate`, for `preview_start` kan genbruge en fane, hvor en scraper kører) og indlæs scraperen med denne linje i `javascript_tool` (ret `<scraper>`):
    ```js
    const url = 'https://fbmell.github.io/Flasker/scrape/dist/<scraper>.js?v=' + Date.now(); let how; try { await new Promise((ok, bad) => { const s = document.createElement('script'); s.src = url; s.onload = ok; s.onerror = bad; document.head.appendChild(s); }); how = 'script'; } catch (e) { try { (0, eval)(await (await fetch(url)).text()); how = 'eval'; } catch (e2) { how = 'FEJL ' + e2; } } how
    ```
-   Den starter i baggrunden. Svarer den `FEJL` (sidens sikkerhedspolitik blokerer, fx Nemlig.com), så indsæt i stedet hele indholdet af `scrape/dist/<scraper>.js` direkte i `javascript_tool`.
+   Den starter i baggrunden. Svarer den `FEJL` (sidens sikkerhedspolitik blokerer, fx Nemlig.com og Uhrskov Vine), så indsæt i stedet hele indholdet af `scrape/dist/<scraper>.js` direkte i `javascript_tool`.
+   Skal kun enkelte varer hentes igen (fx hvis en butik manglede nogle), så sæt `window.FLASKER_ONLY = ['produkt-id', …]` lige før indlæsningen, og flet linjerne ind i den eksisterende `data/raw/<butik>.txt`.
 3. Hent resultatet (gentag til det ikke er `pending`):
    ```js
    for (let i = 0; i < 40 && window.__flRes == null; i++) await new Promise(r => setTimeout(r, 1000)); window.__flRes == null ? 'pending' : window.__flRes
    ```
-   Hver linje er `produkt-id|enhedspris|mængdepris (antal:stykpris;…)|på lager (1/0)|størrelse cl|url|navn hos butikken`.
+   Hver linje er `produkt-id|enhedspris|mængdepris (antal:stykpris;…)|på lager (1/0)|størrelse cl|url|navn hos butikken`. En valgfri 8. kolonne med en dato (`…|navn|2026-11-30`) bruges, hvis en linje overføres fra en tidligere kørsel – så står den rigtige hentedato i `prices.json`.
 4. Gem resultatet som `data/raw/<butik>.txt`. Tip: returnér `'FLASKERDATA_<BUTIK>\n' + window.__flRes + '\nFLASKERDATA_END\n' + 'x'.repeat(330000)` – så bliver værktøjssvaret for stort og gemmes som fil i sandkassen, og blokken kan klippes ud derfra uden at skrive data af.
 5. Kig linjerne igennem (forkerte varianter, specialudgaver, forkert størrelse, udsolgt), ret evt. reglerne i `products.json`, og byg `prices.json`:
    ```
    node scrape/assemble.js YYYY-MM-DD
    ```
-   Den vælger pr. butik og produkt den billigste linje på lager, kontrollerer navnet og størrelsen mod reglerne i `products.json` og skriver, hvad den har droppet.
+   Den vælger pr. butik og produkt den billigste linje på lager, kontrollerer navnet og størrelsen mod reglerne i `products.json` og skriver, hvad den har droppet. Priser under 35 % af produktets medianpris på tværs af butikkerne droppes også (det er næsten altid tilbehør eller miniaturer).
 6. Test siden i en headless browser (fx `python3 -m http.server` + Playwright): læg nogle varer i kurven, tjek at der ikke er konsolfejl, og at totaler ser rimelige ud.
 7. Commit og push til `main`. GitHub Pages opdaterer selv.
 
@@ -37,12 +38,18 @@ Siden (`index.html`) læser kun `products.json`, `shops.json` og `prices.json`. 
 | BilkaToGo | `bilkatogo.js` | https://www.bilkatogo.dk/s/?query=whisky | Søgningen kører i browseren; scraperen skifter søgeord med sidens router (`$nuxt.$router.push`) og læser `.product-card` | Generiske navne, så kendte varer er låst til produkt-id i `data/pins/bilkatogo.json`. Standardvarehusets priser uden login. |
 | Philipson Wine | `philipson.js` | https://philipsonwine.com | JSON-feed `/Default.aspx?Search=…&ID=6301&…&feed=true&feedtype=productListOnly` | `priceDouble` = enkeltpris; `quantityDescription` ("Pr. fl. v/ 2") = mængdepris. |
 | Juul's Vin & Spiritus | `juuls.js` | https://www.juuls.dk | `/system/data/relewise-search?q=…` (JSON med HTML-kort) | Kun 5 resultater pr. søgning. |
-| Whisky.dk | `whiskydk.js` | https://www.whisky.dk/shop/frontpage.html | `/shop/search-1.html?keyword=…` (server-renderet) | Meget støj (vandkander, askebægre), så kendte varer er låst i `data/pins/whiskydk.json`. |
+| Whisky.dk | `whiskydk.js` | https://www.whisky.dk/shop/frontpage.html | `/shop/search-1.html?keyword=…` (server-renderet) | Meget støj (vandkander, askebægre), så kendte varer er låst i `data/pins/whiskydk.json`; låste varer, som søgningen ikke viser, hentes fra produktsiden. Svarer tomt ved hurtige søgninger, så scraperen holder pause (ca. 5 min.). |
 | Bevco | `shopify.js` | https://www.bevco.dk | Shopify: `/search/suggest.json` + `/products/<handle>.js` | Størrelse står sjældent i navnet; scraperen anslår den ud fra variantens vægt (70/75 cl ≈ 1,0–1,65 kg). Varianter kaldet "Kasse" springes over. |
 | Bottle Hero | `shopify.js` | https://bottlehero.dk | Shopify: som Bevco + produktsidens "Størrelse" | Markedsplads; samme vare kan findes fra flere partnere til forskellige priser. |
+| Whiskystack | `shopify.js` | https://whiskystack.com | Shopify: som Bevco | Vægten er pakkevægt (ca. 2 kg) og bruges ikke; ukendt størrelse markeres. Lille udvalg af listens flasker. |
+| Rombo | `shopify.js` | https://rombo.dk | Shopify: som Bevco | Rom-specialist med et bredt udvalg af klassikere. |
 | Spitus | `woocommerce.js` | https://spitus.dk | WooCommerce' butiks-API `/wp-json/wc/store/v1/products?search=…` | Priser i øre (`currency_minor_unit`). |
 | Topdrinks | `magento.js` | https://www.topdrinks.dk | Magento GraphQL `/graphql` med header `Store: da_dk` (læses fra siden) | Blokerer script-tag, men `fetch`+`eval` virker. Mange specialudgaver (+ krus, + glas) – filtreres af reglerne. |
 | Barlife | `magento.js` | https://www.barlife.dk | Magento GraphQL `/graphql` (`Store: default`) | Navne som "FL 70" = 70 cl. Barudstyr/merchandise filtreres fra. |
+| Uhrskov Vine | `magentohtml.js` | https://www.uhrskov-vine.dk | Magento-søgeside `/catalogsearch/result/?q=…` (GraphQL er lukket) | Blokerer eksterne scripts: indsæt bundtet. Prisen står som "159,00 DKK ved 1 stk." (evt. flere trin). |
+| Romdeluxe | `magentohtml.js` | https://romdeluxe.dk | Magento-søgeside `/catalogsearch/result/?q=…` | Rom-specialist; kun få af listens flasker. |
+| H.J. Hansen Vin | `hjhansen.js` | https://www.hjhansen-vin.dk | Sidens egen søgning `/internal/search?phrase=…` (JSON) | Mængdepriser i `prices[].fromQuantity`. Mangler størrelsen i navnet, hentes produktsiden som JSON (`bottleSize`). |
+| VildMedVin | `vildmedvin.js` | https://www.vildmedvin.dk | Katalog-API `/api/catalog/vue_storefront_magento_1/product/_search` + aktuelle priser fra `/api/product/prices` | Størrelse fra attributten `bottle_size`. Medlemspriser bruges ikke. |
 
 Fravalgte butikker og begrundelser står i `shops.json` under `excluded` og vises i metodeboksen på siden.
 
@@ -52,7 +59,7 @@ Fravalgte butikker og begrundelser står i `shops.json` under `excluded` og vise
 
 ## Fragt
 
-Fragtregler står i `shops.json` (beløb, trin efter varebeløb, gratis-grænse, minimumskøb, gebyrer). Ret dem der, hvis butikkerne ændrer vilkår. Vilkårene blev sidst tjekket 30/11-2026:
+Fragtregler står i `shops.json` (beløb, trin efter varebeløb, gratis-grænse, minimumskøb, gebyrer). Ret dem der, hvis butikkerne ændrer vilkår. Vilkårene blev sidst tjekket 30/11–1/12-2026 (de nye butikker dels på fragtsiderne, dels ved at lægge en vare i kurven og se fragtvalgene for postnummer 8000):
 
 - Nemlig.com: 0–69 kr. efter tidspunkt og postnummer (19–66 kr. i Aarhus C) – vi regner med 29 kr. Minimumskøb 400 kr.
 - BilkaToGo: levering 39 kr. + pakkegebyr 39 kr., minimum 500 kr. inkl. gebyrer.
@@ -64,6 +71,12 @@ Fragtregler står i `shops.json` (beløb, trin efter varebeløb, gratis-grænse,
 - Bottle Hero: altid gratis levering.
 - Spitus: Danske Fragtmænd 69 kr., gratis hjemmelevering fra 999 kr.
 - Barlife: 59 kr. til privatadresse; over 699 kr. 29 kr.
+- H.J. Hansen Vin: levering til privatadresse 99,95 kr.; gratis fra 699,95 kr.
+- VildMedVin: privatlevering 59 kr.; gratis over 599 kr.
+- Uhrskov Vine: privatadresse 79 kr.; gratis over 599 kr.
+- Whiskystack: gratis hjemmelevering på alle ordrer.
+- Rombo: hjemmelevering 79 kr.; gratis fra ca. 800 kr. (79 kr. ved 745 kr., gratis ved 894 kr. i kurven).
+- Romdeluxe: PostNord med omdeling 59 kr.; fri fragt over 795 kr.
 
 ## Produktlisten
 

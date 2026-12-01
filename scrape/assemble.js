@@ -14,15 +14,16 @@ const shops = JSON.parse(fs.readFileSync(path.join(root, 'shops.json'), 'utf8'))
 const date = process.argv[2] || new Date().toISOString().slice(0, 10);
 const ids = new Set(prods.map(p => p.id));
 const out = [];
+const byId = Object.fromEntries(prods.map(p => [p.id, p]));
+const valid = []; // { shopObj, rec }
 for (const s of shops) {
   const f = path.join(root, 'data', 'raw', s.id + '.txt');
   if (!fs.existsSync(f)) { console.warn('mangler', f); continue; }
-  const best = {};
   const pf = path.join(root, 'data', 'pins', s.id + '.json');
   const pins = fs.existsSync(pf) ? JSON.parse(fs.readFileSync(pf, 'utf8')).pins : {};
   for (const line of fs.readFileSync(f, 'utf8').split('\n')) {
     if (!line.trim() || line.startsWith('#')) continue;
-    const [id, price, tiers, stock, size, url, name] = line.split('|');
+    const [id, price, tiers, stock, size, url, name, lineDate] = line.split('|'); // valgfri 8. kolonne: dato for en linje overført fra en tidligere kørsel
     if (!ids.has(id)) continue; // produktet er fjernet fra products.json
     // Låst vare: kun linjen fra det faste produkt-id bruges, navnet kontrolleres ikke.
     const pinned = pins[id] && url.includes(pins[id]);
@@ -32,15 +33,30 @@ for (const s of shops) {
     const chk = flaskerMatch(clean, size ? +size : null);
     if (!pinned && chk && chk !== id) { console.warn(`[${s.id}] matcher ${chk}, ikke ${id}: ${name}`); continue; }
     if (!pinned && !chk) { console.warn(`[${s.id}] droppet (matcher ikke reglerne): ${name}`); continue; }
-    const rec = {
+    valid.push({ s, rec: {
       shop: s.id, product: id, price: +price,
       tiers: (tiers || '').split(';').filter(Boolean).map(t => { const [m, p] = t.split(':'); return { min: +m, price: +p }; }),
-      in_stock: stock === '1', url, name, size_cl: size ? +size : 70, fetched: date
-    };
-    const cur = best[id];
-    const better = !cur || (rec.in_stock && !cur.in_stock) || (rec.in_stock === cur.in_stock && rec.price < cur.price);
-    if (better) best[id] = rec;
+      in_stock: stock === '1', url, name, size_cl: size ? +size : (byId[id].size_cl || 70), fetched: lineDate || date
+    } });
   }
+}
+// Fornuftskontrol: en pris under 35 % af produktets medianpris på tværs af butikkerne er næsten altid tilbehør
+// (fx en flaskeprop) eller en miniature – den droppes. Almindelige tilbud (fx 89 kr. mod 160 kr.) går igennem.
+const median = {};
+for (const id of ids) {
+  const ps = valid.filter(v => v.rec.product === id && v.rec.in_stock).map(v => v.rec.price).sort((x, y) => x - y);
+  if (ps.length >= 3) median[id] = ps[Math.floor(ps.length / 2)];
+}
+for (const s of shops) {
+  const best = {};
+  for (const { s: vs, rec } of valid) {
+    if (vs !== s) continue;
+    if (median[rec.product] && rec.price < 0.35 * median[rec.product]) { console.warn(`[${s.id}] droppet (urimeligt lav pris ${rec.price} mod median ${median[rec.product]}): ${rec.name}`); continue; }
+    const cur = best[rec.product];
+    const better = !cur || (rec.in_stock && !cur.in_stock) || (rec.in_stock === cur.in_stock && rec.price < cur.price);
+    if (better) best[rec.product] = rec;
+  }
+  if (!fs.existsSync(path.join(root, 'data', 'raw', s.id + '.txt'))) continue;
   out.push(...Object.values(best));
   console.log(`${s.name}: ${Object.keys(best).length} produkter (${Object.values(best).filter(r => r.in_stock).length} på lager)`);
 }

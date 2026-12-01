@@ -1,8 +1,7 @@
-jw-red|129||1|70|https://www.bevco.dk/products/johnnie-walker-red-label-blended-scotch-whisky-10562|Johnnie Walker Red Label Blended Scotch Whisky [70 cl, vægt 1100 g] – Diageo Denmark A/S
+jw-red|149||1|70|https://www.bevco.dk/products/johnnie-walker-red-label-blended-scotch-whisky-10562|Johnnie Walker Red Label Blended Scotch Whisky [70 cl, vægt 1100 g] – Diageo Denmark A/S
 jw-black|169||1|70|https://www.bevco.dk/products/johnnie-walker-black-label-12-ars-blended-scotch-whisky-56805|Johnnie Walker Black Label 12 års Blended Scotch Whisky [70 cl, vægt 1200 g] – Anker Amsterdam Spirits B. V.
 jw-black|315||0|70|https://www.bevco.dk/products/johnnie-walker-black-label-12-ars-blended-scotch-whisky-10561|Johnnie Walker Black Label 12 års Blended Scotch Whisky [70 cl, vægt 1120 g] – Anker Amsterdam Spirits B. V.
 monkey-shoulder|325||1|70|https://www.bevco.dk/products/monkey-shoulder-blended-malt-scotch-whisky-11075|Monkey Shoulder Blended Malt Scotch Whisky [70 cl, vægt 1480 g] – Anker Amsterdam Spirits B. V.
-remy-vsop|389||1|70|https://www.bevco.dk/products/remy-martin-vsop-cognac-10074|Remy Martin VSOP Cognac [70 cl, vægt 1420 g] – Anker Amsterdam Spirits B. V.
 famous-grouse|149||1|70|https://www.bevco.dk/products/famous-grouse-blended-scotch-whisky-10533|Famous Grouse Blended Scotch Whisky [70 cl, vægt 1130 g] – Anker Amsterdam Spirits B. V.
 ballantines|169||1|70|https://www.bevco.dk/products/ballantines-finest-blended-scotch-whisky-10517|Ballantines Finest Blended Scotch Whisky [70 cl, vægt 1120 g] – Pernod Ricard Denmark A/S
 chivas-12|249||1|70|https://www.bevco.dk/products/chivas-regal-12-ars-blended-scotch-whisky-10528|Chivas Regal 12 års Blended Scotch Whisky [70 cl, vægt 1320 g] – Anker Amsterdam Spirits B. V.
@@ -22,10 +21,11 @@ hendricks|299||1|70|https://www.bevco.dk/products/hendricks-gin-56501|Hendricks 
 tanqueray|159||1|70|https://www.bevco.dk/products/tanqueray-london-dry-gin-10096|Tanqueray London Dry Gin [70 cl, vægt 1220 g] – Anker Amsterdam Spirits B. V.
 gordons|135||0|70|https://www.bevco.dk/products/gordons-london-dry-gin-10088|Gordons London Dry Gin [70 cl, vægt 1100 g] – Potio
 tanqueray-ten|289||1|70|https://www.bevco.dk/products/tanqueray-ten-gin-10097|Tanqueray Ten Gin [70 cl, vægt 1340 g] – Anker Amsterdam Spirits B. V.
-beefeater|169||1|70|https://www.bevco.dk/products/beefeater-london-dry-gin-10079|Beefeater London Dry Gin [70 cl, vægt 1200 g] – Alcora
 bombay-sapphire|169||1|70|https://www.bevco.dk/products/bombay-sapphire-london-dry-gin-10082|Bombay Sapphire London Dry Gin [70 cl, vægt 1260 g] – Carlsberg Danmark A/S
+martini-rubino|189||1|75|https://www.bevco.dk/products/martini-riserva-rubino-vermouth-52873|Martini Riserva Rubino Vermouth [75 cl, vægt 1300 g] – Carlsberg Danmark A/S
+beefeater|169||1|70|https://www.bevco.dk/products/beefeater-london-dry-gin-10079|Beefeater London Dry Gin [70 cl, vægt 1200 g] – Alcora
 gin-mare|329||1|70|https://www.bevco.dk/products/gin-mare-10667|Gin Mare [70 cl, vægt 1600 g] – Anker Amsterdam Spirits B. V.
-captain-morgan|189||1|70|https://www.bevco.dk/products/captain-morgan-spiced-gold-10312|Captain Morgan Spiced Gold [70 cl, vægt 1200 g] – Diageo Denmark A/S
+captain-morgan|109||1|70|https://www.bevco.dk/products/captain-morgan-spiced-gold-10312|Captain Morgan Spiced Gold [70 cl, vægt 1200 g] – Diageo Denmark A/S
 bacardi|145||1|70|https://www.bevco.dk/products/bacardi-carta-blanca-rom-10308|Bacardi Carta Blanca Rom [70 cl, vægt 1140 g] – Carlsberg Danmark A/S
 havana-3|139||1|70|https://www.bevco.dk/products/havana-club-3-ars-rom-10339|Havana Club 3 års Rom [70 cl, vægt 1200 g] – Anker Amsterdam Spirits B. V.
 havana-7|249||1|70|https://www.bevco.dk/products/havana-club-7-ars-rom-10340|Havana Club 7 års Rom [70 cl, vægt 1290 g] – Anker Amsterdam Spirits B. V.
@@ -46,7 +46,9 @@ st-germain|259||1|70|https://www.bevco.dk/products/st-germain-elderflower-likor-
 aperol|119||0|70|https://www.bevco.dk/products/aperol-aperitivo-10003|Aperol Aperitivo [70 cl, vægt 1290 g] – Bevco
 campari|159||1|70|https://www.bevco.dk/products/campari-bitter-10006|Campari Bitter [70 cl, vægt 1220 g] – Bevco
 hennessy-vs|359||0|70|https://www.bevco.dk/products/hennessy-vs-cognac-10057|Hennessy VS Cognac [70 cl, vægt 1300 g] – Anker Amsterdam Spirits B. V.
+remy-vsop|389||1|70|https://www.bevco.dk/products/remy-martin-vsop-cognac-10074|Remy Martin VSOP Cognac [70 cl, vægt 1420 g] – Anker Amsterdam Spirits B. V.
 martini-rosso|95||1|75|https://www.bevco.dk/products/martini-rosso-20025|Martini Rosso [75 cl, vægt 1300 g] – Carlsberg Danmark A/S
+martini-bianco|98||1|75|https://www.bevco.dk/products/martini-bianco-20022|Martini Bianco [75 cl, vægt 1280 g] – Carlsberg Danmark A/S
 jose-cuervo|149||0|70|https://www.bevco.dk/products/jose-cuervo-especial-reposado-tequila-10420|José Cuervo Especial Reposado Tequila [70 cl, vægt 1200 g] – Anker Amsterdam Spirits B. V.
 wild-turkey-101|270||1|70|https://www.bevco.dk/products/wild-turkey-101-proff-kentucky-straight-bourbon-whiskey-10584|Wild Turkey 101 Proff Kentucky Straight Bourbon Whiskey [70 cl, vægt 1090 g] – Hans Just A/S
 stauning-rye|399||1|70|https://www.bevco.dk/products/stauning-rye-whisky-56749|Stauning Rye Whisky [70 cl, vægt 1400 g] – Stauning Whisky
@@ -58,11 +60,16 @@ planteray-3-stars|179||0|70|https://www.bevco.dk/products/planteray-3-stars-whit
 planteray-original-dark|179||0|70|https://www.bevco.dk/products/planteray-original-dark-rom-11211|Planteray Original Dark Rom [70 cl, vægt 1400 g] – Anker Amsterdam Spirits B. V.
 appleton-signature|215||0|70|https://www.bevco.dk/products/appleton-estate-signature-blend-rom-11179|Appleton Estate Signature Blend Rom [70 cl, vægt 1220 g] – Anker Amsterdam Spirits B. V.
 del-maguey-vida|399||1|70|https://www.bevco.dk/products/del-maguey-mezcal-vida-11473|Del Maguey Mezcal Vida [70 cl, vægt 1120 g] – Anker Amsterdam Spirits B. V.
+punt-e-mes|159||0|75|https://www.bevco.dk/products/punt-e-mes-vermouth-11316|Punt E Mes Vermouth [75 cl, vægt 1300 g] – Anker Amsterdam Spirits B. V.
 dolin-dry|125||1|75|https://www.bevco.dk/products/dolin-dry-vermouth-11631|Dolin Dry Vermouth [75 cl, vægt 1200 g] – Anker Amsterdam Spirits B. V.
+dolin-blanc|115||1|75|https://www.bevco.dk/products/dolin-blanc-vermouth-11475|Dolin Blanc Vermouth [75 cl, vægt 1220 g] – Anker Amsterdam Spirits B. V.
+dolin-rouge|119||0|75|https://www.bevco.dk/products/dolin-rouge-vermouth-11474|Dolin Rouge Vermouth [75 cl, vægt 1210 g] – Anker Amsterdam Spirits B. V.
 noilly-prat|105||1|75|https://www.bevco.dk/products/noilly-prat-dry-20238|Noilly Prat Dry [75 cl, vægt 1300 g] – Carlsberg Danmark A/S
 lillet-blanc|145||0|75|https://www.bevco.dk/products/lillet-blanc-aperitif-11123|Lillet Blanc Aperitif [75 cl, vægt 1370 g] – Dagrofa ApS
-bols-blue|69||1|70|https://www.bevco.dk/products/bols-blue-curacao-likor-55928|Bols Blue Curacao Likør - 70 cl [70 cl, navn] – Anker Amsterdam Spirits B. V.
+belsazar-red|229||0|75|https://www.bevco.dk/products/belsazar-red-vermouth-18633|Belsazar Red Vermouth [75 cl, vægt 1380 g] – Dagrofa ApS
 benedictine|259||1|70|https://www.bevco.dk/products/benedictine-dom-likor-56961|Benedictine D.O.M. Likør [70 cl, vægt 1200 g] – Spirits Online
-fernet-branca|155||1|70|https://www.bevco.dk/products/fernet-branca-bitter-56500|Fernet Branca Bitter [70 cl, vægt 1160 g] – Bevco
+fernet-branca|179||1|70|https://www.bevco.dk/products/fernet-branca-bitter-56500|Fernet Branca Bitter [70 cl, vægt 1160 g] – Bevco
+chambord|159||1|50|https://www.bevco.dk/products/chambord-black-raspberry-likor-10130|Chambord Black Raspberry Likør [50 cl, vægt 930 g] – Anker Amsterdam Spirits B. V.
+bols-blue|69||1|70|https://www.bevco.dk/products/bols-blue-curacao-likor-55928|Bols Blue Curacao Likør - 70 cl [70 cl, navn] – Anker Amsterdam Spirits B. V.
 pernod-absinthe|359||1|70|https://www.bevco.dk/products/pernod-absinthe-10187|Pernod Absinthe [70 cl, vægt 1320 g] – ginhuset
 angostura-aromatic|129||0|20|https://www.bevco.dk/products/angostura-aromatic-bitter-10002|Angostura Aromatic Bitter [20 cl, vægt 500 g] – Anker Amsterdam Spirits B. V.

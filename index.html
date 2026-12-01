@@ -244,17 +244,33 @@
       }
     }
     // 2) Udtømmende søgning (branch-and-bound) over alle fordelinger; hver vare købes samlet i én butik.
+    // Nedre grænse = varer indtil nu + billigste mulige pris for resten + mindste mulige fragt i de butikker, der allerede er i brug
+    // (fragten kan kun falde ved gratis-grænser, så den laveste fragt ved det nuværende eller et højere beløb er en sikker grænse).
     const order = items.map((_, i) => i).sort((a, b) => cands[a].length - cands[b].length || (cands[b][cands[b].length - 1].cost - cands[b][0].cost) - (cands[a][cands[a].length - 1].cost - cands[a][0].cost));
     const minRest = new Array(order.length + 1).fill(0);
     for (let k = order.length - 1; k >= 0; k--) minRest[k] = minRest[k + 1] + cands[order[k]][0].cost;
+    const marks = {};
+    for (const s of SHOPS) marks[s.id] = [s.free_from, ...(s.fee_by_subtotal || []).map(r => r[0])].filter(x => x != null).sort((a, b) => a - b);
+    function feeLB(sid, sub, bottles) {
+      const s = SMAP[sid]; let lb = shopFee(s, sub, bottles);
+      for (const m of marks[sid]) if (m > sub) lb = Math.min(lb, shopFee(s, m, bottles));
+      return lb;
+    }
     const assign = new Array(items.length);
-    const LIMIT = 2e6;
+    const subs = {}, bots = {};
+    const LIMIT = 3e6, T0 = performance.now(), BUDGET = 2500;
     function dfs(k, partial) {
-      if (++nodes > LIMIT) return;
-      if (best && partial + minRest[k] >= bestTotal - 1e-9) return;
+      if (++nodes > LIMIT || ((nodes & 4095) === 0 && performance.now() - T0 > BUDGET)) { nodes = LIMIT + 1; return; }
+      let fees = 0; for (const sid in subs) if (bots[sid]) fees += feeLB(sid, subs[sid], bots[sid]);
+      if (best && partial + minRest[k] + fees >= bestTotal - 1e-9) return;
       if (k === order.length) { consider(assign); return; }
       const i = order[k];
-      for (const c of cands[i]) { assign[i] = c.sid; dfs(k + 1, partial + c.cost); }
+      for (const c of cands[i]) {
+        assign[i] = c.sid; subs[c.sid] = (subs[c.sid] || 0) + c.cost; bots[c.sid] = (bots[c.sid] || 0) + items[i].qty;
+        dfs(k + 1, partial + c.cost);
+        subs[c.sid] -= c.cost; bots[c.sid] -= items[i].qty;
+        if (nodes > LIMIT) return;
+      }
     }
     dfs(0, 0);
     if (best) best.sort((a, b) => b.total - a.total);
@@ -391,7 +407,7 @@
         <li>Fragten er butikkens almindelige hjemmelevering. Nemlig.com's pris afhænger af tidspunkt og postnummer, så her er brugt et typisk beløb.</li>
       </ul>
       <h3>Produktlisten</h3>
-      <p>Der findes ingen offentlig salgsstatistik for spiritus i Danmark. Listen er bygget ud fra butikkernes bestseller- og kampagnelister plus klassikerne på tværs af whisky, bourbon, gin, rom, vodka, akvavit, likør, cognac og tequila, suppleret med en tjekliste til cocktailbaren (vermouth, amari, likører og bitters). Billigt lavkvalitetssprut er udeladt.</p>`;
+      <p>Der findes ingen offentlig salgsstatistik for spiritus i Danmark. Listen er bygget ud fra butikkernes bestseller- og kampagnelister plus klassikerne på tværs af whisky, bourbon, gin, rom, vodka, akvavit, likør, cognac og tequila, suppleret med en tjekliste til cocktailbaren (amari, likører og bitters) og et bredt udvalg af vermouth (Martini, Dolin, Noilly Prat, Carpano, Cocchi, Mancino og Belsazar). Billigt lavkvalitetssprut er udeladt.</p>`;
   }
 
   function update() { save(); renderBasket(); renderResult(); }

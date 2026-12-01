@@ -1,0 +1,34 @@
+monkey-shoulder|275||1|70|https://rombo.dk/products/monkey-shoulder-whisky|Monkey Shoulder Blended Malt Whisky [70 cl, side] – Monkey Shoulder
+glenfiddich-12|325||1|70|https://rombo.dk/products/glenfiddich-12-whisky|Glenfiddich 12 års Single Malt Whisky [70 cl, side] – Glenfiddich
+talisker-10|399||1|70|https://rombo.dk/products/talisker-10|Talisker 10 års Single Malt Scotch Whisky [70 cl, side] – Talisker
+laphroaig-10|365||1|70|https://rombo.dk/products/laphroaig-10-whisky|Laphroaig 10 års Single Malt Whisky [70 cl, side] – Laphroaig
+lagavulin-16|749||1|70|https://rombo.dk/products/lagavulin-16-whisky|Lagavulin 16 års Single Malt Whisky [70 cl, side] – Lagavulin
+highland-park-12|349||1|70|https://rombo.dk/products/highland-park-12-whisky|Highland Park 12 års Single Malt Scotch Whisky [70 cl, side] – Highland Park
+ardbeg-10|499||0|70|https://rombo.dk/products/ardbeg-ten-whisky-10-70cl|Ardbeg 10 års Single Malt Whisky [70 cl, navn] – Ardbeg
+bulleit|275||1|70|https://rombo.dk/products/bulleit-bourbon-whiskey|Bulleit Bourbon Whiskey [70 cl, side] – Bulleit
+bulleit-rye|325||1|70|https://rombo.dk/products/bulleit-95-rye-whiskey|Bulleit Straight Rye Whiskey [70 cl, side] – Bulleit
+buffalo-trace|249||1|70|https://rombo.dk/products/buffalo-trace-bourbon-whiskey|Buffalo Trace Kentucky Straight Bourbon Whiskey [70 cl, side] – Buffalo Trace
+makers-mark|275||1|70|https://rombo.dk/products/makers-mark-bourbon-whisky|Maker's Mark Kentucky Straight Bourbon Whisky [70 cl, side] – Maker's Mark
+woodford-reserve|325||1|70|https://rombo.dk/products/woodford-reserve-bourbon-whiskey|Woodford Reserve Kentucky Straight Bourbon Whiskey [70 cl, side] – Woodford
+planteray-oftd|299||1|70|https://rombo.dk/products/planteray-rum-overproof-oftd|Planteray Overproof OFTD 69% Rom [70 cl, side] – Plantation
+havana-3|169||1|70|https://rombo.dk/products/havana-club-3-rom|Havana Club 3 års Rom [70 cl, side] – Havana Club
+havana-7|299||1|70|https://rombo.dk/products/havana-club-7-anejo-rom|Havana Club 7 års Rom [70 cl, side] – Havana Club
+diplomatico|299||1|70|https://rombo.dk/products/diplomatico-reserva-exclusiva-rom|Diplomatico Reserva Exclusiva Rom [70 cl, side] – Diplomatico
+diplomatico|13995||1|70|https://rombo.dk/products/diplomatico-chancellor-ron-extra-antiguo|Diplomatico Chancellor Ron Extra Antiguo [70 cl, side] – Diplomatico
+grey-goose|349||1|70|https://rombo.dk/products/grey-goose-vodka|Grey Goose Vodka [70 cl, side] – Grey Goose
+cointreau|225||1|70|https://rombo.dk/products/cointreau-triple-sec-appelsinlikor|Cointreau Triple Sec Appelsinlikør [70 cl, side] – Cointreau
+dolin-blanc|115||1|75|https://rombo.dk/products/dolin-vermouth-blanc|Dolin Vermouth Blanc [75 cl, side] – Dolin
+aperol|139||1|70|https://rombo.dk/products/aperol-aperitivo|Aperol Aperitivo [70 cl, side] – Aperol
+campari|185||1|70|https://rombo.dk/products/campari-bitter|Campari Bitter [70 cl, side] – Campari
+stauning-rye|495||1|70|https://rombo.dk/products/stauning-rye-whisky|Stauning R.Y.E. Danish Rye Whisky [70 cl, side] – Stauning
+stauning-rye|649||1|70|https://rombo.dk/products/stauning-r-y-e-maple-syrup-cask-whisky-of-denmark|Stauning R.Y.E. Maple Syrup Cask Whisky of Denmark [70 cl, side] – Stauning
+planteray-3-stars|189||1|70|https://rombo.dk/products/planteray-3-stars-rom|Planteray 3 Stars Rom [70 cl, side] – Plantation
+planteray-original-dark|185||1|70|https://rombo.dk/products/planteray-original-dark-double-aged|Planteray Original Dark Double Aged Rom [70 cl, side] – Plantation
+appleton-signature|225||0|70|https://rombo.dk/products/appleton-signature-blend-rum|Appleton Signature Blend Rom [70 cl, side] – Appleton
+el-dorado-12|349||1|70|https://rombo.dk/products/el-dorado-rum-12|El Dorado Rum 12 år [70 cl, side] – El Dorado
+dolin-rouge|115||1|75|https://rombo.dk/products/dolin-vermouth-rouge|Dolin Vermouth Rouge [75 cl, side] – Dolin
+angostura-orange|119||1|10|https://rombo.dk/products/angostura-orange-bitters|Angostura Orange Bitters [10 cl, side] – Angostura
+dolin-dry|115||1|75|https://rombo.dk/products/dolin-vermouth-dry|Dolin Vermouth Dry [75 cl, side] – Dolin
+luxardo-maraschino|219||1|70|https://rombo.dk/products/luxardo-maraschino-liqueur-originale|Luxardo Maraschino Liqueur Originale [70 cl, side] – Luxardo
+benedictine|265||1|70|https://rombo.dk/products/dom-benedictine|DOM Bénédictine Likør [70 cl, side] – Palais Bénédictine
+angostura-aromatic|149||1|20|https://rombo.dk/products/angostura-aromatic-bitters|Angostura Aromatic Bitters [20 cl, side] – Angostura
