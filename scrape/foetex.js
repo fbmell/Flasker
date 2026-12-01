@@ -23,7 +23,8 @@ window.flaskerRun = async function () {
       const sig = ok + '|' + cardsNow().map(a => a.getAttribute('href')).join();
       stable = (sig === prev && ok) ? stable + 1 : 0; prev = sig;
     }
-    return cardsNow().map(a => ({ href: a.getAttribute('href'), txt: a.innerText.replace(/\s+/g, ' ').trim() }));
+    return cardsNow().map(a => ({ href: a.getAttribute('href'), txt: a.innerText.replace(/\s+/g, ' ').trim(),
+      price: ((a.querySelector('.after-price') || {}).innerText || '').trim(), unit: ((a.querySelector('.price-pr-unit') || {}).innerText || '').replace(/\s+/g, ' ').trim() }));
   };
   const firstSentence = t => (t || '').replace(/\s+/g, ' ').split(/(?<=[a-zæøå0-9])\.\s/i)[0].slice(0, 160);
   const look = async (card) => {
@@ -31,10 +32,18 @@ window.flaskerRun = async function () {
     let d; try { d = new DOMParser().parseFromString(await (await flaskerFetch(card.href)).text(), 'text/html'); } catch (e) { return; }
     const p = [...d.querySelectorAll('script[type="application/ld+json"]')].map(s => { try { return JSON.parse(s.textContent); } catch (e) { return null; } }).find(x => x && x['@type'] === 'Product');
     if (!p) return;
+    // Kun varer fra afdelingen Vin & Spiritus (føtex.dk sælger også høretelefoner, legetøj, bøger …)
+    const crumbs = [...d.querySelectorAll('script[type="application/ld+json"]')].map(s => { try { return JSON.parse(s.textContent); } catch (e) { return null; } }).filter(x => x && x['@type'] === 'BreadcrumbList').flatMap(x => (x.itemListElement || []).map(i => i.name || ''));
+    if (!crumbs.some(c => /vin\s*&\s*spiritus|spiritus|likør/i.test(c))) return;
     const desc = String(p.description || '').split(/<br\s*\/?>/i)[0].replace(/<[^>]+>/g, ' ').trim();
     const main = ((d.querySelector('main') || d.body).textContent || '').replace(/\s+/g, ' ');
     const lang = (main.match(/Beskrivelse\s+Specifikationer\s+Beskrivelse\s+(.+)/) || [])[1] || '';
-    const z = flaskerSize(desc) ?? flaskerSize(card.txt);
+    // Størrelse: beskrivelsen ("… - 70 cl"), ellers kortets literpris (pris / kr. pr. liter), ellers kortets tekst. Ukendt størrelse = springes over.
+    const num = t => { const m = (t || '').replace(/\s/g, '').match(/(\d+(?:[.,]\d{1,2})?)/); return m ? parseFloat(m[1].replace(',', '.')) : null; };
+    const cp = num(card.price), perL = num(card.unit);
+    const zUnit = cp && perL && /\/\s*L/i.test(card.unit) ? Math.round(cp / perL * 100 * 2) / 2 : null;
+    const z = flaskerSize(desc) ?? zUnit ?? flaskerSize(card.txt);
+    if (z == null) return;
     const base = `${p.brand || ''} ${p.name || ''}`.trim();
     let pid = pinById[id];
     let n = base + (desc ? ' – ' + desc : '');

@@ -1069,7 +1069,9 @@
      "aalborg",
      "taffel"
     ],
-    "not": []
+    "not": [
+     "jubil"
+    ]
    }
   },
   {
@@ -1089,7 +1091,9 @@
      "aalborg",
      "jubil"
     ],
-    "not": []
+    "not": [
+     "taffel"
+    ]
    }
   },
   {
@@ -1203,7 +1207,8 @@
      "espresso martini",
      "ready",
      "rtd",
-     "cream"
+     "cream",
+     "creme"
     ]
    }
   },
