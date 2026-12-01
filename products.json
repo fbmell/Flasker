@@ -3546,6 +3546,101 @@
    }
   },
   {
+   "id": "ocho-plata",
+   "name": "Tequila Ocho Plata",
+   "brand": "Tequila Ocho",
+   "category": "Tequila & mezcal",
+   "size_cl": 50,
+   "alt_sizes_cl": [
+    70
+   ],
+   "aliases": [
+    "ocho",
+    "ocho blanco",
+    "tequila blanco"
+   ],
+   "match": {
+    "query": "ocho plata",
+    "must": [
+     "\\bocho\\b",
+     "\\b(plata|blanco|silver)\\b"
+    ],
+    "not": [
+     "bacardi",
+     "cask",
+     "finish",
+     "barrel",
+     "\\bxo\\b",
+     "reposado",
+     "anejo",
+     "extra"
+    ]
+   }
+  },
+  {
+   "id": "ocho-reposado",
+   "name": "Tequila Ocho Reposado",
+   "brand": "Tequila Ocho",
+   "category": "Tequila & mezcal",
+   "size_cl": 50,
+   "alt_sizes_cl": [
+    70
+   ],
+   "aliases": [
+    "ocho reposado",
+    "tequila reposado"
+   ],
+   "match": {
+    "query": "ocho reposado",
+    "must": [
+     "\\bocho\\b",
+     "reposado"
+    ],
+    "not": [
+     "bacardi",
+     "cask",
+     "finish",
+     "barrel",
+     "\\bxo\\b",
+     "anejo",
+     "plata",
+     "blanco"
+    ]
+   }
+  },
+  {
+   "id": "ocho-anejo",
+   "name": "Tequila Ocho Añejo",
+   "brand": "Tequila Ocho",
+   "category": "Tequila & mezcal",
+   "size_cl": 50,
+   "alt_sizes_cl": [
+    70
+   ],
+   "aliases": [
+    "ocho añejo",
+    "tequila anejo"
+   ],
+   "match": {
+    "query": "ocho anejo",
+    "must": [
+     "\\bocho\\b",
+     "\\banejo\\b"
+    ],
+    "not": [
+     "bacardi",
+     "cask",
+     "finish",
+     "barrel",
+     "\\bxo\\b",
+     "extra",
+     "reposado",
+     "plata",
+     "blanco"
+    ]
+   }
+  },
+  {
    "id": "montelobos",
    "name": "Montelobos Mezcal Espadín",
    "brand": "Montelobos",
