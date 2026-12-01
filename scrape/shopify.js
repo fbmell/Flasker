@@ -25,7 +25,8 @@ window.flaskerRun = async function () {
           if (m) { z = sizeOf(m[2]); how = 'side'; }
         } catch (e) { }
       }
-      if (z == null && v.weight) { // 70/75 cl-flasker vejer typisk 1,0–1,65 kg
+      // Whiskystack angiver pakkevægt (ca. 2 kg for en 70 cl-flaske), så vægten kan ikke bruges dér.
+      if (z == null && v.weight && !/whiskystack/.test(location.host)) { // 70/75 cl-flasker vejer typisk 1,0–1,65 kg
         const w = v.weight;
         const std = (RULES.find(x => x[0] === flaskerMatch(p.title, null)) || [, , , , [70]])[4][0];
         z = w < 600 ? 20 : w < 1000 ? 50 : w <= 1650 ? (std >= 70 && std <= 75 ? std : 70) : w <= 2200 ? 100 : 150; how = 'vægt ' + w + ' g';
