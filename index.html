@@ -96,6 +96,16 @@
   table.cmp td.num, table.cmp th.num { text-align: right; white-space: nowrap; }
   table.cmp tr.best td { background: var(--good-soft); }
   table.cmp tr.na td { color: var(--muted); }
+  .deals .intro { margin: 0 0 10px; font-size: .9rem; }
+  .deals ul { list-style: none; margin: 0; padding: 0; }
+  .deals li { display: grid; grid-template-columns: 4.4em 1fr auto; align-items: center; gap: 6px 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+  .deals .pct { background: var(--good-soft); color: var(--good); font-weight: 700; border-radius: 10px; padding: 6px 4px; text-align: center; font-size: .95rem; }
+  .deals .nm { font-weight: 600; }
+  .deals .sub { color: var(--muted); font-size: .85rem; margin-top: 2px; }
+  .deals .now { color: var(--good); font-weight: 700; }
+  .deals .chip.in { cursor: default; }
+  .deals .none { color: var(--muted); font-size: .9rem; }
+  @media (max-width: 520px) { .deals li { grid-template-columns: 4.4em 1fr; } .deals li .chip { grid-column: 2; justify-self: start; } }
   .method { font-size: .95rem; }
   .method summary { cursor: pointer; font-weight: 700; font-size: 1.1rem; }
   .method h3 { font-size: 1rem; margin: 18px 0 6px; }
@@ -175,6 +185,12 @@
     </details>
   </section>
 
+  <section class="card deals" id="deals" aria-labelledby="h-deals">
+    <h2 id="h-deals">Virkelig gode tilbud lige nu</h2>
+    <p class="muted intro">Flasker, der lige nu er mindst 15 % billigere end butikkens normale pris <i>og</i> mindst 5 % billigere end den laveste normalpris i alle butikkerne. Normalpris er medianen af de priser, Flasker har set de seneste 90 dage. Procenten er besparelsen i forhold til den laveste normalpris.</p>
+    <div id="dealList"></div>
+  </section>
+
   <footer>
     Priser hentet fra butikkernes egne hjemmesider. Tjek altid prisen i butikken, før du bestiller.<br>
     Data: <a href="products.json">products.json</a> · <a href="shops.json">shops.json</a> · <a href="prices.json">prices.json</a> · <a href="https://github.com/fbmell/Flasker">GitHub</a>
@@ -191,7 +207,7 @@
   const norm = s => (s || '').toLowerCase().replace(/æ/g, 'ae').replace(/ø/g, 'o').replace(/å/g, 'a')
     .normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/['’`´.]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 
-  let PRODUCTS = [], PMAP = {}, GROUPS = [], GMAP = {}, SHOPS = [], SMAP = {}, EXCLUDED = [], OFFERS = {}, UPDATED = '';
+  let PRODUCTS = [], PMAP = {}, GROUPS = [], GMAP = {}, SHOPS = [], SMAP = {}, EXCLUDED = [], OFFERS = {}, UPDATED = '', DEALS = [];
   // Udenlandske butikker (pris i anden valuta) kan slås fra i kurven; valget huskes i browseren.
   let USE_FOREIGN = true; try { USE_FOREIGN = localStorage.getItem('flasker-udland') !== '0'; } catch (e) { }
   const isForeign = s => !!(s && s.currency && s.currency !== 'DKK');
@@ -225,6 +241,7 @@
       if (x.fee_by_subtotal) x.fee_by_subtotal = x.fee_by_subtotal.map(r => [c(r[0]), c(r[1])]);
     });
     UPDATED = pr.updated;
+    DEALS = pr.deals || [];
     for (const o of pr.prices) {
       if (!PMAP[o.product] || !SMAP[o.shop]) continue;
       (OFFERS[o.product] = OFFERS[o.product] || {})[o.shop] = o;
@@ -525,6 +542,24 @@
     return bits.length ? '(' + bits.join(', ') + ')' : '';
   }
 
+  // ---------- Virkelig gode tilbud (beregnes i scrape/assemble.js ud fra prishistorikken) ----------
+  function renderDeals() {
+    const today = new Date().toISOString().slice(0, 10);
+    const shown = DEALS.filter(d => PMAP[d.product] && SMAP[d.shop] && !blockedP(d.product) && shopOn(d.shop) && !(d.until && d.until < today));
+    const day = iso => new Date(iso + 'T12:00:00').toLocaleDateString('da-DK', { day: 'numeric', month: 'short' }).replace(/ /g, '\u00a0');
+    const inB = id => basket.some(b => b.id === id);
+    $('dealList').innerHTML = shown.length ? `<ul>${shown.map(d => {
+      const p = PMAP[d.product], s = SMAP[d.shop];
+      const ref = d.normal_elsewhere != null && d.normal_elsewhere < d.normal_here
+        ? `normalt ${fmt(d.normal_here)} der og mindst ${fmt(d.normal_elsewhere)} andre steder`
+        : `normalt ${fmt(d.normal_here)} der${d.normal_elsewhere != null ? ` (${fmt(d.normal_elsewhere)} eller mere andre steder)` : ''}`;
+      return `<li><span class="pct" title="Besparelse i forhold til den laveste normalpris">−${String(Math.round(d.saving_pct)).replace('.', ',')} %</span>
+        <div><div class="nm">${esc(p.name)} <span class="muted">${cl(p.size_cl)}</span></div>
+        <div class="sub"><span class="now">${fmt(d.price)}</span> hos <a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(s.name)}</a> – ${ref}${d.until ? ` · tilbuddet gælder til ${day(d.until)}` : ''}</div></div>
+        <button type="button" class="chip${inB(d.product) ? ' in' : ''}" data-id="${esc(d.product)}"${inB(d.product) ? ' disabled' : ''}>${inB(d.product) ? '✓ I kurven' : '+ Læg i kurven'}</button></li>`;
+    }).join('')}</ul>` : `<p class="none">Ingen markante prisfald lige nu${BLOCK.size ? ' (uden for din sortliste)' : ''}. Listen fyldes, når en flaske pludselig bliver væsentligt billigere end normalt.</p>`;
+  }
+
   function renderMethod() {
     const d = new Date(UPDATED + 'T12:00:00');
     $('updated').textContent = 'Priser opdateret ' + d.toLocaleDateString('da-DK', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -549,7 +584,7 @@
       <p>Der findes ingen offentlig salgsstatistik for spiritus i Danmark. Listen er bygget ud fra butikkernes bestseller- og kampagnelister plus klassikerne på tværs af whisky, bourbon, gin, rom, vodka, akvavit, likør, cognac (Hennessy, Rémy Martin, Martell og Pierre Ferrand) og tequila, suppleret med en tjekliste til cocktailbaren (amari, likører og bitters) et bredt udvalg af vermouth (Martini, Dolin, Noilly Prat, Carpano, Cocchi, Mancino, Belsazar, Bordiga og spanske Vittore) et bredt udvalg af bourbon og rye (bl.a. Four Roses, Maker's Mark, Woodford Reserve, Eagle Rare, Knob Creek, Michter's, Blanton's, Rittenhouse, Sazerac og High West), rom (bl.a. Zacapa, Planteray, Mount Gay, Appleton, Diplomático, Doorly's, Gosling's og Smith &amp; Cross) og gin (bl.a. Roku, The Botanist, Sipsmith, Nordés, Malfy, Geranium og Monkey 47) samt af tequila og mezcal (blanco, reposado og añejo fra bl.a. Sierra, Olmeca, El Jimador, Espolòn, 1800, Patrón, Don Julio, Casamigos, Herradura, Cazadores og Ocho samt mezcal fra Del Maguey, Montelobos, Ilegal m.fl.). Billigt lavkvalitetssprut er udeladt.</p>`;
   }
 
-  function update() { save(); renderBasket(); renderResult(); }
+  function update() { save(); renderBasket(); renderResult(); renderDeals(); }
 
   // ---------- Søgning ----------
   let sugIdx = -1, sugList = [];
@@ -635,7 +670,7 @@
   }
   function blkChanged() {
     try { localStorage.setItem('flasker-sortliste', JSON.stringify([...BLOCK])); } catch (e) { }
-    stats(); renderBrowse(); renderBasket(); renderResult(); renderBlk();
+    stats(); renderBrowse(); renderBasket(); renderResult(); renderBlk(); renderDeals();
   }
   function blkAdd(k) { BLOCK.add(k); $('bq').value = ''; $('bsug').hidden = true; blkChanged(); }
 
@@ -677,21 +712,22 @@
     });
     $('browse').addEventListener('click', e => { const c = e.target.closest('.chip'); if (c) add(c.dataset.id); });
     $('types').addEventListener('click', e => { const c = e.target.closest('.chip'); if (c) add(c.dataset.id); });
+    $('dealList').addEventListener('click', e => { const c = e.target.closest('.chip'); if (c && !c.disabled) add(c.dataset.id); });
     $('clear').addEventListener('click', () => { basket = []; update(); });
     $('foreign').checked = USE_FOREIGN;
     $('foreignNames').textContent = SHOPS.filter(isForeign).map(x => x.name).join(', ');
     $('foreign').closest('label').hidden = !SHOPS.some(isForeign); // vises kun, hvis der er butikker i udlandet
-    $('foreign').addEventListener('change', e => { USE_FOREIGN = e.target.checked; try { localStorage.setItem('flasker-udland', USE_FOREIGN ? '1' : '0'); } catch (err) { } stats(); renderBrowse(); renderBasket(); renderResult(); });
+    $('foreign').addEventListener('change', e => { USE_FOREIGN = e.target.checked; try { localStorage.setItem('flasker-udland', USE_FOREIGN ? '1' : '0'); } catch (err) { } stats(); renderBrowse(); renderBasket(); renderResult(); renderDeals(); });
     $('share').addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(location.href); $('shared').textContent = 'Link kopieret.'; }
       catch (e) { $('shared').textContent = 'Kopiér adressen fra adresselinjen.'; }
       setTimeout(() => $('shared').textContent = '', 3000);
     });
-    window.addEventListener('hashchange', () => { restore(); renderBasket(); renderResult(); });
+    window.addEventListener('hashchange', () => { restore(); renderBasket(); renderResult(); renderDeals(); });
   }
 
   load().then(() => {
-    restore(); renderBrowse(); renderMethod(); bind(); renderBlk(); renderBasket(); renderResult();
+    restore(); renderBrowse(); renderMethod(); bind(); renderBlk(); renderBasket(); renderResult(); renderDeals();
     window.__flasker = { optimize, shopCost, lineCands, OFFERS, SHOPS, PMAP, GMAP }; // til test
   }).catch(err => {
     $('updated').textContent = 'Kunne ikke hente data';

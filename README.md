@@ -28,6 +28,8 @@ Kun hjemmelevering (ingen afhentning/click & collect) – undtagen Force Majeure
 
 Under kurven er en **sortliste**: mærker, flasker og butikker på den bruges aldrig i beregningen – heller ikke når siden vælger den billigste af en type (der er også et “aldrig …”-link ved flasker, som siden har valgt for en type). Sortlisten gemmes i browseren (localStorage).
 
+**Virkelig gode tilbud lige nu:** Nederst på siden vises flasker, der lige nu er mindst 15 % billigere end butikkens normale pris og samtidig mindst 5 % billigere end den laveste normalpris i alle butikkerne (normalpris = medianen af de priser, Flasker har set de seneste 90 dage; historikken ligger i `data/history.json`). Flasker og butikker på sortlisten vises ikke, og et tilbud med en kendt slutdato forsvinder, når den er passeret.
+
 **Kurv-links:** Ved hver butik i resultatet er der, hvor butikken tillader det, et link der lægger varerne i butikkens egen kurv. Shopify-butikkerne (Bevco, Bottle Hero, Whiskystack, Rombo) får én knap, der åbner kassen med alle varerne og antal. Hos Spitus, Force Majeure (WooCommerce) og Philipson Wine er der et “læg i kurv”-link ved hver vare; de samles i samme kurv. De øvrige butikker (Magento-butikkerne, Nemlig, BilkaToGo, føtex med MitID-alderstjek m.fl.) kan ikke fyldes via et link, så der linkes til varesiderne.
 
 Kurven gemmes i adressen (`#k=bulleit*2,absolut,@gin`; `@` = en type), så et link kan deles.

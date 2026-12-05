@@ -4,7 +4,7 @@ jw-black|315||0|70|https://www.bevco.dk/products/johnnie-walker-black-label-12-a
 monkey-shoulder|325||1|70|https://www.bevco.dk/products/monkey-shoulder-blended-malt-scotch-whisky-11075|Monkey Shoulder Blended Malt Scotch Whisky [70 cl, vægt 1480 g] – Anker Amsterdam Spirits B. V.||50188191400293
 famous-grouse|149||1|70|https://www.bevco.dk/products/famous-grouse-blended-scotch-whisky-10533|Famous Grouse Blended Scotch Whisky [70 cl, vægt 1130 g] – Anker Amsterdam Spirits B. V.||50188230132069
 ballantines|169||1|70|https://www.bevco.dk/products/ballantines-finest-blended-scotch-whisky-10517|Ballantines Finest Blended Scotch Whisky [70 cl, vægt 1120 g] – Pernod Ricard Denmark A/S||50188189532517
-chivas-12|249||1|70|https://www.bevco.dk/products/chivas-regal-12-ars-blended-scotch-whisky-10528|Chivas Regal 12 års Blended Scotch Whisky [70 cl, vægt 1320 g] – Anker Amsterdam Spirits B. V.||[card number redacted]
+chivas-12|249||1|70|https://www.bevco.dk/products/chivas-regal-12-ars-blended-scotch-whisky-10528|Chivas Regal 12 års Blended Scotch Whisky [70 cl, vægt 1320 g] – Anker Amsterdam Spirits B. V.||~hsg5tjr6t
 glenlivet-12|359||0|70|https://www.bevco.dk/products/the-glenlivet-12-ars-double-oak-single-malt-scotch-whisky-53817|The Glenlivet 12 Års Double Oak Single Malt Scotch Whisky [70 cl, vægt 1400 g] – Dagrofa ApS||50169807929701
 talisker-10|379||1|70|https://www.bevco.dk/products/talisker-10-ars-single-malt-scotch-whisky-10580|Talisker 10 års Single Malt Scotch Whisky [70 cl, vægt 1320 g] – Diageo Denmark A/S||50188238553445
 laphroaig-10|359||1|70|https://www.bevco.dk/products/laphroaig-10-ars-islay-single-malt-scotch-whisky-10568|Laphroaig 10 års Islay Single Malt Scotch Whisky [70 cl, vægt 1260 g] – Anker Amsterdam Spirits B. V.||50169614074213
@@ -14,7 +14,7 @@ jameson|197||1|70|https://www.bevco.dk/products/jameson-blended-irish-whiskey-10
 jack-daniels|199||0|70|https://www.bevco.dk/products/jack-daniels-old-no-7-tennessee-whiskey-10556|Jack Daniels Old No. 7 Tennessee Whiskey [70 cl, vægt 1120 g] – Anker Amsterdam Spirits B. V.||50237180412261
 jim-beam|148||1|70|https://www.bevco.dk/products/jim-beam-4-ars-kentucky-straight-bourbon-whiskey-10560|Jim Beam 4 års Kentucky Straight Bourbon Whiskey [70 cl, vægt 1110 g] – Edrington Denmark A/S||50188195266917
 patron-reposado|459||0|70|https://www.bevco.dk/products/patron-reposado-tequila-10426|Patrón Reposado Tequila [70 cl, vægt 1540 g] – Anker Amsterdam Spirits B. V.||50188239077733
-bulleit-rye|299||1|70|https://www.bevco.dk/products/bulleit-rye-whiskey-10814|Bulleit Rye Whiskey [70 cl, vægt 1000 g] – Diageo Denmark A/S||[card number redacted]
+bulleit-rye|299||1|70|https://www.bevco.dk/products/bulleit-rye-whiskey-10814|Bulleit Rye Whiskey [70 cl, vægt 1000 g] – Diageo Denmark A/S||~hsg5pml45
 buffalo-trace|189||1|70|https://www.bevco.dk/products/buffalo-trace-kentucky-straight-bourbon-whiskey-10619|Buffalo Trace Kentucky Straight Bourbon Whiskey [70 cl, vægt 1180 g] – Anker Amsterdam Spirits B. V.||50188238225765
 eagle-rare-10|379||1|70|https://www.bevco.dk/products/eagle-rare-10-ars-kentucky-straight-bourbon-whiskey-11442|Eagle Rare 10 års Kentucky Straight Bourbon Whiskey [70 cl, vægt 1400 g] – Anker Amsterdam Spirits B. V.||50188242190693
 woodford-reserve|299||1|70|https://www.bevco.dk/products/woodford-reserve-distillers-select-kentucky-straight-bourbon-whiskey-11182|Woodford Reserve Distillers Select Kentucky Straight Bourbon Whiskey [70 cl, vægt 1270 g] – Anker Amsterdam Spirits B. V.||50169646416229
@@ -65,7 +65,7 @@ patron-anejo|499||1|70|https://www.bevco.dk/products/patron-anejo-tequila-10423|
 four-roses-small-batch|299||0|70|https://www.bevco.dk/products/four-roses-small-batch-kentucky-straight-bourbon-whiskey-10606|Four Roses Small Batch Kentucky Straight Bourbon Whiskey [70 cl, vægt 1400 g] – Pernod Ricard Denmark A/S||50237180871013
 stauning-rye|399||1|70|https://www.bevco.dk/products/stauning-rye-whisky-56749|Stauning Rye Whisky [70 cl, vægt 1400 g] – Stauning Whisky||50188196151653
 rittenhouse-rye|349||1|70|https://www.bevco.dk/products/rittenhouse-bottled-in-bond-straight-rye-whiskey-11445|Rittenhouse Bottled In Bond Straight Rye Whiskey [70 cl, vægt 1100 g] – Interbrands Denmark ApS||50237211935077
-boulard-pays-dauge|225||1|70|https://www.bevco.dk/products/calvados-boulard-grand-solage-10682|Calvados Boulard Grand Solage [70 cl, vægt 1400 g] – Anker Amsterdam Spirits B. V.||[card number redacted]
+boulard-pays-dauge|225||1|70|https://www.bevco.dk/products/calvados-boulard-grand-solage-10682|Calvados Boulard Grand Solage [70 cl, vægt 1400 g] – Anker Amsterdam Spirits B. V.||~hsg5epa3p
 plymouth|295||1|70|https://www.bevco.dk/products/plymouth-gin-10095|Plymouth Gin [70 cl, vægt 1330 g] – Pernod Ricard Denmark A/S||50169607291237
 roku|249||0|70|https://www.bevco.dk/products/roku-gin-the-japanese-craft-gin-11819|Roku Gin The Japanese Craft Gin [70 cl, vægt 1230 g] – Anker Amsterdam Spirits B. V.||50169679446373
 sipsmith|279||1|70|https://www.bevco.dk/products/sipsmith-london-dry-gin-11550|Sipsmith London Dry Gin, 70 cl. [70 cl, navn] – Anker Amsterdam Spirits B. V.||50169662210405

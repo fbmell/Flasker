@@ -1,7 +1,108 @@
 {
- "_comment": "Genereres af scrape/assemble.js ud fra data/raw/*.txt. price = pris for én flaske; tiers = mængdepris pr. flaske fra et vist antal af samme vare.",
+ "_comment": "Genereres af scrape/assemble.js ud fra data/raw/*.txt. price = pris for én flaske; tiers = mængdepris pr. flaske fra et vist antal af samme vare. deals = flasker der lige nu er markant billigere end normalt (se assemble.js).",
  "updated": "2026-12-05",
  "currency": "DKK",
+ "deals": [
+  {
+   "product": "lagavulin-16",
+   "shop": "bilkatogo",
+   "price": 524.25,
+   "url": "https://www.bilkatogo.dk/produkt/lagavulin-single-malt-scotch-whisky-16-aar/39579/",
+   "normal_here": 649,
+   "normal_elsewhere": 699,
+   "normal_best": 649,
+   "saving_pct": 19.2,
+   "until": "2026-12-06"
+  },
+  {
+   "product": "four-roses",
+   "shop": "bilkatogo",
+   "price": 105,
+   "url": "https://www.bilkatogo.dk/produkt/four-roses-bourbon/105068/",
+   "normal_here": 140,
+   "normal_elsewhere": 129,
+   "normal_best": 129,
+   "saving_pct": 18.6,
+   "until": "2026-12-06"
+  },
+  {
+   "product": "malfy",
+   "shop": "bilkatogo",
+   "price": 149.25,
+   "url": "https://www.bilkatogo.dk/produkt/malfy-gin/79288/",
+   "normal_here": 179,
+   "normal_elsewhere": 195,
+   "normal_best": 179,
+   "saving_pct": 16.6,
+   "until": "2026-12-06"
+  },
+  {
+   "product": "don-papa",
+   "shop": "bilkatogo",
+   "price": 224.96,
+   "url": "https://www.bilkatogo.dk/produkt/don-papa-gylden-spiritus/85058/",
+   "normal_here": 319,
+   "normal_elsewhere": 259,
+   "normal_best": 259,
+   "saving_pct": 13.1,
+   "until": "2026-12-06"
+  },
+  {
+   "product": "kraken",
+   "shop": "bilkatogo",
+   "price": 149.25,
+   "url": "https://www.bilkatogo.dk/produkt/the-kraken-moerk-spiritus-m-krydderier/44417/",
+   "normal_here": 199,
+   "normal_elsewhere": 171,
+   "normal_best": 171,
+   "saving_pct": 12.7,
+   "until": "2026-12-06"
+  },
+  {
+   "product": "jim-beam",
+   "shop": "bilkatogo",
+   "price": 119.96,
+   "url": "https://www.bilkatogo.dk/produkt/jim-beam-bourbon-whisky/39578/",
+   "normal_here": 159.95,
+   "normal_elsewhere": 135,
+   "normal_best": 135,
+   "saving_pct": 11.1,
+   "until": "2026-12-06"
+  },
+  {
+   "product": "bulldog",
+   "shop": "bilkatogo",
+   "price": 149.25,
+   "url": "https://www.bilkatogo.dk/produkt/bulldog-london-dry-gin/33654/",
+   "normal_here": 199,
+   "normal_elsewhere": 167,
+   "normal_best": 167,
+   "saving_pct": 10.6,
+   "until": "2026-12-06"
+  },
+  {
+   "product": "jw-black",
+   "shop": "bilkatogo",
+   "price": 153.71,
+   "url": "https://www.bilkatogo.dk/produkt/johnnie-walker-blended-scotch-whisky-12-aar/19241/",
+   "normal_here": 204.95,
+   "normal_elsewhere": 169,
+   "normal_best": 169,
+   "saving_pct": 9,
+   "until": "2026-12-06"
+  },
+  {
+   "product": "bulleit",
+   "shop": "bilkatogo",
+   "price": 164.25,
+   "url": "https://www.bilkatogo.dk/produkt/bulleit-bourbon-whisky/53322/",
+   "normal_here": 199,
+   "normal_elsewhere": 180,
+   "normal_best": 180,
+   "saving_pct": 8.8,
+   "until": "2026-12-06"
+  }
+ ],
  "prices": [
   {
    "shop": "barlife",
@@ -1188,9 +1289,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/aviation-gin/69771/",
-   "name": "Spar 49,75 BILKA AVISEN Gin Aviation70 cl213,21/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 49,75 BILKA AVISEN Gin Aviation70 cl213,21/L. Pris gældende 04/12 - 06/12 · før 199,00 149,25",
    "size_cl": 70,
-   "fetched": " før 199,00 149,25"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "foetex",
@@ -1289,9 +1390,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/bacardi-hvid-rom/40561/",
-   "name": "Spar 35.- BILKA AVISEN Hvid rom Bacardi70 cl150,00/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 35.- BILKA AVISEN Hvid rom Bacardi70 cl150,00/L. Pris gældende 04/12 - 06/12 · før 140,00 105,-",
    "size_cl": 70,
-   "fetched": " før 140,00 105,-"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "foetex",
@@ -2281,7 +2382,7 @@
    "in_stock": true,
    "url": "https://www.bevco.dk/products/calvados-boulard-grand-solage-10682",
    "name": "Calvados Boulard Grand Solage [70 cl, vægt 1400 g] – Anker Amsterdam Spirits B. V.",
-   "cart_id": "[card number redacted]",
+   "cart_id": "50188220563813",
    "size_cl": 70,
    "fetched": "2026-12-05"
   },
@@ -2507,9 +2608,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/bulldog-london-dry-gin/33654/",
-   "name": "Spar 49,75 BILKA AVISEN London Dry gin Bulldog70 cl213,21/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 49,75 BILKA AVISEN London Dry gin Bulldog70 cl213,21/L. Pris gældende 04/12 - 06/12 · før 199,00 149,25",
    "size_cl": 70,
-   "fetched": " før 199,00 149,25"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "foetex",
@@ -2562,9 +2663,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/bulleit-bourbon-whisky/53322/",
-   "name": "Spar 54,75 BILKA AVISEN Bourbon Whisky Bulleit70 cl234,64/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 54,75 BILKA AVISEN Bourbon Whisky Bulleit70 cl234,64/L. Pris gældende 04/12 - 06/12 · før 219,00 164,25",
    "size_cl": 70,
-   "fetched": " før 219,00 164,25"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "bottlehero",
@@ -2687,7 +2788,7 @@
    "in_stock": true,
    "url": "https://www.bevco.dk/products/bulleit-rye-whiskey-10814",
    "name": "Bulleit Rye Whiskey [70 cl, vægt 1000 g] – Diageo Denmark A/S",
-   "cart_id": "[card number redacted]",
+   "cart_id": "50188238913893",
    "size_cl": 70,
    "fetched": "2026-12-05"
   },
@@ -2794,9 +2895,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/bumbu-gylden-spiritus/121074/",
-   "name": "Spar 74,75 BILKA AVISEN Gylden spiritus Bumbu70 cl320,36/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 74,75 BILKA AVISEN Gylden spiritus Bumbu70 cl320,36/L. Pris gældende 04/12 - 06/12 · før 299,00 224,25",
    "size_cl": 70,
-   "fetched": " før 299,00 224,25"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "foetex",
@@ -3564,7 +3665,7 @@
    "in_stock": true,
    "url": "https://www.bevco.dk/products/chivas-regal-12-ars-blended-scotch-whisky-10528",
    "name": "Chivas Regal 12 års Blended Scotch Whisky [70 cl, vægt 1320 g] – Anker Amsterdam Spirits B. V.",
-   "cart_id": "[card number redacted]",
+   "cart_id": "50188245500261",
    "size_cl": 70,
    "fetched": "2026-12-05"
   },
@@ -3575,9 +3676,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/chivas-regal-blended-scotch-whisky-12-aar/19236/",
-   "name": "Spar 72,25 BILKA AVISEN Blended Scotch Whisky 12 år Chivas Regal70 cl309,64/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 72,25 BILKA AVISEN Blended Scotch Whisky 12 år Chivas Regal70 cl309,64/L. Pris gældende 04/12 - 06/12 · f",
    "size_cl": 70,
-   "fetched": " f"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "foetex",
@@ -4348,9 +4449,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/diplomatico-reserva-exclusiva-rom/86702/",
-   "name": "Spar 87,25 BILKA AVISEN Reserva Exclusiva Rom Diplomatico70 cl373,93/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 87,25 BILKA AVISEN Reserva Exclusiva Rom Diplomatico70 cl373,93/L. Pris gældende 04/12 - 06/12 · før 349,",
    "size_cl": 70,
-   "fetched": " før 349,"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "foetex",
@@ -4494,9 +4595,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/diplomatico-mantuano-rom/88016/",
-   "name": "Spar 57,25 BILKA AVISEN Mantuano rom Diplomatico70 cl245,36/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 57,25 BILKA AVISEN Mantuano rom Diplomatico70 cl245,36/L. Pris gældende 04/12 - 06/12 · før 229,00 171,75",
    "size_cl": 70,
-   "fetched": " før 229,00 171,75"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "foetex",
@@ -5327,9 +5428,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/don-papa-gylden-spiritus/85058/",
-   "name": "Spar 74,99 BILKA AVISEN Gylden spiritus Don papa70 cl321,37/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 74,99 BILKA AVISEN Gylden spiritus Don papa70 cl321,37/L. Pris gældende 04/12 - 06/12 · før 299,95 224,96",
    "size_cl": 70,
-   "fetched": " før 299,95 224,96"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "bottlehero",
@@ -6276,9 +6377,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/four-roses-bourbon/105068/",
-   "name": "Spar 35.- BILKA AVISEN Bourbon Four Roses70 cl150,00/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 35.- BILKA AVISEN Bourbon Four Roses70 cl150,00/L. Pris gældende 04/12 - 06/12 · før 140,00 105,-",
    "size_cl": 70,
-   "fetched": " før 140,00 105,-"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "bottlehero",
@@ -6868,7 +6969,7 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/glenfiddich-single-malt-scotch-whisky-12-aar/19235/",
-   "name": "Spar 99,75 BILKA AVISEN Single Malt Scotch Whisky 12 år Glenfiddich70 cl427,50/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 99,75 BILKA AVISEN Single Malt Scotch Whisky 12 år Glenfiddich70 cl427,50/L. Pris gældende 04/12 - 06/12",
    "size_cl": 70,
    "fetched": "2026-12-05"
   },
@@ -7082,9 +7183,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/gordons-london-dry-gin/19300/",
-   "name": "Spar 31,98 BILKA AVISEN London Dry gin Gordon's70 cl137,01/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 31,98 BILKA AVISEN London Dry gin Gordon's70 cl137,01/L. Pris gældende 04/12 - 06/12 · før 127,89 95,91",
    "size_cl": 70,
-   "fetched": " før 127,89 95,91"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "foetex",
@@ -8216,9 +8317,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/jack-daniels-tennessee-whisky/44455/",
-   "name": "Spar 53,75 BILKA AVISEN Tennessee Whisky Jack Daniel's70 cl230,36/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 53,75 BILKA AVISEN Tennessee Whisky Jack Daniel's70 cl230,36/L. Pris gældende 04/12 - 06/12 · før 215,00",
    "size_cl": 70,
-   "fetched": " før 215,00 "
+   "fetched": "2026-12-05"
   },
   {
    "shop": "bottlehero",
@@ -8440,9 +8541,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/jameson-irish-whisky/19246/",
-   "name": "Spar 44,75 BILKA AVISEN Irish Whisky Jameson70 cl191,79/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 44,75 BILKA AVISEN Irish Whisky Jameson70 cl191,79/L. Pris gældende 04/12 - 06/12 · før 179,00 134,25",
    "size_cl": 70,
-   "fetched": " før 179,00 134,25"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "foetex",
@@ -8557,9 +8658,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/jim-beam-bourbon-whisky/39578/",
-   "name": "Spar 39,99 BILKA AVISEN Bourbon Whisky Jim Beam70 cl171,37/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 39,99 BILKA AVISEN Bourbon Whisky Jim Beam70 cl171,37/L. Pris gældende 04/12 - 06/12 · før 159,95 119,96",
    "size_cl": 70,
-   "fetched": " før 159,95 119,96"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "bottlehero",
@@ -8827,7 +8928,7 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/johnnie-walker-blended-scotch-whisky-12-aar/19241/",
-   "name": "Spar 51,24 BILKA AVISEN Blended Scotch Whisky 12 år Johnnie Walker70 cl219,59/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 51,24 BILKA AVISEN Blended Scotch Whisky 12 år Johnnie Walker70 cl219,59/L. Pris gældende 04/12 - 06/12 · ",
    "size_cl": 70,
    "fetched": "2026-12-05"
   },
@@ -8916,9 +9017,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/johnnie-walker-blended-scotch-whisky/19272/",
-   "name": "Spar 37,49 BILKA AVISEN Blended Scotch Whisky Johnnie Walker70 cl160,66/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 37,49 BILKA AVISEN Blended Scotch Whisky Johnnie Walker70 cl160,66/L. Pris gældende 04/12 - 06/12 · før 1",
    "size_cl": 70,
-   "fetched": " før 1"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "foetex",
@@ -9305,9 +9406,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/the-kraken-moerk-spiritus-m-krydderier/44417/",
-   "name": "Spar 49,75 BILKA AVISEN Mørk spiritus m. krydderier The Kraken70 cl213,21/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 49,75 BILKA AVISEN Mørk spiritus m. krydderier The Kraken70 cl213,21/L. Pris gældende 04/12 - 06/12 · før",
    "size_cl": 70,
-   "fetched": " før"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "juuls",
@@ -9395,7 +9496,7 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/lagavulin-single-malt-scotch-whisky-16-aar/39579/",
-   "name": "Spar 174,75 BILKA AVISEN Single Malt Scotch Whisky 16 år Lagavulin70 cl748,93/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 174,75 BILKA AVISEN Single Malt Scotch Whisky 16 år Lagavulin70 cl748,93/L. Pris gældende 04/12 - 06/12 · ",
    "size_cl": 70,
    "fetched": "2026-12-05"
   },
@@ -10321,9 +10422,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/malfy-gin/79288/",
-   "name": "Spar 49,75 BILKA AVISEN Gin Malfy70 cl213,21/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 49,75 BILKA AVISEN Gin Malfy70 cl213,21/L. Pris gældende 04/12 - 06/12 · før 199,00 149,25",
    "size_cl": 70,
-   "fetched": " før 199,00 149,25"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "foetex",
@@ -11151,9 +11252,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/monkey-shoulder-blended-malt-whisky/75610/",
-   "name": "Spar 75,68 BILKA AVISEN Blended Malt Whisky Monkey Shoulder70 cl324,30/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 75,68 BILKA AVISEN Blended Malt Whisky Monkey Shoulder70 cl324,30/L. Pris gældende 04/12 - 06/12 · før 30",
    "size_cl": 70,
-   "fetched": " før 30"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "bottlehero",
@@ -13050,9 +13151,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/suntory-roku-gin/83889/",
-   "name": "Spar 74,75 BILKA AVISEN Gin Suntory roku70 cl320,36/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 74,75 BILKA AVISEN Gin Suntory roku70 cl320,36/L. Pris gældende 04/12 - 06/12 · før 299,00 224,25",
    "size_cl": 70,
-   "fetched": " før 299,00 224,25"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "bottlehero",
@@ -13903,9 +14004,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/talisker-single-malt-scotch-whisky-10-aar/19228/",
-   "name": "Spar 87,49 BILKA AVISEN Single Malt Scotch Whisky 10 år Talisker70 cl374,94/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 87,49 BILKA AVISEN Single Malt Scotch Whisky 10 år Talisker70 cl374,94/L. Pris gældende 04/12 - 06/12 · f",
    "size_cl": 70,
-   "fetched": " f"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "bottlehero",
@@ -14050,9 +14151,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/tanqueray-london-dry-gin/19258/",
-   "name": "Spar 44,07 BILKA AVISEN London Dry gin Tanqueray70 cl188,83/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 44,07 BILKA AVISEN London Dry gin Tanqueray70 cl188,83/L. Pris gældende 04/12 - 06/12 · før 176,25 132,18",
    "size_cl": 70,
-   "fetched": " før 176,25 132,18"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "foetex",
@@ -14250,9 +14351,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/the-botanist-dry-gin/69772/",
-   "name": "Spar 74,75 BILKA AVISEN Dry gin The Botanist70 cl320,36/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 74,75 BILKA AVISEN Dry gin The Botanist70 cl320,36/L. Pris gældende 04/12 - 06/12 · før 299,00 224,25",
    "size_cl": 70,
-   "fetched": " før 299,00 224,25"
+   "fetched": "2026-12-05"
   },
   {
    "shop": "foetex",
@@ -14905,9 +15006,9 @@
    "tiers": [],
    "in_stock": true,
    "url": "https://www.bilkatogo.dk/produkt/ron-zacapa-gylden-rom-23-gran-reserva/19225/",
-   "name": "Spar 94,75 BILKA AVISEN Gylden rom 23 Gran Reserva Ron Zacapa70 cl406,07/L. Pris gældende 04/12 - 06/12 ",
+   "name": "Spar 94,75 BILKA AVISEN Gylden rom 23 Gran Reserva Ron Zacapa70 cl406,07/L. Pris gældende 04/12 - 06/12 · før",
    "size_cl": 70,
-   "fetched": " før "
+   "fetched": "2026-12-05"
   },
   {
    "shop": "bottlehero",
