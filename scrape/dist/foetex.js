@@ -2,7 +2,7 @@ window.RULES = [["jw-red","johnnie walker red",["johnnie walker","red"],["soul"]
 window.PINS = {"jw-black":["100292173","100289327"]};
 // Fælles matcher. build.py sætter window.RULES foran og butikkens scraper bagefter.
 // RULES = [[id, søgeord, [must...], [not...], [størrelser_cl], mærke], ...] fra products.json.
-window.FLASKER_NORM = s => (s || '').toLowerCase().replace(/\d+(?:[.,]\d+)?\s?%(?:\s?vol\.?)?/g, ' ').replace(/\b\d+(?:[.,]\d+)?\s?(?:cl|ml|ltr|liter|l)\b/g, ' ').replace(/\bfl\.?\s?\d+(?:[.,]\d+)?\b/g, ' ').replace(/æ/g, 'ae').replace(/ø/g, 'o').replace(/å/g, 'a').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/['’`´]/g, '').replace(/[^a-z0-9]+/g, ' ').trim().replace(/\b20th anniversary\b/g, 'xx').trim(); // Planteray XO hedder "20th Anniversary" – ikke en specialudgave
+window.FLASKER_NORM = s => (s || '').toLowerCase().replace(/pris gældende.*$/, ' ').replace(/\b\d{1,2}\/\d{1,2}(?:\/\d{2,4})?\b/g, ' ').replace(/\d+(?:[.,]\d+)?\s?%(?:\s?vol\.?)?/g, ' ').replace(/\b\d+(?:[.,]\d+)?\s?(?:cl|ml|ltr|liter|l)\b/g, ' ').replace(/\bfl\.?\s?\d+(?:[.,]\d+)?\b/g, ' ').replace(/æ/g, 'ae').replace(/ø/g, 'o').replace(/å/g, 'a').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/['’`´]/g, '').replace(/[^a-z0-9]+/g, ' ').trim().replace(/\b20th anniversary\b/g, 'xx').trim(); // Planteray XO hedder "20th Anniversary" – ikke en specialudgave. Kampagnedatoer ("Pris gældende 04/12 - 06/12") fjernes, så "12" ikke ligner en aldersangivelse
 // Aldrig: sæt med glas/krus/jigger, bundter, kasser, miniaturer, RTD-dåser, kalendere, specialudgaver og alkoholfri. Almindelig gaveæske er tilladt.
 window.FLASKER_EXCL = /\b(gaveset|gavesaet|giftset|gift set|glas|glass|glasses|highballs?|tumblers?|mug|jigger|lantern|gameset|tikiglas|traekasse|kasse|pakke|kit|miniature|mini|cocktailpakke|cocktailsaet|cocktailset|pocket|daase|dase|can|shot|shots|shotspakke|drinkspakke|smagekasse|julekalender|kalender|sampler|tasting|handklaede|taeppe|bollehat|kop|krus|magnum|marcipan|chokolade|wetstop|barlober|kortspil|askebaeger|ginkande|whiskykande|vandkande|romkande|waterjug|metalskilt|skilt|edition|limited|anniversary|carnival|gratis|pakken|pakker|forklaede|suitcase|prop|flaskeprop|stopper|pourer|skaenketud|isspand|shaker|kasket|merchandise)\b|\b\d+\s?x\b|\bx\s?\d+\b|\b\w+glas\b|\b[2-9] (fl|flasker|flaske|stk)\b|\bm (?:[a-z]+ )?(?:solbaer|lime|appelsin|citrus|citron|blodappelsin|hindbaer|jordbaer|rabarber|hyldeblomst|ingefaer|fersken|mango|kokos|vanilje|krydderier|kirsebaer|passionsfrugt|aeble|paere|grapefrugt|honning|chili|kaffe|lakrids|ananas|blabaer|brombaer|baer|chokolade|karamel|saltkaramel|nodde|mynte|kanel)\w*/; // "Gin m. solbær" o.l. = smagsvariant
 // Størrelse i cl ud fra tekst ("70 cl", "0,7 l", "700 ml", "1 ltr").
@@ -22,7 +22,7 @@ window.flaskerAdd = function (res, id, c) { (res[id] = res[id] || []).push(c); }
 window.flaskerCompact = function (res) { const lines = []; for (const id of Object.keys(res)) { const seen = new Set(); res[id].sort((a, b) => a.p - b.p).forEach(c => { const k = c.u + c.p; if (seen.has(k)) return; seen.add(k); lines.push([id, c.p, (c.t || []).map(x => x[0] + ':' + x[1]).join(';'), c.s ? 1 : 0, c.z == null ? '' : c.z, c.u, c.n, ...(c.k ? ['', c.k] : [])].join('|')); }); } return lines.join('\n') || '(ingen)'; };
 window.flaskerStart = function () { window.__flRes = null; window.__flQ = new Set(); window.flaskerRun().then(r => window.__flRes = r).catch(e => window.__flRes = 'ERR ' + e); return 'startet'; };
 
-// føtex.dk — køres på https://www.foetex.dk (en hvilken som helst side).
+// føtex.dk — køres på en søgeside, fx https://www.foetex.dk/search/?q=whisky (fra forsiden virker sidens router ikke).
 // Søgningen kører i browseren (sidens egen søgning), så vi skifter søgeord med sidens router
 // ($nuxt.$router.push('/search/?q=…')) og læser produktkortene. Kortenes navne er generiske
 // ("Irish Whisky"), så hver ny vare slås op på sin produktside, hvis server-renderede
@@ -31,6 +31,8 @@ window.flaskerStart = function () { window.__flRes = null; window.__flQ = new Se
 // (fx "Johnnie Walker Red Label er …"). Kendte varer kan låses i data/pins/foetex.json (produkt-id -> varenummer).
 // Lager: kortets tekst "På lager online" / "Få på lager online"; "Sælges ikke online" og udsolgt = ikke på lager.
 window.flaskerRun = async function () {
+  // Sidens router viser kun søgeresultater, når man allerede står på en søgeside (fra forsiden skifter adressen, men siden bliver stående).
+  if (!/^\/search/.test(location.pathname)) throw new Error('Start føtex-scraperen på https://www.foetex.dk/search/?q=whisky');
   const res = {};
   const sleep = ms => new Promise(r => setTimeout(r, ms));
   const pinById = {}; for (const [pid, p] of Object.entries(window.PINS || {})) for (const v of [].concat(p)) pinById[String(v)] = pid; // en vare kan have flere varenumre

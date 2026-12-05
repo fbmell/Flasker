@@ -1,143 +1,138 @@
 smirnoff|109||1|70|https://www.barlife.dk/smirnoff-vodka-red-fl-70-10632.html|Smirnoff Vodka Red FL 70
 jw-black|215||1|70|https://www.barlife.dk/johnnie-walker-black-label-fl-70-11054.html|Johnnie Walker Black Label 12 Års Whisky 70 cl
 jw-red|139||1|70|https://www.barlife.dk/johnnie-walker-red-label-fl-70-15975.html|Johnnie Walker Red Label FL 70
+goslings|199||1|70|https://www.barlife.dk/gosling-s-black-seal-fl-70-9557.html|Gosling's Black Seal FL 70
 famous-grouse|129||1|70|https://www.barlife.dk/famous-grouse-blended-scotch-fl-70-11046.html|Famous Grouse Blended Scotch FL 70
+monkey-47|399||1|50|https://www.barlife.dk/monkey-47-dry-gin-fl-50-9390.html|Monkey 47 Dry Gin FL 50
 monkey-shoulder|269||1|70|https://www.barlife.dk/monkey-shoulder-blended-malt-scotch-fl-70-11059.html|Monkey Shoulder Blended Malt Scotch FL 70
 glenfiddich-12|345||1|70|https://www.barlife.dk/glenfiddich-12-yo-single-malt-fl-70-10859.html|Glenfiddich 12 YO Single Malt FL 70
 angostura-orange|119||1|10|https://www.barlife.dk/angostura-aromatiske-bitters-orange-fl-10-16309.html|Angostura Aromatic Bitters Orange 10 cl
+geranium|289||1|70|https://www.barlife.dk/geranium-gin-fl-70-16084.html|Geranium Gin FL 70
 talisker-10|379||1|70|https://www.barlife.dk/talisker-10-yo-single-malt-scotch-fl-70-10855.html|Talisker 10 YO Single Malt Scotch FL 70
 laphroaig-10|355||1|70|https://www.barlife.dk/laphroaig-10-yo-islay-single-malt-fl-70-15958.html|Laphroaig 10 YO Islay Single Malt FL 70
 cocchi-torino|195||1|75|https://www.barlife.dk/cocchi-storico-vermouth-de-torino-fl-75-15050.html|Cocchi Storico Vermouth di Torino 75 cl
-dolin-rouge|119||1|75|https://www.barlife.dk/dolin-vermouth-rouge-fl-75-17122.html|Dolin Vermouth Rouge FL 75
 highland-park-12|365||1|70|https://www.barlife.dk/highland-park-12-yo-single-malt-scotch-fl-70-15950.html|Highland Park 12 YO Single Malt Scotch FL 70
 ardbeg-10|449||1|70|https://www.barlife.dk/ardbeg-10-years-old-single-malt-70cl-1406278.html|Ardbeg 10 years old Single Malt 70cl
 jameson|169||1|70|https://www.barlife.dk/jameson-original-irish-whiskey-fl-70-17288.html|Jameson Original Irish Whiskey FL 70
 jack-daniels|195||1|70|https://www.barlife.dk/jack-daniel-s-old-no-7-whiskey-fl-70-17239.html|Jack Daniel's Old No. 7 Tennessee Whiskey 70 cl
 jack-daniels|449||0|70|https://www.barlife.dk/jack-daniel-s-old-no-7-whiskey-guitar-fl-70-m-gaveaeske-1331846.html|Jack Daniel's Old No. 7 Whiskey Guitar FL 70 m. Gaveæske
 jim-beam|169||1|70|https://www.barlife.dk/jim-beam-white-label-bourbon-fl-70-15132.html|Jim Beam White Label Bourbon FL 70
+jim-beam-black|209||1|70|https://www.barlife.dk/jim-beam-black-label-bourbon-fl-70-17268.html|Jim Beam Black Label Bourbon FL 70
 makers-mark|239||1|70|https://www.barlife.dk/makers-mark-bourbon-fl-70-17249.html|Makers Mark Bourbon FL 70
 buffalo-trace|255||1|70|https://www.barlife.dk/buffalo-trace-bourbon-whiskey-fl-70-17223.html|Buffalo Trace Bourbon Whiskey FL 70
-bulleit|195||1|70|https://www.barlife.dk/bulleit-bourbon-whiskey-fl-70-17224.html|Bulleit Bourbon Whiskey 70 cl
+wild-turkey-81|175||1|70|https://www.barlife.dk/wild-turkey-kentucky-straight-bourbon-fl70.html|Wild Turkey Kentucky Straight Bourbon 70 cl
 wild-turkey-101|259||1|70|https://www.barlife.dk/wild-turkey-101-bourbon-whiskey-fl-70-17259.html|Wild Turkey 101 Bourbon Whiskey FL 70
+bulleit|195||1|70|https://www.barlife.dk/bulleit-bourbon-whiskey-fl-70-17224.html|Bulleit Bourbon Whiskey 70 cl
 bulleit-rye|285||0|70|https://www.barlife.dk/bulleit-rye-whiskey-fl-70-17225.html|Bulleit Rye Whiskey 70 cl
+makers-46|375||1|70|https://www.barlife.dk/makers-46-bourbon-fl-70-17248.html|Makers Mark 46 Bourbon FL 70
+woodford-double-oaked|365||1|70|https://www.barlife.dk/woodford-reserve-double-oak-whiskey-fl-70-711533.html|Woodford Reserve Double Oak Whiskey FL 70
 woodford-reserve|319||1|70|https://www.barlife.dk/woodford-reserve-bourbon-whiskey-fl-70-17261.html|Woodford Reserve Bourbon Whiskey 70 cl
+appleton-8|295||1|70|https://www.barlife.dk/appleton-estate-reserve-blend-fl-70-16676.html|Appleton Estate Reserve Blend 8 YO FL 70
+sazerac-rye|329||1|70|https://www.barlife.dk/sazerac-straight-rye-whiskey-fl-70-753327.html|Sazerac Straight Rye Whiskey FL 70
 tanqueray|149||1|70|https://www.barlife.dk/tanqueray-dry-gin-fl-70-16148.html|Tanqueray Dry Gin FL 70
 gordons|119||1|70|https://www.barlife.dk/gordon-s-dry-gin-fl-70-16096.html|Gordon's Dry Gin FL 70
 tanqueray-ten|239||1|70|https://www.barlife.dk/tanqueray-no-ten-gin-fl-70-16150.html|Tanqueray No. TEN Gin 70 cl
 bombay-sapphire|159||1|70|https://www.barlife.dk/bombay-sapphire-london-dry-gin-fl-70-16053.html|Bombay Sapphire London Dry Gin FL 70
-hendricks|25||1||https://www.barlife.dk/hendricks-havfrue-flaskeprop-700962.html|Hendricks havfrue flaskeprop
 hendricks|299||1|70|https://www.barlife.dk/hendrick-s-gin-fl-70-9387.html|Hendrick's Gin FL 70
-beefeater|179||1|70|https://www.barlife.dk/beefeater-gin-fl-70-16044.html|Beefeater London Dry Gin 70 cl
+beefeater|179||0|70|https://www.barlife.dk/beefeater-gin-fl-70-16044.html|Beefeater London Dry Gin 70 cl
 captain-morgan|119||1|70|https://www.barlife.dk/captain-morgan-original-spiced-fl-70-10683.html|Captain Morgan Original Spiced FL 70
 kraken|209||1|70|https://www.barlife.dk/kraken-spiced-rum-fl-70-10689.html|Kraken Spiced Rum FL 70
+sailor-jerry|209||1|70|https://www.barlife.dk/sailor-jerry-spiced-rum-fl-70-10727.html|Sailor Jerry Spiced Rum FL 70
 bacardi|139||1|70|https://www.barlife.dk/bacardi-superior-carta-blanca-fl-70-10708.html|Bacardi Superior Carta Blanca Rom 70 cl
 planteray-3-stars|189||1|70|https://www.barlife.dk/plantation-3-star-white-rum-fl-70-16702.html|Planteray 3 Star White Rum FL 70
 havana-3|129||1|70|https://www.barlife.dk/havana-club-anejo-3-fl-70-16686.html|Havana Club Anejo 3 FL 70
 havana-7|249||1|70|https://www.barlife.dk/havana-club-anejo-7-fl-70-16688.html|Havana Club Anejo 7 FL 70
 diplomatico|315||1|70|https://www.barlife.dk/diplomatico-reserva-exclusiva-fl-70-9409.html|Diplomatico Reserva Exclusiva FL 70
+1800-blanco|279||1|70|https://www.barlife.dk/1800-silver-reserva-fl-70-690870.html|1800 Silver Reserva Tequila 70 cl
+diplomatico-planas|245||1|70|https://www.barlife.dk/diplomatico-planas-fl-70-14743.html|Diplomatico Planas FL 70
+diplomatico-mantuano|219||1|70|https://www.barlife.dk/diplomatico-mantuano-fl-70-10768.html|Diplomatico Mantuano FL 70
 kahlua|139||1|70|https://www.barlife.dk/kahlua-coffee-liqueur-fl-70-15606.html|Kahlua Coffee Liqueur FL 70
 absolut|159||1|70|https://www.barlife.dk/absolut-vodka-fl-70-17134.html|Absolut Vodka FL 70
+eagle-rare-10|389||1|70|https://www.barlife.dk/eagle-rare-10-yo-single-barrel-bourbon-fl-70-17226.html|Eagle Rare 10 YO Single Barrel Bourbon 70 cl
 grey-goose|399||1|70|https://www.barlife.dk/grey-goose-vodka-fl-70-17175.html|Grey Goose Vodka FL 70
 aalborg-taffel|149||1|70|https://www.barlife.dk/aalborg-rod-taffel-akvavit-fl-70-1334189.html|Aalborg Rød Taffel Akvavit FL 70
 aalborg-jubilaeum|159||1|70|https://www.barlife.dk/aalborg-jubilaeums-akvavit-fl-70-17063.html|Aalborg Jubilæums Akvavit FL 70
 linie|209||1|70|https://www.barlife.dk/linie-aquavit-fl-70-17018.html|Linie Aquavit FL 70
 jagermeister|129||0|70|https://www.barlife.dk/jagermeister-fl-70-16344.html|Jägermeister FL 70
-baileys|109||1|70|https://www.barlife.dk/baileys-original-irish-cream-fl-70-16542.html|Baileys Original Irish Cream Likør 70 cl
+baileys|129||1|70|https://www.barlife.dk/baileys-original-irish-cream-fl-70-16542.html|Baileys Original Irish Cream Likør 70 cl
 cointreau|169||0|70|https://www.barlife.dk/cointreau-fl-70-9397.html|Cointreau FL 70
 licor-43|179||1|70|https://www.barlife.dk/licor-43-fl-70-16595.html|Licor 43 Spansk Likør 70 cl
 disaronno|175||1|70|https://www.barlife.dk/amaretto-disaronno-originale-fl-70-9396.html|Amaretto Disaronno Originale Likør 70 cl
-aperol|109||0|70|https://www.barlife.dk/aperol-aperitivo-fl-70-16538.html|Aperol Aperitivo 70 cl
+aperol|129||0|70|https://www.barlife.dk/aperol-aperitivo-fl-70-16538.html|Aperol Aperitivo 70 cl
 campari|139||1|70|https://www.barlife.dk/campari-bitter-fl-70-16557.html|Campari Bitter FL 70
 hennessy-vs|299||1|70|https://www.barlife.dk/hennessy-cognac-vs-70cl-1406304.html|Hennessy Cognac VS 70cl
 remy-vsop|385||1|70|https://www.barlife.dk/remy-martin-vsop-cognac-fl-70-14570.html|Remy Martin VSOP Cognac 70 cl
 jose-cuervo|249||1|70|https://www.barlife.dk/jose-cuervo-tequila-especial-gold-reposado-fl-70-17083.html|José Cuervo Tequila Especial Gold Reposado FL 70
+jose-cuervo-silver|235||1|70|https://www.barlife.dk/jose-cuervo-tequila-especial-silver-fl-70-17084.html|José Cuervo Tequila Especial Silver FL 70
+sierra-silver|169||1|70|https://www.barlife.dk/sierra-tequila-silver-fl-70-15036.html|SIERRA Tequila Silver 70 cl
 patron-silver|449||1|70|https://www.barlife.dk/patron-tequila-silver-fl-70-16026.html|Patron Tequila Silver FL 70
-ferrand-dry-curacao|229||1|70|https://www.barlife.dk/pierre-ferrand-dry-curacao-triple-sec-fl-70-14721.html|Pierre Ferrand Dry Curacao Triple Sec FL 70
-pierre-ferrand-1840|419||1||https://www.barlife.dk/pierre-ferrand-1840-formula-1er-cru-1398471.html|Pierre Ferrand 1840 Formula 1er Cru
+patron-reposado|545||1|70|https://www.barlife.dk/patron-tequila-reposado-fl-70-53006.html|Patron Tequila Reposado FL 70
+patron-anejo|559||1|70|https://www.barlife.dk/patron-tequila-anejo-fl-70-9459.html|Patron Tequila Anejo FL 70
+wild-turkey-rye|285||1|70|https://www.barlife.dk/wild-turkey-rye-fl-70-632613.html|WILD TURKEY Rye FL 70
+the-botanist|279||1|70|https://www.barlife.dk/the-botanist-islay-dry-gin-fl-70-12769.html|The Botanist Islay Dry Gin 70 cl
+michters-bourbon|535||1|70|https://www.barlife.dk/michter-s-small-batch-bourbon-fl-70-11166.html|Michter's Small Batch Bourbon FL 70
+michters-rye|439||0|70|https://www.barlife.dk/michter-s-single-barrel-straight-rye-fl-70-15134.html|Michter's Single Barrel Straight Rye FL 70
+peychauds|109||1|14.8|https://www.barlife.dk/peychaud-s-aromatic-cocktail-bitter-fl-14-8-14529.html|Peychaud's Aromatic Cocktail Bitter FL 14,8
+pierre-ferrand-1840|449||1||https://www.barlife.dk/pierre-ferrand-1840-formula-1er-cru-1398471.html|Pierre Ferrand 1840 Formula 1er Cru
+ferrand-dry-curacao|259||1|70|https://www.barlife.dk/pierre-ferrand-dry-curacao-triple-sec-fl-70-14721.html|Pierre Ferrand Dry Curacao Triple Sec FL 70
 boulard-pays-dauge|249||1|70|https://www.barlife.dk/calvados-boulard-grand-solage-fl-70-16368.html|Calvados Boulard Grand Solage 70 cl
 plymouth|259||1|70|https://www.barlife.dk/plymouth-gin-fl-70-9392.html|Plymouth Gin FL 70
+roku|229||1|70|https://www.barlife.dk/roku-gin-fl-70-10291.html|Roku Gin FL 70
+sipsmith|499||1|70|https://www.barlife.dk/sipsmith-london-dry-gin-fl-70-16146.html|Sipsmith London Dry Gin 70 cl
+olmeca-altos-plata|399||1|70|https://www.barlife.dk/olmeca-tequila-altos-plata-fl-70-17100.html|Olmeca Tequila Altos Plata FL 70
+malfy|259||1|70|https://www.barlife.dk/malfy-gin-originale-fl-70-10309.html|Malfy Gin Originale FL 70
+bulldog|229||1|70|https://www.barlife.dk/bulldog-dry-gin-fl-70-9098.html|Bulldog Dry Gin 70 cl
+luxardo-maraschino|179||1|70|https://www.barlife.dk/luxardo-maraschino-liqueur-fl-70-16601.html|Luxardo Maraschino Liqueur 70 cl
+aviation|199||1|70|https://www.barlife.dk/aviation-batch-distilled-american-gin-fl-70-16038.html|Aviation Batch Distilled American Gin FL 70
 elg-gin-1|365||1|50|https://www.barlife.dk/elg-gin-no-1-fl-50-10259.html|Elg Gin No.1 FL 50
 planteray-original-dark|175||1|70|https://www.barlife.dk/plantation-original-dark-fl-70-16704.html|Planteray Original Dark FL 70
 planteray-oftd|299||1|70|https://www.barlife.dk/plantation-o-f-t-d-overproof-69-fl-70-12791.html|Planteray O.F.T.D. Overproof 69% FL 70
 appleton-signature|209||1|70|https://www.barlife.dk/appleton-estate-signature-blend-fl-70-16677.html|Appleton Estate Signature Blend FL 70
 angostura-aromatic|139||1|20|https://www.barlife.dk/angostura-aromatic-bitters-original-fl-20-16310.html|Angostura Aromatic Bitters Original 20 cl
+el-jimador-blanco|199||1|70|https://www.barlife.dk/el-jimador-tequila-blanco-fl-70-10667.html|El Jimador Tequila Blanco FL 70
+el-jimador-reposado|259||1|70|https://www.barlife.dk/el-jimador-tequila-reposado-fl-70-10668.html|El Jimador Tequila Reposado FL 70
 el-dorado-12|359||1|70|https://www.barlife.dk/el-dorado-12-yo-fl-70-16017.html|El Dorado 12 YO FL 70
-olmeca-altos-plata|399||1|70|https://www.barlife.dk/olmeca-tequila-altos-plata-fl-70-17100.html|Olmeca Tequila Altos Plata FL 70
+barcelo-imperial|275||1|70|https://www.barlife.dk/ron-barcelo-imperial-fl-70-10763.html|Ron Barcelo Imperial FL 70
+smith-cross|249||1|70|https://www.barlife.dk/smith-cross-traditional-jamaica-rum-fl-70-14764.html|Smith & Cross Traditional Jamaica Rum FL 70
+wray-nephew|209||1|70|https://www.barlife.dk/wray-nephew-white-overproof-rum-fl-70-10742.html|Wray & Nephew White Overproof Rum FL 70
+don-julio-anejo|499||1|70|https://www.barlife.dk/don-julio-tequila-anejo-fl-70-17078.html|Don Julio Tequila Anejo 70 cl
+don-julio-blanco|519||1|70|https://www.barlife.dk/don-julio-tequila-blanco-fl-70-17079.html|Don Julio Tequila Blanco 70 cl
+don-papa|325||0|70|https://www.barlife.dk/don-papa-rum-single-island-rum-fl-70-1350753.html|Don Papa Rum Single Island Rum 70 cl
+don-julio-reposado|579||0|70|https://www.barlife.dk/don-julio-tequila-reposado-fl-70-17080.html|Don Julio Tequila Reposado FL 70
+mount-gay-eclipse|189||1|70|https://www.barlife.dk/mount-gay-eclipse-fl-70-14756.html|Mount Gay Eclipse Rom FL 70
+bumbu|275||0|70|https://www.barlife.dk/bumbu-rum-co-fl-70-10843.html|Bumbu The Original Co. FL 70
+olmeca-blanco|199||1|70|https://www.barlife.dk/olmeca-tequila-blanco-fl-70-17102.html|Olmeca Tequila Blanco 70 cl
+espolon-blanco|299||1|70|https://www.barlife.dk/espolon-tequila-blanco-fl-70-850492.html|Espolon Tequila Blanco 70 cl
+1800-reposado|349||1|70|https://www.barlife.dk/1800-tequila-reposado-fl-70-10673.html|1800 Tequila Reposado 70 cl
 espolon-reposado|349||1|70|https://www.barlife.dk/espolon-tequila-reposado-fl-70-850491.html|Espolon Tequila Reposado 70 cl
+herradura-reposado|559||1|70|https://www.barlife.dk/herradura-tequila-reposado-fl-70-17082.html|Herradura Tequila Reposado FL 70
+clase-azul-reposado|2749||1|70|https://www.barlife.dk/clase-azul-reposado-gb-659643.html|Clase Azul Reposado Tequila 70 cl
+corralejo-reposado|339||1|70|https://www.barlife.dk/corralejo-tequila-reposado-fl-70-17073.html|Corralejo Tequila Reposado FL 70
+fortaleza-blanco|869||1|70|https://www.barlife.dk/fortaleza-tequila-blanco-fl-70-15023.html|Fortaleza Tequila Blanco FL 70
+cazadores-blanco|255||1|70|https://www.barlife.dk/cazadores-tequila-blanco-70-cl-537480.html|Cazadores Tequila Blanco 70 cl.
+cocchi-americano|199||1|75|https://www.barlife.dk/cocchi-aperitivo-americano-bianco-fl-75-15048.html|Cocchi Aperitivo Americano Bianco FL 75
+del-maguey-vida|379||1|70|https://www.barlife.dk/mezcal-del-maguey-vida-fl-70-15025.html|Mezcal Del Maguey Vida FL 70
+ojo-de-tigre|375||1|70|https://www.barlife.dk/ojo-de-tigre-mezcal-joven-fl-70-673162.html|Ojo De Tigre Mezcal Joven 70 cl
 carpano-antica|399||1|100|https://www.barlife.dk/carpano-antica-formula-vermouth-fl-100-17114.html|Carpano Antica Formula Vermouth FL 100
 punt-e-mes|169||1|75|https://www.barlife.dk/carpano-punt-e-mes-sweet-vermouth-fl-75-17119.html|Carpano Punt e Mes Sweet Vermouth FL 75
 carpano-classico|169||1|75|https://www.barlife.dk/carpano-classico-vermouth-fl-75-17117.html|Carpano Classico Vermouth FL 75
-carpano-bianco|205||1|75|https://www.barlife.dk/carpano-bianco-vermouth-fl-75-17116.html|Carpano Bianco Vermouth FL 75
 carpano-dry|159||1|75|https://www.barlife.dk/carpano-dry-vermouth-fl-75-17118.html|Carpano Dry Vermouth 75 cl
+carpano-bianco|205||1|75|https://www.barlife.dk/carpano-bianco-vermouth-fl-75-17116.html|Carpano Bianco Vermouth FL 75
 martini-rosato|95||1|75|https://www.barlife.dk/martini-rosato-vermouth-fl-75-17130.html|Martini Rosato Vermouth 75 cl
 dolin-dry|115||1|75|https://www.barlife.dk/dolin-vermouth-dry-fl-75-17121.html|Dolin Vermouth Dry FL 75
 dolin-blanc|115||1|75|https://www.barlife.dk/dolin-vermouth-blanc-fl-75-17120.html|Dolin Vermouth Blanc FL 75
+dolin-rouge|119||0|75|https://www.barlife.dk/dolin-vermouth-rouge-fl-75-17122.html|Dolin Vermouth Rouge FL 75
 noilly-prat|159||1|75|https://www.barlife.dk/noilly-prat-original-dry-vermouth-fl-75-17133.html|Noilly Prat Original Dry Vermouth 75 cl
 martini-rosso|89||1|75|https://www.barlife.dk/martini-rosso-vermouth-fl-75-17131.html|Martini Rosso Vermouth FL 75
-cocchi-americano|185||1|75|https://www.barlife.dk/cocchi-aperitivo-americano-bianco-fl-75-15048.html|Cocchi Aperitivo Americano Bianco FL 75
 cocchi-dopo-teatro|269||1|75|https://www.barlife.dk/cocchi-dopo-teatro-vermouth-amaro-fl-75-697211.html|Cocchi Dopo Teatro Vermouth Amaro FL 75
+cocchi-americano-rosa|199||0|75|https://www.barlife.dk/cocchi-aperitivo-americano-rosa-fl-75-15049.html|Cocchi Aperitivo Americano Rosa FL 75
 lillet-blanc|119||1|75|https://www.barlife.dk/lillet-blanc-aperitif-75cl.html|Lillet Blanc Aperitif 75cl
 martini-bianco|89||1|75|https://www.barlife.dk/martini-bianco-sweet-vermouth-fl-75-17128.html|Martini Bianco Sweet Vermouth FL 75
 martini-extra-dry|99||1|75|https://www.barlife.dk/martini-extra-dry-vermouth-fl-75-17129.html|Martini Extra Dry Vermouth 75 cl
 mancino-secco|189||1|75|https://www.barlife.dk/mancino-secco-vermouth-fl-75-40033.html|Mancino Secco Vermouth FL 75
-luxardo-maraschino|179||1|70|https://www.barlife.dk/luxardo-maraschino-liqueur-fl-70-16601.html|Luxardo Maraschino Liqueur 70 cl
 benedictine|219||0|70|https://www.barlife.dk/dom-benedictine-liqueur-fl-70-16568.html|Dom Bénédictine Liqueur FL 70
 fernet-branca|149||1|70|https://www.barlife.dk/fernet-branca-fl-70-14518.html|Fernet Branca FL 70
 st-germain|319||1|70|https://www.barlife.dk/st-germain-elderflower-liqueur-fl-70-16654.html|St. Germain Elderflower Liqueur FL 70
 chambord|169||0|50|https://www.barlife.dk/chambord-liqueur-fl-50-16558.html|Chambord Liqueur FL 50
 pernod-absinthe|609||1|70|https://www.barlife.dk/pernod-absinthe-fl-70-16298.html|Pernod Absinthe 70 cl
-peychauds|109||1|14.8|https://www.barlife.dk/peychaud-s-aromatic-cocktail-bitter-fl-14-8-14529.html|Peychaud's Aromatic Cocktail Bitter FL 14,8
 fee-black-walnut|179||1|15|https://www.barlife.dk/fee-brothers-black-walnut-bitters-fl-15-1324466.html|Fee Brothers Black Walnut Bitters FL 15
-olmeca-blanco|199||1|70|https://www.barlife.dk/olmeca-tequila-blanco-fl-70-17102.html|Olmeca Tequila Blanco 70 cl
-el-jimador-blanco|199||1|70|https://www.barlife.dk/el-jimador-tequila-blanco-fl-70-10667.html|El Jimador Tequila Blanco FL 70
-sierra-silver|169||1|70|https://www.barlife.dk/sierra-tequila-silver-fl-70-15036.html|SIERRA Tequila Silver 70 cl
-espolon-blanco|299||1|70|https://www.barlife.dk/espolon-tequila-blanco-fl-70-850492.html|Espolon Tequila Blanco 70 cl
-1800-blanco|279||1|70|https://www.barlife.dk/1800-silver-reserva-fl-70-690870.html|1800 Silver Reserva Tequila 70 cl
-jose-cuervo-silver|235||1|70|https://www.barlife.dk/jose-cuervo-tequila-especial-silver-fl-70-17084.html|José Cuervo Tequila Especial Silver FL 70
-patron-reposado|545||1|70|https://www.barlife.dk/patron-tequila-reposado-fl-70-53006.html|Patron Tequila Reposado FL 70
-fortaleza-blanco|645||1|70|https://www.barlife.dk/fortaleza-tequila-blanco-fl-70-15023.html|Fortaleza Tequila Blanco FL 70
-el-jimador-reposado|259||1|70|https://www.barlife.dk/el-jimador-tequila-reposado-fl-70-10668.html|El Jimador Tequila Reposado FL 70
-cazadores-blanco|255||1|70|https://www.barlife.dk/cazadores-tequila-blanco-70-cl-537480.html|Cazadores Tequila Blanco 70 cl.
-1800-reposado|349||1|70|https://www.barlife.dk/1800-tequila-reposado-fl-70-10673.html|1800 Tequila Reposado 70 cl
-don-julio-blanco|519||1|70|https://www.barlife.dk/don-julio-tequila-blanco-fl-70-17079.html|Don Julio Tequila Blanco 70 cl
-herradura-reposado|559||1|70|https://www.barlife.dk/herradura-tequila-reposado-fl-70-17082.html|Herradura Tequila Reposado FL 70
-clase-azul-reposado|2749||1|70|https://www.barlife.dk/clase-azul-reposado-gb-659643.html|Clase Azul Reposado Tequila 70 cl
-corralejo-reposado|339||1|70|https://www.barlife.dk/corralejo-tequila-reposado-fl-70-17073.html|Corralejo Tequila Reposado FL 70
-patron-anejo|559||1|70|https://www.barlife.dk/patron-tequila-anejo-fl-70-9459.html|Patron Tequila Anejo FL 70
-don-julio-anejo|499||1|70|https://www.barlife.dk/don-julio-tequila-anejo-fl-70-17078.html|Don Julio Tequila Anejo 70 cl
-don-julio-reposado|579||0|70|https://www.barlife.dk/don-julio-tequila-reposado-fl-70-17080.html|Don Julio Tequila Reposado FL 70
-ojo-de-tigre|375||1|70|https://www.barlife.dk/ojo-de-tigre-mezcal-joven-fl-70-673162.html|Ojo De Tigre Mezcal Joven 70 cl
-del-maguey-vida|335||1|70|https://www.barlife.dk/mezcal-del-maguey-vida-fl-70-15025.html|Mezcal Del Maguey Vida FL 70
-cocchi-americano-rosa|199||0|75|https://www.barlife.dk/cocchi-aperitivo-americano-rosa-fl-75-15049.html|Cocchi Aperitivo Americano Rosa FL 75
-the-botanist|279||1|70|https://www.barlife.dk/the-botanist-islay-dry-gin-fl-70-12769.html|The Botanist Islay Dry Gin 70 cl
-makers-46|375||1|70|https://www.barlife.dk/makers-46-bourbon-fl-70-17248.html|Makers Mark 46 Bourbon FL 70
-woodford-double-oaked|365||1|70|https://www.barlife.dk/woodford-reserve-double-oak-whiskey-fl-70-711533.html|Woodford Reserve Double Oak Whiskey FL 70
-appleton-8|295||1|70|https://www.barlife.dk/appleton-estate-reserve-blend-fl-70-16676.html|Appleton Estate Reserve Blend 8 YO FL 70
-geranium|289||1|70|https://www.barlife.dk/geranium-gin-fl-70-16084.html|Geranium Gin FL 70
-eagle-rare-10|389||1|70|https://www.barlife.dk/eagle-rare-10-yo-single-barrel-bourbon-fl-70-17226.html|Eagle Rare 10 YO Single Barrel Bourbon 70 cl
-sazerac-rye|329||1|70|https://www.barlife.dk/sazerac-straight-rye-whiskey-fl-70-753327.html|Sazerac Straight Rye Whiskey FL 70
-diplomatico-planas|245||1|70|https://www.barlife.dk/diplomatico-planas-fl-70-14743.html|Diplomatico Planas FL 70
-wild-turkey-81|175||1|70|https://www.barlife.dk/wild-turkey-kentucky-straight-bourbon-fl70.html|Wild Turkey Kentucky Straight Bourbon 70 cl
-goslings|199||1|70|https://www.barlife.dk/gosling-s-black-seal-fl-70-9557.html|Gosling's Black Seal FL 70
-jim-beam-black|209||1|70|https://www.barlife.dk/jim-beam-black-label-bourbon-fl-70-17268.html|Jim Beam Black Label Bourbon FL 70
-wild-turkey-rye|285||1|70|https://www.barlife.dk/wild-turkey-rye-fl-70-632613.html|WILD TURKEY Rye FL 70
-michters-bourbon|535||1|70|https://www.barlife.dk/michter-s-small-batch-bourbon-fl-70-11166.html|Michter's Small Batch Bourbon FL 70
-michters-rye|439||0|70|https://www.barlife.dk/michter-s-single-barrel-straight-rye-fl-70-15134.html|Michter's Single Barrel Straight Rye FL 70
-planteray-xo|499||1||https://www.barlife.dk/planteray-xo-20th-anniversary-px-sherry-finish-1398496.html|Planteray XO 20th Anniversary PX Sherry Finish
-roku|229||1|70|https://www.barlife.dk/roku-gin-fl-70-10291.html|Roku Gin FL 70
-monkey-47|399||1|50|https://www.barlife.dk/monkey-47-dry-gin-fl-50-9390.html|Monkey 47 Dry Gin FL 50
-sipsmith|499||1|70|https://www.barlife.dk/sipsmith-london-dry-gin-fl-70-16146.html|Sipsmith London Dry Gin 70 cl
-malfy|259||1|70|https://www.barlife.dk/malfy-gin-originale-fl-70-10309.html|Malfy Gin Originale FL 70
-bulldog|229||1|70|https://www.barlife.dk/bulldog-dry-gin-fl-70-9098.html|Bulldog Dry Gin 70 cl
-aviation|199||1|70|https://www.barlife.dk/aviation-batch-distilled-american-gin-fl-70-16038.html|Aviation Batch Distilled American Gin FL 70
-zacapa-23|379||1|70|https://www.barlife.dk/zacapa-centenario-no-23-fl-70-9445.html|Zacapa Centenario No. 23 Rom 70 cl
-barcelo-imperial|275||1|70|https://www.barlife.dk/ron-barcelo-imperial-fl-70-10763.html|Ron Barcelo Imperial FL 70
-smith-cross|249||1|70|https://www.barlife.dk/smith-cross-traditional-jamaica-rum-fl-70-14764.html|Smith & Cross Traditional Jamaica Rum FL 70
-wray-nephew|209||1|70|https://www.barlife.dk/wray-nephew-white-overproof-rum-fl-70-10742.html|Wray & Nephew White Overproof Rum FL 70
-don-papa|325||0|70|https://www.barlife.dk/don-papa-rum-single-island-rum-fl-70-1350753.html|Don Papa Rum Single Island Rum 70 cl
-don-papa|365||0|70|https://www.barlife.dk/don-papa-alon-fl-70-1486305.html|Don Papa Alon Rom 70 cl
-don-papa|699||0||https://www.barlife.dk/don-papa-smagekassen-1356226.html|Don Papa Smagekassen
-mount-gay-eclipse|189||1|70|https://www.barlife.dk/mount-gay-eclipse-fl-70-14756.html|Mount Gay Eclipse Rom FL 70
-diplomatico-mantuano|219||1|70|https://www.barlife.dk/diplomatico-mantuano-fl-70-10768.html|Diplomatico Mantuano FL 70
-sailor-jerry|209||1|70|https://www.barlife.dk/sailor-jerry-spiced-rum-fl-70-10727.html|Sailor Jerry Spiced Rum FL 70
-bumbu|275||1|70|https://www.barlife.dk/bumbu-rum-co-fl-70-10843.html|Bumbu The Original Co. FL 70

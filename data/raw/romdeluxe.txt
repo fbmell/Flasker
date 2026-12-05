@@ -1,8 +1,7 @@
+doorlys-xo|329||1|70|https://romdeluxe.dk/doorly-s-xo-fine-old-barbados-rum-43|Doorly's XO fine old Barbados rum 43% [70 cl, side]
 ardbeg-10|599||1|70|https://romdeluxe.dk/ardbeg-10-years-single-malt-46-abv-70-cl|Ardbeg 10 Years single malt 46% ABV 70 cl.
 diplomatico|349||0|70|https://romdeluxe.dk/diplomatico-reserva-exclusiva|Diplomatico Reserva Exclusiva [70 cl, side]
-gin-mare|398||1|70|https://romdeluxe.dk/gin-mare-mediteranean-gin-42-7-abv-70-cl|Gin Mare Mediteranean gin 42,7% ABV - 70 cl.
+gin-mare|318.4||1|70|https://romdeluxe.dk/gin-mare-mediteranean-gin-42-7-abv-70-cl|Gin Mare Mediteranean gin 42,7% ABV - 70 cl.
 angostura-orange|109||1|10|https://romdeluxe.dk/angostura-orange-bitters-28-abv-10-cl|Angostura Orange Bitters 28% ABV 10 cl.
 del-maguey-vida|449||1|70|https://romdeluxe.dk/del-maguey-vida|Del Maguey Vida [70 cl, side]
 angostura-aromatic|129||1|20|https://romdeluxe.dk/angostura-aromatic-bitter-44-7-abv|Angostura Aromatic Bitter - 44,7% Abv 20 cl.
-planteray-xo|495||1|70|https://romdeluxe.dk/planteray-xo-20th-anniversary-px-sherry-finish-40-abv-70-cl|Planteray XO 20th Anniversary PX Sherry Finish 40% ABV 70 cl.
-doorlys-xo|329||1|70|https://romdeluxe.dk/doorly-s-xo-fine-old-barbados-rum-43|Doorly's XO fine old Barbados rum 43% [70 cl, side]

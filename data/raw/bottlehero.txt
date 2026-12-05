@@ -23,13 +23,14 @@ havana-3|161.1||1|70|https://bottlehero.dk/products/ronera-de-santa-cruz-del-nor
 havana-7|251.1||1|70|https://bottlehero.dk/products/ronera-de-santa-cruz-del-norte-ron-havana-club-anejo-7-anos-dark|Ronera de Santa Cruz del Norte, Ron Havana Club Añejo 7 Años Dark [70 cl, side] – Havana Club||47815953908045
 grey-goose|345||1|70|https://bottlehero.dk/products/grey-goose-vodka-original-07l|Grey Goose Vodka Original 0.7L [70 cl, navn] – Grey Goose||58523391951232
 smirnoff|179||1|70|https://bottlehero.dk/products/smirnoff-vodka-smirnoff-no-21-vodka-red|Smirnoff Vodka, Smirnoff No. 21 Vodka Red [70 cl, side] – Smirnoff||55663323152768
-baileys|96.75||1|70|https://bottlehero.dk/products/baileys-irish-cream|Baileys, Irish Cream [70 cl, side] – Bottle Hero||58801404543360
-kahlua|96.75||1|70|https://bottlehero.dk/products/kahlua-70-ctl-20|Kahlua - 70 ctl., 20% [70 cl, side] – Bottle Hero||58801404477824
+baileys|96.75||1|70|https://bottlehero.dk/products/baileys-irish-cream|Baileys, Irish Cream [70 cl, side] – Baileys||58801404543360
+kahlua|96.75||1|70|https://bottlehero.dk/products/kahlua-70-ctl-20|Kahlua - 70 ctl., 20% [70 cl, side] – Kahlua||58801404477824
 kahlua|225||1|70|https://bottlehero.dk/products/kahlua-70-cl|Kahlua 70 cl. [70 cl, navn] – Kahlua||50131470025037
 cointreau|319||1|70|https://bottlehero.dk/products/cointreau-liqeuer-40-70cl|Cointreau Liqeuer 40% 70cl [70 cl, navn] – Rémy Cointreau||43425705492728
 disaronno|239||1|70|https://bottlehero.dk/products/amaretto-disaronno-originale-28-70cl|Amaretto Disaronno Originale 28% 70cl [70 cl, navn] – Disaronno||47598620803405
-aperol|97.46||1|70|https://bottlehero.dk/products/aperol-bitter-aperitivo-barbero-1891-11|Aperol Bitter Aperitivo, Barbero 1891, 11% [70 cl, side] – Bottle Hero||58801404707200
+aperol|97.46||1|70|https://bottlehero.dk/products/aperol-bitter-aperitivo-barbero-1891-11|Aperol Bitter Aperitivo, Barbero 1891, 11% [70 cl, side] – Aperol||58801404707200
 campari|250||1|70|https://bottlehero.dk/products/campari-bitter-25|Campari bitter 25%, 70cl [70 cl, navn] – Campari||43702750249208
+pierre-ferrand-1840|449||1|70|https://bottlehero.dk/products/pierre-ferrand-1840-formula|Pierre Ferrand 1840 Formula [70 cl, side] – Pierre Ferrand||48372395901261
 jose-cuervo|275||1|70|https://bottlehero.dk/products/jose-cuervo-especial-gold-tequila-mexico-38-70-cl|Jose Cuervo Especial Gold Tequila Mexico 38% 70 cl [70 cl, navn] – José Cuervo||43191920296184
 jose-cuervo-silver|275||1|70|https://bottlehero.dk/products/jose-cuervo-silver-tequila-mexico-38-70-cl|Jose Cuervo Silver Tequila Mexico 38% 70 cl [70 cl, navn] – José Cuervo||43191920394488
 wild-turkey-101|349||1|70|https://bottlehero.dk/products/wild-turkey-101-proof-kentucky-straight-bourbon-70cl-50-5|Wild Turkey 101 Proof Kentucky Straight Bourbon 70cl 50,5% [70 cl, navn] – Wild Turkey||43425705263352
@@ -37,7 +38,6 @@ four-roses|279||1|70|https://bottlehero.dk/products/four-roses-kentucky-bourbon-
 michters-bourbon|629||1|70|https://bottlehero.dk/products/michter-s-us1-kentucky-straight-bourbon-whiskey-45-7-70-cl|Michter’s US1 Kentucky Straight Bourbon Whiskey 45.7% 70 cl [70 cl, navn] – Mitcher's||43400649736440
 michters-rye|629||1|70|https://bottlehero.dk/products/michter-s-us1-kentucky-single-barrel-straight-rye-whiskey-42-2-70-cl|Michter’s US1 Kentucky Single Barrel Straight Rye Whiskey 42.2% 70 cl [70 cl, navn] – Mitcher's||43425710571768
 stauning-rye|495||1||https://bottlehero.dk/products/stauning-danish-whisky-rye-48|Stauning Danish Whisky Rye 48% [størrelse ukendt] – Stauning Whisky||43482210042104
-pierre-ferrand-1840|449||1|70|https://bottlehero.dk/products/pierre-ferrand-1840-formula|Pierre Ferrand 1840 Formula [70 cl, side] – Pierre Ferrand||48372395901261
 ferrand-dry-curacao|262.65||1|70|https://bottlehero.dk/products/pierre-ferrand-dry-curacao|Pierre Ferrand Dry Curacao [70 cl, side] – Pierre Ferrand||47052226756941
 ferrand-dry-curacao|309||1|70|https://bottlehero.dk/products/pierre-ferrand-dry-curacao-1|Pierre Ferrand Dry Curacao [70 cl, side] – Maison Ferrand||47052289737037
 ferrand-dry-curacao|309||1|70|https://bottlehero.dk/products/pierre-ferrand-dry-curacao-2|Pierre Ferrand Dry Curacao [70 cl, side] – Maison Ferrand||47052294062413
@@ -54,16 +54,15 @@ goslings|269||1|70|https://bottlehero.dk/products/goslings-black-seal|Goslings B
 goslings|289||1|70|https://bottlehero.dk/products/goslings-black-seal-rum-70cl|Goslings Black Seal Rum 70cl [70 cl, navn] – Goslings||43425705689336
 del-maguey-vida|398.65||1|70|https://bottlehero.dk/products/del-maguey-vida-clasico|Del Maguey VIDA Clasico [70 cl, side] – Del Maguey||47052288753997
 la-chica-blanco|186.15||1|70|https://bottlehero.dk/products/la-chica-tequila-blanco-mixto|La Chica Tequila Blanco Mixto [70 cl, side] – La Chica Tequila||48113946394957
-bordiga-bianco|249||1|75|https://bottlehero.dk/products/vermouth-di-torino-bianco-bordiga-18-75cl-1|Vermouth di Torino Bianco Bordiga 18% 75cl [75 cl, navn] – Bordiga||43191879893240
 punt-e-mes|199||1|75|https://bottlehero.dk/products/carpano-punt-e-mes|Carpano Punt E Mes [75 cl, vægt 1100 g] – Østerbro Vin & Spiritus||43191887331576
 cocchi-americano|211.65||1|75|https://bottlehero.dk/products/cocchi-americano-bianco|Cocchi Americano Bianco [75 cl, side] – Giulio Cocchi||47052468355405
 cocchi-americano-rosa|211.65||1|75|https://bottlehero.dk/products/cocchi-americano-rosa|Cocchi Americano Rosa [75 cl, side] – Giulio Cocchi||47052467863885
+cocchi-dopo-teatro|237.15||1|75|https://bottlehero.dk/products/cocchi-dopo-teatro-vermouth-amaro|Cocchi Dopo Teatro Vermouth Amaro [75 cl, side] – Giulio Cocchi||47052467437901
 cocchi-torino|195||1|75|https://bottlehero.dk/products/cocchi-storico-vermouth-di-torino-075l|Cocchi Storico Vermouth di Torino 0.75L [75 cl, navn] – Giulio Cocchi||57265937777024
 cocchi-torino|211.65||1|75|https://bottlehero.dk/products/cocchi-storico-vermouth-di-torino|Cocchi Storico Vermouth di Torino [75 cl, side] – Giulio Cocchi||47052467339597
-cocchi-dopo-teatro|237.15||1|75|https://bottlehero.dk/products/cocchi-dopo-teatro-vermouth-amaro|Cocchi Dopo Teatro Vermouth Amaro [75 cl, side] – Giulio Cocchi||47052467437901
 bordiga-extra-dry|249||1|75|https://bottlehero.dk/products/bordiga-extra-dry-vermouth-18-75cl|Bordiga Extra Dry Vermouth 18% 75cl [75 cl, navn] – Bordiga||46756771168589
 bordiga-rosso|249||1|75|https://bottlehero.dk/products/vermouth-di-torino-rosso-bordiga-18-75cl-1|Vermouth di Torino Rosso Bordiga 18% 75cl [75 cl, navn] – Bordiga||43191880876280
+bordiga-bianco|249||1|75|https://bottlehero.dk/products/vermouth-di-torino-bianco-bordiga-18-75cl-1|Vermouth di Torino Bianco Bordiga 18% 75cl [75 cl, navn] – Bordiga||43191879893240
 luxardo-maraschino|279||1|70|https://bottlehero.dk/products/luxardo-maraschino|Luxardo Maraschino [70 cl, vægt 1400 g] – Luxardo||43191913513208
 chartreuse-green|450||0|70|https://bottlehero.dk/products/chartreuse-verte-07l|Chartreuse Verte 0.7L [70 cl, navn] – Bottle Hero||57264776085888
-planteray-oftd|349||1|70|https://bottlehero.dk/products/plantation-oftd-lkjuu|Plantation O.F.T.D. [70 cl, side] – Plantation||43482233798904
 peychauds|169||1|14.5|https://bottlehero.dk/products/peychaud-s-aromatic-cocktail-bitters-35-14-5cl|Peychaud´s Aromatic Cocktail Bitters 35% 14,5cl [14.5 cl, navn] – Østerbro Vin & Spiritus||43191920591096

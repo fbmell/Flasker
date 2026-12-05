@@ -2,7 +2,7 @@ jw-black|169||1|70|https://www.foetex.dk/produkter/blended-scotch-whisky-12-aar/
 jw-black|319||1|70|https://www.foetex.dk/produkter/blended-scotch-whisky-12-aar/100289327/|Johnnie Walker Blended Scotch Whisky 12 år – Skotland - 40% - 70 cl.
 jw-red|119||1|70|https://www.foetex.dk/produkter/blended-scotch-whisky/100289311/|Johnnie Walker Blended Scotch Whisky · Johnnie Walker Red Label er verdens mest solgte whisky og brandets pionerblend – Skotland - 40% - 70 cl
 famous-grouse|89||1|70|https://www.foetex.dk/produkter/blended-scotch-whisky/100292113/|The Famous Grouse Blended Scotch Whisky – Skotland - 40% - 70 cl
-famous-grouse|151.57||0|70|https://www.foetex.dk/produkter/blended-scotch-whisky/200267654/|The Famous Grouse Blended Scotch Whisky
+famous-grouse|151.57||1|70|https://www.foetex.dk/produkter/blended-scotch-whisky/200267654/|The Famous Grouse Blended Scotch Whisky
 ballantines|89||1|70|https://www.foetex.dk/produkter/blended-scotch-whisky/100291416/|Ballantine's Blended Scotch Whisky – Skotland - 40% - 70 cl
 chivas-12|289||1|70|https://www.foetex.dk/produkter/blended-scotch-whisky-12-aar/100291418/|Chivas Regal Blended Scotch Whisky 12 år – Skotland - 40% - 70 cl
 monkey-shoulder|302.69||1|70|https://www.foetex.dk/produkter/blended-malt-whisky/100532501/|Monkey Shoulder Blended Malt Whisky – Skotland - 40% - 70 cl
@@ -40,7 +40,7 @@ grey-goose|289||0|70|https://www.foetex.dk/produkter/vodka/100292190/|Grey Goose
 aalborg-taffel|119||1|70|https://www.foetex.dk/produkter/akvavit/100289378/|Aalborg Akvavit Akvavit · Taffel Akvavit fra Aalborg Akvavit, eller i folkemunde ’Rød Aalborg’, er en klar, dansk akvavit – Danmark - 41% - 70 cl
 gammel-dansk|119||1|70|https://www.foetex.dk/produkter/bitter/100289382/|Gammel Dansk Bitter – Danmark - 38% - 70 cl.
 jagermeister|139||1|70|https://www.foetex.dk/produkter/bitter/100291074/|Jägermeister Bitter – Tyskland - 35% - 70 cl
-baileys|149.95||0|70|https://www.foetex.dk/produkter/cremelikoer/100292098/|Baileys Cremelikør – Irland - 17% - 70 cl
+baileys|149||1|70|https://www.foetex.dk/produkter/cremelikoer/100292098/|Baileys Cremelikør – Irland - 17% - 70 cl
 kahlua|99||1|70|https://www.foetex.dk/produkter/kaffelikoer/200035165/|Kahlúa Kaffelikør
 cointreau|209||1|70|https://www.foetex.dk/produkter/likoer/100291072/|Cointreau Likør – Frankrig - 40% - 70 cl
 disaronno|139||1|70|https://www.foetex.dk/produkter/likoer/100460741/|Disaronno Likør – Italien - 28% - 70 cl
@@ -48,7 +48,7 @@ aperol|164.95||1|70|https://www.foetex.dk/produkter/aperol/100291070/|Aperol Ape
 campari|139||1|70|https://www.foetex.dk/produkter/likoer/100291071/|Campari Likør – Italien - 25% - 70 cl
 hennessy-vs|259||1|70|https://www.foetex.dk/produkter/cognac-v-s/100490644/|Hennessy Cognac V.S. – Frankrig - 40% - 70 cl
 remy-vsop|379.95||1|70|https://www.foetex.dk/produkter/cognac-v-s-o-p/100289183/|Rémy Martin Cognac V.S.O.P. – Frankrig - 40% - 70 cl
-remy-vsop|479||1|70|https://www.foetex.dk/produkter/cognac/100533955/|Rémy Martin Cognac – Frankrig - 40% - 70 cl [En ny og opdateret udgave af den klassiske Rémy Martin VSOP cognac, fra verdens førende Fine Champagne Co
+remy-vsop|479||1|70|https://www.foetex.dk/produkter/cognac/100533955/|Rémy Martin Cognac · En ny og opdateret udgave af den klassiske Rémy Martin VSOP cognac, fra verdens førende Fine Champagne Cognac ekspert – Frankrig 
 martell-vs|279||1|70|https://www.foetex.dk/produkter/cognac-v-s/100291433/|Martell Cognac V.S. – Frankrig - 40% - 70 cl
 patron-silver|399||0|70|https://www.foetex.dk/produkter/tequila/100449400/|Patrón Tequila · Den krystalklare kvalitetstequila Patron Silver er en af favoritterne for tequila-afficionadoer verden over – Mexico - 40% - 70 cl
 four-roses|129||1|70|https://www.foetex.dk/produkter/bourbon/200172536/|Four Roses Bourbon – USA - 40 % - 70 cl

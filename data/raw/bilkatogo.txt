@@ -1,72 +1,62 @@
-jw-red|149.95||1|70|https://www.bilkatogo.dk/produkt/johnnie-walker-blended-scotch-whisky/19272/|Blended Scotch Whisky Johnnie Walker70 cl214,21/L. 149,95
-jw-black|204.95||1|70|https://www.bilkatogo.dk/produkt/johnnie-walker-blended-scotch-whisky-12-aar/19241/|Blended Scotch Whisky 12 år Johnnie Walker70 cl292,79/L. 204,95
+jw-red|112.46||1|70|https://www.bilkatogo.dk/produkt/johnnie-walker-blended-scotch-whisky/19272/|Spar 37,49 BILKA AVISEN Blended Scotch Whisky Johnnie Walker70 cl160,66/L. Pris gældende 04/12 - 06/12 | før 1
+jw-black|153.71||1|70|https://www.bilkatogo.dk/produkt/johnnie-walker-blended-scotch-whisky-12-aar/19241/|Spar 51,24 BILKA AVISEN Blended Scotch Whisky 12 år Johnnie Walker70 cl219,59/L. Pris gældende 04/12 - 06/12 |
 famous-grouse|89||1|70|https://www.bilkatogo.dk/produkt/the-famous-grouse-blended-scotch-whisky/19247/|SKARP PRIS BILKA AVISEN Blended Scotch Whisky The Famous Grouse70 cl127,14/L. 89,-
 ballantines|89||1|70|https://www.bilkatogo.dk/produkt/ballantines-blended-scotch-whisky/19259/|SKARP PRIS BILKA AVISEN Blended Scotch Whisky Ballantine's70 cl127,14/L. 89,-
-chivas-12|199||1|70|https://www.bilkatogo.dk/produkt/chivas-regal-blended-scotch-whisky-12-aar/19236/|SKARP PRIS BILKA AVISEN Blended Scotch Whisky 12 år Chivas Regal70 cl284,29/L. 199,-
-monkey-shoulder|302.69||1|70|https://www.bilkatogo.dk/produkt/monkey-shoulder-blended-malt-whisky/75610/|Blended Malt Whisky Monkey Shoulder70 cl432,41/L. 302,69
-glenfiddich-12|399||1|70|https://www.bilkatogo.dk/produkt/glenfiddich-single-malt-scotch-whisky-12-aar/19235/|Single Malt Scotch Whisky 12 år Glenfiddich70 cl570,00/L. 399,-
-glenlivet-12|279||1|70|https://www.bilkatogo.dk/produkt/the-glenlivet-single-malt-scotch-whisky-12-aar/66331/|SKARP PRIS Single Malt Scotch Whisky 12 år The Glenlivet70 cl398,57/L. 279,-
-talisker-10|299||1|70|https://www.bilkatogo.dk/produkt/talisker-single-malt-scotch-whisky-10-aar/19228/|SE HER Single Malt Scotch Whisky 10 år Talisker70 cl427,14/L. 299,-
-lagavulin-16|649||1|70|https://www.bilkatogo.dk/produkt/lagavulin-single-malt-scotch-whisky-16-aar/39579/|SE HER Single Malt Scotch Whisky 16 år Lagavulin70 cl927,14/L. 649,-
-jameson|149||1|70|https://www.bilkatogo.dk/produkt/jameson-irish-whisky/19246/|SE HER BILKA AVISEN Irish Whisky Jameson70 cl212,86/L. 149,-
-jack-daniels|215||1|70|https://www.bilkatogo.dk/produkt/jack-daniels-tennessee-whisky/44455/|Tennessee Whisky Jack Daniel's70 cl307,14/L. 215,-
-jim-beam|159.95||1|70|https://www.bilkatogo.dk/produkt/jim-beam-bourbon-whisky/39578/|Bourbon Whisky Jim Beam70 cl228,50/L. 159,95
-bulleit|199||1|70|https://www.bilkatogo.dk/produkt/bulleit-bourbon-whisky/53322/|SE HER BILKA AVISEN Bourbon Whisky Bulleit70 cl284,29/L. 199,-
-gordons|127.89||1|70|https://www.bilkatogo.dk/produkt/gordons-london-dry-gin/19300/|London Dry gin Gordon's70 cl182,70/L. 127,89
-tanqueray|139||1|70|https://www.bilkatogo.dk/produkt/tanqueray-london-dry-gin/19258/|SKARP PRIS London Dry gin Tanqueray70 cl198,57/L. 139,-
-bombay-sapphire|174.95||1|70|https://www.bilkatogo.dk/produkt/bombay-sapphire-london-dry-gin-infused-london-dry-gin/33653/|London Dry gin Bombay SapphireLondon Dry Gin Infus...70 cl249,93/L. 174,95
+chivas-12|216.75||1|70|https://www.bilkatogo.dk/produkt/chivas-regal-blended-scotch-whisky-12-aar/19236/|Spar 72,25 BILKA AVISEN Blended Scotch Whisky 12 år Chivas Regal70 cl309,64/L. Pris gældende 04/12 - 06/12 | f
+monkey-shoulder|227.01||1|70|https://www.bilkatogo.dk/produkt/monkey-shoulder-blended-malt-whisky/75610/|Spar 75,68 BILKA AVISEN Blended Malt Whisky Monkey Shoulder70 cl324,30/L. Pris gældende 04/12 - 06/12 | før 30
+glenfiddich-12|299.25||1|70|https://www.bilkatogo.dk/produkt/glenfiddich-single-malt-scotch-whisky-12-aar/19235/|Spar 99,75 BILKA AVISEN Single Malt Scotch Whisky 12 år Glenfiddich70 cl427,50/L. Pris gældende 04/12 - 06/12 
+glenlivet-12|269.25||1|70|https://www.bilkatogo.dk/produkt/the-glenlivet-single-malt-scotch-whisky-12-aar/66331/|Spar 89,75 BILKA AVISEN Single Malt Scotch Whisky 12 år The Glenlivet70 cl384,64/L. Pris gældende 04/12 - 06/1
+talisker-10|262.46||1|70|https://www.bilkatogo.dk/produkt/talisker-single-malt-scotch-whisky-10-aar/19228/|Spar 87,49 BILKA AVISEN Single Malt Scotch Whisky 10 år Talisker70 cl374,94/L. Pris gældende 04/12 - 06/12 | f
+lagavulin-16|524.25||1|70|https://www.bilkatogo.dk/produkt/lagavulin-single-malt-scotch-whisky-16-aar/39579/|Spar 174,75 BILKA AVISEN Single Malt Scotch Whisky 16 år Lagavulin70 cl748,93/L. Pris gældende 04/12 - 06/12 |
+jameson|134.25||1|70|https://www.bilkatogo.dk/produkt/jameson-irish-whisky/19246/|Spar 44,75 BILKA AVISEN Irish Whisky Jameson70 cl191,79/L. Pris gældende 04/12 - 06/12 | før 179,00 134,25
+jack-daniels|161.25||1|70|https://www.bilkatogo.dk/produkt/jack-daniels-tennessee-whisky/44455/|Spar 53,75 BILKA AVISEN Tennessee Whisky Jack Daniel's70 cl230,36/L. Pris gældende 04/12 - 06/12 | før 215,00 
+jim-beam|119.96||1|70|https://www.bilkatogo.dk/produkt/jim-beam-bourbon-whisky/39578/|Spar 39,99 BILKA AVISEN Bourbon Whisky Jim Beam70 cl171,37/L. Pris gældende 04/12 - 06/12 | før 159,95 119,96
+bulleit|164.25||1|70|https://www.bilkatogo.dk/produkt/bulleit-bourbon-whisky/53322/|Spar 54,75 BILKA AVISEN Bourbon Whisky Bulleit70 cl234,64/L. Pris gældende 04/12 - 06/12 | før 219,00 164,25
+gordons|95.91||1|70|https://www.bilkatogo.dk/produkt/gordons-london-dry-gin/19300/|Spar 31,98 BILKA AVISEN London Dry gin Gordon's70 cl137,01/L. Pris gældende 04/12 - 06/12 | før 127,89 95,91
+tanqueray|132.18||1|70|https://www.bilkatogo.dk/produkt/tanqueray-london-dry-gin/19258/|Spar 44,07 BILKA AVISEN London Dry gin Tanqueray70 cl188,83/L. Pris gældende 04/12 - 06/12 | før 176,25 132,18
+bombay-sapphire|131.21||1|70|https://www.bilkatogo.dk/produkt/bombay-sapphire-london-dry-gin-infused-london-dry-gin/33653/|Spar 43,74 BILKA AVISEN London Dry gin Bombay SapphireLondon Dry Gin Infus...70 cl187,44/L. Pris gældende 04/1
 hendricks|239||1|70|https://www.bilkatogo.dk/produkt/hendricks-gin/187254/|SE HER Gin Hendrick's70 cl341,43/L. 239,-
 beefeater|89||1|70|https://www.bilkatogo.dk/produkt/beefeater-london-dry-gin/19267/|SKARP PRIS BILKA AVISEN London Dry gin Beefeater70 cl127,14/L. 89,-
-gin-mare|349||1|70|https://www.bilkatogo.dk/produkt/gin-mare-gin-m-oliven-timian-rosmarin-og-basilikum/58819/|Gin m. oliven, timian, rosmarin og basilikum Gin Mare70 cl498,57/L. 349,-
-captain-morgan|109||1|70|https://www.bilkatogo.dk/produkt/captain-morgan-gylden-spiritus/19261/|SKARP PRIS Gylden spiritus Captain Morgan70 cl155,71/L. 109,-
-bacardi|140||1|70|https://www.bilkatogo.dk/produkt/bacardi-hvid-rom/40561/|Hvid rom Bacardi70 cl200,00/L. 140,-
+gin-mare|261.75||1|70|https://www.bilkatogo.dk/produkt/gin-mare-gin-m-oliven-timian-rosmarin-og-basilikum/58819/|Spar 87,25 BILKA AVISEN Gin m. oliven, timian, rosmarin og basilikum Gin Mare70 cl373,93/L. Pris gældende 04/1
+captain-morgan|109||1|70|https://www.bilkatogo.dk/produkt/captain-morgan-gylden-spiritus/19261/|SKARP PRIS BILKA AVISEN Gylden spiritus Captain Morgan70 cl155,71/L. 109,-
+bacardi|105||1|70|https://www.bilkatogo.dk/produkt/bacardi-hvid-rom/40561/|Spar 35.- BILKA AVISEN Hvid rom Bacardi70 cl150,00/L. Pris gældende 04/12 - 06/12 | før 140,00 105,-
 havana-3|89||1|70|https://www.bilkatogo.dk/produkt/havana-club-hvid-rom-3-aar/33647/|SKARP PRIS BILKA AVISEN Hvid rom 3 år Havana Club70 cl127,14/L. 89,-
-havana-7|169||1|70|https://www.bilkatogo.dk/produkt/havana-club-moerk-rom-7-aar/44419/|SKARP PRIS Mørk rom 7 år Havana Club70 cl241,43/L. 169,-
-diplomatico|349||1|70|https://www.bilkatogo.dk/produkt/diplomatico-reserva-exclusiva-rom/86702/|Reserva Exclusiva Rom Diplomatico70 cl498,57/L. 349,-
-kraken|199||1|70|https://www.bilkatogo.dk/produkt/the-kraken-moerk-spiritus-m-krydderier/44417/|Mørk spiritus m. krydderier The Kraken70 cl284,29/L. 199,-
+havana-7|169||1|70|https://www.bilkatogo.dk/produkt/havana-club-moerk-rom-7-aar/44419/|SKARP PRIS BILKA AVISEN Mørk rom 7 år Havana Club70 cl241,43/L. 169,-
+diplomatico|261.75||1|70|https://www.bilkatogo.dk/produkt/diplomatico-reserva-exclusiva-rom/86702/|Spar 87,25 BILKA AVISEN Reserva Exclusiva Rom Diplomatico70 cl373,93/L. Pris gældende 04/12 - 06/12 | før 349,
+kraken|149.25||1|70|https://www.bilkatogo.dk/produkt/the-kraken-moerk-spiritus-m-krydderier/44417/|Spar 49,75 BILKA AVISEN Mørk spiritus m. krydderier The Kraken70 cl213,21/L. Pris gældende 04/12 - 06/12 | før
 absolut|89||1|70|https://www.bilkatogo.dk/produkt/absolut-vodka/19271/|SKARP PRIS BILKA AVISEN Vodka Absolut70 cl127,14/L. 89,-
 smirnoff|109||1|70|https://www.bilkatogo.dk/produkt/smirnoff-vodka/19281/|SKARP PRIS Vodka Smirnoff70 cl155,71/L. 109,-
 grey-goose|399||1|70|https://www.bilkatogo.dk/produkt/grey-goose-vodka/19227/|Vodka Grey Goose70 cl570,00/L. 399,-
-aalborg-taffel|79||1|70|https://www.bilkatogo.dk/produkt/aalborg-akvavit-taffel-akvavit/31835/|SKARP PRIS BILKA AVISEN Akvavit Aalborg AkvavitTaffel70 cl112,86/L. 79,-
-gammel-dansk|148.75||1|70|https://www.bilkatogo.dk/produkt/gammel-dansk-bitter/31838/|Bitter Gammel Dansk70 cl212,50/L. 148,75
+aalborg-taffel|109||1|70|https://www.bilkatogo.dk/produkt/aalborg-akvavit-taffel-akvavit/31835/|SKARP PRIS Akvavit Aalborg AkvavitTaffel70 cl155,71/L. 109,-
+gammel-dansk|125||1|70|https://www.bilkatogo.dk/produkt/gammel-dansk-bitter/31838/|SE HER Bitter Gammel Dansk70 cl178,57/L. 125,-
 jagermeister|167.93||1|70|https://www.bilkatogo.dk/produkt/jagermeister-bitter/19287/|Bitter Jägermeister70 cl239,90/L. 167,93
-baileys|79||1|70|https://www.bilkatogo.dk/produkt/baileys-cremelikoer/19276/|SKARP PRIS BILKA AVISEN Cremelikør Baileys70 cl112,86/L. 79,-
-kahlua|125||1|70|https://www.bilkatogo.dk/produkt/kahlua-kaffelikoer/84501/|SE HER Kaffelikør Kahlúa70 cl178,57/L. 125,-
-cointreau|199||1|70|https://www.bilkatogo.dk/produkt/cointreau-likoer/19244/|SKARP PRIS BILKA AVISEN Likør Cointreau70 cl284,29/L. 199,-
-disaronno|149||1|70|https://www.bilkatogo.dk/produkt/disaronno-likoer/72125/|SE HER BILKA AVISEN Likør Disaronno70 cl212,86/L. 149,-
+baileys|149||1|70|https://www.bilkatogo.dk/produkt/baileys-cremelikoer/19276/|Cremelikør Baileys70 cl212,86/L. 149,-
+kahlua|149.95||1|70|https://www.bilkatogo.dk/produkt/kahlua-kaffelikoer/84501/|Kaffelikør Kahlúa70 cl214,21/L. 149,95
+cointreau|239||1|70|https://www.bilkatogo.dk/produkt/cointreau-likoer/19244/|SE HER Likør Cointreau70 cl341,43/L. 239,-
+disaronno|179||1|70|https://www.bilkatogo.dk/produkt/disaronno-likoer/72125/|Likør Disaronno70 cl255,71/L. 179,-
 aperol|109||1|70|https://www.bilkatogo.dk/produkt/aperol-aperol/19296/|SKARP PRIS Aperol Aperol70 cl155,71/L. 109,-
 campari|189||1|70|https://www.bilkatogo.dk/produkt/campari-likoer/19270/|Likør Campari70 cl270,00/L. 189,-
 hennessy-vs|299||1|70|https://www.bilkatogo.dk/produkt/hennessy-cognac-vs/44441/|Cognac V.S. Hennessy70 cl427,14/L. 299,-
 remy-vsop|379.95||1|70|https://www.bilkatogo.dk/produkt/remy-martin-cognac-vsop/44436/|Cognac V.S.O.P. Rémy Martin70 cl542,79/L. 379,95
+martell-vs|279||1|70|https://www.bilkatogo.dk/produkt/martell-cognac-vs/19239/|Cognac V.S. Martell70 cl398,57/L. 279,-
 patron-silver|399||1|70|https://www.bilkatogo.dk/produkt/patron-tequila/69272/|Tequila Patrón70 cl570,00/L. 399,-
+four-roses|105||1|70|https://www.bilkatogo.dk/produkt/four-roses-bourbon/105068/|Spar 35.- BILKA AVISEN Bourbon Four Roses70 cl150,00/L. Pris gældende 04/12 - 06/12 | før 140,00 105,-
 boulard-pays-dauge|302.89||1|70|https://www.bilkatogo.dk/produkt/boulard-aeblebraendevin/155726/|Æblebrændevin Boulard70 cl432,70/L. 302,89
+roku|224.25||1|70|https://www.bilkatogo.dk/produkt/suntory-roku-gin/83889/|Spar 74,75 BILKA AVISEN Gin Suntory roku70 cl320,36/L. Pris gældende 04/12 - 06/12 | før 299,00 224,25
+the-botanist|224.25||1|70|https://www.bilkatogo.dk/produkt/the-botanist-dry-gin/69772/|Spar 74,75 BILKA AVISEN Dry gin The Botanist70 cl320,36/L. Pris gældende 04/12 - 06/12 | før 299,00 224,25
+malfy|149.25||1|70|https://www.bilkatogo.dk/produkt/malfy-gin/79288/|Spar 49,75 BILKA AVISEN Gin Malfy70 cl213,21/L. Pris gældende 04/12 - 06/12 | før 199,00 149,25
+bulldog|149.25||1|70|https://www.bilkatogo.dk/produkt/bulldog-london-dry-gin/33654/|Spar 49,75 BILKA AVISEN London Dry gin Bulldog70 cl213,21/L. Pris gældende 04/12 - 06/12 | før 199,00 149,25
+aviation|149.25||1|70|https://www.bilkatogo.dk/produkt/aviation-gin/69771/|Spar 49,75 BILKA AVISEN Gin Aviation70 cl213,21/L. Pris gældende 04/12 - 06/12 | før 199,00 149,25
+zacapa-23|284.25||1|70|https://www.bilkatogo.dk/produkt/ron-zacapa-gylden-rom-23-gran-reserva/19225/|Spar 94,75 BILKA AVISEN Gylden rom 23 Gran Reserva Ron Zacapa70 cl406,07/L. Pris gældende 04/12 - 06/12 | før 
+don-papa|224.96||1|70|https://www.bilkatogo.dk/produkt/don-papa-gylden-spiritus/85058/|Spar 74,99 BILKA AVISEN Gylden spiritus Don papa70 cl321,37/L. Pris gældende 04/12 - 06/12 | før 299,95 224,96
+diplomatico-mantuano|171.75||1|70|https://www.bilkatogo.dk/produkt/diplomatico-mantuano-rom/88016/|Spar 57,25 BILKA AVISEN Mantuano rom Diplomatico70 cl245,36/L. Pris gældende 04/12 - 06/12 | før 229,00 171,75
+bumbu|224.25||1|70|https://www.bilkatogo.dk/produkt/bumbu-gylden-spiritus/121074/|Spar 74,75 BILKA AVISEN Gylden spiritus Bumbu70 cl320,36/L. Pris gældende 04/12 - 06/12 | før 299,00 224,25
+bumbu|261.75||1|70|https://www.bilkatogo.dk/produkt/bumbu-gylden-spiritus/134129/|Spar 87,25 BILKA AVISEN Gylden spiritus Bumbu70 cl373,93/L. Pris gældende 04/12 - 06/12 | før 349,00 261,75
+olmeca-blanco|149||1|70|https://www.bilkatogo.dk/produkt/olmeca-olmeca-silver-35/121016/|SKARP PRIS Olmeca Silver 35% Olmeca70 cl212,86/L. 149,-
 martini-rosso|89||1|75|https://www.bilkatogo.dk/produkt/martini-la-peritivo-rosso-vermouth/19086/|Rosso Vermouth MartiniL'a Peritivo75 cl118,67/L. 89,-
-martini-extra-dry|89||1|75|https://www.bilkatogo.dk/produkt/martini-la-peritivo-vermouth-extra-dry/19088/|Vermouth Extra Dry MartiniL'a Peritivo75 cl118,67/L. 89,-
+martini-extra-dry|84.95||1|75|https://www.bilkatogo.dk/produkt/martini-la-peritivo-vermouth-extra-dry/19088/|Vermouth Extra Dry MartiniL'a Peritivo75 cl113,27/L. 84,95
 martini-bianco|79.95||1|75|https://www.bilkatogo.dk/produkt/martini-la-peritivo-bianco-vermouth/19087/|Bianco Vermouth MartiniL'a Peritivo75 cl106,60/L. 79,95
 noilly-prat|89||1|75|https://www.bilkatogo.dk/produkt/noilly-prat-dry/19072/|Dry Noilly Prat75 cl118,67/L. 89,-
 lillet-blanc|89||1|75|https://www.bilkatogo.dk/produkt/lillet-aperitif/44429/|SKARP PRIS BILKA AVISEN Aperitif Lillet75 cl118,67/L. 89,-
 fernet-branca|159.95||1|70|https://www.bilkatogo.dk/produkt/fernet-branca-bitter/19251/|Bitter Fernet-Branca70 cl228,50/L. 159,95
 angostura-aromatic|130||1|20|https://www.bilkatogo.dk/produkt/angostura-bitter/57860/|Bitter Angostura20 cl650,00/L. 130,-
-olmeca-blanco|149||1|70|https://www.bilkatogo.dk/produkt/olmeca-olmeca-silver-35/121016/|SKARP PRIS Olmeca Silver 35% Olmeca70 cl212,86/L. 149,-
-martell-vs|279||1|70|https://www.bilkatogo.dk/produkt/martell-cognac-vs/19239/|Cognac V.S. Martell70 cl398,57/L. 279,-
-four-roses|140||1|70|https://www.bilkatogo.dk/produkt/four-roses-bourbon/105068/|Bourbon Four Roses70 cl200,00/L. 140,-
-roku|299||1|70|https://www.bilkatogo.dk/produkt/suntory-roku-gin/83889/|Gin Suntory roku70 cl427,14/L. 299,-
-the-botanist|70||0|70|https://www.bilkatogo.dk/produkt/the-botanist-dry-gin/69772/|SKARP PRIS BILKA AVISEN Dry gin The Botanist70 cl284,29/L. UDSOLGT SE LIGN.
-malfy|179||1|70|https://www.bilkatogo.dk/produkt/malfy-gin-m-citron/75604/|SE HER Gin m. citron Malfy70 cl255,71/L. 179,-
-malfy|179||1|70|https://www.bilkatogo.dk/produkt/malfy-gin/79288/|SE HER Gin Malfy70 cl255,71/L. 179,-
-malfy|179||1|70|https://www.bilkatogo.dk/produkt/malfy-gin-m-blodappelsin/75603/|SE HER Gin m. blodappelsin Malfy70 cl255,71/L. 179,-
-bulldog|32||1||https://www.bilkatogo.dk/produkt/bulldog-ogp-bulldog-blink-7g/90103/|Spar 32.- OGP Bulldog Blink - 7g Bulldog1 stk32,00/Stk. Pris gældende 01/12 - 23/12 | før 64,00 32,-
-bulldog|32||1||https://www.bilkatogo.dk/produkt/bulldog-ogp-bulldog-blink-10g/89210/|Spar 32.- OGP Bulldog Blink - 10g Bulldog1 stk32,00/Stk. Pris gældende 01/12 - 23/12 | før 64,00 32,-
-bulldog|32||1||https://www.bilkatogo.dk/produkt/bulldog-ogp-bulldog-blink-10g/84543/|Spar 32.- OGP Bulldog Blink - 10g Bulldog1 stk32,00/Stk. Pris gældende 01/12 - 23/12 | før 64,00 32,-
-bulldog|32||1||https://www.bilkatogo.dk/produkt/bulldog-ogp-bulldog-blink-7g/84542/|Spar 32.- OGP Bulldog Blink - 7g Bulldog1 stk32,00/Stk. Pris gældende 01/12 - 23/12 | før 64,00 32,-
-bulldog|32||1||https://www.bilkatogo.dk/produkt/bulldog-ogp-bulldog-blink-10g/84079/|Spar 32.- OGP Bulldog Blink - 10g Bulldog1 stk32,00/Stk. Pris gældende 01/12 - 23/12 | før 64,00 32,-
-bulldog|32||1||https://www.bilkatogo.dk/produkt/bulldog-ogp-bulldog-blink-7g/87549/|Spar 32.- OGP Bulldog Blink - 7g Bulldog1 stk32,00/Stk. Pris gældende 01/12 - 23/12 | før 64,00 32,-
-bulldog|37||1||https://www.bilkatogo.dk/produkt/bulldog-ogp-bulldog-blink-7g/84035/|Spar 37.- OGP Bulldog Blink - 7g Bulldog1 stk37,00/Stk. Pris gældende 01/12 - 23/12 | før 74,00 37,-
-bulldog|199||1|70|https://www.bilkatogo.dk/produkt/bulldog-london-dry-gin/33654/|London Dry gin Bulldog70 cl284,29/L. 199,-
-bulldog|203||0||https://www.bilkatogo.dk/produkt/kinetic-bulc-203-bulldog-333-cm-4-g-brown-pellet-agn/204464/|Bulc-203 bulldog 3,33 cm 4 g brown pellet - agn Kinetic1 stk74,00/Stk. UDSOLGT
-aviation|199||1|70|https://www.bilkatogo.dk/produkt/aviation-gin/69771/|Gin Aviation70 cl284,29/L. 199,-
-zacapa-23|379||1|70|https://www.bilkatogo.dk/produkt/ron-zacapa-gylden-rom-23-gran-reserva/19225/|Gylden rom 23 Gran Reserva Ron Zacapa70 cl541,43/L. 379,-
-don-papa|319||1|70|https://www.bilkatogo.dk/produkt/don-papa-gylden-spiritus/85058/|Gylden spiritus Don papa70 cl455,71/L. 319,-
-diplomatico-mantuano|229||1|70|https://www.bilkatogo.dk/produkt/diplomatico-mantuano-rom/88016/|Mantuano rom Diplomatico70 cl327,14/L. 229,-
-bumbu|299||1|70|https://www.bilkatogo.dk/produkt/bumbu-gylden-spiritus/121074/|Gylden spiritus Bumbu70 cl427,14/L. 299,-
-bumbu|349||1|70|https://www.bilkatogo.dk/produkt/bumbu-gylden-spiritus/134129/|Gylden spiritus Bumbu70 cl498,57/L. 349,-

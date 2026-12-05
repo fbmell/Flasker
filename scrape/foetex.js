@@ -1,4 +1,4 @@
-// føtex.dk — køres på https://www.foetex.dk (en hvilken som helst side).
+// føtex.dk — køres på en søgeside, fx https://www.foetex.dk/search/?q=whisky (fra forsiden virker sidens router ikke).
 // Søgningen kører i browseren (sidens egen søgning), så vi skifter søgeord med sidens router
 // ($nuxt.$router.push('/search/?q=…')) og læser produktkortene. Kortenes navne er generiske
 // ("Irish Whisky"), så hver ny vare slås op på sin produktside, hvis server-renderede
@@ -7,6 +7,8 @@
 // (fx "Johnnie Walker Red Label er …"). Kendte varer kan låses i data/pins/foetex.json (produkt-id -> varenummer).
 // Lager: kortets tekst "På lager online" / "Få på lager online"; "Sælges ikke online" og udsolgt = ikke på lager.
 window.flaskerRun = async function () {
+  // Sidens router viser kun søgeresultater, når man allerede står på en søgeside (fra forsiden skifter adressen, men siden bliver stående).
+  if (!/^\/search/.test(location.pathname)) throw new Error('Start føtex-scraperen på https://www.foetex.dk/search/?q=whisky');
   const res = {};
   const sleep = ms => new Promise(r => setTimeout(r, ms));
   const pinById = {}; for (const [pid, p] of Object.entries(window.PINS || {})) for (const v of [].concat(p)) pinById[String(v)] = pid; // en vare kan have flere varenumre
