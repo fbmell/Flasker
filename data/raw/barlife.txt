@@ -21,10 +21,9 @@ jim-beam-black|209||1|70|https://www.barlife.dk/jim-beam-black-label-bourbon-fl-
 makers-mark|239||1|70|https://www.barlife.dk/makers-mark-bourbon-fl-70-17249.html|Makers Mark Bourbon FL 70
 buffalo-trace|255||1|70|https://www.barlife.dk/buffalo-trace-bourbon-whiskey-fl-70-17223.html|Buffalo Trace Bourbon Whiskey FL 70
 wild-turkey-81|175||1|70|https://www.barlife.dk/wild-turkey-kentucky-straight-bourbon-fl70.html|Wild Turkey Kentucky Straight Bourbon 70 cl
-wild-turkey-101|259||1|70|https://www.barlife.dk/wild-turkey-101-bourbon-whiskey-fl-70-17259.html|Wild Turkey 101 Bourbon Whiskey FL 70
 bulleit|195||1|70|https://www.barlife.dk/bulleit-bourbon-whiskey-fl-70-17224.html|Bulleit Bourbon Whiskey 70 cl
-bulleit-rye|285||0|70|https://www.barlife.dk/bulleit-rye-whiskey-fl-70-17225.html|Bulleit Rye Whiskey 70 cl
 makers-46|375||1|70|https://www.barlife.dk/makers-46-bourbon-fl-70-17248.html|Makers Mark 46 Bourbon FL 70
+bulleit-rye|285||0|70|https://www.barlife.dk/bulleit-rye-whiskey-fl-70-17225.html|Bulleit Rye Whiskey 70 cl
 woodford-double-oaked|365||1|70|https://www.barlife.dk/woodford-reserve-double-oak-whiskey-fl-70-711533.html|Woodford Reserve Double Oak Whiskey FL 70
 woodford-reserve|319||1|70|https://www.barlife.dk/woodford-reserve-bourbon-whiskey-fl-70-17261.html|Woodford Reserve Bourbon Whiskey 70 cl
 appleton-8|295||1|70|https://www.barlife.dk/appleton-estate-reserve-blend-fl-70-16676.html|Appleton Estate Reserve Blend 8 YO FL 70
@@ -42,10 +41,10 @@ bacardi|139||1|70|https://www.barlife.dk/bacardi-superior-carta-blanca-fl-70-107
 planteray-3-stars|189||1|70|https://www.barlife.dk/plantation-3-star-white-rum-fl-70-16702.html|Planteray 3 Star White Rum FL 70
 havana-3|129||1|70|https://www.barlife.dk/havana-club-anejo-3-fl-70-16686.html|Havana Club Anejo 3 FL 70
 havana-7|249||1|70|https://www.barlife.dk/havana-club-anejo-7-fl-70-16688.html|Havana Club Anejo 7 FL 70
-diplomatico|315||1|70|https://www.barlife.dk/diplomatico-reserva-exclusiva-fl-70-9409.html|Diplomatico Reserva Exclusiva FL 70
 1800-blanco|279||1|70|https://www.barlife.dk/1800-silver-reserva-fl-70-690870.html|1800 Silver Reserva Tequila 70 cl
 diplomatico-planas|245||1|70|https://www.barlife.dk/diplomatico-planas-fl-70-14743.html|Diplomatico Planas FL 70
 diplomatico-mantuano|219||1|70|https://www.barlife.dk/diplomatico-mantuano-fl-70-10768.html|Diplomatico Mantuano FL 70
+diplomatico|315||0|70|https://www.barlife.dk/diplomatico-reserva-exclusiva-fl-70-9409.html|Diplomatico Reserva Exclusiva FL 70
 kahlua|139||1|70|https://www.barlife.dk/kahlua-coffee-liqueur-fl-70-15606.html|Kahlua Coffee Liqueur FL 70
 absolut|159||1|70|https://www.barlife.dk/absolut-vodka-fl-70-17134.html|Absolut Vodka FL 70
 eagle-rare-10|389||1|70|https://www.barlife.dk/eagle-rare-10-yo-single-barrel-bourbon-fl-70-17226.html|Eagle Rare 10 YO Single Barrel Bourbon 70 cl
@@ -69,6 +68,7 @@ patron-silver|449||1|70|https://www.barlife.dk/patron-tequila-silver-fl-70-16026
 patron-reposado|545||1|70|https://www.barlife.dk/patron-tequila-reposado-fl-70-53006.html|Patron Tequila Reposado FL 70
 patron-anejo|559||1|70|https://www.barlife.dk/patron-tequila-anejo-fl-70-9459.html|Patron Tequila Anejo FL 70
 wild-turkey-rye|285||1|70|https://www.barlife.dk/wild-turkey-rye-fl-70-632613.html|WILD TURKEY Rye FL 70
+wild-turkey-101|259||0|70|https://www.barlife.dk/wild-turkey-101-bourbon-whiskey-fl-70-17259.html|Wild Turkey 101 Bourbon Whiskey FL 70
 the-botanist|279||1|70|https://www.barlife.dk/the-botanist-islay-dry-gin-fl-70-12769.html|The Botanist Islay Dry Gin 70 cl
 michters-bourbon|535||1|70|https://www.barlife.dk/michter-s-small-batch-bourbon-fl-70-11166.html|Michter's Small Batch Bourbon FL 70
 michters-rye|439||0|70|https://www.barlife.dk/michter-s-single-barrel-straight-rye-fl-70-15134.html|Michter's Single Barrel Straight Rye FL 70

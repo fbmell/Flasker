@@ -12,20 +12,20 @@ gordons|109.95||1|70|https://philipsonwine.com/produkter/gordons-gin|Gordon's Gi
 tanqueray|189.95|6:139.95|1|70|https://philipsonwine.com/produkter/tanqueray-london-dry-gin|Tanqueray London Dry Gin (Pr. fl. v/ 6 (70 cl.), lager 120)||90260400
 tanqueray-ten|339.95|2:299.95|1|70|https://philipsonwine.com/produkter/tanqueray-no-ten-gin|Tanqueray No. Ten Gin (Pr. fl. v/ 2 (70 cl.), lager 18)||90260401
 hendricks|329.95|2:299.95|1|70|https://philipsonwine.com/produkter/hendricks-gin|Hendricks Gin (Pr. fl. v/ 2 (70 cl.), lager 109)||90000062
-beefeater|159.95||1|70|https://philipsonwine.com/produkter/beefeater-gin|Beefeater Gin (Pr. fl. v/ 1 (70 cl.), lager 958)||92900000
+beefeater|159.95||1|70|https://philipsonwine.com/produkter/beefeater-gin|Beefeater Gin (Pr. fl. v/ 1 (70 cl.), lager 946)||92900000
 gin-mare|344.95|2:299.95|1|70|https://philipsonwine.com/produkter/gin-mare|Gin Mare (Pr. fl. v/ 2 (70 cl.), lager 31)||90000073
 captain-morgan|129.95||1|70|https://philipsonwine.com/produkter/captain-morgan-spiced-gold|Captain Morgan Spiced Gold (Pr. fl. v/ 1 (70 cl.), lager 338)||90000108
 bacardi|149.95||1|70|https://philipsonwine.com/produkter/bacardi-carta-blanca-rom|Bacardi Carta Blanca Rom (Pr. fl. v/ 1 (70 cl.), lager 6)||90300400
-havana-3|164.95|2:149.95|1|70|https://philipsonwine.com/produkter/havana-club-anejo-3-aars|Havana Club Anejo 3 års (Pr. fl. v/ 2 (70 cl.), lager 661)||92470401
+havana-3|164.95|2:149.95|1|70|https://philipsonwine.com/produkter/havana-club-anejo-3-aars|Havana Club Anejo 3 års (Pr. fl. v/ 2 (70 cl.), lager 649)||92470401
 havana-7|269.95|2:239.95|1|70|https://philipsonwine.com/produkter/havana-club-extra-7-aars|Havana Club Extra 7 års (Pr. fl. v/ 2 (70 cl.), lager 244)||93300403
-absolut|149.95|6:119.95|1|70|https://philipsonwine.com/produkter/absolut-vodka|Absolut Vodka (Pr. fl. v/ 6 (70 cl.), lager 1721)||92920500
+absolut|149.95|6:119.95|1|70|https://philipsonwine.com/produkter/absolut-vodka|Absolut Vodka (Pr. fl. v/ 6 (70 cl.), lager 1616)||92920500
 smirnoff|139.95|6:119.95|1|70|https://philipsonwine.com/produkter/smirnoff-vodka|Smirnoff Vodka (Pr. fl. v/ 6 (70 cl.), lager 748)||90000135
 aalborg-taffel|149.95|2:129.95|1|70|https://philipsonwine.com/produkter/aalborg-taffel-akvavit|Aalborg Taffel Akvavit (Pr. fl. v/ 2 (70 cl.), lager 2)||90130400
 aalborg-jubilaeum|149.95||1|70|https://philipsonwine.com/produkter/aalborg-jubilaeums-aquavit|Aalborg Jubilæums Aquavit (Pr. fl. v/ 1 (70 cl.), lager 21)||90000008
 gammel-dansk|139.95||1|70|https://philipsonwine.com/produkter/gammel-dansk-bitter|Gammel Dansk Bitter (Pr. fl. v/ 1 (70 cl.), lager 30)||90250400
 jagermeister|169.95|2:149.95|1|70|https://philipsonwine.com/produkter/jagermeister|Jägermeister (Pr. fl. v/ 2 (70 cl.), lager 120)||90230400
-baileys|149.95|2:135|1|70|https://philipsonwine.com/produkter/baileys-irish-cream-likoer|Baileys Irish Cream Likør (Pr. fl. v/ 2 (70 cl.), lager 252)||90011323
-kahlua|149.95|2:129.95|1|70|https://philipsonwine.com/produkter/kahlua-kaffe-likoer|Kahlua Kaffe Likør (Pr. fl. v/ 2 (70 cl.), lager 558)||90011308
+baileys|149.95|2:135|1|70|https://philipsonwine.com/produkter/baileys-irish-cream-likoer|Baileys Irish Cream Likør (Pr. fl. v/ 2 (70 cl.), lager 246)||90011323
+kahlua|149.95|2:129.95|1|70|https://philipsonwine.com/produkter/kahlua-kaffe-likoer|Kahlua Kaffe Likør (Pr. fl. v/ 2 (70 cl.), lager 534)||90011308
 cointreau|239.95||1|70|https://philipsonwine.com/produkter/cointreau|Cointreau (Pr. fl. v/ 1 (70 cl.), lager 102)||90100400
 licor-43|199.95|2:179.95|1|70|https://philipsonwine.com/produkter/licor-43|Licor 43 (Pr. fl. v/ 2 (70 cl.), lager 72)||92930400
 disaronno|169.95||1|70|https://philipsonwine.com/produkter/disaronno-original-likoer|Disaronno Original Likør (Pr. fl. v/ 1 (70 cl.), lager 76)||92020400
@@ -41,15 +41,15 @@ olmeca-blanco|199.95||1|70|https://philipsonwine.com/produkter/olmeca-tequila-bl
 olmeca-altos-plata|349.95||1|70|https://philipsonwine.com/produkter/olmeca-tequila-altos-blanco|Olmeca Tequila Altos Blanco (Pr. fl. v/ 1 (70 cl.), lager 419)||93300000
 don-julio-blanco|400||1|70|https://philipsonwine.com/produkter/don-julio-blanco-tequila-1|Don Julio Blanco Tequila (Pr. fl. v/ 1 (70 cl.), lager 77)||90011331
 don-julio-blanco|479.95|2:429.95|1|70|https://philipsonwine.com/produkter/don-julio-blanco-tequila|Don Julio Blanco Tequila                       (Pr. fl. v/ 2 (70 cl.), lager 26)||92500400
-rittenhouse-rye|349.95||1|70|https://philipsonwine.com/produkter/rittenhouse-straight-rye-whisky-bottled-in-bond|Rittenhouse Straight Rye Whisky Bottled in Bond (Pr. fl. v/ 1 (70 cl.), lager 10)||90011372
+rittenhouse-rye|349.95||1|70|https://philipsonwine.com/produkter/rittenhouse-straight-rye-whisky-bottled-in-bond|Rittenhouse Straight Rye Whisky Bottled in Bond (Pr. fl. v/ 1 (70 cl.), lager 9)||90011372
 plymouth|279.95||1|70|https://philipsonwine.com/produkter/plymouth-gin|Plymouth Gin (Pr. fl. v/ 1 (70 cl.), lager 69)||93700000
 roku|299.95||1|70|https://philipsonwine.com/produkter/roku-gin|Roku Gin (Pr. fl. v/ 1 (70 cl.), lager 24)||92651400
 malfy|249.95||1|70|https://philipsonwine.com/produkter/malfy-gin-originale|Malfy Gin Originale (Pr. fl. v/ 1 (70 cl.), lager 38)||92991000
-geranium|319.95|2:279.95|1|70|https://philipsonwine.com/produkter/geranium-gin|Geranium Gin  (Pr. fl. v/ 2 (70 cl.), lager 3)||92650400
-monkey-47|380||1|50|https://philipsonwine.com/produkter/monkey-47-dry-gin-schwarzwald|Monkey 47 Dry Gin Schwarzwald (Pr. fl. v/ 1 (50 cl.), lager 211)||93300400
+geranium|319.95|2:279.95|1|70|https://philipsonwine.com/produkter/geranium-gin|Geranium Gin  (Pr. fl. v/ 2 (70 cl.), lager 2)||92650400
+monkey-47|380||1|50|https://philipsonwine.com/produkter/monkey-47-dry-gin-schwarzwald|Monkey 47 Dry Gin Schwarzwald (Pr. fl. v/ 1 (50 cl.), lager 210)||93300400
 linie|219.95|2:199.95|1|70|https://philipsonwine.com/produkter/lysholm-linie-akvavit|Lysholm Linie Akvavit (Pr. fl. v/ 2 (70 cl.), lager 28)||90440400
 bumbu|369.95|2:299.95|1|70|https://philipsonwine.com/produkter/bumbu-original-rom|Bumbu Original Rom (Pr. fl. v/ 2 (70 cl.), lager 48)||92910000
-zacapa-23|480||1|70|https://philipsonwine.com/produkter/ron-zacapa-centenario-23-aars|Ron Zacapa Centenario 23 års (Pr. fl. v/ 1 (70 cl.), lager 43)||90000036
+zacapa-23|480||1|70|https://philipsonwine.com/produkter/ron-zacapa-centenario-23-aars|Ron Zacapa Centenario 23 års (Pr. fl. v/ 1 (70 cl.), lager 42)||90000036
 don-julio-reposado|489.95||1|70|https://philipsonwine.com/produkter/don-julio-reposado-tequila|Don Julio Reposado Tequila (Pr. fl. v/ 1 (70 cl.), lager 15)||92511400
 mount-gay-eclipse|194.95||1|70|https://philipsonwine.com/produkter/mount-gay-eclipse|Mount Gay Eclipse (Pr. fl. v/ 1 (70 cl.), lager 7)||90001104
 olmeca-altos-reposado|400||1|70|https://philipsonwine.com/produkter/olmeca-tequila-altos-reposado|Olmeca Tequila Altos Reposado (Pr. fl. v/ 1 (70 cl.), lager 41)||93400000
@@ -63,5 +63,5 @@ angostura-orange|139.95||1|10|https://philipsonwine.com/produkter/angostura-oran
 luxardo-maraschino|219.95|2:199.95|1|70|https://philipsonwine.com/produkter/luxardo-maraschino|Luxardo Maraschino (Pr. fl. v/ 2 (70 cl.), lager 2)||90160700
 fernet-branca|179.95|2:149.95|1|70|https://philipsonwine.com/produkter/fernet-branca|Fernet Branca (Pr. fl. v/ 2 (70 cl.), lager 11)||92000414
 pernod-absinthe|399.95||1|70|https://philipsonwine.com/produkter/pernod-absinthe|Pernod Absinthe  (Pr. fl. v/ 1 (70 cl.), lager 31)||90011328
-peychauds|139.95||1|15|https://philipsonwine.com/produkter/peychauds-aromatic-cocktail-bitters|Peychaud's Aromatic Cocktail Bitters (Pr. fl. v/ 1 (15 cl.), lager 23)||94600008
 angostura-aromatic|139.95||1|20|https://philipsonwine.com/produkter/angostura-aromatic-bitter|Angostura Aromatic Bitter (Pr. fl. v/ 1 (20 cl.), lager 51)||90011368
+peychauds|139.95||1|15|https://philipsonwine.com/produkter/peychauds-aromatic-cocktail-bitters|Peychaud's Aromatic Cocktail Bitters (Pr. fl. v/ 1 (15 cl.), lager 23)||94600008

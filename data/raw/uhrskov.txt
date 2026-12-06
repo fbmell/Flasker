@@ -33,7 +33,7 @@ geranium-55|425||1|70|https://www.uhrskov-vine.dk/geranium-premium-london-dry-gi
 jagermeister|175||0|70|https://www.uhrskov-vine.dk/jagermeister-bitter|Jägermeister Bitter 35% [70 cl, side]
 cointreau|249||1|70|https://www.uhrskov-vine.dk/cointreau-likor|Cointreau Likør 40% [70 cl, side]
 doorlys-xo|359||1|70|https://www.uhrskov-vine.dk/doorlys-xo-fine-old-rum-barbados-40|Doorly's XO Fine Old Rum, Barbados 43% [70 cl, side]
-licor-43|199||1|70|https://www.uhrskov-vine.dk/licor-43-cuarenta-y-tres-31|Licor 43 Cuarenta y Tres 31% [70 cl, side]
+licor-43|199||0|70|https://www.uhrskov-vine.dk/licor-43-cuarenta-y-tres-31|Licor 43 Cuarenta y Tres 31% [70 cl, side]
 appleton-8|279||1|70|https://www.uhrskov-vine.dk/appleton-estate-reserve-blend-43|Appleton Estate 8 Års Reserve Blend Jamaica, 43% [70 cl, side]
 wray-nephew|249||1|70|https://www.uhrskov-vine.dk/wray-nephew-white-overproof-rum-jamaica-63|Wray & Nephew White Overproof Rum, Jamaica 63% [70 cl, side]
 campari|199||1|70|https://www.uhrskov-vine.dk/campari-bitter-70cl|Campari Bitter 25% 70cl

@@ -5,7 +5,7 @@ famous-grouse|89||1|70|https://www.foetex.dk/produkter/blended-scotch-whisky/100
 famous-grouse|151.57||1|70|https://www.foetex.dk/produkter/blended-scotch-whisky/200267654/|The Famous Grouse Blended Scotch Whisky
 ballantines|89||1|70|https://www.foetex.dk/produkter/blended-scotch-whisky/100291416/|Ballantine's Blended Scotch Whisky – Skotland - 40% - 70 cl
 chivas-12|289||1|70|https://www.foetex.dk/produkter/blended-scotch-whisky-12-aar/100291418/|Chivas Regal Blended Scotch Whisky 12 år – Skotland - 40% - 70 cl
-monkey-shoulder|302.69||1|70|https://www.foetex.dk/produkter/blended-malt-whisky/100532501/|Monkey Shoulder Blended Malt Whisky – Skotland - 40% - 70 cl
+monkey-shoulder|279||1|70|https://www.foetex.dk/produkter/blended-malt-whisky/100532501/|Monkey Shoulder Blended Malt Whisky – Skotland - 40% - 70 cl
 glenfiddich-12|319||1|70|https://www.foetex.dk/produkter/single-malt-scotch-whisky-12-aar/100289243/|Glenfiddich Single Malt Scotch Whisky 12 år – Skotland - 40% - 70 cl
 glenlivet-12|289||1|70|https://www.foetex.dk/produkter/single-malt-scotch-whisky-12-aar/200121714/|The Glenlivet Single Malt Scotch Whisky 12 år
 talisker-10|419||1|70|https://www.foetex.dk/produkter/single-malt-scotch-whisky-10-aar/100289412/|Talisker Single Malt Scotch Whisky 10 år – Skotland - 45,8% - 70 cl
@@ -17,9 +17,9 @@ jack-daniels|259||1|70|https://www.foetex.dk/produkter/tennessee-whisky/10028935
 jack-daniels|382.8||1|70|https://www.foetex.dk/produkter/tennessee-whisky/200129415/|Jack Daniel's Tennessee Whisky
 jack-daniels|399||1|70|https://www.foetex.dk/produkter/tennessee-whisky/200275303/|Jack Daniel's Tennessee Whisky
 jim-beam|169||1|70|https://www.foetex.dk/produkter/bourbon-whisky/100292172/|Jim Beam Bourbon Whisky – USA - 40% - 70 cl
-bulleit|219||1|70|https://www.foetex.dk/produkter/bourbon-whisky/100292194/|Bulleit Bourbon Whisky – USA - 45% - 70 cl
+bulleit|209||1|70|https://www.foetex.dk/produkter/bourbon-whisky/100292194/|Bulleit Bourbon Whisky – USA - 45% - 70 cl
 makers-mark|299||0|70|https://www.foetex.dk/produkter/bourbon-whisky/100289238/|Maker's Mark Bourbon Whisky – USA - 45% - 70 cl
-gordons|129.95||1|70|https://www.foetex.dk/produkter/london-dry-gin/100292096/|Gordon's London Dry gin – England - 37,5% - 70 cl
+gordons|125||1|70|https://www.foetex.dk/produkter/london-dry-gin/100292096/|Gordon's London Dry gin – England - 37,5% - 70 cl
 tanqueray|135||1|70|https://www.foetex.dk/produkter/london-dry-gin/100292097/|Tanqueray London Dry gin – England - 43,1% - 70 cl
 bombay-sapphire|139||0|70|https://www.foetex.dk/produkter/london-dry-gin/100292102/|Bombay Sapphire London Dry gin – England - 40% - 70 cl
 hendricks|279||1|70|https://www.foetex.dk/produkter/gin/200356051/|Hendrick's Gin
@@ -27,7 +27,7 @@ hendricks|279||0|70|https://www.foetex.dk/produkter/gin/200323820/|Hendrick's Gi
 hendricks|279||1|70|https://www.foetex.dk/produkter/gin/100289247/|Hendrick's Gin – Skotland - 41,4% - 70 cl
 beefeater|89||1|70|https://www.foetex.dk/produkter/london-dry-gin/100291417/|Beefeater London Dry gin – England - 40% - 70 cl
 gin-mare|259||1|70|https://www.foetex.dk/produkter/gin-m-oliven-timian-rosmarin-og-basilikum/100533636/|Gin Mare Gin m. oliven, timian, rosmarin og basilikum – Spanien - 42,7% - 70 cl
-captain-morgan|159||1|70|https://www.foetex.dk/produkter/gylden-spiritus/100289420/|Captain Morgan Gylden spiritus – Caribien - 35% - 70 cl
+captain-morgan|125||1|70|https://www.foetex.dk/produkter/gylden-spiritus/100289420/|Captain Morgan Gylden spiritus – Caribien - 35% - 70 cl
 bacardi|99||0|70|https://www.foetex.dk/produkter/hvid-rom/100289417/|Bacardi Hvid rom – Caribien - 37,5% - 70 cl
 havana-3|89||1|70|https://www.foetex.dk/produkter/hvid-rom-3-aar/100289426/|Havana Club Hvid rom 3 år – Cuba - 40% - 70 cl
 havana-7|169||1|70|https://www.foetex.dk/produkter/moerk-rom-7-aar/100289422/|Havana Club Mørk rom 7 år – Cuba - 40% - 70 cl
@@ -37,14 +37,14 @@ absolut|89||1|70|https://www.foetex.dk/produkter/vodka/100291415/|Absolut Vodka 
 absolut|89||0|70|https://www.foetex.dk/produkter/vodka/200398145/|Absolut Vodka
 smirnoff|109||1|70|https://www.foetex.dk/produkter/vodka/100292099/|Smirnoff Vodka – 37,5% - 70 cl
 grey-goose|289||0|70|https://www.foetex.dk/produkter/vodka/100292190/|Grey Goose Vodka – Frankrig - 40% - 70 cl
-aalborg-taffel|119||1|70|https://www.foetex.dk/produkter/akvavit/100289378/|Aalborg Akvavit Akvavit · Taffel Akvavit fra Aalborg Akvavit, eller i folkemunde ’Rød Aalborg’, er en klar, dansk akvavit – Danmark - 41% - 70 cl
+aalborg-taffel|89||1|70|https://www.foetex.dk/produkter/akvavit/100289378/|Aalborg Akvavit Akvavit · Taffel Akvavit fra Aalborg Akvavit, eller i folkemunde ’Rød Aalborg’, er en klar, dansk akvavit – Danmark - 41% - 70 cl
 gammel-dansk|119||1|70|https://www.foetex.dk/produkter/bitter/100289382/|Gammel Dansk Bitter – Danmark - 38% - 70 cl.
 jagermeister|139||1|70|https://www.foetex.dk/produkter/bitter/100291074/|Jägermeister Bitter – Tyskland - 35% - 70 cl
-baileys|149||1|70|https://www.foetex.dk/produkter/cremelikoer/100292098/|Baileys Cremelikør – Irland - 17% - 70 cl
+baileys|89||1|70|https://www.foetex.dk/produkter/cremelikoer/100292098/|Baileys Cremelikør – Irland - 17% - 70 cl
 kahlua|99||1|70|https://www.foetex.dk/produkter/kaffelikoer/200035165/|Kahlúa Kaffelikør
 cointreau|209||1|70|https://www.foetex.dk/produkter/likoer/100291072/|Cointreau Likør – Frankrig - 40% - 70 cl
 disaronno|139||1|70|https://www.foetex.dk/produkter/likoer/100460741/|Disaronno Likør – Italien - 28% - 70 cl
-aperol|164.95||1|70|https://www.foetex.dk/produkter/aperol/100291070/|Aperol Aperol – Italien - 11% - 70 cl
+aperol|135||1|70|https://www.foetex.dk/produkter/aperol/100291070/|Aperol Aperol – Italien - 11% - 70 cl
 campari|139||1|70|https://www.foetex.dk/produkter/likoer/100291071/|Campari Likør – Italien - 25% - 70 cl
 hennessy-vs|259||1|70|https://www.foetex.dk/produkter/cognac-v-s/100490644/|Hennessy Cognac V.S. – Frankrig - 40% - 70 cl
 remy-vsop|379.95||1|70|https://www.foetex.dk/produkter/cognac-v-s-o-p/100289183/|Rémy Martin Cognac V.S.O.P. – Frankrig - 40% - 70 cl
@@ -55,7 +55,7 @@ four-roses|129||1|70|https://www.foetex.dk/produkter/bourbon/200172536/|Four Ros
 boulard-pays-dauge|299||1|70|https://www.foetex.dk/produkter/aeblebraendevin/200314034/|Boulard Æblebrændevin – 70 cl
 roku|299||1|70|https://www.foetex.dk/produkter/gin/200149660/|Suntory roku Gin – Japan - 43 % - 70 cl
 the-botanist|299||1|70|https://www.foetex.dk/produkter/dry-gin/100482795/|The Botanist Dry gin – England - 46% - 70 cl
-malfy|199||1|70|https://www.foetex.dk/produkter/gin/200149656/|Malfy Gin – Italien - 41 % - 70 cl
+malfy|179||1|70|https://www.foetex.dk/produkter/gin/200149656/|Malfy Gin – Italien - 41 % - 70 cl
 bulldog|199||1|70|https://www.foetex.dk/produkter/london-dry-gin/100292116/|Bulldog London Dry gin – England - 40% - 70 cl
 aviation|189||1|70|https://www.foetex.dk/produkter/gin/100482765/|Aviation Gin – USA - 42% - 70 cl
 monkey-47|309||1|50|https://www.foetex.dk/produkter/dry-gin/100533677/|Monkey 47 Dry gin – Tyskland - 47% - 50 cl
@@ -63,7 +63,7 @@ zacapa-23|299||1|70|https://www.foetex.dk/produkter/gylden-rom-23-gran-reserva/1
 don-papa|259||1|70|https://www.foetex.dk/produkter/gylden-spiritus/200060074/|Don papa Gylden spiritus – 40% phillipinsk rom
 goslings|219||1|70|https://www.foetex.dk/produkter/moerk-rom/200189578/|Goslings Mørk rom · Black Seal Bermuda Black Rum fra Goslings er en afbalanceret mørk rom
 bumbu|259||1|70|https://www.foetex.dk/produkter/gylden-spiritus/200275512/|Bumbu Gylden spiritus
-bumbu|349||1|70|https://www.foetex.dk/produkter/gylden-spiritus/200275493/|Bumbu Gylden spiritus – 70 cl
+bumbu|299||1|70|https://www.foetex.dk/produkter/gylden-spiritus/200275493/|Bumbu Gylden spiritus – 70 cl
 olmeca-blanco|199||1|70|https://www.foetex.dk/produkter/olmeca-silver-35/200267660/|Olmeca Olmeca Silver 35% – Mexico - 35 % - 70 cl
 don-julio-blanco|449||1|70|https://www.foetex.dk/produkter/tequila/200397608/|Don julio Tequila · Tequila Blanco fra Don Julio er en klar spiritus, skabt af den fineste rå agavejuice
 lillet-blanc|89||1|75|https://www.foetex.dk/produkter/aperitif/100265465/|Lillet Aperitif – Frankrig - 17% - 75 cl

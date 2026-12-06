@@ -67,7 +67,7 @@ wild-turkey-rye|349||1||https://www.whisky.dk/shop/wild-turkey-kentucky-2635p.ht
 wild-turkey-101|339||1||https://www.whisky.dk/shop/wild-turkey-101-1096p.html|Wild Turkey 101 proof Kentucky Straight Bourbon Whiskey 50,5%
 four-roses-small-batch|399||1||https://www.whisky.dk/shop/four-roses-small-263p.html|Four Roses Small Batch Kentucky Straight Bourbon Whiskey 45%
 four-roses|299||1||https://www.whisky.dk/shop/four-roses-kentucky-264p.html|Four Roses Kentucky Straight Bourbon Whiskey 40%
-elijah-craig|399||1||https://www.whisky.dk/shop/elijah-craig-small-7394p.html|Elijah Craig Small Batch 94 Proof Kentucky Straight Bourbon Whiskey 47%
+elijah-craig|399||0||https://www.whisky.dk/shop/elijah-craig-small-7394p.html|Elijah Craig Small Batch 94 Proof Kentucky Straight Bourbon Whiskey 47%
 michters-bourbon|599||1|70|https://www.whisky.dk/shop/michters-us-1-5221p.html|Michters US 1 Small Batch Kentucky Straight Bourbon Whiskey 70 cl 45,7%
 stauning-rye|499||1|70|https://www.whisky.dk/shop/stauning-rye-dansk-23711p.html|Stauning Rye Dansk Rug Whisky 70 cl 48%
 pierre-ferrand-1840|499||1|70|https://www.whisky.dk/shop/pierre-ferrand-1840-12993p.html|Pierre Ferrand 1840 Formula 1er Cru de Fransk Cognac 70 cl 45%
@@ -110,12 +110,12 @@ fortaleza-blanco|869||0|70|https://www.whisky.dk/shop/fortaleza-mexico-blanco-11
 clase-azul-reposado|3449||0|70|https://www.whisky.dk/shop/clase-azul-reposado-18619p.html|Clase Azul Reposado 100% Agave Mexican Tequila 70 cl 40%
 don-julio-anejo|649||1|70|https://www.whisky.dk/shop/don-julio-anejo-7999p.html|Don Julio Anejo Tequila Mexico 70 cl 38%
 casamigos-blanco|799||0|70|https://www.whisky.dk/shop/casamigos-blanco-tequila-9117p.html|Casamigos Blanco Tequila Mexico 70 cl 40%
+casamigos-mezcal|799||1|70|https://www.whisky.dk/shop/casamigos-mezcal-joven-12878p.html|Casamigos Mezcal Joven Mexico 70 cl 40%
 corralejo-reposado|399||1|70|https://www.whisky.dk/shop/corralejo-tequila-reposado-8493p.html|Corralejo Tequila Reposado Mexico 70 cl 38%
 ilegal-joven|489||0|70|https://www.whisky.dk/shop/ilegal-joven-mezcal-8192p.html|Ilegal Joven Mezcal Mexico 70 cl 40%
 ojo-de-tigre|549||1|70|https://www.whisky.dk/shop/ojo-de-tigre-21072p.html|Ojo de Tigre Joven Mezcal 70 cl 37%
-casamigos-mezcal|799||1|70|https://www.whisky.dk/shop/casamigos-mezcal-joven-12878p.html|Casamigos Mezcal Joven Mexico 70 cl 40%
-punt-e-mes|199||1|75|https://www.whisky.dk/shop/carpano-punt-e-21076p.html|Carpano Punt e Mes Italiensk Vermouth 75 cl 16%
 carpano-antica|349||1|100|https://www.whisky.dk/shop/carpano-antica-formula-21075p.html|Carpano Antica Formula Italiensk Vermouth 100 cl 16,5%
+punt-e-mes|199||1|75|https://www.whisky.dk/shop/carpano-punt-e-21076p.html|Carpano Punt e Mes Italiensk Vermouth 75 cl 16%
 dolin-dry|159||1||https://www.whisky.dk/shop/dolin-vermouth-dry-7105p.html|Dolin Vermouth Dry Frankrig 16%
 dolin-blanc|159||1|75|https://www.whisky.dk/shop/dolin-french-blanc-7107p.html|Dolin French Blanc Vermouth 75 cl 16%
 dolin-rouge|159||0||https://www.whisky.dk/shop/dolin-vermouth-rouge-7106p.html|Dolin Vermouth Rouge Rød Vermouth Frankrig 16%
@@ -130,4 +130,6 @@ vittore-rojo|179||1|75|https://www.whisky.dk/shop/vittore-vermouth-red-23125p.ht
 vittore-blanco|179||1|75|https://www.whisky.dk/shop/vittore-vermouth-white-23124p.html|Vittore Vermouth White Spansk Vermouth 75 cl 15%
 amaro-nonino|369||1|70|https://www.whisky.dk/shop/amaro-nonino-bitter-23477p.html|Amaro Nonino Bitter Italien 70 cl 35%
 fernet-branca|199||1|70|https://www.whisky.dk/shop/fernet-branca-italiensk-7335p.html|Fernet Branca Italiensk Bitter 70 cl 39%
+chambord|249||1|50|https://www.whisky.dk/shop/chambord-liquore-royal-4263p.html|Chambord Liquore Royal 50 cl 16,5%
 pernod-absinthe|499||1|70|https://www.whisky.dk/shop/pernod-absinthe-recette-16732p.html|Pernod Absinthe Recette Traditionnelle Fransk Absint 70 cl 68%
+angostura-orange|199||1|10|https://www.whisky.dk/shop/angostura-orange-bitters-2270p.html|Angostura Orange Bitters 10 cl 28%
