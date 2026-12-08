@@ -4983,15 +4983,10 @@
   },
   {
    "id": "danzka",
-   "name": "Danzka Vodka",
+   "name": "Danzka Vodka 1 l",
    "brand": "Danzka",
    "category": "Vodka",
-   "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
+   "size_cl": 100,
    "aliases": [
     "danzka"
    ],
@@ -5002,6 +4997,7 @@
     ],
     "not": [
      "citrus",
+     "citron",
      "currant",
      "grapefruit",
      "cranraz",
@@ -5019,11 +5015,6 @@
    "brand": "Finlandia",
    "category": "Vodka",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "finlandia"
    ],
@@ -5059,11 +5050,6 @@
    "brand": "Belvedere",
    "category": "Vodka",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "belvedere"
    ],
@@ -5092,7 +5078,12 @@
      "rosso",
      "bianco",
      "wine",
-     "\\bvin\\b"
+     "\\bvin\\b",
+     "clos",
+     "chateau",
+     "chateauneuf",
+     "vaudieu",
+     "intense"
     ]
    }
   },
@@ -5102,11 +5093,6 @@
    "brand": "Tito's",
    "category": "Vodka",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "titos",
     "tito"
@@ -5125,11 +5111,6 @@
    "brand": "Bushmills",
    "category": "Whisky",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "bushmills irish whiskey"
    ],
@@ -5140,7 +5121,7 @@
     ],
     "not": [
      "black bush",
-     "\\b(10|12|14|16|21|25)\\b",
+     "\\b(10|12|14|15|16|18|21|25|30)\\b",
      "honey",
      "fire",
      "red bush",
@@ -5151,7 +5132,12 @@
      "caribbean",
      "rum",
      "prohibition",
-     "black"
+     "black",
+     "\\bpx\\b",
+     "\\b80 20\\b",
+     "steamship",
+     "bourbon",
+     "reserve"
     ]
    }
   },
@@ -5161,11 +5147,6 @@
    "brand": "Tullamore D.E.W.",
    "category": "Whisky",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "tullamore dew",
     "tullamore"
@@ -5198,11 +5179,6 @@
    "brand": "Redbreast",
    "category": "Whisky",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "redbreast"
    ],
@@ -5226,45 +5202,11 @@
    }
   },
   {
-   "id": "powers-gold",
-   "name": "Powers Gold Label",
-   "brand": "Powers",
-   "category": "Whisky",
-   "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
-   "aliases": [
-    "powers"
-   ],
-   "match": {
-    "query": "powers irish whiskey",
-    "must": [
-     "\\bpowers\\b",
-     "gold|irish"
-    ],
-    "not": [
-     "john",
-     "swallow",
-     "signature",
-     "\\b12\\b",
-     "release"
-    ]
-   }
-  },
-  {
    "id": "nikka-from-the-barrel",
    "name": "Nikka From the Barrel",
    "brand": "Nikka",
    "category": "Whisky",
    "size_cl": 50,
-   "alt_sizes_cl": [
-    70,
-    75,
-    100
-   ],
    "aliases": [
     "nikka",
     "japansk whisky"
@@ -5282,7 +5224,9 @@
      "miyagikyo",
      "taketsuru",
      "pure malt",
-     "session"
+     "session",
+     "extra marriage",
+     "silhouette"
     ]
    }
   },
@@ -5292,11 +5236,6 @@
    "brand": "Suntory",
    "category": "Whisky",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "toki",
     "japansk whisky"
@@ -5317,11 +5256,6 @@
    "brand": "Glenmorangie",
    "category": "Whisky",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "glenmorangie"
    ],
@@ -5354,11 +5288,6 @@
    "brand": "The Macallan",
    "category": "Whisky",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "macallan"
    ],
@@ -5380,11 +5309,6 @@
    "brand": "The Balvenie",
    "category": "Whisky",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "balvenie"
    ],
@@ -5406,11 +5330,6 @@
    "brand": "Oban",
    "category": "Whisky",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "oban"
    ],
@@ -5434,11 +5353,6 @@
    "brand": "Caol Ila",
    "category": "Whisky",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "caol ila"
    ],
@@ -5453,7 +5367,13 @@
      "moch",
      "\\b(18|25)\\b",
      "special release",
-     "unpeated"
+     "unpeated",
+     "adelphi",
+     "signatory",
+     "cadenhead",
+     "gordon",
+     "\\b20[012]\\d\\b",
+     "raw:\\b5\\d([.,]\\d)?\\s?%"
     ]
    }
   },
@@ -5463,11 +5383,6 @@
    "brand": "Laphroaig",
    "category": "Whisky",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "laphroaig qc"
    ],
@@ -5490,11 +5405,6 @@
    "brand": "Talisker",
    "category": "Whisky",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [],
    "match": {
     "query": "talisker storm",
@@ -5513,11 +5423,6 @@
    "brand": "Ardbeg",
    "category": "Whisky",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [],
    "match": {
     "query": "ardbeg uigeadail",
@@ -5534,11 +5439,6 @@
    "brand": "Malibu",
    "category": "Likør",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "kokoslikor",
     "kokos"
@@ -5576,7 +5476,9 @@
      "fizz",
      "spritz",
      "punch",
-     "daiquiri"
+     "daiquiri",
+     "barbie",
+     "dukke"
     ]
    }
   },
@@ -5586,11 +5488,6 @@
    "brand": "Grand Marnier",
    "category": "Likør",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "appelsinlikor"
    ],
@@ -5611,7 +5508,9 @@
      "revelation",
      "signature",
      "navan",
-     "double orange"
+     "double orange",
+     "\\b100\\b",
+     "years"
     ]
    }
   },
@@ -5621,11 +5520,6 @@
    "brand": "Heering",
    "category": "Likør",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "cherry heering",
     "kirsebaerlikor",
@@ -5648,11 +5542,6 @@
    "brand": "Southern Comfort",
    "category": "Likør",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "soco"
    ],
@@ -5683,11 +5572,6 @@
    "brand": "Frangelico",
    "category": "Likør",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "hasselnodlikor",
     "nodde"
@@ -5706,11 +5590,6 @@
    "brand": "Drambuie",
    "category": "Likør",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [],
    "match": {
     "query": "drambuie",
@@ -5728,11 +5607,6 @@
    "brand": "Tia Maria",
    "category": "Likør",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "kaffelikor"
    ],
@@ -5744,7 +5618,8 @@
     "not": [
      "matcha",
      "vanilla",
-     "salted"
+     "salted",
+     "giftpack"
     ]
    }
   },
@@ -5754,11 +5629,6 @@
    "brand": "Hennessy",
    "category": "Cognac & brandy",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "hennessy vsop"
    ],
@@ -5783,11 +5653,6 @@
    "brand": "Courvoisier",
    "category": "Cognac & brandy",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "courvoisier"
    ],
@@ -5814,11 +5679,6 @@
    "brand": "Metaxa",
    "category": "Cognac & brandy",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "metaxa"
    ],
@@ -5843,11 +5703,6 @@
    "brand": "Montenegro",
    "category": "Likør",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "montenegro",
     "amaro"
@@ -5870,11 +5725,6 @@
    "brand": "Averna",
    "category": "Likør",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "amaro"
    ],
@@ -5896,11 +5746,6 @@
    "brand": "Cynar",
    "category": "Likør",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "amaro"
    ],
@@ -5919,43 +5764,11 @@
    }
   },
   {
-   "id": "select-aperitivo",
-   "name": "Select Aperitivo",
-   "brand": "Select",
-   "category": "Likør",
-   "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
-   "aliases": [
-    "select"
-   ],
-   "match": {
-    "query": "select aperitivo",
-    "must": [
-     "\\bselect\\b",
-     "aperitivo"
-    ],
-    "not": [
-     "spritz",
-     "tonic",
-     "rtd"
-    ]
-   }
-  },
-  {
    "id": "suze",
    "name": "Suze Saveur d'Autrefois",
    "brand": "Suze",
    "category": "Likør",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "gentian",
     "ensian"
@@ -5973,42 +5786,11 @@
    }
   },
   {
-   "id": "luxardo-bitter-bianco",
-   "name": "Luxardo Bitter Bianco",
-   "brand": "Luxardo",
-   "category": "Likør",
-   "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
-   "aliases": [],
-   "match": {
-    "query": "luxardo bitter bianco",
-    "must": [
-     "luxardo",
-     "bitter",
-     "bianco"
-    ],
-    "not": [
-     "rosso",
-     "\\bred\\b",
-     "spritz"
-    ]
-   }
-  },
-  {
    "id": "galliano",
    "name": "Galliano L'Autentico",
    "brand": "Galliano",
    "category": "Likør",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "galliano"
    ],
@@ -6019,12 +5801,19 @@
     ],
     "not": [
      "ristretto",
+     "espresso",
      "vanilla",
      "amaretto",
      "black",
      "balsamico",
      "nero",
-     "sambuca"
+     "sambuca",
+     "aperitivo",
+     "bitter",
+     "borgo",
+     "maragliano",
+     "brut",
+     "alta langa"
     ]
    }
   },
@@ -6034,11 +5823,6 @@
    "brand": "Chartreuse",
    "category": "Likør",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "gul chartreuse",
     "yellow chartreuse"
@@ -6066,11 +5850,6 @@
    "brand": "Pimm's",
    "category": "Likør",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "pimms"
    ],
@@ -6098,54 +5877,24 @@
    "brand": "John D. Taylor's",
    "category": "Likør",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "falernum"
    ],
    "match": {
     "query": "velvet falernum",
     "must": [
-     "falernum"
+     "falernum",
+     "velvet|taylor"
     ],
     "not": [
      "fee",
      "syrup",
      "sirup",
      "sirop",
-     "cordial"
-    ]
-   }
-  },
-  {
-   "id": "mr-black",
-   "name": "Mr Black Cold Brew Coffee Liqueur",
-   "brand": "Mr Black",
-   "category": "Likør",
-   "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
-   "aliases": [
-    "kaffelikor"
-   ],
-   "match": {
-    "query": "mr black",
-    "must": [
-     "mr black"
-    ],
-    "not": [
-     "amaro",
-     "single origin",
-     "salted",
-     "tiramisu",
-     "espresso martini",
-     "rtd"
+     "cordial",
+     "golden",
+     "bitter truth",
+     "brizard"
     ]
    }
   },
@@ -6155,11 +5904,6 @@
    "brand": "Giffard",
    "category": "Likør",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "creme de cassis",
     "solbaerlikor",
@@ -6176,35 +5920,9 @@
      "sirup",
      "syrup",
      "0 0",
-     "alkoholfri"
-    ]
-   }
-  },
-  {
-   "id": "rothman-violette",
-   "name": "Rothman & Winter Crème de Violette",
-   "brand": "Rothman & Winter",
-   "category": "Likør",
-   "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
-   "aliases": [
-    "creme de violette",
-    "aviation"
-   ],
-   "match": {
-    "query": "creme de violette",
-    "must": [
-     "rothman",
-     "violet"
-    ],
-    "not": [
-     "apricot",
-     "cherry",
-     "pear"
+     "alkoholfri",
+     "bourgogne",
+     "imperial"
     ]
    }
   },
@@ -6214,11 +5932,6 @@
    "brand": "Giffard",
    "category": "Likør",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "creme de cacao",
     "kakaolikor"
@@ -6247,11 +5960,6 @@
    "brand": "Hayman's",
    "category": "Gin",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "old tom"
    ],
@@ -6274,11 +5982,6 @@
    "brand": "Hayman's",
    "category": "Gin",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "sloe gin"
    ],
@@ -6288,7 +5991,9 @@
      "haymans",
      "sloe"
     ],
-    "not": []
+    "not": [
+     "spiced"
+    ]
    }
   },
   {
@@ -6297,11 +6002,6 @@
    "brand": "Plymouth",
    "category": "Gin",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "sloe gin"
    ],
@@ -6320,11 +6020,6 @@
    "brand": "Tanqueray",
    "category": "Gin",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "sevilla",
     "appelsin gin"
@@ -6346,125 +6041,11 @@
    }
   },
   {
-   "id": "bombay-bramble",
-   "name": "Bombay Bramble",
-   "brand": "Bombay",
-   "category": "Gin",
-   "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
-   "aliases": [
-    "bramble"
-   ],
-   "match": {
-    "query": "bombay bramble",
-    "must": [
-     "bombay",
-     "bramble"
-    ],
-    "not": [
-     "0 0",
-     "alkoholfri",
-     "tonic",
-     "rtd"
-    ]
-   }
-  },
-  {
-   "id": "leblon",
-   "name": "Leblon Cachaça",
-   "brand": "Leblon",
-   "category": "Cachaça",
-   "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
-   "aliases": [
-    "cachaca",
-    "caipirinha"
-   ],
-   "match": {
-    "query": "leblon cachaca",
-    "must": [
-     "leblon"
-    ],
-    "not": [
-     "reserva",
-     "especial"
-    ]
-   }
-  },
-  {
-   "id": "ypioca-prata",
-   "name": "Ypióca Prata Cachaça",
-   "brand": "Ypióca",
-   "category": "Cachaça",
-   "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
-   "aliases": [
-    "cachaca",
-    "caipirinha"
-   ],
-   "match": {
-    "query": "ypioca cachaca",
-    "must": [
-     "ypioca"
-    ],
-    "not": [
-     "ouro",
-     "gold",
-     "\\b(150|160)\\b",
-     "reserva",
-     "envelhecida",
-     "empalhada"
-    ]
-   }
-  },
-  {
-   "id": "macchu-pisco",
-   "name": "Macchu Pisco",
-   "brand": "Macchu Pisco",
-   "category": "Cognac & brandy",
-   "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
-   "aliases": [
-    "pisco",
-    "pisco sour"
-   ],
-   "match": {
-    "query": "macchu pisco",
-    "must": [
-     "macchu"
-    ],
-    "not": [
-     "diablada"
-    ]
-   }
-  },
-  {
    "id": "barsol-quebranta",
    "name": "BarSol Primero Quebranta Pisco",
    "brand": "BarSol",
    "category": "Cognac & brandy",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "pisco",
     "pisco sour"
@@ -6479,39 +6060,11 @@
    }
   },
   {
-   "id": "regans-orange",
-   "name": "Regans' Orange Bitters No. 6",
-   "brand": "Regans'",
-   "category": "Bitters",
-   "size_cl": 14.8,
-   "alt_sizes_cl": [
-    10,
-    15,
-    20
-   ],
-   "aliases": [
-    "orange bitters"
-   ],
-   "match": {
-    "query": "regans orange bitters",
-    "must": [
-     "regans",
-     "orange"
-    ],
-    "not": []
-   }
-  },
-  {
    "id": "angostura-cocoa",
    "name": "Angostura Cocoa Bitters",
    "brand": "Angostura",
    "category": "Bitters",
    "size_cl": 10,
-   "alt_sizes_cl": [
-    14.8,
-    15,
-    20
-   ],
    "aliases": [
     "cocoa bitters"
    ],
@@ -6525,59 +6078,11 @@
    }
   },
   {
-   "id": "bitter-truth-aromatic",
-   "name": "The Bitter Truth Old Time Aromatic Bitters",
-   "brand": "The Bitter Truth",
-   "category": "Bitters",
-   "size_cl": 20,
-   "alt_sizes_cl": [
-    10,
-    14.8,
-    15
-   ],
-   "aliases": [
-    "aromatic bitters"
-   ],
-   "match": {
-    "query": "bitter truth aromatic",
-    "must": [
-     "bitter truth",
-     "old time|aromatic"
-    ],
-    "not": [
-     "orange",
-     "celery",
-     "chocolate",
-     "lemon",
-     "grapefruit",
-     "peach",
-     "creole",
-     "jerry thomas",
-     "tonic",
-     "cucumber",
-     "xocolatl",
-     "pink",
-     "plum",
-     "bogart",
-     "golden",
-     "tiki",
-     "traveller",
-     "\\bset\\b",
-     "pocket"
-    ]
-   }
-  },
-  {
    "id": "planteray-pineapple",
    "name": "Planteray Stiggins' Fancy Pineapple",
    "brand": "Planteray",
    "category": "Rom",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "pineapple rum",
     "stiggins"
@@ -6590,6 +6095,7 @@
     ],
     "not": [
      "smoky",
+     "peated",
      "rtd"
     ]
    }
@@ -6600,11 +6106,6 @@
    "brand": "Bacardi",
    "category": "Rom",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "bacardi 8",
     "ocho"
@@ -6632,11 +6133,6 @@
    "brand": "Flor de Caña",
    "category": "Rom",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "flor de cana"
    ],
@@ -6657,11 +6153,6 @@
    "brand": "Santa Teresa",
    "category": "Rom",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "santa teresa"
    ],
@@ -6676,7 +6167,10 @@
      "coffee",
      "cafe",
      "speyside",
-     "whisky"
+     "whisky",
+     "cask",
+     "chuao",
+     "cacao"
     ]
    }
   },
@@ -6686,11 +6180,6 @@
    "brand": "Hampden",
    "category": "Rom",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "hampden"
    ],
@@ -6719,11 +6208,6 @@
    "brand": "Pusser's",
    "category": "Rom",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "pussers",
     "navy rum"
@@ -6734,7 +6218,9 @@
      "pussers",
      "gunpowder"
     ],
-    "not": []
+    "not": [
+     "spiced"
+    ]
    }
   },
   {
@@ -6743,11 +6229,6 @@
    "brand": "Rhum J.M",
    "category": "Rom",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "rhum agricole",
     "jm"
@@ -6778,11 +6259,6 @@
    "brand": "Clément",
    "category": "Rom",
    "size_cl": 70,
-   "alt_sizes_cl": [
-    50,
-    75,
-    100
-   ],
    "aliases": [
     "rhum agricole",
     "clement"
@@ -6830,6 +6306,20 @@
    "note": "Elg Gin No. 1 (50 cl) er ikke med, fordi den sælges i en mindre flaske."
   },
   {
+   "id": "sloe-gin",
+   "name": "Sloe gin",
+   "label": "Billigste sloe gin",
+   "aliases": [
+    "sloe gin",
+    "slaaenbaer"
+   ],
+   "size_cl": 70,
+   "products": [
+    "haymans-sloe",
+    "plymouth-sloe"
+   ]
+  },
+  {
    "id": "vodka",
    "name": "Vodka",
    "label": "Billigste vodka",
@@ -6841,7 +6331,10 @@
     "absolut",
     "smirnoff",
     "grey-goose",
-    "ketel-one"
+    "ketel-one",
+    "finlandia",
+    "belvedere",
+    "titos"
    ]
   },
   {
@@ -6880,7 +6373,15 @@
     "smith-cross",
     "wray-nephew",
     "sailor-jerry",
-    "bumbu"
+    "bumbu",
+    "planteray-pineapple",
+    "bacardi-8",
+    "flor-de-cana-12",
+    "santa-teresa-1796",
+    "hampden-8",
+    "pussers-gunpowder",
+    "rhum-jm-blanc",
+    "clement-select-barrel"
    ]
   },
   {
@@ -6926,7 +6427,13 @@
     "diplomatico-mantuano",
     "barcelo-imperial",
     "doorlys-xo",
-    "goslings"
+    "goslings",
+    "bacardi-8",
+    "flor-de-cana-12",
+    "santa-teresa-1796",
+    "hampden-8",
+    "pussers-gunpowder",
+    "clement-select-barrel"
    ]
   },
   {
@@ -6996,8 +6503,21 @@
     "knob-creek-rye",
     "wild-turkey-rye",
     "jim-beam-rye",
-    "high-west-double-rye"
-   ]
+    "high-west-double-rye",
+    "bushmills",
+    "tullamore-dew",
+    "redbreast-12",
+    "suntory-toki",
+    "glenmorangie-10",
+    "macallan-12-double-cask",
+    "balvenie-12",
+    "oban-14",
+    "caol-ila-12",
+    "laphroaig-qc",
+    "talisker-storm",
+    "ardbeg-uigeadail"
+   ],
+   "note": "Nikka From the Barrel (50 cl) er ikke med, fordi den sælges i en mindre flaske."
   },
   {
    "id": "skotsk-whisky",
@@ -7021,7 +6541,15 @@
     "laphroaig-10",
     "lagavulin-16",
     "highland-park-12",
-    "ardbeg-10"
+    "ardbeg-10",
+    "glenmorangie-10",
+    "macallan-12-double-cask",
+    "balvenie-12",
+    "oban-14",
+    "caol-ila-12",
+    "laphroaig-qc",
+    "talisker-storm",
+    "ardbeg-uigeadail"
    ]
   },
   {
@@ -7040,7 +6568,32 @@
     "laphroaig-10",
     "lagavulin-16",
     "highland-park-12",
-    "ardbeg-10"
+    "ardbeg-10",
+    "glenmorangie-10",
+    "macallan-12-double-cask",
+    "balvenie-12",
+    "oban-14",
+    "caol-ila-12",
+    "laphroaig-qc",
+    "talisker-storm",
+    "ardbeg-uigeadail"
+   ]
+  },
+  {
+   "id": "irsk-whisky",
+   "name": "Irsk whisky",
+   "label": "Billigste irske whisky",
+   "aliases": [
+    "irsk whisky",
+    "irish whiskey",
+    "irish"
+   ],
+   "size_cl": 70,
+   "products": [
+    "jameson",
+    "bushmills",
+    "tullamore-dew",
+    "redbreast-12"
    ]
   },
   {
@@ -7232,7 +6785,9 @@
     "hennessy-vs",
     "remy-vsop",
     "pierre-ferrand-1840",
-    "martell-vs"
+    "martell-vs",
+    "hennessy-vsop",
+    "courvoisier-vs"
    ]
   },
   {
@@ -7247,7 +6802,40 @@
    "size_cl": 70,
    "products": [
     "cointreau",
-    "ferrand-dry-curacao"
+    "ferrand-dry-curacao",
+    "grand-marnier"
+   ]
+  },
+  {
+   "id": "amaro",
+   "name": "Amaro",
+   "label": "Billigste amaro",
+   "aliases": [
+    "amaro",
+    "amari",
+    "bitter"
+   ],
+   "size_cl": 70,
+   "products": [
+    "amaro-nonino",
+    "amaro-montenegro",
+    "averna",
+    "cynar"
+   ]
+  },
+  {
+   "id": "kaffelikor",
+   "name": "Kaffelikør",
+   "label": "Billigste kaffelikør",
+   "aliases": [
+    "kaffelikor",
+    "coffee liqueur",
+    "espresso martini"
+   ],
+   "size_cl": 70,
+   "products": [
+    "kahlua",
+    "tia-maria"
    ]
   },
   {

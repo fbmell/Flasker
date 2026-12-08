@@ -1,0 +1,6 @@
+{
+ "_comment": "Faste varer hos Nemlig.com: produkt-id -> varenummer i adressen (/produkt/<nr>). Bruges af assemble.js, når butikkens navn ellers ikke passer på reglerne (fx Malibu \"m. kokossmag\").",
+ "pins": {
+  "malibu": "/produkt/5600812"
+ }
+}
