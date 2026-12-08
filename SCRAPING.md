@@ -16,6 +16,7 @@ Siden (`index.html`) læser kun `products.json`, `shops.json` og `prices.json`. 
    ```
    Den starter i baggrunden. Svarer den `FEJL` (sidens sikkerhedspolitik blokerer, fx Nemlig.com og Uhrskov Vine), så indsæt i stedet hele indholdet af `scrape/dist/<scraper>.js` direkte i `javascript_tool`.
    Skal kun enkelte varer hentes igen (fx hvis en butik manglede nogle), så sæt `window.FLASKER_ONLY = ['produkt-id', …]` lige før indlæsningen, og flet linjerne ind i den eksisterende `data/raw/<butik>.txt`.
+   Shopify-butikkerne (Bevco, Bottle Hero, Whiskystack, Rombo) viser ikke udsolgte varer i søgningen. Mangler en vare, så slå den op på `/products/<handle>.js`; er den udsolgt, så behold den gamle linje med lager `0`, så siden viser den som udsolgt i stedet for at den forsvinder.
 3. Hent resultatet (gentag til det ikke er `pending`):
    ```js
    for (let i = 0; i < 40 && window.__flRes == null; i++) await new Promise(r => setTimeout(r, 1000)); window.__flRes == null ? 'pending' : window.__flRes
@@ -37,7 +38,7 @@ Siden (`index.html`) læser kun `products.json`, `shops.json` og `prices.json`. 
 | Butik | Scraper | Hvor den køres | Kilde | Bemærkninger |
 |---|---|---|---|---|
 | Nemlig.com | `nemlig.js` | https://www.nemlig.com | `/soeg?query=…` – server-renderet; produkterne ligger som JSON i `<script id="ng-state">` | Blokerer eksterne scripts: indsæt bundtet direkte. Beskrivelsen skal have en volumen. |
-| BilkaToGo | `bilkatogo.js` | https://www.bilkatogo.dk/s/?query=whisky | Søgningen kører i browseren; scraperen skifter søgeord med sidens router (`$nuxt.$router.push`) og læser `.product-card` | Generiske navne, så kendte varer er låst til produkt-id i `data/pins/bilkatogo.json`. Standardvarehusets priser uden login. |
+| BilkaToGo | `bilkatogo.js` | https://www.bilkatogo.dk/s/?query=whisky | Søgningen kører i browseren; scraperen skifter søgeord med sidens router (`$nuxt.$router.push`) og læser `.product-card` | Generiske navne, så kendte varer er låst til produkt-id i `data/pins/bilkatogo.json`. Standardvarehusets priser uden login. Udsolgte kort ("UDSOLGT SE LIGN.") har ingen pris; scraperen regner den så ud fra literprisen. Weekendtilbud ("Pris gældende 04/12 - 06/12") kan stå online et par dage efter slutdatoen. |
 | føtex.dk | `foetex.js` | https://www.foetex.dk/search/?q=whisky (skal startes på en søgeside – fra forsiden skifter routeren adresse uden at vise resultater) | Søgningen kører i browseren (Algolia – nøglen bruges ikke); scraperen skifter søgeord med sidens router (`$nuxt.$router.push('/search/?q=…')`), læser `a.product-card` og slår hver ny vare op på produktsiden (schema.org `Product`: mærke, navn, beskrivelse, pris) | Generiske navne ("Irish Whisky"): matcher på mærke + navn + beskrivelse, ellers første sætning af varebeskrivelsen. Tvetydige varer låses i `data/pins/foetex.json` (fx JW 12 år = Black Label). Lager = "På lager online" på kortet. Fragt 49 kr. |
 | Philipson Wine | `philipson.js` | https://philipsonwine.com | JSON-feed `/Default.aspx?Search=…&ID=6301&…&feed=true&feedtype=productListOnly` | `priceDouble` = enkeltpris; `quantityDescription` ("Pr. fl. v/ 2") = mængdepris. |
 | Juul's Vin & Spiritus | `juuls.js` | https://www.juuls.dk | `/system/data/relewise-search?q=…` (JSON med HTML-kort) | Kun 5 resultater pr. søgning. |

@@ -20,11 +20,12 @@ eagle-rare-10|379||1|70|https://www.uhrskov-vine.dk/eagle-rare-10-ar-single-barr
 planteray-xo|399||1|70|https://www.uhrskov-vine.dk/planteray-barbados-rum-20th-anniversary-xo-extra-old|Planteray XO Barbados Rum 20th Anniversary Extra Old 40% [70 cl, side]
 gin-mare|369||1|70|https://www.uhrskov-vine.dk/gin-mare-mediterranean-gin-70cl|Gin Mare Mediterranean Gin 42,7% [70 cl, side]
 roku|299||0|70|https://www.uhrskov-vine.dk/roku-gin-the-japanese-craft-gin-43pct|Roku Gin The Japanese Craft Gin 43% [70 cl, side]
-planteray-oftd|329||0|70|https://www.uhrskov-vine.dk/planteray-overproof-oftd-rom|Planteray Overproof OFTD Artisanal Rom 69% [70 cl, side]
+planteray-oftd|329||1|70|https://www.uhrskov-vine.dk/planteray-overproof-oftd-rom|Planteray Overproof OFTD Artisanal Rom 69% [70 cl, side]
+aviation|199||1|70|https://www.uhrskov-vine.dk/aviation-american-gin|Aviation American Gin 42% [70 cl, side]
 captain-morgan|139||1|70|https://www.uhrskov-vine.dk/captain-morgan-original-spiced-gold-70cl|Captain Morgan, Original Spiced Gold 35% [70 cl, side]
 planteray-3-stars|209|3:189|1|70|https://www.uhrskov-vine.dk/planteray-3-stars|Planteray 3 Stars White Rum 41,2% [70 cl, side]
 angostura-aromatic|159||1|20|https://www.uhrskov-vine.dk/angostura-aromatic-bitters-44-7-20cl|Angostura Aromatic Bitters 44,7% 20cl
-zacapa-23|699||1|70|https://www.uhrskov-vine.dk/ron-zacapa-solera-gran-reserva-23|Ron Zacapa Solera Gran Reserva No. 23 40% [70 cl, side]
+zacapa-23|599||1|70|https://www.uhrskov-vine.dk/ron-zacapa-solera-gran-reserva-23|Ron Zacapa Solera Gran Reserva No. 23 40% [70 cl, side]
 diplomatico-mantuano|279||1|70|https://www.uhrskov-vine.dk/diplomatico-mantuano-ron-extra-anejo-40|Diplomatico Mantuano Ron Extra Anejo 40% [70 cl, side]
 diplomatico-planas|279||0|70|https://www.uhrskov-vine.dk/diplomatico-planas-ron-blanco-extra-anejo-47|Diplomatico Planas Ron Blanco Extra Anejo 47% [70 cl, side]
 aalborg-jubilaeum|169||1|70|https://www.uhrskov-vine.dk/aalborg-jubilaeums-akvavit-40|Aalborg Jubilæums Akvavit 40% [70 cl, side]
@@ -50,7 +51,6 @@ rittenhouse-rye|389||0||https://www.uhrskov-vine.dk/rittenhouse-straight-rye-whi
 pierre-ferrand-1840|509||1|70|https://www.uhrskov-vine.dk/pierre-ferrand-1840-formula-1er-cru|Pierre Ferrand 1840 Formula 1er Cru Cognac 45% [70 cl, side]
 ferrand-dry-curacao|249||1|70|https://www.uhrskov-vine.dk/p-p-triple-sec-dry-curacao|Pierre Ferrand Triple Sec Dry Curacao 40% [70 cl, side]
 the-botanist|349||1|70|https://www.uhrskov-vine.dk/the-botanist-islay-dry-gin-22-46|The Botanist Islay Dry Gin 22 46% [70 cl, side]
-aviation|279||0|70|https://www.uhrskov-vine.dk/aviation-american-gin|Aviation American Gin 42% [70 cl, side]
 linie|219||1|70|https://www.uhrskov-vine.dk/linie-akvavit-matured-at-sea-41-5|Linie Akvavit, Matured at Sea 41,5% [70 cl, side]
 appleton-signature|235||1|70|https://www.uhrskov-vine.dk/appleton-estate-signature-blend|Appleton Estate Signature Blend 40% [70 cl, side]
 ocho-reposado|295||1|50|https://www.uhrskov-vine.dk/tequila-ocho-reposado-40-tequila-ocho-reposado-capulin-1|OCHO Tequila Reposado "Capulin" 40% 50cl

@@ -21,7 +21,7 @@ makers-mark|1599||1|70|https://www.whisky.dk/shop/makers-mark-vip-17695p.html|Ma
 woodford-double-oaked|489||1|70|https://www.whisky.dk/shop/woodford-double-oaked-8427p.html|Woodford Double Oaked Kentucky Straight Bourbon Whiskey 70 cl 43,2%
 woodford-rye|499||1|70|https://www.whisky.dk/shop/woodford-rye-distillers-5377p.html|Woodford Rye Distillers Select Kentucky Straight Rye Whiskey 70 cl 45,2%
 woodford-reserve|399||1|70|https://www.whisky.dk/shop/woodford-distillers-select-873p.html|Woodford Distillers Select Kentucky Straight Bourbon Whiskey 70 cl 43,2%
-blantons|649||0||https://www.whisky.dk/shop/blantons-single-barrel-8532p.html|Blantons Single Barrel 93 proof Kentucky Straight Bourbon Whiskey 46,5%
+blantons|649||1||https://www.whisky.dk/shop/blantons-single-barrel-8532p.html|Blantons Single Barrel 93 proof Kentucky Straight Bourbon Whiskey 46,5%
 peychauds|169||0|14.8|https://www.whisky.dk/shop/peychauds-aromatisk-cocktail-4116p.html|Peychauds Aromatisk Cocktail Bitters 14,8 cl 35%
 eagle-rare-10|499||1||https://www.whisky.dk/shop/eagle-rare-10-2423p.html|Eagle Rare 10 år Kentucky Straight Bourbon Whiskey 45%
 rittenhouse-rye|449||1||https://www.whisky.dk/shop/rittenhouse-rye-kentucky-1804p.html|Rittenhouse Rye Kentucky Straight Rye Whiskey 50%
@@ -67,7 +67,7 @@ wild-turkey-rye|349||1||https://www.whisky.dk/shop/wild-turkey-kentucky-2635p.ht
 wild-turkey-101|339||1||https://www.whisky.dk/shop/wild-turkey-101-1096p.html|Wild Turkey 101 proof Kentucky Straight Bourbon Whiskey 50,5%
 four-roses-small-batch|399||1||https://www.whisky.dk/shop/four-roses-small-263p.html|Four Roses Small Batch Kentucky Straight Bourbon Whiskey 45%
 four-roses|299||1||https://www.whisky.dk/shop/four-roses-kentucky-264p.html|Four Roses Kentucky Straight Bourbon Whiskey 40%
-elijah-craig|399||0||https://www.whisky.dk/shop/elijah-craig-small-7394p.html|Elijah Craig Small Batch 94 Proof Kentucky Straight Bourbon Whiskey 47%
+elijah-craig|399||1||https://www.whisky.dk/shop/elijah-craig-small-7394p.html|Elijah Craig Small Batch 94 Proof Kentucky Straight Bourbon Whiskey 47%
 michters-bourbon|599||1|70|https://www.whisky.dk/shop/michters-us-1-5221p.html|Michters US 1 Small Batch Kentucky Straight Bourbon Whiskey 70 cl 45,7%
 stauning-rye|499||1|70|https://www.whisky.dk/shop/stauning-rye-dansk-23711p.html|Stauning Rye Dansk Rug Whisky 70 cl 48%
 pierre-ferrand-1840|499||1|70|https://www.whisky.dk/shop/pierre-ferrand-1840-12993p.html|Pierre Ferrand 1840 Formula 1er Cru de Fransk Cognac 70 cl 45%

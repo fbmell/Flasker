@@ -2,11 +2,11 @@ jw-red|157.5||1|70|https://www.nemlig.com/produkt/1014003|Johnnie Walker Red Lab
 jw-black|199.95||1|70|https://www.nemlig.com/produkt/5011329|Johnnie Walker black (40%) (0,70 l / Whisky)
 famous-grouse|141.75||1|70|https://www.nemlig.com/produkt/101665|Famous Grouse Whisky (70 cl / Whisky)
 ballantines|146.95||1|70|https://www.nemlig.com/produkt/1014001|Ballantines finest (40%) (0,70 l / Whisky)
-talisker-10|367.5||0|70|https://www.nemlig.com/produkt/5002154|Talisker malt 10 års (45,8%) (0,70 l / Whisky)
+talisker-10|367.5||1|70|https://www.nemlig.com/produkt/5002154|Talisker malt 10 års (45,8%) (0,70 l / Whisky)
 jameson|188.25||1|70|https://www.nemlig.com/produkt/5015032|Jameson (40%) (0,70 l / Whiskey - Irsk)
 jack-daniels|211.06||1|70|https://www.nemlig.com/produkt/5002151|Jack Daniel's (40%) (0,70 l / Whiskey)
-bulleit|199.95||1|70|https://www.nemlig.com/produkt/5032717|Bulleit Bourbon (45%) (0,70 l / Whisky)
-gordons|127.89||0|70|https://www.nemlig.com/produkt/1012001|Gordons dry (37,5%) (0,70 l / Gin)
+bulleit|199.95||1|70|https://www.nemlig.com/produkt/5032717|Bulleit Bourbon (45%) (0,70 l / Whiskey)
+gordons|127.89||1|70|https://www.nemlig.com/produkt/1012001|Gordons dry (37,5%) (0,70 l / Gin)
 tanqueray|139.95||1|70|https://www.nemlig.com/produkt/5011328|Tanqueray gin (43,1%) (0,70 l / Gin)
 tanqueray-ten|199.95||1|70|https://www.nemlig.com/produkt/5020619|Tanqueray No. Ten (47,3%) (0,70 l / Gin)
 bombay-sapphire|183.75||1|70|https://www.nemlig.com/produkt/5002135|Bombay Sapphire (40%) (0,70 l / Gin)
@@ -23,7 +23,7 @@ aalborg-taffel|129.35||1|70|https://www.nemlig.com/produkt/5602007|Aalborg Taffe
 gammel-dansk|141.77||1|70|https://www.nemlig.com/produkt/1011003|Gammel Dansk (38%) (0,70 l / Bitter)
 jagermeister|167.93||1|70|https://www.nemlig.com/produkt/1011008|Jägermeister (35%) (0,70 l / Bitter)
 baileys|99.95||1|70|https://www.nemlig.com/produkt/1015001|Baileys Irish Cream (17%) (0,70 l / Original / Likør)
-kahlua|156.5||1|70|https://www.nemlig.com/produkt/5501943|Kahlua (16%) (0,70 l / Likør)
+kahlua|157.5||1|70|https://www.nemlig.com/produkt/5501943|Kahlua (16%) (0,70 l / Likør)
 cointreau|272.95||1|70|https://www.nemlig.com/produkt/5016544|Cointreau (40%) (0,70 l / Likør)
 aperol|173.25||1|70|https://www.nemlig.com/produkt/5013305|Aperol (11%) (0,70 l /)
 campari|198.5||1|70|https://www.nemlig.com/produkt/100157|Campari (25%) (0,70 l /)
@@ -33,6 +33,6 @@ malfy|209.25||1|70|https://www.nemlig.com/produkt/5044020|Malfy gin originale (4
 linie|176.48||1|70|https://www.nemlig.com/produkt/5501948|Lysholm Linie Aquavit (41,5%) (0,70 l /)
 espolon-blanco|299.95||1|70|https://www.nemlig.com/produkt/5069135|Tequila Espolon Blanco (0,70 l / Tequila)
 martini-rosso|93.5|2:87.5|1|75|https://www.nemlig.com/produkt/5601448|Martini Rosso (15%) (0,75 l / Hedvin) [Mix 2 stk. 175,-]
-martini-extra-dry|93.5|2:87.5|1|75|https://www.nemlig.com/produkt/5601447|Martini Extra Dry (15%) (0,75 l / Hedvin) [Mix 2 stk. 175,-]
+martini-extra-dry|89.25|2:87.5|1|75|https://www.nemlig.com/produkt/5601447|Martini Extra Dry (15%) (0,75 l / Hedvin) [Mix 2 stk. 175,-]
 noilly-prat|69.95||1|75|https://www.nemlig.com/produkt/101698|Noilly Prat Original Dry (18%) (0,75 l / Hedvin)
-fernet-branca|167.95||0|70|https://www.nemlig.com/produkt/100090|Fernet-Branca (39%) (0,70 l / Bitter)
+fernet-branca|167.95||1|70|https://www.nemlig.com/produkt/100090|Fernet-Branca (39%) (0,70 l / Bitter)

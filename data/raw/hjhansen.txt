@@ -2,7 +2,7 @@ glenfiddich-12|459.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/glenfidd
 talisker-10|439.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/talisker-10-years-458-single-malt-70-cl|Talisker 10 Years 45,8%, Single Malt, 70 cl
 laphroaig-10|399.95||0|70|https://www.hjhansen-vin.dk/spiritus/whisky/laphroaig-10-years-40-single-malt-70-cl|Laphroaig 10 Years 40%, Single Malt, 70 cl
 lagavulin-16|879.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/lagavulin-16-years-43-single-malt-70-cl|Lagavulin 16 Years 43%, Single Malt, 70 cl
-highland-park-12|369.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/highland-park-12-years-40-single-malt-70-cl|Highland Park 12 Years 40%, Single Malt, 70 cl
+highland-park-12|369.95||0|70|https://www.hjhansen-vin.dk/spiritus/whisky/highland-park-12-years-40-single-malt-70-cl|Highland Park 12 Years 40%, Single Malt, 70 cl
 ardbeg-10|499.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/ardbeg-10-years-46-single-malt-70-cl|Ardbeg 10 Years 46%, Single Malt, 70 cl
 jameson|279.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/jameson-40-70-cl|Jameson 40%, 70 cl
 jack-daniels|259.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/jack-daniels-old-no-7-brand-40-70-cl|Jack Daniel´s Old No. 7 Brand 40%, 70 cl
@@ -35,7 +35,7 @@ cointreau|269.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/cointreau-40-
 licor-43|269.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/licor-43-31-70-cl|Licor 43 31%, 70 cl
 disaronno|219.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/disaronno-amaretto-28-70-cl|Disaronno Amaretto 28%, 70 cl
 aperol|169.95||1|70|https://www.hjhansen-vin.dk/spiritus/bitter/aperol-11-70-cl|Aperol 11%, 70 cl
-campari|224.95||1|70|https://www.hjhansen-vin.dk/spiritus/bitter/campari-bitter-25-70-cl|Campari Bitter 25%, 70 cl
+campari|224.95||0|70|https://www.hjhansen-vin.dk/spiritus/bitter/campari-bitter-25-70-cl|Campari Bitter 25%, 70 cl
 hennessy-vs|359.95||1|70|https://www.hjhansen-vin.dk/spiritus/cognac/hennessy-vs-40-70-cl|Hennessy VS 40%, 70 cl
 martell-vs|379.95||1|70|https://www.hjhansen-vin.dk/spiritus/cognac/martell-vs-40-70-cl|Martell VS 40%, 70 cl
 four-roses-small-batch|419.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/four-roses-small-batch-45-70-cl|Four Roses Small Batch 45%, 70 cl

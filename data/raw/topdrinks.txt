@@ -29,7 +29,7 @@ buffalo-trace|295||0|70|https://www.topdrinks.dk/buffalo-trace-kentucky-straight
 makers-mark|207||1|70|https://www.topdrinks.dk/maker-s-mark-70cl|Maker's Mark 70cl
 makers-46|296||1|70|https://www.topdrinks.dk/maker-s-mark-46-0-7-liter|Maker's Mark 46 70cl
 woodford-rye|294||1|70|https://www.topdrinks.dk/woodford-reserve-rye-70cl|Woodford Reserve RYE 70cl
-woodford-double-oaked|340||1|70|https://www.topdrinks.dk/woodford-reserve-double-oaked-70cl|Woodford Reserve Double Oaked 70cl
+woodford-double-oaked|340||0|70|https://www.topdrinks.dk/woodford-reserve-double-oaked-70cl|Woodford Reserve Double Oaked 70cl
 woodford-double-oaked|363||0|70|https://www.topdrinks.dk/woodford-reserve-double-oaked-0-7-liter|Woodford Reserve Double Oaked 0.7 liter
 woodford-reserve|235||1|70|https://www.topdrinks.dk/woodford-reserve-distiller-s-select-70cl|Woodford Reserve Distiller's Select 70cl
 gordons|105||1|70|https://www.topdrinks.dk/gordon-s-gin-70cl|Gordon's Gin 70cl
@@ -85,12 +85,12 @@ patron-reposado|345||1|70|https://www.topdrinks.dk/patron-reposado-70cl|Patron R
 patron-reposado|385||0|70|https://www.topdrinks.dk/patron-reposado-0-7-liter|Patron Reposado 0.7 liter
 sierra-silver|125||1|70|https://www.topdrinks.dk/sierra-tequila-blanco-0-70-liter|Sierra Tequila Blanco 0.70 liter
 sierra-silver|128||0|70|https://www.topdrinks.dk/sierra-silver-70cl|Sierra Silver 70cl
-1800-blanco|210||0|70|https://www.topdrinks.dk/1800-tequila-reserva-silver-l0529200|1800 Tequila Blanco 70cl
+1800-blanco|210||1|70|https://www.topdrinks.dk/1800-tequila-reserva-silver-l0529200|1800 Tequila Blanco 70cl
 wild-turkey-101|204||0|70|https://www.topdrinks.dk/wild-turkey-101-proof-70cl|Wild Turkey 101 Proof 70cl
 wild-turkey-81|162||0|70|https://www.topdrinks.dk/wild-turkey-81-proof-70cl|Wild Turkey 81 Proof 70cl
 four-roses|157||1|70|https://www.topdrinks.dk/four-roses-70cl|Four Roses 70cl
 four-roses-small-batch|285||1|70|https://www.topdrinks.dk/four-roses-small-batch-70cl|Four Roses Small Batch 70cl
-elijah-craig|320||0|70|https://www.topdrinks.dk/elijah-craig-small-batch-70cl|Elijah Craig Small Batch 70cl
+elijah-craig|320||1|70|https://www.topdrinks.dk/elijah-craig-small-batch-70cl|Elijah Craig Small Batch 70cl
 high-west-double-rye|335||1|70|https://www.topdrinks.dk/high-west-double-rye-70cl|High West Double Rye 70cl
 eagle-rare-10|335||1|70|https://www.topdrinks.dk/eagle-rare-10-years-single-barrel-70cl|Eagle Rare 10 Years Single Barrel 70cl
 knob-creek-rye|360||0|70|https://www.topdrinks.dk/knob-creek-rye-0-7-liter|Knob Creek RYE 0.7 liter
@@ -102,7 +102,7 @@ rittenhouse-rye|335||1|70|https://www.topdrinks.dk/rittenhouse-straight-rye-100-
 sazerac-rye|370||1|70|https://www.topdrinks.dk/sazerac-rye-70cl|Sazerac Rye 70cl
 ferrand-dry-curacao|280||1|70|https://www.topdrinks.dk/pierre-ferrand-curacao-70cl|Pierre Ferrand Curacao 70cl
 boulard-pays-dauge|180||1|70|https://www.topdrinks.dk/boulard-calvados-grand-solage-70cl|Boulard Calvados Grand Solage 70cl
-roku|245||1|70|https://www.topdrinks.dk/suntory-roku-the-japanese-craft-gin-l1768400|Suntory Roku Gin 70cl
+roku|220||1|70|https://www.topdrinks.dk/suntory-roku-the-japanese-craft-gin-l1768400|Suntory Roku Gin 70cl
 the-botanist|223||1|70|https://www.topdrinks.dk/the-botanist-islay-dry-gin-70cl|The Botanist Islay Dry Gin 70cl
 sipsmith|260||1|70|https://www.topdrinks.dk/sipsmith-london-dry-gin-70cl|Sipsmith London Dry Gin 70cl
 dolin-dry|100||1|75|https://www.topdrinks.dk/dolin-dry-75cl|Dolin Dry 75cl
@@ -118,7 +118,7 @@ planteray-original-dark|160||1|70|https://www.topdrinks.dk/planteray-original-da
 planteray-oftd|228||1|70|https://www.topdrinks.dk/planteray-overproof-oftd-0-70-liter|Planteray Overproof O.F.T.D 0.70 liter
 planteray-xo|328||1|70|https://www.topdrinks.dk/planteray-xo-20th-anniversary-gb-0-70-liter|Planteray XO 20Th Anniversary + GB 0.70 liter
 appleton-signature|225||1|70|https://www.topdrinks.dk/appleton-estate-signature-blend-70cl|Appleton Estate Signature Blend 70cl
-appleton-8|280||1|70|https://www.topdrinks.dk/appleton-estate-8-years-reserve-70cl|Appleton Estate 8 Years Reserve 70cl
+appleton-8|270||1|70|https://www.topdrinks.dk/appleton-estate-8-years-reserve-70cl|Appleton Estate 8 Years Reserve 70cl
 el-dorado-12|252||0|70|https://www.topdrinks.dk/el-dorado-12-years-0-7-liter|El Dorado 12 Years 0.7 liter
 el-jimador-blanco|175||1|70|https://www.topdrinks.dk/el-jimador-blanco-70cl|El Jimador Blanco 70cl
 el-jimador-reposado|215||1|70|https://www.topdrinks.dk/el-jimador-reposado-70cl|El Jimador Reposado 70cl
@@ -134,15 +134,15 @@ mount-gay-eclipse|176||1|70|https://www.topdrinks.dk/mount-gay-eclipse-70cl|Moun
 ocho-plata|250||1|50|https://www.topdrinks.dk/ocho-tequila-plata-8-0-50-liter|Ocho Tequila Plata 8 0.50 liter
 doorlys-xo|350||1|70|https://www.topdrinks.dk/doorly-s-xo-70cl|Doorly's XO 70cl
 goslings|195||1|70|https://www.topdrinks.dk/gosling-s-black-seal-rum-70cl|Gosling's Black Seal Rum 70cl
-smith-cross|250||1|70|https://www.topdrinks.dk/smith-cross-traditional-jamaica-70cl|Smith & Cross Traditional Jamaica 70cl
+smith-cross|240||1|70|https://www.topdrinks.dk/smith-cross-traditional-jamaica-70cl|Smith & Cross Traditional Jamaica 70cl
 wray-nephew|172||1|70|https://www.topdrinks.dk/wray-nephew-white-overproof-rum-nrf|Wray & Nephew White Overproof Rum 70cl
-sailor-jerry|142||1|70|https://www.topdrinks.dk/sailor-jerry-spiced-70cl|Sailor Jerry Spiced 70cl
+sailor-jerry|142||0|70|https://www.topdrinks.dk/sailor-jerry-spiced-70cl|Sailor Jerry Spiced 70cl
 bumbu|230||1|70|https://www.topdrinks.dk/bumbu-70cl|Bumbu 70cl
 olmeca-altos-plata|285||1|70|https://www.topdrinks.dk/olmeca-altos-plata-70cl|Olmeca Altos Plata 70cl
 olmeca-altos-reposado|264||0|70|https://www.topdrinks.dk/olmeca-altos-reposado-70cl|Olmeca Altos Reposado 70cl
 espolon-reposado|251||1|70|https://www.topdrinks.dk/espolon-tequila-reposado-70cl|Espolon Tequila Reposado 70cl
 espolon-blanco|210||0|70|https://www.topdrinks.dk/espolon-tequila-blanco-70cl|Espolon Tequila Blanco 70cl
-casamigos-reposado|720||1|70|https://www.topdrinks.dk/casamigos-reposado-70cl|Casamigos Reposado 70cl
+casamigos-reposado|310||1|70|https://www.topdrinks.dk/casamigos-reposado-70cl|Casamigos Reposado 70cl
 cazadores-reposado|190||1|70|https://www.topdrinks.dk/cazadores-reposado-70cl|Cazadores Reposado 70cl
 herradura-reposado|280||0|70|https://www.topdrinks.dk/herradura-reposado-0-7-liter|Herradura Reposado 0.7 liter
 herradura-reposado|350||1|70|https://www.topdrinks.dk/herradura-reposado-70cl|Herradura Reposado 70cl
@@ -161,12 +161,12 @@ san-cosme|293||0|70|https://www.topdrinks.dk/san-cosme-mezcal-blanco-70cl|San Co
 ilegal-joven|460||1|70|https://www.topdrinks.dk/ilegal-mezcal-joven-0-70-liter|Ilegal Mezcal Joven 0.70 liter
 nucano-espadin|375||1|70|https://www.topdrinks.dk/nucano-espadin-joven-70cl|Nucano Espadin Joven 70cl
 ojo-de-tigre|485||1|70|https://www.topdrinks.dk/ojo-de-tigre-joven-70cl|Ojo de Tigre Joven 70cl
-carpano-antica|260||1|100|https://www.topdrinks.dk/antica-formula-carpano-1ltr|Antica Formula Carpano 1ltr
+carpano-antica|260||0|100|https://www.topdrinks.dk/antica-formula-carpano-1ltr|Antica Formula Carpano 1ltr
 martini-rosso|70||1|75|https://www.topdrinks.dk/martini-rosso-0-75-liter-l6602100|Martini Rosso 0.75 liter 14.5%
 martini-rosso|85||0|75|https://www.topdrinks.dk/martini-rosso-0-75-liter-l6755600|Martini Rosso 0.75 liter 15%
 martini-ambrato|135||0|75|https://www.topdrinks.dk/martini-riserva-ambrato-75cl|Martini Riserva Ambrato 75cl
+martini-extra-dry|85||1|75|https://www.topdrinks.dk/martini-extra-dry-75cl|Martini Extra Dry 75cl
 martini-extra-dry|85||1|75|https://www.topdrinks.dk/martini-extra-dry-0-75-liter|Martini Extra Dry 0.75 liter
-martini-extra-dry|90||1|75|https://www.topdrinks.dk/martini-extra-dry-75cl|Martini Extra Dry 75cl
 martini-rosato|70||1|75|https://www.topdrinks.dk/martini-rosato-0-75-liter|Martini Rosato 0.75 liter
 martini-fiero|90||1|75|https://www.topdrinks.dk/martini-fiero-0-75-liter|Martini Fiero 0.75 liter
 martini-rubino|125||1|75|https://www.topdrinks.dk/martini-riserva-speciale-rubino-75cl|Martini Riserva Speciale Rubino 75cl
@@ -175,13 +175,13 @@ martini-bianco|65||1|75|https://www.topdrinks.dk/martini-bianco-0-75-liter-l6602
 martini-bianco|70||0|75|https://www.topdrinks.dk/martini-bianco-0-75-liter-l6755900|Martini Bianco 0.75 liter 15%
 dolin-blanc|115||1|75|https://www.topdrinks.dk/dolin-blanc-75cl|Dolin Blanc 75cl
 dolin-rouge|100||1|75|https://www.topdrinks.dk/dolin-rouge-75cl|Dolin Rouge 75cl
-noilly-prat|100||0|75|https://www.topdrinks.dk/noilly-prat-dry-75cl|Noilly Prat Dry 75cl
+noilly-prat|100||1|75|https://www.topdrinks.dk/noilly-prat-dry-75cl|Noilly Prat Dry 75cl
 belsazar-dry|140||0|75|https://www.topdrinks.dk/belsazar-dry-0-75-litre|Belsazar Dry 0.75 liter
 noilly-prat-rouge|125||1|75|https://www.topdrinks.dk/noilly-prat-rouge-0-75-liter|Noilly Prat Rouge 75cl
 cocchi-americano-rosa|250||1|75|https://www.topdrinks.dk/cocchi-americano-rosa-0-75-liter-l5687600|Cocchi Americano Rosa 0.75 liter
 lillet-blanc|123||0|75|https://www.topdrinks.dk/lillet-blanc-75cl|Lillet Blanc 75cl
 lillet-blanc|150||1|75|https://www.topdrinks.dk/lillet-blanc-0-75-liter|Lillet Blanc 0.75 liter
-mancino-bianco|250||1|75|https://www.topdrinks.dk/mancino-vermouth-bianco-ambrato-0-75-liter-l6557800|Mancino Vermouth Bianco Ambrato 0.75 liter
+mancino-bianco|188||1|75|https://www.topdrinks.dk/mancino-vermouth-bianco-ambrato-0-75-liter-l6557800|Mancino Vermouth Bianco Ambrato 0.75 liter
 punt-e-mes|138||1|75|https://www.topdrinks.dk/punt-e-mes-75cl|Punt E Mes 75cl
 belsazar-red|188||0|75|https://www.topdrinks.dk/belsazar-vermouth-red-75cl|Belsazar Vermouth Red 75cl
 mancino-secco|250||1|75|https://www.topdrinks.dk/mancino-vermouth-secco-0-75-liter-l6478800|Mancino Vermouth Secco 0.75 liter
@@ -190,7 +190,7 @@ bols-blue|93||1|70|https://www.topdrinks.dk/bols-blue-curacao-70cl|Bols Blue Cur
 luxardo-maraschino|166||1|70|https://www.topdrinks.dk/luxardo-maraschino-nrf-70cl|Luxardo Maraschino 70cl
 chartreuse-green|800||0|70|https://www.topdrinks.dk/chartreuse-green-70cl|Chartreuse Green 70cl
 benedictine|215||1|70|https://www.topdrinks.dk/dom-benedictine-70cl|Dom Benedictine 70cl
-amaro-nonino|235||1|70|https://www.topdrinks.dk/amaro-nonino-quintessentia-gb-0-70-liter-l5589300|Amaro Nonino Quintessentia + GB 0.70 liter
+amaro-nonino|235||0|70|https://www.topdrinks.dk/amaro-nonino-quintessentia-gb-0-70-liter-l5589300|Amaro Nonino Quintessentia + GB 0.70 liter
 fernet-branca|140||0|70|https://www.topdrinks.dk/fernet-branca-70cl-l0549700|Fernet Branca 70cl 39%
 fernet-branca|150||1|70|https://www.topdrinks.dk/fernet-branca-70cl-l6064000|Fernet Branca 70cl 35%
 st-germain|304||1|70|https://www.topdrinks.dk/st-germain-elderflower-70cl|St Germain Elderflower 70cl

@@ -37,7 +37,7 @@ elg-gin-1|249||0|50|https://spitus.dk/product/elg-no-1/|ELG No.1 [50 cl]||4818
 ketel-one|218||1|70|https://spitus.dk/product/ketel-one-vodka/|Ketel One Vodka [70 cl]||2619
 planteray-xo|399||1|70|https://spitus.dk/product/planteray-rum-barbados-xo-20th-anniversary/|Planteray Rum BARBADOS XO 20th Anniversary [70 cl]||31732
 appleton-8|299||1|70|https://spitus.dk/product/appleton-estate-12-years-old-rare-casks-jamaica-rum-i-gaveaeske-med-2-glas/|Appleton Estate Reserve 8 Years Jamaica Rum [70 cl]||28386
-el-dorado-12|349||1|70|https://spitus.dk/product/el-dorado-12-y-o/|El Dorado 12 Y.O. [70 cl]||2603
+el-dorado-12|349||0|70|https://spitus.dk/product/el-dorado-12-y-o/|El Dorado 12 Y.O. [70 cl]||2603
 zacapa-23|469||1|70|https://spitus.dk/product/zacapa-23-y-o-40-70-cl-gaveaeske/|Ron Zacapa Centenario 23 SISTEMA SOLERA Gran Reserva [70 cl]||2599
 barcelo-imperial|249||1|70|https://spitus.dk/product/barcelo-imperial/|Barcelo Imperial [70 cl]||6424
 goslings|249||1|70|https://spitus.dk/product/goslings-black-seal-rom/|Goslings Black Seal Rom [70 cl]||11297

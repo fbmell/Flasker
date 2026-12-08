@@ -29,11 +29,13 @@ window.flaskerRun = async function () {
       const txt = c.innerText.replace(/\s+/g, ' ').trim();
       const parts = a.getAttribute('href').split('/'); const slug = parts[2] || '', id = parts[3] || '';
       const pe = c.querySelector('.product-price');
-      const pm = (pe ? pe.innerText : txt).replace(/\s/g, '').match(/(\d+)(?:[,.](\d{2}|-))?/);
-      if (!pm) continue;
-      const price = +pm[1] + (pm[2] && pm[2] !== '-' ? +pm[2] / 100 : 0);
+      const pm = pe && pe.innerText.replace(/\s/g, '').match(/(\d+)(?:[,.](\d{2}|-))?/);
+      let price = pm ? +pm[1] + (pm[2] && pm[2] !== '-' ? +pm[2] / 100 : 0) : null;
       const zm = txt.match(/(\d+(?:[.,]\d+)?)\s?(cl|ml|l)(?=\d|\b)/i);
       const z = zm ? flaskerSize(zm[1] + ' ' + zm[2]) : null;
+      // Udsolgte kort ("UDSOLGT SE LIGN.") har ingen pris – så regnes den ud fra literprisen (ellers ville "70" fra "70 cl" blive prisen).
+      if (price == null) { const lm = txt.match(/(\d+(?:\.\d{3})*,\d{2})\/L/); if (lm && z) price = Math.round(parseFloat(lm[1].replace(/\./g, '').replace(',', '.')) * z) / 100; }
+      if (price == null) continue;
       let pid = pinById[id];
       if (!pid) {
         pid = flaskerMatch(txt.replace(/\d+[,.]\d+\/L\..*$/, '') + ' ' + slug.replace(/-/g, ' '), z);
