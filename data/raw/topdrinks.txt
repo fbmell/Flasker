@@ -199,3 +199,50 @@ chambord|226||0|50|https://www.topdrinks.dk/chambord-liqueur-royale-de-france-gb
 pernod-absinthe|320||1|70|https://www.topdrinks.dk/pernod-68-absinthe-70cl|Pernod 68 Absinthe 70cl
 angostura-aromatic|102||1|20|https://www.topdrinks.dk/angostura-bitter-20cl|Angostura Bitter 20cl
 peychauds|135||1|14.8|https://www.topdrinks.dk/peychaud-s-bitter-148ml|Peychaud's Bitter 148ml
+danzka|175||0|100|https://www.topdrinks.dk/danzka-vodka-1ltr|Danzka Vodka 1ltr
+finlandia|140||1|70|https://www.topdrinks.dk/finlandia-70cl|Finlandia 70cl
+titos|230||1|70|https://www.topdrinks.dk/tito-s-vodka-70cl|Tito's Vodka 70cl
+bushmills|133||1|70|https://www.topdrinks.dk/bushmills-the-original-irish-whiskey-l0611800|Bushmills The Original Irish Whiskey 70cl
+tullamore-dew|128||0|70|https://www.topdrinks.dk/tullamore-d-e-w-the-legendary-irish-whiskey-triple-distilled-l0691500|Tullamore Dew 70cl
+redbreast-12|360||1|70|https://www.topdrinks.dk/redbreast-12-years-70cl|Redbreast 12 Years 70cl
+nikka-from-the-barrel|280||1|50|https://www.topdrinks.dk/nikka-whisky-from-the-barrel-giftbox-l0680700|Nikka Whisky from The Barrel 50cl
+clement-select-barrel|310||0|70|https://www.topdrinks.dk/clement-select-barrel-70cl|Clement Select Barrel 70cl
+suntory-toki|257||1|70|https://www.topdrinks.dk/suntory-whisky-toki-blended-japanese-l0640100|Suntory Toki 70cl
+macallan-12-double-cask|500||1|70|https://www.topdrinks.dk/the-macallan-12-years-double-cask-70cl|The Macallan 12 Years Double Cask 70cl
+balvenie-12|412||1|70|https://www.topdrinks.dk/balvenie-12-years-doublewood-70cl|Balvenie 12 Years DoubleWood 70cl
+oban-14|459||1|70|https://www.topdrinks.dk/oban-14-years-70cl|Oban 14 Years 70cl
+caol-ila-12|318||1|70|https://www.topdrinks.dk/caol-ila-12-years-70cl|Caol Ila 12 Years 70cl
+laphroaig-qc|399||1|70|https://www.topdrinks.dk/laphroaig-quarter-cask-70cl|Laphroaig Quarter Cask 70cl
+talisker-storm|314||1|70|https://www.topdrinks.dk/talisker-storm-70cl|Talisker Storm 70cl
+ardbeg-uigeadail|537||1|70|https://www.topdrinks.dk/ardbeg-uigeadail-70cl|Ardbeg Uigeadail 70cl
+malibu|115||1|70|https://www.topdrinks.dk/malibu-70cl-2|Malibu 70cl 18%
+grand-marnier|185||0|70|https://www.topdrinks.dk/grand-marnier-rouge-70cl|Grand Marnier Rouge 70cl
+cherry-heering|175||1|70|https://www.topdrinks.dk/heering-cherry-70cl|Heering Cherry 70cl
+southern-comfort|112||1|70|https://www.topdrinks.dk/southern-comfort-70cl|Southern Comfort 70cl
+frangelico|142||0|70|https://www.topdrinks.dk/frangelico-70cl|Frangelico 70cl
+drambuie|185||1|70|https://www.topdrinks.dk/drambuie-70cl|Drambuie 70cl
+tia-maria|139||1|70|https://www.topdrinks.dk/tia-maria-cold-brew-coffee-liqueur-with-vanilla-and-100-arabica-l0507300|Tia Maria 70cl
+hennessy-vsop|388||1|70|https://www.topdrinks.dk/hennessy-vsop-70cl|Hennessy VSOP 70cl
+hennessy-vsop|389||1|70|https://www.topdrinks.dk/hennessy-vsop-gb-0-70-liter|Hennessy VSOP + GB 0.70 liter
+courvoisier-vs|223||1|70|https://www.topdrinks.dk/courvoisier-vs-70cl|Courvoisier VS 70cl
+metaxa-7|138||0|70|https://www.topdrinks.dk/metaxa-7-70cl|Metaxa 7* 70cl
+amaro-montenegro|147||1|70|https://www.topdrinks.dk/amaro-montenegro-70cl|Amaro Montenegro 70cl
+averna|119||1|70|https://www.topdrinks.dk/averna-amaro-70cl|Averna Amaro 70cl
+cynar|110||0|70|https://www.topdrinks.dk/cynar-artisjokbitter-70cl|Cynar Artisjokbitter 70cl
+suze|125||1|70|https://www.topdrinks.dk/suze-liqueur-de-gentiane-70cl|Suze Liqueur De Gentiane 70cl
+angostura-cocoa|85||1|10|https://www.topdrinks.dk/angostura-cocoa-bitter-10cl|Angostura Cocoa Bitter 10cl
+galliano|145||1|70|https://www.topdrinks.dk/galliano-l-autentico-70cl|Galliano L'Autentico 70cl
+chartreuse-jaune|580||0|70|https://www.topdrinks.dk/chartreuse-yellow-70cl|Chartreuse Yellow 70cl
+pimms|115||1|70|https://www.topdrinks.dk/pimm-s-no-1-70cl|Pimm's No.1 70cl
+velvet-falernum|155||1|70|https://www.topdrinks.dk/taylors-velvet-falernum-70cl|Taylors Velvet Falernum 70cl
+santa-teresa-1796|310||1|70|https://www.topdrinks.dk/santa-teresa-1796-solera-rum-70cl|Santa Teresa 1796 Solera Rum 70cl
+haymans-old-tom|215||1|70|https://www.topdrinks.dk/hayman-s-old-tom-s-70cl|Hayman's Old Tom's 70cl
+haymans-sloe|195||1|70|https://www.topdrinks.dk/hayman-s-sloe-gin-70cl|Hayman's Sloe Gin 70cl
+tanqueray-sevilla|200||1|70|https://www.topdrinks.dk/tanqueray-flor-de-sevilla-70cl|Tanqueray Flor de Sevilla 70cl
+barsol-quebranta|230||1|70|https://www.topdrinks.dk/barsol-primero-quebranta-pisco-0-70-liter|Barsol Primero Quebranta Pisco 0.70 liter
+planteray-pineapple|233||1|70|https://www.topdrinks.dk/planteray-pineapple-stiggins-fancy-0-70-liter|Planteray Pineapple Stiggins Fancy 0.70 liter
+bacardi-8|255||1|70|https://www.topdrinks.dk/bacardi-8-years-reserva-ocho-70cl|Bacardi 8 Years Reserva Ocho 70cl
+flor-de-cana-12|249||0|70|https://www.topdrinks.dk/flor-de-cana-12-years-70cl-l0925900|Flor De Cana 12 Years 70cl
+flor-de-cana-12|280||0|70|https://www.topdrinks.dk/flor-de-cana-12-years-70cl-l6073800|Flor De Cana 12 Years 70cl
+flor-de-cana-12|310||1|70|https://www.topdrinks.dk/flor-de-cana-12-years-gb-0-70-liter-l0112900|Flor De Cana 12 Years + GB 0.70 liter
+pussers-gunpowder|255||1|70|https://www.topdrinks.dk/pusser-s-navy-rum-gunpowder-proof-70cl|Pusser's Navy Rum Gunpowder Proof 70cl

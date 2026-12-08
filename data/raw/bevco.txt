@@ -104,3 +104,23 @@ belsazar-red|229||0|75|https://www.bevco.dk/products/belsazar-red-vermouth-18633
 bols-blue|69||0|70|https://www.bevco.dk/products/bols-blue-curacao-likor-55928|Bols Blue Curacao Likør - 70 cl [70 cl, navn] – Anker Amsterdam Spirits B. V.||~hs7q14m05
 angostura-aromatic|129||0|20|https://www.bevco.dk/products/angostura-aromatic-bitter-10002|Angostura Aromatic Bitter [20 cl, vægt 500 g] – Anker Amsterdam Spirits B. V.||~hsg5qp7qd
 tanqueray-ten|289||0|70|https://www.bevco.dk/products/tanqueray-ten-gin-10097|Tanqueray Ten Gin [70 cl, vægt 1340 g, udsolgt] – Anker Amsterdam Spirits B. V.
+belvedere|349||1|70|https://www.bevco.dk/products/belvedere-vodka-10446|Belvedere Vodka [70 cl, vægt 1220 g] – Moët Hennessy Danmark A/S||~ht4q3uulh
+bushmills|149||1|70|https://www.bevco.dk/products/bushmills-original-blended-irish-whiskey-10525|Bushmills Original Blended Irish Whiskey [70 cl, vægt 1220 g] – Anker Amsterdam Spirits B. V.||~htqn9821x
+tullamore-dew|179||0|70|https://www.bevco.dk/products/tullamore-dew-irish-whiskey-10583|Tullamore DEW Irish Whiskey [70 cl, vægt 1250 g] – Anker Amsterdam Spirits B. V.||~hs7lp2nol
+redbreast-12|399||0|70|https://www.bevco.dk/products/redbreast-12-ars-single-pot-still-irish-whiskey-11234|Redbreast 12 års Single Pot Still Irish Whiskey [70 cl, vægt 1410 g] – Anker Amsterdam Spirits B. V.||~ht2nchch1
+nikka-from-the-barrel|369||1|50|https://www.bevco.dk/products/nikka-from-the-barrel-blended-japanese-whisky-11215|Nikka From The Barrel Blended Japanese Whisky [70 cl, vægt 1000 g] – Juuls Engros A/S||~hsg531aat
+balvenie-12|499||1|70|https://www.bevco.dk/products/the-balvenie-doublewood-12-ars-single-malt-scotch-whisky-10519|The Balvenie Doublewood 12 års Single Malt Scotch Whisky [70 cl, vægt 1380 g] – Anker Amsterdam Spirits B. V.||~ht4q6hnxh
+caol-ila-12|469||1|70|https://www.bevco.dk/products/caol-ila-12-ars-islay-single-malt-scotch-whisky-55214|Caol Ila 12 Års Islay Single Malt Scotch Whisky [70 cl, vægt 1400 g] – Diageo Denmark A/S||~hsg4r5kdh
+ardbeg-uigeadail|629||1|70|https://www.bevco.dk/products/ardbeg-uigeadail-islay-single-malt-scotch-whisky-10514|Ardbeg Uigeadail Islay Single Malt Scotch Whisky [70 cl, vægt 1410 g] – Moët Hennessy Danmark A/S||~ht4q6an39
+talisker-storm|379||1|70|https://www.bevco.dk/products/talisker-storm-single-malt-scotch-whisky-10581|Talisker Storm Single Malt Scotch Whisky [70 cl, vægt 1320 g] – Diageo Denmark A/S||~hsg5p1ilh
+southern-comfort|125||1|70|https://www.bevco.dk/products/southern-comfort-whisky-likor-10579|Southern Comfort Whisky Likør [70 cl, vægt 1160 g] – Bevco||~ht2n4b2hx
+hennessy-vsop|459||0|70|https://www.bevco.dk/products/hennessy-vsop-cognac-56406|Hennessy VSOP Cognac [70 cl, vægt 1200 g] – Anker Amsterdam Spirits B. V.||~hs7qaex5x
+courvoisier-vs|259||1|70|https://www.bevco.dk/products/courvoisier-vs-cognac-10044|Courvoisier VS Cognac [70 cl, vægt 1300 g] – Bevco||~hs7ljrmg5
+amaro-montenegro|169||1|70|https://www.bevco.dk/products/amaro-montenegro-italiano-11488|Amaro Montenegro Italiano [70 cl, vægt 1230 g] – Anker Amsterdam Spirits B. V.||~hs7mfzvj9
+averna|149||1|70|https://www.bevco.dk/products/averna-amaro-siciliano-11483|Averna Amaro Siciliano [70 cl, vægt 1280 g] – Anker Amsterdam Spirits B. V.||~hs7mfx2ed
+galliano|175||1|70|https://www.bevco.dk/products/galliano-lautentico-likor-57176|Galliano L'autentico Likør [70 cl, vægt 1484 g] – Sprit & Co ApS||~hsg5plvtx
+velvet-falernum|199||1|70|https://www.bevco.dk/products/velvet-falernum-likor-10657|Velvet Falernum Likør [70 cl, vægt 1180 g] – Juuls Engros A/S||~hs7lwlrad
+hampden-8|599||1|70|https://www.bevco.dk/products/hampden-estate-8-ars-jamaican-rom-56507|Hampden Estate 8 års Jamaican Rom [70 cl, vægt 1530 g] – Spirits Online||~hsg5qn3vp
+plymouth-sloe|259||1|70|https://www.bevco.dk/products/plymouth-sloe-gin-11239|Plymouth Sloe Gin [70 cl, vægt 1420 g] – Pernod Ricard Denmark A/S||~ht2nci1r9
+tanqueray-sevilla|205||1|70|https://www.bevco.dk/products/tanqueray-flor-de-sevilla-gin-11835|Tanqueray Flor De Sevilla Gin [70 cl, vægt 1270 g] – Diageo Denmark A/S||~hs7msk6ed
+bacardi-8|269||1|70|https://www.bevco.dk/products/bacardi-reserva-ocho-8-ars-rom-10298|Bacardi Reserva Ocho 8 års Rom [70 cl, vægt 1320 g] – Carlsberg Danmark A/S||~hsg5qtffp

@@ -69,3 +69,9 @@ don-julio-blanco|449||1|70|https://www.foetex.dk/produkter/tequila/200397608/|Do
 lillet-blanc|89||1|75|https://www.foetex.dk/produkter/aperitif/100265465/|Lillet Aperitif – Frankrig - 17% - 75 cl
 fernet-branca|139||1|70|https://www.foetex.dk/produkter/bitter/100292101/|Fernet-Branca Bitter – Italien - 39% - 70 cl
 angostura-aromatic|130||0|20|https://www.foetex.dk/produkter/bitter/100533684/|Angostura Bitter – Trinidad og Tobago - 44,7% - 20 cl
+belvedere|359||1|70|https://www.foetex.dk/produkter/vodka/200225133/|Belvedere Vodka
+bushmills|139||1|70|https://www.foetex.dk/produkter/irish-whisky/200275359/|Bushmills Irish whisky – 70 cl
+tullamore-dew|139||1|70|https://www.foetex.dk/produkter/irish-whisky/100289237/|Tullamore Dew Irish Whisky – Irland - 40% - 70 cl
+caol-ila-12|429||1|70|https://www.foetex.dk/produkter/single-malt-scotch-whisky-12-aar/100472833/|Caol Ila Single Malt Scotch Whisky 12 år – Skotland 43% - 70 cl
+southern-comfort|199||1|70|https://www.foetex.dk/produkter/likoer-m-whisky/100292176/|Southern Comfort Likør m. Whisky – USA - 35% - 70 cl
+malibu|89||1|70|https://www.foetex.dk/produkter/lys-spiritus-m-kokossmag/100289416/|Malibu Lys spiritus m. kokossmag – Barbados - 21% - 70 cl

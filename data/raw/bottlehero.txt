@@ -67,3 +67,19 @@ bordiga-extra-dry|249||1|75|https://bottlehero.dk/products/bordiga-extra-dry-ver
 luxardo-maraschino|279||1|70|https://bottlehero.dk/products/luxardo-maraschino|Luxardo Maraschino [70 cl, vægt 1400 g] – Luxardo||~fb63a4g6w
 peychauds|169||1|14.5|https://bottlehero.dk/products/peychaud-s-aromatic-cocktail-bitters-35-14-5cl|Peychaud´s Aromatic Cocktail Bitters 35% 14,5cl [14.5 cl, navn] – Østerbro Vin & Spiritus||~fb63ec5iw
 chartreuse-green|450||0|70|https://bottlehero.dk/products/chartreuse-verte-07l|Chartreuse Verte 0.7L [70 cl, navn] – Bottle Hero||~kar2p5cw0
+belvedere|498||1|70|https://bottlehero.dk/products/belvedere-vodka-pure|Belvedere Vodka Pure [70 cl, side] – Bottle Hero||~hvl9cqvd9
+tullamore-dew|104.25||1|70|https://bottlehero.dk/products/tullamore-dew-whiskey-blended-irish-whiskey|Tullamore Dew Whiskey, Blended Irish Whiskey [70 cl, side] – Bottle Hero||~kuczpzz40
+tullamore-dew|240||1|70|https://bottlehero.dk/products/tullamore-dew-irish-whisky|Tullamore Dew Irish Whisky [70 cl, side] – Tullamore D.E.W.||~goz6imoul
+nikka-from-the-barrel|364.65||1|50|https://bottlehero.dk/products/nikka-from-the-barrel|Nikka from the Barrel [50 cl, side] – THE NIKKA WHISKY DISTILLING Co., LTD||~gorzexu8d
+macallan-12-double-cask|699||1|70|https://bottlehero.dk/products/macallan-12-yo-double-cask-70-cl-new-look|Macallan 12 YO Double Cask 70 cl (New Look) [70 cl, navn] – Macallan||~ldu9jxy0w
+balvenie-12|725||1|70|https://bottlehero.dk/products/balvenie-dbl-wood-12-yo|The Balvenie Double Wood 12 YO [70 cl, side] – Balvenie||~gubmpdcgd
+caol-ila-12|450||1|70|https://bottlehero.dk/products/caol-ila-islay-single-malt-whisky-12-yo-07l|Caol Ila Islay Single Malt Whisky 12 Y.O. 0.7L [70 cl, navn] – Caol Ila||~kpycw3yio
+grand-marnier|350||1|70|https://bottlehero.dk/products/grand-marnier-cordon-rouge-rod|Grand Marnier Cordon Rouge (Rød) [70 cl, side] – Grand Marnier||~fhorhvz7c
+cherry-heering|229||1|70|https://bottlehero.dk/products/cherry-heering-70cl-24|Cherry Heering 70cl 24% [70 cl, navn] – Heering||~fb62ut4ag
+clement-select-barrel|339.15||1|70|https://bottlehero.dk/products/clement-rhum-vieux-agricole-select-barrel|Clement Rhum Vieux Agricole Select Barrel [70 cl, side] – Clement||~goioc69fx
+velvet-falernum|259||1|70|https://bottlehero.dk/products/velvet-falernum-11-70-cl|Velvet Falernum 11% 70 cl [70 cl, navn] – R.L Seale||~fe1nb5blk
+giffard-cassis|209||1|70|https://bottlehero.dk/products/giffard-cassis-anjou-likor-20-70cl|Giffard Cassis Anjou Likør 20% 70cl [70 cl, navn] – Giffard||~fb63fnwu0
+giffard-cacao-blanc|259||1|70|https://bottlehero.dk/products/giffard-creme-de-cacao-likor-25-70cl|Giffard Creme de Cacao White Likør 25% 70cl [70 cl, navn] – Giffard||~fb639lhiw
+hampden-8|628.15||1|70|https://bottlehero.dk/products/hampden-estate-8-years-46-jdp84|Hampden Estate 8 years 46% [70 cl, side] – Hampden Estate||~goiog1bnx
+flor-de-cana-12|370||1|70|https://bottlehero.dk/products/flor-de-cana-rum-centenario-12-years-old-07l|Flor de Cana Rum Centenario 12 Years Old 0.7L [70 cl, navn] – Bottle Hero||~kar2oviww
+rhum-jm-blanc|279.65||1|70|https://bottlehero.dk/products/rhum-jm-blanc-agricole|Rhum JM Blanc Agricole [70 cl, side] – Rhum JM||~goioc6yq5

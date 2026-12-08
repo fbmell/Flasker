@@ -36,3 +36,6 @@ martini-rosso|93.5|2:87.5|1|75|https://www.nemlig.com/produkt/5601448|Martini Ro
 martini-extra-dry|89.25|2:87.5|1|75|https://www.nemlig.com/produkt/5601447|Martini Extra Dry (15%) (0,75 l / Hedvin) [Mix 2 stk. 175,-]
 noilly-prat|69.95||1|75|https://www.nemlig.com/produkt/101698|Noilly Prat Original Dry (18%) (0,75 l / Hedvin)
 fernet-branca|167.95||1|70|https://www.nemlig.com/produkt/100090|Fernet-Branca (39%) (0,70 l / Bitter)
+tullamore-dew|183.75||1|70|https://www.nemlig.com/produkt/102675|Tullamore D.E.W (40%) (0,70 l / Whiskey)
+malibu|136.5||1|70|https://www.nemlig.com/produkt/5600812|Malibu (18%) (0,70 l / m. kokossmag / Likør)
+southern-comfort|209.25||1|70|https://www.nemlig.com/produkt/5009519|Southern Comfort (35%) (0,70 l / Whisky / Likør)

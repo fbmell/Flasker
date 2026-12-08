@@ -62,6 +62,8 @@ Fravalgte butikker og begrundelser står i `shops.json` under `excluded` og vise
 
 `data/pins/<butik>.json` binder et produkt-id til en bestemt produktside. Scraperen tager så kun prisen fra den side, og `assemble.js` dropper andre linjer for det produkt. Hvis butikken skifter produktnummer, forsvinder varen fra den butik – find den nye side, ret pin'en, og kør igen. Slet en pin for at lade matcheren finde varen selv.
 
+En pin bruges også, når butikkens navn ellers bliver afvist af reglerne – fx Malibu, som BilkaToGo, føtex.dk og Nemlig.com kalder "Lys spiritus m. kokossmag" ("m. <smag>" udelukker ellers smagsvarianter). `data/pins/nemlig.json` bruges kun af `assemble.js` (Nemlig-scraperen matcher på titlen alene).
+
 ## Fragt
 
 Fragtregler står i `shops.json` (beløb, trin efter varebeløb, gratis-grænse, minimumskøb, gebyrer). Ret dem der, hvis butikkerne ændrer vilkår. Vilkårene blev sidst tjekket 30/11–1/12-2026 (de nye butikker dels på fragtsiderne, dels ved at lægge en vare i kurven og se fragtvalgene for postnummer 8000):
@@ -88,3 +90,5 @@ Fragtregler står i `shops.json` (beløb, trin efter varebeløb, gratis-grænse,
 `products.json` – fjern et produkt ved at slette dets objekt. `size_cl` er standardstørrelsen (70 cl for spiritus, 75 cl for vermouth, 100 cl for Carpano Antica, 10–20 cl for bitters); andre størrelser tæller ikke med. `match.must`/`match.not` er regulære udtryk mod det normaliserede navn (små bogstaver, æ→ae, ø→o, å→a, accenter, procenter og volumen fjernet). `aliases` bruges af søgefeltet på siden.
 
 `groups` i `products.json` er de typer, man kan vælge på siden i stedet for en bestemt flaske (fx "Gin"). Hver type har en liste af produkt-id'er, som alle skal have samme størrelse. Siden vælger den flaske i typen, der giver den laveste samlede pris inkl. fragt. Tilføjes et nyt produkt, så husk at sætte det i de relevante typer.
+
+**Nye flasker:** Tilføj reglerne i `products.json`, byg og push bundterne, og kør alle butikker med `window.FLASKER_ONLY = [de nye id'er]`. Sæt gerne midlertidigt `alt_sizes_cl` bredt (fx 50/75/100) i første kørsel for at se, hvilken flaskestørrelse butikkerne sælger, og vælg den mest udbredte som `size_cl`. Gennemgå linjerne for fejlmatch (vine med samme navn, specialudgaver, smagsvarianter), stram reglerne, og flet kun de nye produkters linjer ind i `data/raw/<butik>.txt`. **En ny flaske kommer med, hvis den findes i mindst 2 butikker** i standardstørrelsen; findes den kun i én eller ingen, fjernes den igen. Udvidelsen 8/12-2026 (62 forslag → 51 med) droppede fx Powers Gold Label, Select Aperitivo, Mr Black (70 cl kun i én butik), Leblon, Ypióca, Macchu Pisco, Crème de Violette, Bombay Bramble og to bitters.

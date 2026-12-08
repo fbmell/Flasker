@@ -6,3 +6,5 @@ angostura-orange|109||1|10|https://romdeluxe.dk/angostura-orange-bitters-28-abv-
 planteray-xo|449||1|70|https://romdeluxe.dk/plantation-xo-20th-anniversary|Planteray XO 20th. Anniversary [70 cl, side]
 del-maguey-vida|449||1|70|https://romdeluxe.dk/del-maguey-vida|Del Maguey Vida [70 cl, side]
 angostura-aromatic|129||1|20|https://romdeluxe.dk/angostura-aromatic-bitter-44-7-abv|Angostura Aromatic Bitter - 44,7% Abv 20 cl.
+angostura-cocoa|119||1|10|https://romdeluxe.dk/angostura-cocoa-bitter-48-abv-10-cl|Angostura Cocoa Bitter 48% ABV 10 cl
+ardbeg-uigeadail|719.2||1|70|https://romdeluxe.dk/ardbeg-uigeadail-single-malt-54-2-abv-70-cl|Ardbeg Uigeadail single malt 54,2% ABV 70 cl.

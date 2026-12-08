@@ -13,3 +13,7 @@ bordiga-bianco|250||1|75|https://www.forcemajeureaarhus.dk/vare/bordiga-bianco-v
 bordiga-extra-dry|250||1|75|https://www.forcemajeureaarhus.dk/vare/bordiga-extra-dry-vermouth-70cl/|Bordiga Extra Dry Vermouth [75 cl]||3707
 luxardo-maraschino|269||1|70|https://www.forcemajeureaarhus.dk/vare/luxardo-maraschino-70cl/|Luxardo Maraschino 70cl [70 cl]||3636
 angostura-aromatic|199||1|20|https://www.forcemajeureaarhus.dk/vare/angostura-bitter-200ml/|Angostura Bitter 200ml [20 cl]||3263
+nikka-from-the-barrel|399||1|50|https://www.forcemajeureaarhus.dk/vare/nikka-from-the-barrel-50cl/|Nikka From The Barrel 50cl [50 cl]||3252
+suze|185||1|70|https://www.forcemajeureaarhus.dk/vare/suze-70cl/|Suze 70cl [70 cl]||3350
+planteray-pineapple|320||1|70|https://www.forcemajeureaarhus.dk/vare/plantation-pineapple-stiggins-fancy-70cl/|Plantation Pineapple Stiggins Fancy 70cl [70 cl]||3234
+hampden-8|669||1|70|https://www.forcemajeureaarhus.dk/vare/hampden-estate-8-aars/|Hampden Estate 8 års 70cl [70 cl]||3610

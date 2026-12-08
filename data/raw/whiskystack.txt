@@ -2,3 +2,5 @@ highland-park-12|429||1|70|https://whiskystack.com/products/highland-park-12-yea
 laphroaig-10|399||1||https://whiskystack.com/products/laphroaig-10-year-old|Laphroaig 10 Years Old Islay Single Malt Whisky [størrelse ukendt] – Laphroaig||~gna657xay
 stauning-rye|489||1|70|https://whiskystack.com/products/stauning-rye|Stauning Rye [70 cl, side] – Stauning Whisky||~gmw42q8uy
 famous-grouse|129||0||https://whiskystack.com/products/the-famous-grouse|The Famous Grouse [størrelse ukendt] – The Famous Grouse||~gt02pm4ii
+macallan-12-double-cask|589||0||https://whiskystack.com/products/the-macallan-double-cask-12-ar-2025-single-malt|Macallan Double Cask 12 År 2025 Single Malt [størrelse ukendt] – The Macallan||~iopuuslei
+laphroaig-qc|479||1||https://whiskystack.com/products/laphroaig-quarter-cask|Laphroaig Quarter Cask Whisky [størrelse ukendt] – Laphroaig||~gtpuzqmvu

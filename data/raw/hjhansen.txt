@@ -70,3 +70,18 @@ benedictine|279.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/benedictine
 fernet-branca|209.95||1|70|https://www.hjhansen-vin.dk/spiritus/bitter/fernet-branca-39-70-cl|Fernet Branca 39%, 70 cl
 chambord|229.95||1|50|https://www.hjhansen-vin.dk/spiritus/likoer/chambord-liqueur-165-50-cl|Chambord Liqueur 16,5%, 50 cl
 angostura-orange|159.95||1|10|https://www.hjhansen-vin.dk/spiritus/bitter/angostura-orange-bitter-28-10-cl|Angostura Orange Bitter 28%, 10 cl
+belvedere|439.95||0|70|https://www.hjhansen-vin.dk/spiritus/vodka/belvedere-pure-vodka-40-70-cl|Belvedere Pure Vodka 40%, 70 cl
+tullamore-dew|229.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/tullamore-dew-40-70-cl|Tullamore Dew 40%, 70 cl
+redbreast-12|539.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/redbreast-irish-whisky-12-years-40-70-cl|Redbreast Irish Whisky 12 Years 40%, 70 cl
+nikka-from-the-barrel|389.95||1|50|https://www.hjhansen-vin.dk/spiritus/whisky/nikka-from-the-barrel-514-50-cl|Nikka From The Barrel 51,4%, 50 cl
+macallan-12-double-cask|649.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/macallan-12-years-double-cask-40-single-malt-70-cl|Macallan 12 Years Double Cask 40%, Single Malt, 70 cl
+ardbeg-uigeadail|759.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/ardbeg-uigeadail-542-single-malt-70-cl|Ardbeg Uigeadail 54,2%, Single Malt, 70 cl
+grand-marnier|289.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/grand-marnier-roed-40-70-cl|Grand Marnier Rød 40%, 70 cl
+cherry-heering|219.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/heering-cherry-liqueur-24-70-cl|Heering Cherry Liqueur 24%, 70 cl
+frangelico|239.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/frangelico-hazelnut-20-70-cl|Frangelico Hazelnut 20%, 70 cl
+drambuie|299.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/drambuie-40-70-cl|Drambuie 40%, 70 cl
+metaxa-7|219.95||1|70|https://www.hjhansen-vin.dk/spiritus/brandy/metaxa-740-70-cl|Metaxa 7*40%, 70 cl
+amaro-montenegro|189.95||0|70|https://www.hjhansen-vin.dk/spiritus/likoer/amaro-di-montenegro-23-70-cl|Amaro di Montenegro 23%, 70 cl
+pimms|179.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/pimms-no-1-25-70-cl|PIMM´S No. 1 25%, 70 cl
+velvet-falernum|229.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/velvet-falernum-jd-taylors-11-70-cl|Velvet Falernum J.D. Taylor´s 11%, 70 cl
+plymouth-sloe|319.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/plymouth-sloe-gin-26-70-cl|Plymouth Sloe Gin 26%, 70 cl

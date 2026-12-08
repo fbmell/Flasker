@@ -62,3 +62,24 @@ angostura-aromatic|149||1|20|https://rombo.dk/products/angostura-aromatic-bitter
 ardbeg-10|499||0|70|https://rombo.dk/products/ardbeg-ten-whisky-10-70cl|Ardbeg 10 års Single Malt Whisky [70 cl, navn] – Ardbeg||~k1cuji15o
 bulleit-rye|325||0|70|https://rombo.dk/products/bulleit-95-rye-whiskey|Bulleit Straight Rye Whiskey [70 cl, side] – Bulleit||~k1cbe5u1o
 geranium-55|399||0|70|https://rombo.dk/products/geranium-gin-55|Geranium 55% Gin [70 cl, side] – Hammer & Son||~k1cc47g4c
+redbreast-12|499||1|70|https://rombo.dk/products/redbreast-12-irish-whiskey|Redbreast 12 års Irish Whiskey [70 cl, side] – Redbreast||~k1c9rblng
+nikka-from-the-barrel|325||1|50|https://rombo.dk/products/nikka-from-the-barrel-whisky|Nikka From the Barrel Blended Whisky [50 cl, side] – Nikka||~k1c8ac2fw
+suntory-toki|349||1|70|https://rombo.dk/products/toki-suntory-whisky|Suntory Toki Whisky [70 cl, side] – Suntory||~k1cjbus7w
+santa-teresa-1796|475||1|70|https://rombo.dk/products/santa-teresa-1796|Santa Teresa 1796 Rom [70 cl, side] – Santa Teresa||~k1d438f30
+macallan-12-double-cask|549||1|70|https://rombo.dk/products/the-macallan-12-ar-double-cask-single-malt-scotch-whisky|The Macallan 12 års Double Cask Single Malt Whisky [70 cl, side] – The Macallan||~k1cdqzknw
+balvenie-12|499||1|70|https://rombo.dk/products/the-balvenie-doublewood-12-whisky|The Balvenie DoubleWood 12 års Single Malt Whisky [70 cl, side] – Balvenie||~k1ca2kuho
+caol-ila-12|425||1|70|https://rombo.dk/products/caol-ila-12-whisky|Caol Ila 12 års Single Malt Whisky [70 cl, side] – Caol Ila||~k1c9u4qjg
+flor-de-cana-12|349||1|70|https://rombo.dk/products/flor-de-cana-12-rum|Flor de Caña Centenario 12 års Rom [70 cl, side] – Flor de Caña||~k1c9nkr4s
+laphroaig-qc|425||1|70|https://rombo.dk/products/laphroaig-quarter-cask-whisky|Laphroaig Quarter Cask Single Malt Scotch Whisky [70 cl, side] – Laphroaig||~k1c8ythss
+ardbeg-uigeadail|699||1|70|https://rombo.dk/products/ardbeg-uigeadail-whisky|Ardbeg Uigeadail Single Malt Whisky [70 cl, side] – Ardbeg||~k1c93174s
+hampden-8|599||1|70|https://rombo.dk/products/hampden-estate-46-jamaican-rum|Hampden Estate 8 års Rom [70 cl, side] – Hampden||~k1ck4ht24
+pussers-gunpowder|299||1|70|https://rombo.dk/products/pussers-gunpowder-proof-rum-54-black|Pusser's Gunpowder Proof 54,5% Rom [70 cl, side] – Pusser's||~k1cdcapuk
+metaxa-7|199||1|70|https://rombo.dk/products/metaxa-7-stjerner|Metaxa 7 Stars Græsk Brandy [70 cl, side] – Metaxa||~k1cbou0d8
+angostura-cocoa|119||1|10|https://rombo.dk/products/angostura-cocoa-bitters|Angostura Cocoa Bitters [10 cl, side] – Angostura||~k1cpyoqcc
+pimms|149||1|70|https://rombo.dk/products/pimm-s-no-1|Pimm’s No. 1 [70 cl, side] – Pimm’s||~k1cw1uq8s
+velvet-falernum|175||1|70|https://rombo.dk/products/john-d-taylors-velvet-falernum|John D Taylors Velvet Falernum [70 cl, side] – John D Taylors||~k1d6ob8t8
+giffard-cassis|175||1|70|https://rombo.dk/products/giffard-creme-de-cassis|Giffard Crème de Cassis d'Anjou Solbærlikør [70 cl, side] – Giffard||~k1d5e8c4c
+haymans-old-tom|249||1|70|https://rombo.dk/products/hayman-s-old-tom-gin|Hayman's Old Tom Gin [70 cl, side] – Hayman's||~k1daokzmk
+haymans-sloe|225||1|70|https://rombo.dk/products/haymans-sloe-gin|Hayman's Sloe Gin [70 cl, side] – Hayman's||~k1c8x1kyk
+planteray-pineapple|299||1|70|https://rombo.dk/products/plantation-pineapple|Planteray Stiggins Fancy Pineapple Spirit Drink [70 cl, side] – Plantation||~k1ce14318
+barsol-quebranta|275||1|70|https://rombo.dk/products/pisco-barsol-quebranta|Pisco Barsol Quebranta [70 cl, side] – Barsol||~k1cpz93ks

@@ -133,3 +133,36 @@ fernet-branca|199||1|70|https://www.whisky.dk/shop/fernet-branca-italiensk-7335p
 chambord|249||1|50|https://www.whisky.dk/shop/chambord-liquore-royal-4263p.html|Chambord Liquore Royal 50 cl 16,5%
 pernod-absinthe|499||1|70|https://www.whisky.dk/shop/pernod-absinthe-recette-16732p.html|Pernod Absinthe Recette Traditionnelle Fransk Absint 70 cl 68%
 angostura-orange|199||1|10|https://www.whisky.dk/shop/angostura-orange-bitters-2270p.html|Angostura Orange Bitters 10 cl 28%
+belvedere|499||1|70|https://www.whisky.dk/shop/belvedere-ultra-premium-4445p.html|Belvedere Ultra Premium Vodka 70 cl 40%
+titos|299||1|70|https://www.whisky.dk/shop/titos-handmade-premium-6957p.html|Titos Handmade Premium Texas Vodka 70 cl 40%
+bushmills|229||1|70|https://www.whisky.dk/shop/bushmills-the-original-15492p.html|Bushmills The Original Blended Irish Whiskey 70 cl 40%
+tullamore-dew|189||1|70|https://www.whisky.dk/shop/tullamore-dew-triple-8946p.html|Tullamore Dew Triple Distilled Irish Whiskey 70 cl 40%
+tullamore-dew|199||1|70|https://www.whisky.dk/shop/tullamore-dew-triple-20774p.html|Tullamore Dew Triple Blend Triple Distilled Irish Whiskey 70 cl 40%
+redbreast-12|599||1|70|https://www.whisky.dk/shop/redbreast-12-aar-10764p.html|Redbreast 12 år Single Pot Still Irish Whiskey 70 cl 40%
+nikka-from-the-barrel|399||1|50|https://www.whisky.dk/shop/nikka-from-the-7794p.html|Nikka From The Barrel Blended Japanese Whisky 50 cl 51,4%
+macallan-12-double-cask|699||0|70|https://www.whisky.dk/shop/macallan-12-aar-23055p.html|Macallan 12 år Double Cask Highland Single Malt Scotch Whisky 70 cl 40%
+balvenie-12|599||1|70|https://www.whisky.dk/shop/balvenie-12-aar-325p.html|Balvenie 12 år Doublewood Single Speyside Malt Whisky 70 cl 40%
+oban-14|799||1|70|https://www.whisky.dk/shop/oban-14-aar-14046p.html|Oban 14 år Single West Highland Malt Scotch Whisky 70 cl 43%
+caol-ila-12|699||1|70|https://www.whisky.dk/shop/caol-ila-12-471p.html|Caol Ila 12 år Single Islay Malt Whisky 70 cl 43%
+talisker-storm|499||0|70|https://www.whisky.dk/shop/talisker-storm-single-15756p.html|Talisker Storm Single Malt Whisky Skye 70 cl 45,8%
+ardbeg-uigeadail|749||1|70|https://www.whisky.dk/shop/ardbeg-uigeadail-single-794p.html|Ardbeg Uigeadail Single Islay Malt Whisky 70 cl 54,2%
+grand-marnier|349||1|70|https://www.whisky.dk/shop/grand-marnier-roed-9204p.html|Grand Marnier Rød Likør 70 cl Cordon Rouge 40%
+cherry-heering|249||1|70|https://www.whisky.dk/shop/heering-cherry-liqueur-17263p.html|Heering Cherry Liqueur kirsebær Likør 70 cl 24%
+southern-comfort|179||1|70|https://www.whisky.dk/shop/southern-comfort-new-15046p.html|Southern Comfort New Orleans Original Likør 70cl 35%
+southern-comfort|179||1||https://www.whisky.dk/shop/southern-comfort-whiskylikoer-1003p.html|Southern Comfort Whiskylikør 35%
+frangelico|249||1|70|https://www.whisky.dk/shop/frangelico-hazelnut-likoer-23591p.html|Frangelico Hazelnut Likør Hasselnødlikør Italien 70 cl 20%
+drambuie|329||1||https://www.whisky.dk/shop/drambuie-whisky-liqueur-6321p.html|Drambuie Whisky Liqueur Isle of Skye Malt Whisky 40%
+courvoisier-vs|499||1|70|https://www.whisky.dk/shop/courvoisier-vs-fransk-1283p.html|Courvoisier VS Fransk Cognac 70 cl 40%
+metaxa-7|249||1|70|https://www.whisky.dk/shop/metaxa-7-stars-13756p.html|Metaxa 7 Stars Græsk Brandy 70 cl 40%
+averna|249||1|70|https://www.whisky.dk/shop/amaro-averna-original-10115p.html|Amaro Averna Original Italiensk Bitter 70 cl 29%
+giffard-cacao-blanc|249||1|70|https://www.whisky.dk/shop/giffard-creme-de-23231p.html|Giffard Creme de Cacao White Liqeuer 70 cl 25%
+haymans-old-tom|269||1|70|https://www.whisky.dk/shop/haymans-old-tom-6490p.html|Haymans Old Tom Gin England 70 cl 41,4%
+plymouth-sloe|329||0|70|https://www.whisky.dk/shop/plymouth-sloe-gin-6529p.html|Plymouth Sloe Gin 70 cl 26%
+tanqueray-sevilla|289||1|70|https://www.whisky.dk/shop/tanqueray-flor-de-8977p.html|Tanqueray Flor de Sevilla Gin England 70 cl 41,3%
+barsol-quebranta|399||1|70|https://www.whisky.dk/shop/barsol-pisco-quebranta-20939p.html|Barsol Pisco Quebranta 70 cl 41,3%
+planteray-pineapple|349||1||https://www.whisky.dk/shop/planteray-stiggins-fancy-23769p.html|Planteray Stiggins Fancy Pineapple Rom Barbados Jamaica Spirit Drink 40%
+bacardi-8|399||1|70|https://www.whisky.dk/shop/bacardi-8-aar-7329p.html|Bacardi 8 år Rare Gold Reserva Ocho Puerto Rico Rom 70 cl 40%
+flor-de-cana-12|449||1||https://www.whisky.dk/shop/ron-flor-de-7120p.html|Ron Flor de Cana Centenario 12 år Nicaragua Rom 40%
+hampden-8|599||1|70|https://www.whisky.dk/shop/hampden-estate-8-8236p.html|Hampden Estate 8 år Pure Single Jamaica Rom 70 cl 46%
+pussers-gunpowder|379||1|70|https://www.whisky.dk/shop/pussers-gunpowder-proof-5350p.html|Pussers Gunpowder Proof British Navy Rom 70 cl 54,5%
+clement-select-barrel|399||1|70|https://www.whisky.dk/shop/clement-rhum-vieux-11225p.html|Clement Rhum Vieux Agricole Select Barrel Martinique Rom 70 cl 40%

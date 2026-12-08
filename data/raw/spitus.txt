@@ -55,3 +55,17 @@ clase-azul-reposado|2295||1|70|https://spitus.dk/product/clase-azul-reposado/|Cl
 luxardo-maraschino|219||1|70|https://spitus.dk/product/luxardo-maraschino/|Luxardo Maraschino [70 cl]||22558
 angostura-aromatic|139||1|20|https://spitus.dk/product/angostura-bitter-20cl/|Angostura Bitter 20cl [20 cl]||25681
 angostura-orange|109||1|10|https://spitus.dk/product/angostura-bitter-orange-10-cl/|Angostura Bitter Orange, 10 cl [10 cl]||8764
+danzka|189||1|100|https://spitus.dk/product/danzka-1l-vodka/|Danzka 1L Vodka [100 cl]||25738
+belvedere|339||1|70|https://spitus.dk/product/belvedere-organic-vodka/|Belvedere Vodka [70 cl]||21464
+belvedere|349||0|70|https://spitus.dk/product/belvedere/|Belvedere Vodka, old version [70 cl]||6975
+redbreast-12|475||0|70|https://spitus.dk/product/redbreast-12-years-old-single-pot-still-irish-whiskey/|Redbreast 12 Years Old Single Pot Still Irish Whiskey [70 cl]||23026
+suntory-toki|325||1|70|https://spitus.dk/product/suntory-toki/|Suntory Toki [70 cl]||11258
+laphroaig-qc|425||0|70|https://spitus.dk/product/laphroaig-quarter-cask/|Laphroaig Quarter Cask [70 cl]||11013
+talisker-storm|389||1|70|https://spitus.dk/product/talisker-storm/|Talisker Storm [70 cl]||6979
+ardbeg-uigeadail|669||0|70|https://spitus.dk/product/ardbeg-uigeadail-islay-single-malt-whisky-outlet/|Ardbeg Uigeadail Islay Single Malt Whisky – Outlet [70 cl]||29798
+ardbeg-uigeadail|699||1|70|https://spitus.dk/product/ardbeg-uigeadail-islay-single-malt-whisky/|Ardbeg Uigeadail Islay Single Malt Whisky [70 cl]||28388
+grand-marnier|299||1|70|https://spitus.dk/product/grand-marnier-cordon-rouge/|Grand Marnier Cordon Rouge [70 cl]||16256
+plymouth-sloe|279||1|70|https://spitus.dk/product/plymouth-sloe/|Plymouth Sloe Gin [70 cl]||2586
+angostura-cocoa|115||1|10|https://spitus.dk/product/angostura-cocoa-bitter-10-cl/|Angostura Cocoa Bitter, 10 cl [10 cl]||8765
+flor-de-cana-12|329||1|70|https://spitus.dk/product/ron-flor-de-cana-centenario-12-years-old-rum/|Ron Flor de Caña Centenario 12 Years Old Rum [70 cl]||29547
+hampden-8|549||1|70|https://spitus.dk/product/hampden-estate-rum-8-year-old-pure-single-jamaican-rum-46/|Hampden Estate Rum 8-Year-Old Pure Single Jamaican Rum 46% [70 cl]||34008

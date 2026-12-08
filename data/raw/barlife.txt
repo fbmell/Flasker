@@ -135,3 +135,42 @@ fernet-branca|149||1|70|https://www.barlife.dk/fernet-branca-fl-70-14518.html|Fe
 st-germain|319||1|70|https://www.barlife.dk/st-germain-elderflower-liqueur-fl-70-16654.html|St. Germain Elderflower Liqueur FL 70
 chambord|169||0|50|https://www.barlife.dk/chambord-liqueur-fl-50-16558.html|Chambord Liqueur FL 50
 pernod-absinthe|609||1|70|https://www.barlife.dk/pernod-absinthe-fl-70-16298.html|Pernod Absinthe 70 cl
+finlandia|119||0|70|https://www.barlife.dk/finlandia-vodka-fl-70-632618.html|Finlandia Vodka 70 cl
+titos|229||1|70|https://www.barlife.dk/tito-s-handmade-vodka-fl-70-17211.html|Tito's Handmade Vodka FL 70
+bushmills|179||1|70|https://www.barlife.dk/bushmills-original-irish-whiskey-fl-70-17278.html|Bushmills Original Irish Whiskey FL 70
+tullamore-dew|169||1|70|https://www.barlife.dk/tullamore-dew-fl-70-17305.html|Tullamore DEW FL 70 Irsk Whisky
+barsol-quebranta|275||1|70|https://www.barlife.dk/pisco-barsol-quebranta-fl-70-16623.html|Pisco Barsol Quebranta FL 70
+nikka-from-the-barrel|309||1|50|https://www.barlife.dk/nikka-from-the-barrel-fl-50-17275.html|Nikka From The Barrel FL 50
+suntory-toki|329||1|70|https://www.barlife.dk/suntory-toki-whisky-43-fl-70-850714.html|Suntory Toki Whisky 43%  FL 70
+haymans-sloe|259||1|70|https://www.barlife.dk/hayman-s-sloe-gin-fl-70-16109.html|Hayman's Sloe Gin 70 cl
+drambuie|245||1|70|https://www.barlife.dk/drambuie-original-whisky-liqueur-fl-70-14712.html|Drambuie Original Whisky Liqueur FL 70
+glenmorangie-10|405||1|70|https://www.barlife.dk/glenmorangie-single-malt-original-70cl-1406273.html|Glenmorangie Single Malt Original 70cl
+macallan-12-double-cask|569||1|70|https://www.barlife.dk/macallan-double-cask-12-yo-speyside-single-malt-fl-70-10968.html|Macallan Double Cask 12 YO Speyside Single Malt FL 70
+balvenie-12|509||1|70|https://www.barlife.dk/balvenie-doublewood-12-yo-speyside-single-malt-fl-70-10860.html|Balvenie Doublewood 12 YO Speyside Single Malt FL 70
+oban-14|619||1|70|https://www.barlife.dk/oban-14-yo-highland-single-malt-fl-70-10854.html|Oban 14 YO Highland Single Malt FL 70
+caol-ila-12|615||0|70|https://www.barlife.dk/caol-ila-12-yo-islay-single-malt-fl-70-15192.html|Caol Ila 12 YO Islay Single Malt FL 70
+laphroaig-qc|445||1|70|https://www.barlife.dk/laphroaig-quarter-cask-islay-single-malt-fl-70-15959.html|Laphroaig "Quarter Cask" Islay Single Malt FL 70
+talisker-storm|555||1|70|https://www.barlife.dk/talisker-storm-single-malt-scotch-fl-70-15211.html|Talisker Storm Single Malt Scotch FL 70
+ardbeg-uigeadail|769||1|70|https://www.barlife.dk/ardbeg-uigeadail-single-malt-70cl-1406267.html|Ardbeg Uigeadail Single Malt 70cl
+malibu|125||1|70|https://www.barlife.dk/malibu-coconut-rum-fl70-11273.html|Malibu Coconut Rum 70 cl
+grand-marnier|249||1|70|https://www.barlife.dk/grand-marnier-cordon-rouge-rod-fl-70-16586.html|Grand Marnier Cordon Rouge (Rød) FL 70
+cherry-heering|149||0|70|https://www.barlife.dk/heering-cherry-liqueur-fl-70-16589.html|Heering Cherry Liqueur 70 cl
+southern-comfort|159||1|70|https://www.barlife.dk/southern-comfort-original-fl-70-15136.html|Southern Comfort Original FL 70
+frangelico|169||0|70|https://www.barlife.dk/frangelico-fl-70-16577.html|Frangelico Hasselnøddelikør 20% 70 cl
+tia-maria|169||1|70|https://www.barlife.dk/tia-maria-fl-70-16660.html|Tia Maria FL 70
+hennessy-vsop|399||1|70|https://www.barlife.dk/hennessy-cognac-vsop-70cl-1406288.html|Hennessy Cognac VSOP 70cl
+courvoisier-vs|499||1|70|https://www.barlife.dk/courvoisier-vs-cognac-fl-70-16455.html|Courvoisier VS Cognac 70 cl
+metaxa-7|175||1|70|https://www.barlife.dk/metaxa-7-star-fl-70-9346.html|Metaxa 7 Star 70 cl
+averna|155||1|70|https://www.barlife.dk/amaro-averna-bitter-fl-70-16306.html|Amaro Averna Bitter 70 cl
+amaro-montenegro|179||1|70|https://www.barlife.dk/amaro-montenegro-bitter-fl-70-16307.html|Amaro Montenegro Bitter 70 cl
+cynar|125||1|70|https://www.barlife.dk/cynar-bitter-fl-70-16323.html|Cynar Bitter FL 70
+suze|169||1|70|https://www.barlife.dk/suze-de-gentiane-liqueur-fl-70-16658.html|Suze de Gentiane Liqueur FL 70
+galliano|169||1|70|https://www.barlife.dk/galliano-liquore-fl-70-16582.html|Galliano Liquore FL 70
+pimms|179||1|70|https://www.barlife.dk/pimm-s-no-1-fl-70-16621.html|Pimm's No.1 Likør 70 cl
+velvet-falernum|189||1|70|https://www.barlife.dk/taylors-velvet-falernum-fl-70-16574.html|Taylor's Velvet Falernum Likør 70 cl
+giffard-cassis|209||1|70|https://www.barlife.dk/giffard-likor-creme-de-cassis-d-anjou-fl-70-14938.html|Giffard Liqueur Creme de Cassis d'Anjou FL 70
+haymans-old-tom|239||1|70|https://www.barlife.dk/hayman-s-old-tom-gin-fl-70-16107.html|Hayman's Old Tom Gin FL 70
+plymouth-sloe|329||1|70|https://www.barlife.dk/plymouth-sloe-gin-fl-70-16140.html|Plymouth Sloe Gin FL 70
+tanqueray-sevilla|159||1|70|https://www.barlife.dk/tanqueray-flor-de-sevilla-gin-fl-70-10318.html|Tanqueray Flor de Sevilla Gin FL 70
+angostura-cocoa|119||1|10|https://www.barlife.dk/angostura-kakaobitter-102615.html|Angostura Cocoa Bitters 10 cl
+planteray-pineapple|249||1|70|https://www.barlife.dk/plantation-pineapple-spirit-fl-70-16706.html|Planteray Pineapple Spirit FL 70

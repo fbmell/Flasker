@@ -71,3 +71,30 @@ chartreuse-green|419||0|70|https://www.uhrskov-vine.dk/chartreuse-likor-gron-55|
 fernet-branca|195||1|70|https://www.uhrskov-vine.dk/fernet-branca-70cl-39|Fernet Branca Bitter 39% [70 cl, side]
 chambord|199||0|50|https://www.uhrskov-vine.dk/chambord-liqueur-royale-de-france-16-5pct-50cl|Chambord Hindbær Likør, Royale de France 16,5% 50cl
 angostura-orange|135||1|10|https://www.uhrskov-vine.dk/angostura-aromatic-bitters-orange|Angostura Aromatic Orange Bitters 28% 10cl
+belvedere|349||1|70|https://www.uhrskov-vine.dk/belvedere-vodka-pure|Belvedere Vodka Pure 40% [70 cl, side]
+bushmills|189||1||https://www.uhrskov-vine.dk/bushmills-whisky|Bushmills Original Irish Whiskey Triple Distilled 40%
+tullamore-dew|199||1|70|https://www.uhrskov-vine.dk/tullamore-dew-whisky-40-70|Tullamore DEW Blended Whisky, 40% 70cl
+nikka-from-the-barrel|299||1|50|https://www.uhrskov-vine.dk/nikka-whisky-from-the-barrel-japan-514-50cl|Nikka Whisky From The Barrel, Japan 51,4% 50cl
+nikka-from-the-barrel|339||0|50|https://www.uhrskov-vine.dk/nikka-etui-whisky-from-the-barrel|Nikka Whisky From The Barrel Étui, Japan 51,4% 50cl
+glenmorangie-10|359||1|70|https://www.uhrskov-vine.dk/glenmorangie-10yo-the-original-single-malt-whisky|Glenmorangie 10 år The Original Single Malt Whisky 40% GB [70 cl, side]
+metaxa-7|199||1|70|https://www.uhrskov-vine.dk/metaxa-7-stars-the-original-greek-spirit|Metaxa 7 Stars The Original Greek Spirit 40% [70 cl, side]
+planteray-pineapple|299||1|70|https://www.uhrskov-vine.dk/planteray-pineapple-rum-original-dark|Planteray Pineapple, Original Dark Rum 40% [70 cl, side]
+tanqueray-sevilla|299||0|70|https://www.uhrskov-vine.dk/tanqueray-sevilla-gin|Tanqueray Flor De Sevilla Gin 41,3% [70 cl, side]
+macallan-12-double-cask|549||1|70|https://www.uhrskov-vine.dk/macallan-12-double-cask-2025-40|Macallan 12 år Double Cask 2025 Single Malt Whisky 40% [70 cl, side]
+macallan-12-double-cask|599||0|70|https://www.uhrskov-vine.dk/the-macallan-12-ar-double-cask-single-malt-whisky-40|Macallan 12 år Double Cask Single Malt Whisky 40% [70 cl, side]
+balvenie-12|459||1|70|https://www.uhrskov-vine.dk/balvenie-doublewood-12-ar-40|Balvenie 12 år Doublewood Single Malt Whisky 40% [70 cl, side]
+caol-ila-12|449||0|70|https://www.uhrskov-vine.dk/caol-ila-12-aar-islay-single-malt-scotch-whisky-43|Caol Ila 12 år Islay Single Malt Scotch Whisky 43% [70 cl, side]
+pussers-gunpowder|379||1|70|https://www.uhrskov-vine.dk/pusser-s-rum-gunpowder-proof-54-5|Pusser's Rum Gunpowder Proof 54,5% [70 cl, side]
+ardbeg-uigeadail|699||1|70|https://www.uhrskov-vine.dk/ardbeg-uigeadail-54-2-single-malt-scotch-whisky|Ardbeg Uigeadail Single Malt Scotch Whisky 54,2% [70 cl, side]
+laphroaig-qc|469||1|70|https://www.uhrskov-vine.dk/laproaig-quarter-cask-islay-single-malt-whisky-48|Laphroaig Quarter Casks Islay Single Malt Whisky 48% [70 cl, side]
+southern-comfort|159||1|70|https://www.uhrskov-vine.dk/southern-comfort-likoer-70cl|Southern Comfort, Whisky Likør 35% [70 cl, side]
+frangelico|179||1||https://www.uhrskov-vine.dk/frangelico-likor-20|Frangelico Likør 20%
+drambuie|249||1|70|https://www.uhrskov-vine.dk/drambuie-likor-40|Drambuie Likør 40% [70 cl, side]
+hennessy-vsop|429||0|70|https://www.uhrskov-vine.dk/hennessy-vsop-cognac|Hennessy V.S.O.P Cognac Giftbox [70 cl, side]
+hampden-8|599||0|70|https://www.uhrskov-vine.dk/hampden-estate-8yo|Hampden Estate 8 år Pure Single Jamaican 46% [70 cl, side]
+haymans-sloe|249||0|70|https://www.uhrskov-vine.dk/hayman-s-sloe-gin-26|Hayman's Sloe Gin 26% [70 cl, side]
+chartreuse-jaune|349||0|70|https://www.uhrskov-vine.dk/chartreuse-likor-gul-40|Chartreuse Likør Gul 43% [70 cl, side]
+pimms|185||0|70|https://www.uhrskov-vine.dk/pimm-s-no-1-the-original-25|Pimm's No.1 The Original 25% [70 cl, side]
+haymans-old-tom|249||1|70|https://www.uhrskov-vine.dk/hayman-s-old-tom-gin-40|Hayman's Old Tom Gin 41,4% [70 cl, side]
+angostura-cocoa|139||1|10|https://www.uhrskov-vine.dk/angostura-cocoa-bitters-48-10|Angostura Aromatic Cocoa Bitters 48% 10cl
+rhum-jm-blanc|309||0|70|https://www.uhrskov-vine.dk/rhum-j-m-blanc-agricole-rom-martinique-50|Rhum JM, Blanc Agricole Rom, Martinique 50% [70 cl, side]

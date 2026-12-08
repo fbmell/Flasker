@@ -60,3 +60,9 @@ noilly-prat|89||1|75|https://www.bilkatogo.dk/produkt/noilly-prat-dry/19072/|Dry
 lillet-blanc|89||1|75|https://www.bilkatogo.dk/produkt/lillet-aperitif/44429/|SKARP PRIS BILKA AVISEN Aperitif Lillet75 cl118,67/L. 89,-
 fernet-branca|159.95||1|70|https://www.bilkatogo.dk/produkt/fernet-branca-bitter/19251/|Bitter Fernet-Branca70 cl228,50/L. 159,95
 angostura-aromatic|130||1|20|https://www.bilkatogo.dk/produkt/angostura-bitter/57860/|Bitter Angostura20 cl650,00/L. 130,-
+belvedere|359||1|70|https://www.bilkatogo.dk/produkt/belvedere-vodka/64847/|Vodka Belvedere70 cl512,86/L. 359,-
+bushmills|119||1|70|https://www.bilkatogo.dk/produkt/bushmills-irish-whisky/134228/|SE HER Irish whisky Bushmills70 cl170,00/L. 119,-
+tullamore-dew|174.95||1|70|https://www.bilkatogo.dk/produkt/tullamore-dew-irish-whisky/19264/|Irish Whisky Tullamore Dew70 cl249,93/L. 174,95
+caol-ila-12|339||1|70|https://www.bilkatogo.dk/produkt/caol-ila-single-malt-scotch-whisky-12-aar/69421/|SKARP PRIS Single Malt Scotch Whisky 12 år Caol Ila70 cl484,29/L. 339,-
+southern-comfort|199||1|70|https://www.bilkatogo.dk/produkt/southern-comfort-likoer-m-whisky/33652/|Likør m. Whisky Southern Comfort70 cl284,29/L. 199,-
+malibu|89||1|70|https://www.bilkatogo.dk/produkt/malibu-lys-spiritus-m-kokossmag/19283/|SKARP PRIS BILKA AVISEN Lys spiritus m. kokossmag Malibu70 cl127,14/L. 89,-

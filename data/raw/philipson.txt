@@ -65,3 +65,14 @@ fernet-branca|179.95|2:149.95|1|70|https://philipsonwine.com/produkter/fernet-br
 pernod-absinthe|399.95||1|70|https://philipsonwine.com/produkter/pernod-absinthe|Pernod Absinthe  (Pr. fl. v/ 1 (70 cl.), lager 31)||90011328
 angostura-aromatic|139.95||1|20|https://philipsonwine.com/produkter/angostura-aromatic-bitter|Angostura Aromatic Bitter (Pr. fl. v/ 1 (20 cl.), lager 51)||90011368
 peychauds|139.95||1|15|https://philipsonwine.com/produkter/peychauds-aromatic-cocktail-bitters|Peychaud's Aromatic Cocktail Bitters (Pr. fl. v/ 1 (15 cl.), lager 23)||94600008
+belvedere|369.95|2:349.95|1|70|https://philipsonwine.com/produkter/belvedere-vodka-pure|Belvedere Vodka Pure (Pr. fl. v/ 2 (70 cl.), lager 53)||93210407
+tullamore-dew|189.95||1|70|https://philipsonwine.com/produkter/tullamore-dew-whiskey|Tullamore Dew Whiskey (Pr. fl. v/ 1 (70 cl.), lager 49)||92000402
+malibu|129.95||1|70|https://philipsonwine.com/produkter/malibu-rom|Malibu Rom (Pr. fl. v/ 1 (70 cl.), lager 44)||91000400
+grand-marnier|319.95|2:299.95|1|70|https://philipsonwine.com/produkter/grand-marnier-roed|Grand Marnier rød (Pr. fl. v/ 2 (70 cl.), lager 26)||92810400
+frangelico|169.95||1|70|https://philipsonwine.com/produkter/frangelico-likoer|Frangelico likør (Pr. fl. v/ 1 (70 cl.), lager 12)||91200000
+amaro-montenegro|179.95||1|70|https://philipsonwine.com/produkter/montenegro-amaro-italiano|Montenegro Amaro Italiano (Pr. fl. v/ 1 (70 cl.), lager 20)||90011367
+angostura-cocoa|149.95||1|10|https://philipsonwine.com/produkter/angostura-cocoa-bitter|Angostura Cocoa Bitter (Pr. fl. v/ 1 (10 cl.), lager 47)||90011378
+galliano|239.95|2:199.95|1|70|https://philipsonwine.com/produkter/galliano-likoer-70-cl|Galliano Likør 70 cl. (Pr. fl. v/ 2 (70 cl.), lager 12)||90750400
+plymouth-sloe|259.95||1|70|https://philipsonwine.com/produkter/plymouth-sloe-gin|Plymouth Sloe Gin (Pr. fl. v/ 1 (70 cl.), lager 21)||93800000
+tanqueray-sevilla|169.95|2:149.95|1|70|https://philipsonwine.com/produkter/tanqueray-sevilla|Tanqueray Sevilla (Pr. fl. v/ 2 (70 cl.), lager 12)||90260402
+barsol-quebranta|269.95||1|70|https://philipsonwine.com/produkter/pisco-barsol-quebranta|Pisco Barsol Quebranta (Pr. fl. v/ 1 (70 cl.), lager 36)||91300000
