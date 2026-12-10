@@ -25,6 +25,8 @@ Kun hjemmelevering (ingen afhentning/click & collect) – undtagen Force Majeure
 | `scrape/` | Scrapere til den indbyggede browser i Claude-appen, matcher og `assemble.js` |
 | `data/raw/` | Rå scraper-output pr. butik; `data/pins/` låste produktsider |
 | `SCRAPING.md` | Fremgangsmåde for prisopdatering |
+| `ARBEJDSGANG.md` | Hvordan arbejdet foregår i praksis: browserværktøjer, faner, kontroller, nye produkter, faldgruber |
+| `scrape/tools/` | Hjælpescripts: `extract.py` (data ud af værktøjssvar), `compare.py`, `check_new.js`, `inline.js`, `test_rules.js` + `rule_examples.tsv`, `test_page.js` |
 
 Under kurven er en **sortliste**: mærker, flasker og butikker på den bruges aldrig i beregningen – heller ikke når siden vælger den billigste af en type (der er også et “aldrig …”-link ved flasker, som siden har valgt for en type). Sortlisten gemmes i browseren (localStorage).
 

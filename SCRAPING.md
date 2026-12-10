@@ -1,5 +1,7 @@
 # Prisopdatering – sådan gør du
 
+Se også `ARBEJDSGANG.md`: hvordan arbejdet foregår i praksis (browserværktøjer, faner, kontroller, nye produkter og kendte faldgruber).
+
 Priserne hentes i **den indbyggede browser i Claude-appen** på en computer (ikke med curl fra en sandkasse, hvor netværket er blokeret). Hver butik har en lille scraper i `scrape/`, som køres med `javascript_tool` på butikkens egen hjemmeside og bruger butikkens egne søgesider/feeds. **Udtræk aldrig API-nøgler fra siderne.**
 
 Siden (`index.html`) læser kun `products.json`, `shops.json` og `prices.json`. En prisopdatering er derfor bare en ny `prices.json`.
@@ -22,7 +24,7 @@ Siden (`index.html`) læser kun `products.json`, `shops.json` og `prices.json`. 
    for (let i = 0; i < 40 && window.__flRes == null; i++) await new Promise(r => setTimeout(r, 1000)); window.__flRes == null ? 'pending' : window.__flRes
    ```
    Hver linje er `produkt-id|enhedspris|mængdepris (antal:stykpris;…)|på lager (1/0)|størrelse cl|url|navn hos butikken`. En valgfri 8. kolonne med en dato (`…|navn|2026-11-30`) bruges, hvis en linje overføres fra en tidligere kørsel – så står den rigtige hentedato i `prices.json`. En valgfri 9. kolonne er butikkens kurv-id (Shopify-variant-id, WooCommerce-produkt-id eller Philipsons produkt-id) – den udfylder scraperne selv og bliver til `cart_id` i `prices.json`. Lange tal (Shopify-varianter) skrives som `~` + base36, fordi værktøjssvar ellers kan sløre dem som kortnumre; `assemble.js` oversætter dem tilbage. Navne må ikke indeholde `|` – `flaskerCompact` erstatter det med ` · `. Hvordan kurv-id'et bruges, står under `cart` i `shops.json`: `{"type":"shopify"}` giver ét link `/cart/<variant>:<antal>,…` direkte til kassen; `{"type":"link","add":"/kurv/?add-to-cart={id}&quantity={qty}"}` giver et “læg i kurv”-link pr. vare.
-4. Gem resultatet som `data/raw/<butik>.txt`. Tip: returnér `'FLASKERDATA_<BUTIK>\n' + window.__flRes + '\nFLASKERDATA_END\n' + 'x'.repeat(330000)` – så bliver værktøjssvaret for stort og gemmes som fil i sandkassen, og blokken kan klippes ud derfra uden at skrive data af.
+4. Gem resultatet som `data/raw/<butik>.txt`. Tip: returnér `'FLASKERDATA_<BUTIK>\n' + window.__flRes + '\nFLASKERDATA_END\n' + 'x'.repeat(330000)` – så bliver værktøjssvaret for stort og gemmes som fil i sandkassen, og blokken kan klippes ud derfra uden at skrive data af. `python3 scrape/tools/extract.py <butik>` gør det (og `scrape/tools/compare.py` viser bagefter manglende varer, store prisændringer og lagerskift).
 5. Kig linjerne igennem (forkerte varianter, specialudgaver, forkert størrelse, udsolgt), ret evt. reglerne i `products.json`, og byg `prices.json`:
    ```
    node scrape/assemble.js YYYY-MM-DD
@@ -30,7 +32,7 @@ Siden (`index.html`) læser kun `products.json`, `shops.json` og `prices.json`. 
    Et `must`- eller `not`-mønster i `products.json`, der starter med `raw:`, testes mod butikkens rå navn – fx `raw:\b55\s?%` for at skille Geranium 55 % fra den almindelige, da alkoholprocenter ellers fjernes ved normaliseringen.
    Den vælger pr. butik og produkt den billigste linje på lager, kontrollerer navnet og størrelsen mod reglerne i `products.json` og skriver, hvad den har droppet. Priser under 35 % af produktets medianpris på tværs af butikkerne droppes også (det er næsten altid tilbehør eller miniaturer). Butikker med `currency` ≠ DKK i `shops.json` (ingen lige nu) omregnes med `rate` og indgår ikke i medianen.
    Samtidig opdaterer den `data/history.json` (pris for én flaske på lager pr. produkt, butik og dato, de seneste 120 dage – huller fyldes fra tidligere udgaver af `prices.json` i git) og skriver `deals` i `prices.json`: flasker, der er mindst 15 % (og 20 kr.) under butikkens egen normalpris og mindst 5 % under den laveste normalpris i alle butikker. Normalpris = medianen af de seneste 90 dages priser før i dag. De vises i boksen “Virkelig gode tilbud lige nu” nederst på siden. Commit `data/history.json` sammen med `prices.json`.
-6. Test siden i en headless browser (fx `python3 -m http.server` + Playwright): læg nogle varer i kurven, tjek at der ikke er konsolfejl, og at totaler ser rimelige ud.
+6. Test siden i en headless browser (`python3 -m http.server 8765 --bind 127.0.0.1 &` + `node scrape/tools/test_page.js '<kurv>'`): læg nogle varer i kurven, tjek at der ikke er konsolfejl, og at totaler ser rimelige ud. Efter regelændringer: `node scrape/tools/test_rules.js`.
 7. Commit og push til `main` (inkl. `data/raw/`, `data/history.json` og `prices.json`). GitHub Pages opdaterer selv.
 
 ## Butikkerne

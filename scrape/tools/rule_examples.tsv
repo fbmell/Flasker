@@ -1,0 +1,113 @@
+# Navn hos butikken<TAB>forventet produkt-id (- = må ikke matche). Bruges af scrape/tools/test_rules.js.
+Danzka Vodka 40% 70 cl	-
+Danzka Citrus 70cl	-
+Finlandia Vodka 40% 0,7 l	finlandia
+Finlandia Lime 70cl	-
+Belvedere Pure Vodka 70 cl	belvedere
+Tito's Handmade Vodka 70cl	titos
+Bushmills Original Irish Whiskey 70 cl	bushmills
+Bushmills Black Bush 70cl	-
+Bushmills 10 Years Single Malt	-
+Tullamore D.E.W. Irish Whiskey 70 cl	tullamore-dew
+Tullamore Dew 12 Years Special Reserve	-
+Redbreast 12 Years Old 70cl	redbreast-12
+Redbreast 12 Cask Strength	-
+Powers Gold Label Irish Whiskey 70cl	-
+Powers John's Lane 12	-
+Nikka From The Barrel 51,4% 50 cl	nikka-from-the-barrel
+Suntory Toki Japanese Whisky 70cl	suntory-toki
+Glenmorangie The Original 10 Years 70cl	glenmorangie-10
+Glenmorangie Lasanta 12	-
+The Macallan 12 Years Double Cask 70 cl	macallan-12-double-cask
+Balvenie 12 Year Old DoubleWood 70cl	balvenie-12
+The Balvenie Double Wood 12 år	balvenie-12
+Oban 14 Years Old Highland Single Malt	oban-14
+Caol Ila 12 Years	caol-ila-12
+Laphroaig Quarter Cask 48%	laphroaig-qc
+Laphroaig 10 Years	laphroaig-10
+Talisker Storm	talisker-storm
+Talisker 10 år	talisker-10
+Ardbeg Uigeadail 54,2%	ardbeg-uigeadail
+Ardbeg 10 Years	ardbeg-10
+Malibu Original 21% 70cl	malibu
+Malibu Passion Fruit	-
+Grand Marnier Cordon Rouge 40% 70cl	grand-marnier
+Grand Marnier Cuvée Louis Alexandre	-
+Heering Cherry Liqueur 24% 70 cl	cherry-heering
+Southern Comfort 35% 70cl	southern-comfort
+Southern Comfort Black	-
+Frangelico 20% 70cl	frangelico
+Drambuie 40% 70cl	drambuie
+Tia Maria Cold Brew Coffee Liqueur 20% 70cl	tia-maria
+Hennessy V.S.O.P Privilège Cognac 70cl	hennessy-vsop
+Hennessy VS Cognac	hennessy-vs
+Courvoisier VS Cognac 70 cl	courvoisier-vs
+Courvoisier VSOP	-
+Metaxa 7* 40% 70cl	metaxa-7
+Metaxa 7 Stars	metaxa-7
+Metaxa 12 Stars	-
+Amaro Montenegro 23% 70cl	amaro-montenegro
+Averna Amaro Siciliano 70cl	averna
+Cynar 16,5% 70 cl	cynar
+Cynar 70 Proof 70cl	-
+Select Aperitivo 17,5% 70cl	-
+Suze Saveur d'Autrefois 20% 70cl	suze
+Luxardo Bitter Bianco 30% 70cl	-
+Galliano L'Autentico 42,3% 50cl	-
+Galliano Ristretto	-
+Chartreuse Jaune 43% 70cl	chartreuse-jaune
+Chartreuse Verte 55%	chartreuse-green
+Pimm's No. 1 Cup 25% 70cl	pimms
+John D. Taylor's Velvet Falernum 11% 70cl	velvet-falernum
+Fee Brothers Falernum Syrup	-
+Mr Black Cold Brew Coffee Liqueur 70cl	-
+Giffard Crème de Cassis d'Anjou 16% 70cl	giffard-cassis
+Giffard Sirop Cassis	-
+Rothman & Winter Crème de Violette 16% 70cl	-
+Giffard Crème de Cacao Blanc 25% 70cl	giffard-cacao-blanc
+Giffard Crème de Cacao Brun	-
+Hayman's Old Tom Gin 41,4% 70cl	haymans-old-tom
+Hayman's Sloe Gin 26%	haymans-sloe
+Plymouth Sloe Gin 26% 70cl	plymouth-sloe
+Plymouth Gin 41,2%	plymouth
+Tanqueray Flor de Sevilla Gin 41,3% 70cl	tanqueray-sevilla
+Tanqueray London Dry Gin	tanqueray
+Bombay Bramble 37,5% 70cl	-
+Bombay Sapphire Gin	bombay-sapphire
+Leblon Cachaça 40% 70cl	-
+Ypióca Prata Cachaça 39% 100cl	-
+Ypióca Ouro	-
+Macchu Pisco 40% 70cl	-
+BarSol Primero Quebranta Pisco 41,3% 70cl	barsol-quebranta
+Regans' Orange Bitters No. 6 45% 148 ml	-
+Angostura Cocoa Bitters 48% 10 cl	angostura-cocoa
+Angostura Aromatic Bitters 20cl	angostura-aromatic
+The Bitter Truth Old Time Aromatic Bitters 39% 20cl	-
+The Bitter Truth Orange Bitters	-
+Plantation Stiggins' Fancy Pineapple Rum 40% 70cl	planteray-pineapple
+Planteray Original Dark	planteray-original-dark
+Bacardi Reserva Ocho 8 Años 40% 70cl	bacardi-8
+Bacardi Carta Blanca	bacardi
+Tequila Ocho Añejo 70cl	ocho-anejo
+Flor de Caña Centenario 12 Years 70cl	flor-de-cana-12
+Santa Teresa 1796 Solera 40% 70cl	santa-teresa-1796
+Hampden Estate 8 Years 46% 70cl	hampden-8
+Pusser's Gunpowder Proof Rum 54,5% 70cl	pussers-gunpowder
+Rhum J.M Agricole Blanc 50% 70cl	rhum-jm-blanc
+Rhum JM Blanc 50%	rhum-jm-blanc
+Rhum J.M VSOP	-
+Clément Select Barrel 40% 70cl	clement-select-barrel
+Barbie Malibudukke 32 cm	-
+2022 Châteauneuf-du-Pape Blanc Clos du Bélvèdere Chateau de Vaudieu	-
+Bushmills 30 Years + GB 0.7 liter	-
+Danzka Citron 1L	-
+Danzka 1L Vodka	danzka
+Lys spiritus m. kokossmag Malibu 70 cl	-
+Hayman's Spiced Sloe Gin 26% 70cl	-
+Bitter Truth Golden Falernum 50cl	-
+Adelphi Caol Ila 2016 12 års Single Malt Scotch Whisky 58,5% 70cl	-
+Santa Teresa 1796 Chuao Cacao Cask Finish 0.70 liter	-
+Plantation Pineapple Stiggins Fancy Peated 40% 70 cl	-
+Johnnie Walker Red Label 70 cl	jw-red
+Tanqueray No. Ten Gin 70cl	tanqueray-ten
+Laphroaig 10 år Single Malt Whisky 70cl 40%	laphroaig-10
