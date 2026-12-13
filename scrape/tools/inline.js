@@ -15,10 +15,22 @@ eval(src[0]);
 let rules = RULES;
 if (idsFile) { const ids = new Set(JSON.parse(fs.readFileSync(idsFile, 'utf8'))); rules = RULES.filter(r => ids.has(r[0])); }
 const s = JSON.stringify(rules); let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-const call1 = 'window.RULES = ' + s + ';\nconst s=JSON.stringify(RULES); let h=0; for (const c of s) h=(h*31+c.charCodeAt(0))>>>0; [RULES.length, s.length, h]';
+// Lange regelsæt deles i dele på højst ~18.000 tegn (Bash-output afkortes ved ca. 30.000 tegn):
+// del 1 sætter window.RULES, de næste tilføjer med push, og den sidste del regner tjeksummen.
+const parts = []; let cur = [];
+for (const r of rules) { if (cur.length && JSON.stringify([...cur, r]).length > 18000) { parts.push(cur); cur = []; } cur.push(r); }
+parts.push(cur);
+const check = 'const s=JSON.stringify(RULES); let h=0; for (const c of s) h=(h*31+c.charCodeAt(0))>>>0; [RULES.length, s.length, h]';
+const calls1 = parts.map((p, i) => (i === 0 ? 'window.RULES = ' + JSON.stringify(p) + ';' : 'RULES.push(...' + JSON.stringify(p) + ');') + '\n' + (i === parts.length - 1 ? check : 'RULES.length'));
+const call1 = calls1.join('\n');
 const rest = src.slice(1).filter(l => !/^\s*\/\//.test(l)).join('\n')
   .replace(/^flaskerStart\(\);\s*$/m, '')
   + (idsFile ? '' : '\ndelete window.FLASKER_ONLY;') + '\n[flaskerRules().length, flaskerStart()]';
+// --print 1 (hele kald 1, hvis der kun er én del), --print 1a / 1b / … (delene), --print 2 (resten)
 const p = process.argv.indexOf('--print');
-if (p > 0) { process.stdout.write(process.argv[p + 1] === '1' ? call1 : rest); }
-else console.error(`tjeksum: [${rules.length}, ${s.length}, ${h}]  (kald 1: ${call1.length} tegn, kald 2: ${rest.length} tegn)`);
+if (p > 0) {
+  const w = process.argv[p + 1];
+  if (w === '2') process.stdout.write(rest);
+  else if (w === '1') process.stdout.write(calls1.length === 1 ? calls1[0] : (console.error('Kald 1 er delt: brug --print 1a, 1b, …'), ''));
+  else process.stdout.write(calls1[w.charCodeAt(1) - 97] || '');
+} else console.error(`tjeksum: [${rules.length}, ${s.length}, ${h}]  (kald 1 i ${calls1.length} del(e): ${calls1.map(c => c.length).join(' + ')} tegn, kald 2: ${rest.length} tegn)`);

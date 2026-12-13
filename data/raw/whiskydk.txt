@@ -1,38 +1,42 @@
-jw-red|229||1|70|https://www.whisky.dk/shop/johnnie-walker-red-1396p.html|Johnnie Walker Red Label Blended Whisky 70 cl 40%
-jw-black|449||1|70|https://www.whisky.dk/shop/johnnie-walker-black-411p.html|Johnnie Walker Black Label 12 år Blended Scotch Whisky 70 cl 40%
-famous-grouse|179||1||https://www.whisky.dk/shop/famous-grouse-blended-817p.html|Famous Grouse Blended Whisky 40%
-ballantines|199||1|70|https://www.whisky.dk/shop/ballantines-finest-blended-10082p.html|Ballantines Finest Blended Scotch Whisky 70 cl 40%
+jw-red|206.1||1|70|https://www.whisky.dk/shop/johnnie-walker-red-1396p.html|Johnnie Walker Red Label Blended Whisky 70 cl 40%
+caol-ila-12|629.1||1|70|https://www.whisky.dk/shop/caol-ila-12-471p.html|Caol Ila 12 år Single Islay Malt Whisky 70 cl 43%
+jw-black|404.1||0|70|https://www.whisky.dk/shop/johnnie-walker-black-411p.html|Johnnie Walker Black Label 12 år Blended Scotch Whisky 70 cl 40%
+famous-grouse|161.1||1||https://www.whisky.dk/shop/famous-grouse-blended-817p.html|Famous Grouse Blended Whisky 40%
+ballantines|179.1||1|70|https://www.whisky.dk/shop/ballantines-finest-blended-10082p.html|Ballantines Finest Blended Scotch Whisky 70 cl 40%
 monkey-shoulder|359.1||1|70|https://www.whisky.dk/shop/monkey-shoulder-blended-666p.html|Monkey Shoulder Blended Malt Scotch Whisky 70 cl 40%
-glenfiddich-12|449||1|70|https://www.whisky.dk/shop/glenfiddich-12-aar-11180p.html|Glenfiddich 12 år Our Original Twelve Single Speyside Malt Scotch Whisky 70 cl 40%
-glenlivet-12|599||1|70|https://www.whisky.dk/shop/glenlivet-12-aar-11102p.html|Glenlivet 12 år Double Oak Single Speyside Malt Scotch Whisky 70 cl 40%
-laphroaig-10|549||1||https://www.whisky.dk/shop/laphroaig-10-aar-21716p.html|Laphroaig 10 år Islay Single Malt Scotch Whisky 40%
-lagavulin-16|895||1||https://www.whisky.dk/shop/lagavulin-16-aar-806p.html|Lagavulin 16 år Single Islay Malt Whisky 43%
-highland-park-12|399||0|70|https://www.whisky.dk/shop/highland-park-12-21742p.html|Highland Park 12 år (2024 Re-design) Single Orkney Malt Whisky 70 cl 40%
-ardbeg-10|499||1|70|https://www.whisky.dk/shop/ardbeg-ten-10-3419p.html|Ardbeg Ten 10 år The Ultimate Single Islay Malt Scotch Whisky 70 cl 46%
-jameson|299||1||https://www.whisky.dk/shop/jameson-triple-distilled-845p.html|Jameson Triple Distilled Blended Irish Whiskey 40%
-knob-creek-9|599||1|70|https://www.whisky.dk/shop/knob-creek-9-17058p.html|Knob Creek 9 år Kentucky Straight Bourbon Whiskey 70 cl 50%
-jim-beam-black|259||1|70|https://www.whisky.dk/shop/jim-beam-black-10169p.html|Jim Beam Black Extra Aged Kentucky Bourbon Whiskey 70 cl 43%
-jim-beam-rye|249||1|70|https://www.whisky.dk/shop/jim-beam-pre-prohibition-5460p.html|Jim Beam Pre-prohibition Rye Whiskey 70 cl 40%
-jim-beam|229||1|70|https://www.whisky.dk/shop/jim-beam-white-840p.html|Jim Beam White Kentucky Straight Bourbon Whiskey 70 cl 40%
-bulleit-rye|399||1|70|https://www.whisky.dk/shop/bulleit-95-rye-2506p.html|Bulleit 95 Rye Small Batch American Whiskey 70 cl 45%
-bulleit|349||1|70|https://www.whisky.dk/shop/bulleit-bourbon-kentucky-821p.html|Bulleit Bourbon Kentucky Straight Bourbon Whiskey 70 cl 45%
-makers-mark|349||1||https://www.whisky.dk/shop/makers-mark-kentucky-823p.html|Makers Mark Kentucky Straight Bourbon Whiskey 45%
-makers-mark|1599||1|70|https://www.whisky.dk/shop/makers-mark-vip-17695p.html|Makers Mark VIP Bespoke Label Kentucky Straight Bourbon Whisky 70 cl 45%
-woodford-double-oaked|489||1|70|https://www.whisky.dk/shop/woodford-double-oaked-8427p.html|Woodford Double Oaked Kentucky Straight Bourbon Whiskey 70 cl 43,2%
-woodford-rye|499||1|70|https://www.whisky.dk/shop/woodford-rye-distillers-5377p.html|Woodford Rye Distillers Select Kentucky Straight Rye Whiskey 70 cl 45,2%
-woodford-reserve|399||1|70|https://www.whisky.dk/shop/woodford-distillers-select-873p.html|Woodford Distillers Select Kentucky Straight Bourbon Whiskey 70 cl 43,2%
-blantons|649||1||https://www.whisky.dk/shop/blantons-single-barrel-8532p.html|Blantons Single Barrel 93 proof Kentucky Straight Bourbon Whiskey 46,5%
+glenfiddich-12|404.1||1|70|https://www.whisky.dk/shop/glenfiddich-12-aar-11180p.html|Glenfiddich 12 år Our Original Twelve Single Speyside Malt Scotch Whisky 70 cl 40%
+glenlivet-12|539.1||1|70|https://www.whisky.dk/shop/glenlivet-12-aar-11102p.html|Glenlivet 12 år Double Oak Single Speyside Malt Scotch Whisky 70 cl 40%
+talisker-storm|449.1||0|70|https://www.whisky.dk/shop/talisker-storm-single-15756p.html|Talisker Storm Single Malt Whisky Skye 70 cl 45,8%
+laphroaig-10|494.1||1||https://www.whisky.dk/shop/laphroaig-10-aar-21716p.html|Laphroaig 10 år Islay Single Malt Scotch Whisky 40%
+lagavulin-16|805.5||1||https://www.whisky.dk/shop/lagavulin-16-aar-806p.html|Lagavulin 16 år Single Islay Malt Whisky 43%
+highland-park-12|314.1||0|70|https://www.whisky.dk/shop/highland-park-12-21742p.html|Highland Park 12 år (2024 Re-design) Single Orkney Malt Whisky 70 cl 40%
+ardbeg-10|449.1||1|70|https://www.whisky.dk/shop/ardbeg-ten-10-3419p.html|Ardbeg Ten 10 år The Ultimate Single Islay Malt Scotch Whisky 70 cl 46%
+jameson|269.1||1||https://www.whisky.dk/shop/jameson-triple-distilled-845p.html|Jameson Triple Distilled Blended Irish Whiskey 40%
+knob-creek-9|539.1||1|70|https://www.whisky.dk/shop/knob-creek-9-17058p.html|Knob Creek 9 år Kentucky Straight Bourbon Whiskey 70 cl 50%
+jim-beam-black|233.1||1|70|https://www.whisky.dk/shop/jim-beam-black-10169p.html|Jim Beam Black Extra Aged Kentucky Bourbon Whiskey 70 cl 43%
+jim-beam-rye|224.1||1|70|https://www.whisky.dk/shop/jim-beam-pre-prohibition-5460p.html|Jim Beam Pre-prohibition Rye Whiskey 70 cl 40%
+jim-beam|206.1||1|70|https://www.whisky.dk/shop/jim-beam-white-840p.html|Jim Beam White Kentucky Straight Bourbon Whiskey 70 cl 40%
+bulleit-rye|359.1||1|70|https://www.whisky.dk/shop/bulleit-95-rye-2506p.html|Bulleit 95 Rye Small Batch American Whiskey 70 cl 45%
+bulleit|314.1||1|70|https://www.whisky.dk/shop/bulleit-bourbon-kentucky-821p.html|Bulleit Bourbon Kentucky Straight Bourbon Whiskey 70 cl 45%
+makers-mark|314.1||1||https://www.whisky.dk/shop/makers-mark-kentucky-823p.html|Makers Mark Kentucky Straight Bourbon Whiskey 45%
+makers-mark|1439.1||1|70|https://www.whisky.dk/shop/makers-mark-vip-17695p.html|Makers Mark VIP Bespoke Label Kentucky Straight Bourbon Whisky 70 cl 45%
+woodford-double-oaked|440.1||1|70|https://www.whisky.dk/shop/woodford-double-oaked-8427p.html|Woodford Double Oaked Kentucky Straight Bourbon Whiskey 70 cl 43,2%
+woodford-rye|449.1||1|70|https://www.whisky.dk/shop/woodford-rye-distillers-5377p.html|Woodford Rye Distillers Select Kentucky Straight Rye Whiskey 70 cl 45,2%
+woodford-reserve|359.1||1|70|https://www.whisky.dk/shop/woodford-distillers-select-873p.html|Woodford Distillers Select Kentucky Straight Bourbon Whiskey 70 cl 43,2%
+blantons|584.1||1||https://www.whisky.dk/shop/blantons-single-barrel-8532p.html|Blantons Single Barrel 93 proof Kentucky Straight Bourbon Whiskey 46,5%
 peychauds|169||0|14.8|https://www.whisky.dk/shop/peychauds-aromatisk-cocktail-4116p.html|Peychauds Aromatisk Cocktail Bitters 14,8 cl 35%
-eagle-rare-10|499||1||https://www.whisky.dk/shop/eagle-rare-10-2423p.html|Eagle Rare 10 år Kentucky Straight Bourbon Whiskey 45%
-rittenhouse-rye|449||1||https://www.whisky.dk/shop/rittenhouse-rye-kentucky-1804p.html|Rittenhouse Rye Kentucky Straight Rye Whiskey 50%
-sazerac-rye|429||1|70|https://www.whisky.dk/shop/sazerac-rye-kentucky-948p.html|Sazerac Rye Kentucky Straight Rye Whiskey 70 cl 45%
-buffalo-trace|299||1||https://www.whisky.dk/shop/buffalo-trace-kentucky-214p.html|Buffalo Trace Kentucky Straight Bourbon Whiskey 40%
+eagle-rare-10|449.1||1||https://www.whisky.dk/shop/eagle-rare-10-2423p.html|Eagle Rare 10 år Kentucky Straight Bourbon Whiskey 45%
+rittenhouse-rye|404.1||1||https://www.whisky.dk/shop/rittenhouse-rye-kentucky-1804p.html|Rittenhouse Rye Kentucky Straight Rye Whiskey 50%
+sazerac-rye|386.1||1|70|https://www.whisky.dk/shop/sazerac-rye-kentucky-948p.html|Sazerac Rye Kentucky Straight Rye Whiskey 70 cl 45%
+buffalo-trace|269.1||1||https://www.whisky.dk/shop/buffalo-trace-kentucky-214p.html|Buffalo Trace Kentucky Straight Bourbon Whiskey 40%
+tanqueray-sevilla|289||1|70|https://www.whisky.dk/shop/tanqueray-flor-de-8977p.html|Tanqueray Flor de Sevilla Gin England 70 cl 41,3%
 tanqueray|239||1|70|https://www.whisky.dk/shop/tanqueray-premium-london-3806p.html|Tanqueray Premium London Dry Gin England 70 cl 43,1%
 bombay-sapphire|269||1|70|https://www.whisky.dk/shop/bombay-sapphire-premium-3795p.html|Bombay Sapphire Premium London Dry Gin England 70 cl 40%
 hendricks|399||1|70|https://www.whisky.dk/shop/hendricks-small-batch-3793p.html|Hendricks Small Batch Scottish Premium Gin 70 cl 41,4%
 beefeater|219||1|70|https://www.whisky.dk/shop/beefeater-gin-premium-5326p.html|Beefeater Gin Premium London Dry Gin 70 cl 40%
 ocho-plata|299||0|50|https://www.whisky.dk/shop/ocho-potrero-grande-23621p.html|OCHO Potrero Grande 100% Agave Single Estate Blanco Tequila 50 cl 40%
 captain-morgan|149||1|70|https://www.whisky.dk/shop/captain-morgan-original-1388p.html|Captain Morgan Original Spiced Spirit Drink Rom 70 cl 35%
+bacardi-8|399||1|70|https://www.whisky.dk/shop/bacardi-8-aar-7329p.html|Bacardi 8 år Rare Gold Reserva Ocho Puerto Rico Rom 70 cl 40%
 bacardi|149||1|70|https://www.whisky.dk/shop/bacardi-carta-blanca-6841p.html|Bacardi Carta Blanca Puerto Rico Rom 70 cl 37,5%
 benedictine|299||1|70|https://www.whisky.dk/shop/dom-benedictine-fransk-21931p.html|DOM Benedictine Fransk Likør 70 cl 40%
 st-germain|329||1|70|https://www.whisky.dk/shop/st-germain-elderflower-7330p.html|St Germain Elderflower Likør 70 cl 20%
@@ -47,10 +51,11 @@ grey-goose|499||0|70|https://www.whisky.dk/shop/grey-goose-french-3093p.html|Gre
 aalborg-jubilaeum|199||1|70|https://www.whisky.dk/shop/aalborg-jubilaeums-dansk-10730p.html|Aalborg Jubilæums Dansk Akvavit 70 cl 40%
 aalborg-taffel|199||1|70|https://www.whisky.dk/shop/aalborg-taffel-dansk-10691p.html|Aalborg Taffel Dansk Akvavit 70 cl 41%
 gammel-dansk|199||1|70|https://www.whisky.dk/shop/gammel-dansk-bitter-23478p.html|Gammel Dansk Bitter Dram 70 cl 38%
-baileys|199||1|70|https://www.whisky.dk/shop/baileys-irish-cream-1887p.html|Baileys Irish Cream Whiskylikør Liqueur 70cl 17%
+baileys|179.1||1|70|https://www.whisky.dk/shop/baileys-irish-cream-1887p.html|Baileys Irish Cream Whiskylikør Liqueur 70cl 17%
 cointreau|249||1|70|https://www.whisky.dk/shop/cointreau-lunique-likoer-19143p.html|Cointreau L'unique Likør 70 cl 40%
 licor-43|239||1|70|https://www.whisky.dk/shop/licor-43-cuarenta-6146p.html|Licor 43 Cuarenta y tres Likør 70 cl 31%
 disaronno|199||1|70|https://www.whisky.dk/shop/disaronno-amaretto-sirup-8127p.html|Disaronno Amaretto Sirup Likør 70 cl 28%
+frangelico|249||1|70|https://www.whisky.dk/shop/frangelico-hazelnut-likoer-23591p.html|Frangelico Hazelnut Likør Hasselnødlikør Italien 70 cl 20%
 campari|229||1|70|https://www.whisky.dk/shop/campari-bitter-italien-7092p.html|Campari Bitter Italien 70 cl 25%
 hennessy-vs|499||1|70|https://www.whisky.dk/shop/hennessy-vs-fransk-7717p.html|Hennessy VS Fransk Cognac 70 cl 40%
 remy-vsop|499||1|70|https://www.whisky.dk/shop/remy-martin-vsop-10601p.html|Remy Martin VSOP Red Label Fransk Cognac 70 cl 40%
@@ -62,18 +67,22 @@ jose-cuervo|249||1|70|https://www.whisky.dk/shop/jose-cuervo-especial-7983p.html
 patron-silver|699||1|70|https://www.whisky.dk/shop/patron-silver-tequila-10055p.html|Patron Silver Tequila Mexico 70 cl 40%
 patron-anejo|849||1|70|https://www.whisky.dk/shop/patron-anejo-tequila-7963p.html|Patron Anejo Tequila Mexico 70 cl 40%
 patron-reposado|749||1|70|https://www.whisky.dk/shop/patron-reposado-tequila-7962p.html|Patron Reposado Tequila Mexico 70 cl 40%
-wild-turkey-81|299||1||https://www.whisky.dk/shop/wild-turkey-bourbon-10757p.html|Wild Turkey Bourbon Whiskey Kentucky Straight Whiskey 40,5%
-wild-turkey-rye|349||1||https://www.whisky.dk/shop/wild-turkey-kentucky-2635p.html|Wild Turkey Kentucky Straight Rye Whisky 40,5%
-wild-turkey-101|339||1||https://www.whisky.dk/shop/wild-turkey-101-1096p.html|Wild Turkey 101 proof Kentucky Straight Bourbon Whiskey 50,5%
-four-roses-small-batch|399||1||https://www.whisky.dk/shop/four-roses-small-263p.html|Four Roses Small Batch Kentucky Straight Bourbon Whiskey 45%
-four-roses|299||1||https://www.whisky.dk/shop/four-roses-kentucky-264p.html|Four Roses Kentucky Straight Bourbon Whiskey 40%
-elijah-craig|399||1||https://www.whisky.dk/shop/elijah-craig-small-7394p.html|Elijah Craig Small Batch 94 Proof Kentucky Straight Bourbon Whiskey 47%
-michters-bourbon|599||1|70|https://www.whisky.dk/shop/michters-us-1-5221p.html|Michters US 1 Small Batch Kentucky Straight Bourbon Whiskey 70 cl 45,7%
-stauning-rye|499||1|70|https://www.whisky.dk/shop/stauning-rye-dansk-23711p.html|Stauning Rye Dansk Rug Whisky 70 cl 48%
+wild-turkey-81|269.1||1||https://www.whisky.dk/shop/wild-turkey-bourbon-10757p.html|Wild Turkey Bourbon Whiskey Kentucky Straight Whiskey 40,5%
+wild-turkey-rye|314.1||1||https://www.whisky.dk/shop/wild-turkey-kentucky-2635p.html|Wild Turkey Kentucky Straight Rye Whisky 40,5%
+wild-turkey-101|305.1||1||https://www.whisky.dk/shop/wild-turkey-101-1096p.html|Wild Turkey 101 proof Kentucky Straight Bourbon Whiskey 50,5%
+four-roses-small-batch|359.1||1||https://www.whisky.dk/shop/four-roses-small-263p.html|Four Roses Small Batch Kentucky Straight Bourbon Whiskey 45%
+four-roses|269.1||1||https://www.whisky.dk/shop/four-roses-kentucky-264p.html|Four Roses Kentucky Straight Bourbon Whiskey 40%
+elijah-craig|359.1||1||https://www.whisky.dk/shop/elijah-craig-small-7394p.html|Elijah Craig Small Batch 94 Proof Kentucky Straight Bourbon Whiskey 47%
+michters-bourbon|539.1||1|70|https://www.whisky.dk/shop/michters-us-1-5221p.html|Michters US 1 Small Batch Kentucky Straight Bourbon Whiskey 70 cl 45,7%
+stauning-rye|449.1||0|70|https://www.whisky.dk/shop/stauning-rye-dansk-23711p.html|Stauning Rye Dansk Rug Whisky 70 cl 48%
 pierre-ferrand-1840|499||1|70|https://www.whisky.dk/shop/pierre-ferrand-1840-12993p.html|Pierre Ferrand 1840 Formula 1er Cru de Fransk Cognac 70 cl 45%
-high-west-double-rye|499||1||https://www.whisky.dk/shop/high-west-whiskey-2409p.html|High West Whiskey Double Rye Small Batch USA 46%
+southern-comfort|161.1||1|70|https://www.whisky.dk/shop/southern-comfort-new-15046p.html|Southern Comfort New Orleans Original Likør 70cl 35%
+southern-comfort|179||1||https://www.whisky.dk/shop/southern-comfort-whiskylikoer-1003p.html|Southern Comfort Whiskylikør 35%
+high-west-double-rye|449.1||1||https://www.whisky.dk/shop/high-west-whiskey-2409p.html|High West Whiskey Double Rye Small Batch USA 46%
+oban-14|719.1||1|70|https://www.whisky.dk/shop/oban-14-aar-14046p.html|Oban 14 år Single West Highland Malt Scotch Whisky 70 cl 43%
 ferrand-dry-curacao|299||1|70|https://www.whisky.dk/shop/pierre-ferrand-dry-7562p.html|Pierre Ferrand Dry Curacao Triple Sec 70 cl 40%
 boulard-pays-dauge|299||1|70|https://www.whisky.dk/shop/boulard-grand-solage-7395p.html|Boulard Grand Solage Fransk Calvados 70 cl 40%
+plymouth-sloe|329||0|70|https://www.whisky.dk/shop/plymouth-sloe-gin-6529p.html|Plymouth Sloe Gin 70 cl 26%
 plymouth|389||1|70|https://www.whisky.dk/shop/plymouth-gin-black-3808p.html|Plymouth Gin Black Friars Distillery 70 cl 41,2%
 roku|349||1|70|https://www.whisky.dk/shop/roku-gin-suntory-10563p.html|Roku Gin Suntory Japan 70 cl 43%
 the-botanist|399||1|70|https://www.whisky.dk/shop/the-botanist-small-3787p.html|The Botanist Small Batch Islay Dry Gin 70 cl 46%
@@ -85,6 +94,7 @@ aviation|389||1|70|https://www.whisky.dk/shop/aviation-gin-american-3786p.html|A
 monkey-47|459||1|50|https://www.whisky.dk/shop/monkey-47-gin-schwarzwald-dry-gin-3775p.html|Monkey 47 Schwarzwald Dry Gin Tyskland 50 cl 47%
 ketel-one|299||1|70|https://www.whisky.dk/shop/ketel-one-vodka-11612p.html|Ketel One Vodka 70 cl 40%
 linie|249||1|70|https://www.whisky.dk/shop/lysholm-linie-matured-10729p.html|Lysholm Linie Matured at Sea in Sherr Casks Norsk Akvavit 70 cl 41,5%
+planteray-pineapple|349||1||https://www.whisky.dk/shop/planteray-stiggins-fancy-23769p.html|Planteray Stiggins Fancy Pineapple Rom Barbados Jamaica Spirit Drink 40%
 planteray-3-stars|229||1||https://www.whisky.dk/shop/planteray-3-stars-5193p.html|Planteray 3 Stars Original Jamaica Barbados Trinidad Rom 41,2%
 planteray-original-dark|229||1||https://www.whisky.dk/shop/planteray-original-dark-22413p.html|Planteray Original Dark Rom 40%
 planteray-oftd|369||1||https://www.whisky.dk/shop/planteray-oftd-overproof-6315p.html|Planteray OFTD Overproof Dark Rom 69%
@@ -121,7 +131,7 @@ dolin-blanc|159||1|75|https://www.whisky.dk/shop/dolin-french-blanc-7107p.html|D
 dolin-rouge|159||0||https://www.whisky.dk/shop/dolin-vermouth-rouge-7106p.html|Dolin Vermouth Rouge Rød Vermouth Frankrig 16%
 noilly-prat|199||1||https://www.whisky.dk/shop/noilly-prat-vermouth-7360p.html|Noilly Prat Vermouth Dry Frankrig 18%
 cocchi-americano|299||1|75|https://www.whisky.dk/shop/cocchi-americano-bianco-19083p.html|Cocchi Americano Bianco Vermouth 75 cl 16,5%
-lillet-blanc|249||1||https://www.whisky.dk/shop/lillet-blanc-vermouth-7860p.html|Lillet Blanc Vermouth Frankrig Lillet Freres 17%
+lillet-blanc|249||0||https://www.whisky.dk/shop/lillet-blanc-vermouth-7860p.html|Lillet Blanc Vermouth Frankrig Lillet Freres 17%
 martini-rosato|99||0||https://www.whisky.dk/shop/martini-rosato-vermouth-7294p.html|Martini Rosato Vermouth Italien 15%
 belsazar-red|299||1||https://www.whisky.dk/shop/belsazar-vermouth-red-7104p.html|Belsazar Vermouth Red Tyskland 18%
 belsazar-dry|249||1||https://www.whisky.dk/shop/belsazar-vermouth-dry-7102p.html|Belsazar Vermouth Dry Tyskland 19%
@@ -135,33 +145,24 @@ pernod-absinthe|499||1|70|https://www.whisky.dk/shop/pernod-absinthe-recette-167
 angostura-orange|199||1|10|https://www.whisky.dk/shop/angostura-orange-bitters-2270p.html|Angostura Orange Bitters 10 cl 28%
 belvedere|499||1|70|https://www.whisky.dk/shop/belvedere-ultra-premium-4445p.html|Belvedere Ultra Premium Vodka 70 cl 40%
 titos|299||1|70|https://www.whisky.dk/shop/titos-handmade-premium-6957p.html|Titos Handmade Premium Texas Vodka 70 cl 40%
-bushmills|229||1|70|https://www.whisky.dk/shop/bushmills-the-original-15492p.html|Bushmills The Original Blended Irish Whiskey 70 cl 40%
-tullamore-dew|189||1|70|https://www.whisky.dk/shop/tullamore-dew-triple-8946p.html|Tullamore Dew Triple Distilled Irish Whiskey 70 cl 40%
-tullamore-dew|199||1|70|https://www.whisky.dk/shop/tullamore-dew-triple-20774p.html|Tullamore Dew Triple Blend Triple Distilled Irish Whiskey 70 cl 40%
-redbreast-12|599||1|70|https://www.whisky.dk/shop/redbreast-12-aar-10764p.html|Redbreast 12 år Single Pot Still Irish Whiskey 70 cl 40%
-nikka-from-the-barrel|399||1|50|https://www.whisky.dk/shop/nikka-from-the-7794p.html|Nikka From The Barrel Blended Japanese Whisky 50 cl 51,4%
-macallan-12-double-cask|699||0|70|https://www.whisky.dk/shop/macallan-12-aar-23055p.html|Macallan 12 år Double Cask Highland Single Malt Scotch Whisky 70 cl 40%
-balvenie-12|599||1|70|https://www.whisky.dk/shop/balvenie-12-aar-325p.html|Balvenie 12 år Doublewood Single Speyside Malt Whisky 70 cl 40%
-oban-14|799||1|70|https://www.whisky.dk/shop/oban-14-aar-14046p.html|Oban 14 år Single West Highland Malt Scotch Whisky 70 cl 43%
-caol-ila-12|699||1|70|https://www.whisky.dk/shop/caol-ila-12-471p.html|Caol Ila 12 år Single Islay Malt Whisky 70 cl 43%
-talisker-storm|499||0|70|https://www.whisky.dk/shop/talisker-storm-single-15756p.html|Talisker Storm Single Malt Whisky Skye 70 cl 45,8%
-ardbeg-uigeadail|749||1|70|https://www.whisky.dk/shop/ardbeg-uigeadail-single-794p.html|Ardbeg Uigeadail Single Islay Malt Whisky 70 cl 54,2%
+bushmills|206.1||1|70|https://www.whisky.dk/shop/bushmills-the-original-15492p.html|Bushmills The Original Blended Irish Whiskey 70 cl 40%
+tullamore-dew|170.1||1|70|https://www.whisky.dk/shop/tullamore-dew-triple-8946p.html|Tullamore Dew Triple Distilled Irish Whiskey 70 cl 40%
+tullamore-dew|179.1||1|70|https://www.whisky.dk/shop/tullamore-dew-triple-20774p.html|Tullamore Dew Triple Blend Triple Distilled Irish Whiskey 70 cl 40%
+redbreast-12|539.1||1|70|https://www.whisky.dk/shop/redbreast-12-aar-10764p.html|Redbreast 12 år Single Pot Still Irish Whiskey 70 cl 40%
+nikka-from-the-barrel|359.1||1|50|https://www.whisky.dk/shop/nikka-from-the-7794p.html|Nikka From The Barrel Blended Japanese Whisky 50 cl 51,4%
+macallan-12-double-cask|629.1||0|70|https://www.whisky.dk/shop/macallan-12-aar-23055p.html|Macallan 12 år Double Cask Highland Single Malt Scotch Whisky 70 cl 40%
+balvenie-12|539.1||1|70|https://www.whisky.dk/shop/balvenie-12-aar-325p.html|Balvenie 12 år Doublewood Single Speyside Malt Whisky 70 cl 40%
+ardbeg-uigeadail|674.1||1|70|https://www.whisky.dk/shop/ardbeg-uigeadail-single-794p.html|Ardbeg Uigeadail Single Islay Malt Whisky 70 cl 54,2%
 grand-marnier|349||1|70|https://www.whisky.dk/shop/grand-marnier-roed-9204p.html|Grand Marnier Rød Likør 70 cl Cordon Rouge 40%
 cherry-heering|249||1|70|https://www.whisky.dk/shop/heering-cherry-liqueur-17263p.html|Heering Cherry Liqueur kirsebær Likør 70 cl 24%
-southern-comfort|179||1|70|https://www.whisky.dk/shop/southern-comfort-new-15046p.html|Southern Comfort New Orleans Original Likør 70cl 35%
-southern-comfort|179||1||https://www.whisky.dk/shop/southern-comfort-whiskylikoer-1003p.html|Southern Comfort Whiskylikør 35%
-frangelico|249||1|70|https://www.whisky.dk/shop/frangelico-hazelnut-likoer-23591p.html|Frangelico Hazelnut Likør Hasselnødlikør Italien 70 cl 20%
-drambuie|329||1||https://www.whisky.dk/shop/drambuie-whisky-liqueur-6321p.html|Drambuie Whisky Liqueur Isle of Skye Malt Whisky 40%
+drambuie|296.1||1||https://www.whisky.dk/shop/drambuie-whisky-liqueur-6321p.html|Drambuie Whisky Liqueur Isle of Skye Malt Whisky 40%
 courvoisier-vs|499||1|70|https://www.whisky.dk/shop/courvoisier-vs-fransk-1283p.html|Courvoisier VS Fransk Cognac 70 cl 40%
 metaxa-7|249||1|70|https://www.whisky.dk/shop/metaxa-7-stars-13756p.html|Metaxa 7 Stars Græsk Brandy 70 cl 40%
 averna|249||1|70|https://www.whisky.dk/shop/amaro-averna-original-10115p.html|Amaro Averna Original Italiensk Bitter 70 cl 29%
+pimms|199||1|70|https://www.whisky.dk/shop/pimms-no-1-10993p.html|Pimms No. 1 Likør 70 cl 25%
 giffard-cacao-blanc|249||1|70|https://www.whisky.dk/shop/giffard-creme-de-23231p.html|Giffard Creme de Cacao White Liqeuer 70 cl 25%
 haymans-old-tom|269||1|70|https://www.whisky.dk/shop/haymans-old-tom-6490p.html|Haymans Old Tom Gin England 70 cl 41,4%
-plymouth-sloe|329||0|70|https://www.whisky.dk/shop/plymouth-sloe-gin-6529p.html|Plymouth Sloe Gin 70 cl 26%
-tanqueray-sevilla|289||1|70|https://www.whisky.dk/shop/tanqueray-flor-de-8977p.html|Tanqueray Flor de Sevilla Gin England 70 cl 41,3%
 barsol-quebranta|399||1|70|https://www.whisky.dk/shop/barsol-pisco-quebranta-20939p.html|Barsol Pisco Quebranta 70 cl 41,3%
-planteray-pineapple|349||1||https://www.whisky.dk/shop/planteray-stiggins-fancy-23769p.html|Planteray Stiggins Fancy Pineapple Rom Barbados Jamaica Spirit Drink 40%
-bacardi-8|399||1|70|https://www.whisky.dk/shop/bacardi-8-aar-7329p.html|Bacardi 8 år Rare Gold Reserva Ocho Puerto Rico Rom 70 cl 40%
 flor-de-cana-12|449||1||https://www.whisky.dk/shop/ron-flor-de-7120p.html|Ron Flor de Cana Centenario 12 år Nicaragua Rom 40%
 hampden-8|599||1|70|https://www.whisky.dk/shop/hampden-estate-8-8236p.html|Hampden Estate 8 år Pure Single Jamaica Rom 70 cl 46%
 pussers-gunpowder|379||1|70|https://www.whisky.dk/shop/pussers-gunpowder-proof-5350p.html|Pussers Gunpowder Proof British Navy Rom 70 cl 54,5%

@@ -1,13 +1,17 @@
 talisker-10|349||1|70|https://spitus.dk/product/talisker-10-y-o/|Talisker 10 Y.O. [70 cl]||2635
+talisker-storm|389||1|70|https://spitus.dk/product/talisker-storm/|Talisker Storm [70 cl]||6979
 laphroaig-10|389||1|70|https://spitus.dk/product/laphroaig-10-y-o/|Laphroaig 10 Y.O. [70 cl]||20825
+laphroaig-qc|425||0|70|https://spitus.dk/product/laphroaig-quarter-cask/|Laphroaig Quarter Cask [70 cl]||11013
 lagavulin-16|729||1|70|https://spitus.dk/product/lagavulin-16-y-o/|Lagavulin 16 Y.O. [70 cl]||15054
 highland-park-12|419||1|70|https://spitus.dk/product/highland-park-12-y-o-spicy-well-rounded/|Highland Park 12 Y.O. Spicy & Well-Rounded whisky [70 cl]||21533
+ardbeg-uigeadail|669||0|70|https://spitus.dk/product/ardbeg-uigeadail-islay-single-malt-whisky-outlet/|Ardbeg Uigeadail Islay Single Malt Whisky – Outlet [70 cl]||29798
+ardbeg-uigeadail|699||1|70|https://spitus.dk/product/ardbeg-uigeadail-islay-single-malt-whisky/|Ardbeg Uigeadail Islay Single Malt Whisky [70 cl]||28388
 ardbeg-10|449||1|70|https://spitus.dk/product/ardbeg-ten-years-old-islay-whisky/|Ardbeg TEN Years Old Islay Whisky [70 cl]||23301
 makers-46|425||1|70|https://spitus.dk/product/makers-mark-46/|Makers Mark 46 [70 cl]||13391
 woodford-rye|345||1|70|https://spitus.dk/product/woodford-reserve-rye-whiskey-outlet/|Woodford Reserve Rye Whiskey – Outlet [70 cl]||30125
 woodford-rye|363||1|70|https://spitus.dk/product/woodford-reserve-rye/|Woodford Reserve Rye Whiskey [70 cl]||17756
 woodford-reserve|299||1|70|https://spitus.dk/product/woodford-reserve-distillers-select/|Woodford Reserve Distillers Select [70 cl]||14374
-woodford-double-oaked|449||1|70|https://spitus.dk/product/woodford-reserve-double-oaked/|Woodford Reserve Double Oaked [70 cl]||14375
+woodford-double-oaked|395||1|70|https://spitus.dk/product/woodford-reserve-double-oaked/|Woodford Reserve Double Oaked [70 cl]||14375
 buffalo-trace|249||1|70|https://spitus.dk/product/buffalo-trace/|Buffalo Trace [70 cl]||2625
 gin-mare|299||1|70|https://spitus.dk/product/gin-mare-70-cl/|Gin Mare, 70 cl [70 cl]||7467
 havana-7|249||1|70|https://spitus.dk/product/havana-club-anejo-7-y-o/|Havana Club Anejo 7 Y.O. [70 cl]||2602
@@ -19,11 +23,12 @@ kahlua|159||1|70|https://spitus.dk/product/kahlua-kaffe-likoer/|Kahlúa Kaffe li
 cointreau|195||1|70|https://spitus.dk/product/cointreau/|Cointreau [70 cl]||2649
 jose-cuervo|249||1|70|https://spitus.dk/product/jose-cuervo-especial-gold/|Jose Cuervo Especial Gold Tequila [70 cl]||17749
 patron-silver|449||1|70|https://spitus.dk/product/patron-silver/|Patron Silver [70 cl]||12130
-patron-anejo|595||1|70|https://spitus.dk/product/patron-anejo-tequila/|Patron Anejo Tequila [70 cl]||25755
+patron-anejo|519||1|70|https://spitus.dk/product/patron-anejo-tequila/|Patron Anejo Tequila [70 cl]||25755
 patron-reposado|439||1|70|https://spitus.dk/product/patron-tequila-reposado/|Patrón Tequila Reposado [70 cl]||12132
 knob-creek-rye|419||1|70|https://spitus.dk/product/knob-creek-kentucky-straight-rye-whiskey/|Knob Creek Kentucky Straight Rye Whiskey [70 cl]||20724
 knob-creek-9|469||1|70|https://spitus.dk/product/knob-creek-9-years-old-kentucky-straight-bourbon/|Knob Creek 9 Years Old Kentucky Straight Bourbon [70 cl]||16262
 pierre-ferrand-1840|399||1|70|https://spitus.dk/product/pierre-ferrand-grande-champagne/|Pierre Ferrand 1840 Formula 1er Cru Grande Champagne Cognac [70 cl]||20204
+plymouth-sloe|279||1|70|https://spitus.dk/product/plymouth-sloe/|Plymouth Sloe Gin [70 cl]||2586
 plymouth|259||1|70|https://spitus.dk/product/plymouth/|Plymouth [70 cl]||2585
 roku|279||1|70|https://spitus.dk/product/roku-gin/|Suntory Roku Gin [70 cl]||6572
 the-botanist|339||1|70|https://spitus.dk/product/the-botanist/|The Botanist [70 cl]||2572
@@ -54,18 +59,13 @@ casamigos-blanco|499||1|70|https://spitus.dk/product/casamigos-tequila-blanco-10
 clase-azul-reposado|2295||1|70|https://spitus.dk/product/clase-azul-reposado/|Clase Azul Reposado Tequila [70 cl]||21569
 luxardo-maraschino|219||1|70|https://spitus.dk/product/luxardo-maraschino/|Luxardo Maraschino [70 cl]||22558
 angostura-aromatic|139||1|20|https://spitus.dk/product/angostura-bitter-20cl/|Angostura Bitter 20cl [20 cl]||25681
+angostura-cocoa|115||1|10|https://spitus.dk/product/angostura-cocoa-bitter-10-cl/|Angostura Cocoa Bitter, 10 cl [10 cl]||8765
 angostura-orange|109||1|10|https://spitus.dk/product/angostura-bitter-orange-10-cl/|Angostura Bitter Orange, 10 cl [10 cl]||8764
 danzka|189||1|100|https://spitus.dk/product/danzka-1l-vodka/|Danzka 1L Vodka [100 cl]||25738
 belvedere|339||1|70|https://spitus.dk/product/belvedere-organic-vodka/|Belvedere Vodka [70 cl]||21464
 belvedere|349||0|70|https://spitus.dk/product/belvedere/|Belvedere Vodka, old version [70 cl]||6975
 redbreast-12|475||0|70|https://spitus.dk/product/redbreast-12-years-old-single-pot-still-irish-whiskey/|Redbreast 12 Years Old Single Pot Still Irish Whiskey [70 cl]||23026
 suntory-toki|325||1|70|https://spitus.dk/product/suntory-toki/|Suntory Toki [70 cl]||11258
-laphroaig-qc|425||0|70|https://spitus.dk/product/laphroaig-quarter-cask/|Laphroaig Quarter Cask [70 cl]||11013
-talisker-storm|389||1|70|https://spitus.dk/product/talisker-storm/|Talisker Storm [70 cl]||6979
-ardbeg-uigeadail|669||0|70|https://spitus.dk/product/ardbeg-uigeadail-islay-single-malt-whisky-outlet/|Ardbeg Uigeadail Islay Single Malt Whisky – Outlet [70 cl]||29798
-ardbeg-uigeadail|699||1|70|https://spitus.dk/product/ardbeg-uigeadail-islay-single-malt-whisky/|Ardbeg Uigeadail Islay Single Malt Whisky [70 cl]||28388
 grand-marnier|299||1|70|https://spitus.dk/product/grand-marnier-cordon-rouge/|Grand Marnier Cordon Rouge [70 cl]||16256
-plymouth-sloe|279||1|70|https://spitus.dk/product/plymouth-sloe/|Plymouth Sloe Gin [70 cl]||2586
-angostura-cocoa|115||1|10|https://spitus.dk/product/angostura-cocoa-bitter-10-cl/|Angostura Cocoa Bitter, 10 cl [10 cl]||8765
 flor-de-cana-12|329||1|70|https://spitus.dk/product/ron-flor-de-cana-centenario-12-years-old-rum/|Ron Flor de Caña Centenario 12 Years Old Rum [70 cl]||29547
 hampden-8|549||1|70|https://spitus.dk/product/hampden-estate-rum-8-year-old-pure-single-jamaican-rum-46/|Hampden Estate Rum 8-Year-Old Pure Single Jamaican Rum 46% [70 cl]||34008
