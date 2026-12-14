@@ -162,7 +162,7 @@ herradura-reposado|350||1|70|https://www.topdrinks.dk/herradura-reposado-70cl|He
 corralejo-reposado|269||1|70|https://www.topdrinks.dk/corralejo-tequila-reposado-70cl|Corralejo Tequila Reposado 70cl
 ocho-reposado|250||1|50|https://www.topdrinks.dk/ocho-reposado-0-5-liter|Ocho Reposado 0.5 liter
 del-maguey-vida|285||1|70|https://www.topdrinks.dk/del-maguey-mezcal-vida-70cl|Del Maguey Mezcal Vida 70cl
-fortaleza-blanco|650||1|70|https://www.topdrinks.dk/fortaleza-blanco-70cl|Fortaleza Blanco 70cl
+fortaleza-blanco|650||0|70|https://www.topdrinks.dk/fortaleza-blanco-70cl|Fortaleza Blanco 70cl
 cazadores-blanco|185||1|70|https://www.topdrinks.dk/cazadores-blanco-70cl|Cazadores Blanco 70cl
 casamigos-blanco|335||1|70|https://www.topdrinks.dk/casamigos-blanco-70cl|Casamigos Blanco 70cl
 ocho-anejo|505||0|70|https://www.topdrinks.dk/tequila-ocho-anejo-0-70-liter|Tequila Ocho Anejo 0.70 liter

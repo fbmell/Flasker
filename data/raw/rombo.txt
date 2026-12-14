@@ -16,16 +16,15 @@ knob-creek-9|465||1|70|https://rombo.dk/products/knob-creek-bourbon-whiskey|Knob
 bulleit|275||1|70|https://rombo.dk/products/bulleit-bourbon-whiskey|Bulleit Bourbon Whiskey [70 cl, side] – Bulleit||~k1ccj17x8
 blantons|649||1|70|https://rombo.dk/products/blantons-the-original-single-barrel-bourbon|Blanton's The Original Single Barrel Bourbon Whiskey [70 cl, side] – Buffalo Trace||~k1de9qfdo
 buffalo-trace|249||1|70|https://rombo.dk/products/buffalo-trace-bourbon-whiskey|Buffalo Trace Kentucky Straight Bourbon Whiskey [70 cl, side] – Buffalo Trace||~k1c8agzfg
-woodford-reserve|325||1|70|https://rombo.dk/products/woodford-reserve-bourbon-whiskey|Woodford Reserve Kentucky Straight Bourbon Whiskey [70 cl, side] – Woodford||~k1ccy20kc
 makers-mark|275||1|70|https://rombo.dk/products/makers-mark-bourbon-whisky|Maker's Mark Kentucky Straight Bourbon Whisky [70 cl, side] – Maker's Mark||~k1c8z5fmk
-woodford-double-oaked|399||1|70|https://rombo.dk/products/woodford-reserve-double-oaked-bourbon-whiskey|Woodford Reserve Double Oaked Bourbon Whiskey [70 cl, side] – Woodford||~k1d6gu924
+woodford-reserve|325||1|70|https://rombo.dk/products/woodford-reserve-bourbon-whiskey|Woodford Reserve Kentucky Straight Bourbon Whiskey [70 cl, side] – Woodford||~k1ccy20kc
 elijah-craig|365||1|70|https://rombo.dk/products/elijah-craig-small-batch-kentucky-straight-bourbon-whiskey|Elijah Craig Small Batch Kentucky Straight Bourbon Whiskey [70 cl, side] – Elijah Craig||~k1c9rsggs
+woodford-double-oaked|399||1|70|https://rombo.dk/products/woodford-reserve-double-oaked-bourbon-whiskey|Woodford Reserve Double Oaked Bourbon Whiskey [70 cl, side] – Woodford||~k1d6gu924
 makers-46|399||1|70|https://rombo.dk/products/makers-mark-46-bourbon-whiskey|Maker's Mark No. 46 Kentucky Straight Bourbon Whisky [70 cl, side] – Maker's Mark||~k1cducdi4
 sazerac-rye|499||1|70|https://rombo.dk/products/sazerac-straight-rye-whiskey|Sazerac Straight Rye Whiskey [70 cl, side] – Sazerac||~k1cfx1lr0
 eagle-rare-10|425||1|70|https://rombo.dk/products/eagle-rare-10-bourbon-whiskey|Eagle Rare 10 års Kentucky Straight Bourbon Whiskey [70 cl, side] – Eagle Rare||~k1c8b45ss
 sipsmith|349||1|70|https://rombo.dk/products/sipsmith-london-dry-gin|Sipsmith London Dry Gin [70 cl, side] – Sipsmith||~k1cbloxng
 haymans-old-tom|249||1|70|https://rombo.dk/products/hayman-s-old-tom-gin|Hayman's Old Tom Gin [70 cl, side] – Hayman's||~k1daokzmk
-planteray-original-dark|185||1|70|https://rombo.dk/products/planteray-original-dark-double-aged|Planteray Original Dark Double Aged Rom [70 cl, side] – Plantation||~k1ciux5r0
 diplomatico|299||1|70|https://rombo.dk/products/diplomatico-reserva-exclusiva-rom|Diplomatico Reserva Exclusiva Rom [70 cl, side] – Diplomatico||~k1c94tt98
 pussers-gunpowder|299||1|70|https://rombo.dk/products/pussers-gunpowder-proof-rum-54-black|Pusser's Gunpowder Proof 54,5% Rom [70 cl, side] – Pusser's||~k1cdcapuk
 wray-nephew|275||1|70|https://rombo.dk/products/wray-nephew-overproof-rum|Wray & Nephew White Overproof Rum 63% [70 cl, side] – Wray & Nephew||~k1cdbf42k
@@ -44,11 +43,10 @@ cointreau|225||1|70|https://rombo.dk/products/cointreau-triple-sec-appelsinlikor
 aperol|139||1|70|https://rombo.dk/products/aperol-aperitivo|Aperol Aperitivo [70 cl, side] – Aperol||~k1cc6qr18
 michters-rye|535||1|70|https://rombo.dk/products/michters-single-barrel-rye-whiskey|Michter's US*1 Single Barrel Kentucky Straight Rye Whiskey [70 cl, side] – Michter's||~k1cemlcnw
 macallan-12-double-cask|549||1|70|https://rombo.dk/products/the-macallan-12-ar-double-cask-single-malt-scotch-whisky|The Macallan 12 års Double Cask Single Malt Whisky [70 cl, side] – The Macallan||~k1cdqzknw
-santa-teresa-1796|475||1|70|https://rombo.dk/products/santa-teresa-1796|Santa Teresa 1796 Rom [70 cl, side] – Santa Teresa||~k1d438f30
 michters-bourbon|535||1|70|https://rombo.dk/products/michters-bourbon-small-batch-american-whiskey|Michter's US*1 Small Batch Bourbon Whiskey [70 cl, side] – Michter's||~k1cemxzrw
 knob-creek-rye|449||1|70|https://rombo.dk/products/knob-creek-rye-whiskey|Knob Creek Straight Rye Whiskey [70 cl, side] – Knob Creek||~k1ccz85lo
-stauning-rye|495||1|70|https://rombo.dk/products/stauning-rye-whisky|Stauning R.Y.E. Danish Rye Whisky [70 cl, side] – Stauning||~k1cua7pzw
 rittenhouse-rye|349||1|70|https://rombo.dk/products/rittenhouse-straight-rye-whiskey|Rittenhouse Straight Rye Whiskey [70 cl, side] – Heaven Hill Distilleries||~k1d4rb3h8
+stauning-rye|495||1|70|https://rombo.dk/products/stauning-rye-whisky|Stauning R.Y.E. Danish Rye Whisky [70 cl, side] – Stauning||~k1cua7pzw
 giffard-cassis|175||1|70|https://rombo.dk/products/giffard-creme-de-cassis|Giffard Crème de Cassis d'Anjou Solbærlikør [70 cl, side] – Giffard||~k1d5e8c4c
 roku|299||1|70|https://rombo.dk/products/roku-gin|Roku Gin [70 cl, side] – Suntory||~k1chulf18
 nikka-from-the-barrel|325||1|50|https://rombo.dk/products/nikka-from-the-barrel-whisky|Nikka From the Barrel Blended Whisky [50 cl, side] – Nikka||~k1c8ac2fw
@@ -57,17 +55,19 @@ monkey-47|375||1|50|https://rombo.dk/products/monkey-47-schwarzwald-dry-gin|Monk
 planteray-3-stars|189||1|70|https://rombo.dk/products/planteray-3-stars-rom|Planteray 3 Stars Rom [70 cl, side] – Plantation||~k1cps7k2k
 planteray-xo|399||1|70|https://rombo.dk/products/plantation-xo-20th-anniversary|Planteray XO 20th Anniversary Rom [70 cl, side] – Plantation||~k1c9an3vg
 appleton-signature|225||1|70|https://rombo.dk/products/appleton-signature-blend-rum|Appleton Signature Blend Rom [70 cl, side] – Appleton||~k1cd5q15o
+planteray-original-dark|185||1|70|https://rombo.dk/products/planteray-original-dark-double-aged|Planteray Original Dark Double Aged Rom [70 cl, side] – Plantation||~k1ciux5r0
 planteray-oftd|299||1|70|https://rombo.dk/products/planteray-rum-overproof-oftd|Planteray Overproof OFTD 69% Rom [70 cl, side] – Plantation||~k1c99wf30
 mount-gay-eclipse|185||1|70|https://rombo.dk/products/mount-gay-eclipse-rum-70cl|Mount Gay Eclipse Rom [70 cl, navn] – Mount Gay||~k1c8zacm4
 velvet-falernum|175||1|70|https://rombo.dk/products/john-d-taylors-velvet-falernum|John D Taylors Velvet Falernum [70 cl, side] – John D Taylors||~k1d6ob8t8
+santa-teresa-1796|475||1|70|https://rombo.dk/products/santa-teresa-1796|Santa Teresa 1796 Rom [70 cl, side] – Santa Teresa||~k1d438f30
 ocho-plata|299||1|50|https://rombo.dk/products/tequila-ocho-blanco-plata|OCHO Tequila Blanco Plata [50 cl, side] – OCHO||~kyd9ekjfg
 corralejo-reposado|299||1|70|https://rombo.dk/products/tequila-corralejo-reposado-bla|Tequila Corralejo Reposado [70 cl, side] – Corralejo||~k1c98t36k
 ocho-reposado|299||1|50|https://rombo.dk/products/ocho-tequila-reposado|OCHO Tequila Reposado [50 cl, side] – OCHO||~kydhda0d8
 fortaleza-blanco|699||1|70|https://rombo.dk/products/fortaleza-tequila-blanco|Fortaleza Tequila Blanco [70 cl, side] – Fortaleza||~k1d9k99p8
-dolin-blanc|115||1|75|https://rombo.dk/products/dolin-vermouth-blanc|Dolin Vermouth Blanc [75 cl, side] – Dolin||~k1czx7hi4
 angostura-orange|119||1|10|https://rombo.dk/products/angostura-orange-bitters|Angostura Orange Bitters [10 cl, side] – Angostura||~k1ccrbplo
 angostura-cocoa|119||1|10|https://rombo.dk/products/angostura-cocoa-bitters|Angostura Cocoa Bitters [10 cl, side] – Angostura||~k1cpyoqcc
 dolin-dry|115||1|75|https://rombo.dk/products/dolin-vermouth-dry|Dolin Vermouth Dry [75 cl, side] – Dolin||~k1czz8j18
+dolin-blanc|115||1|75|https://rombo.dk/products/dolin-vermouth-blanc|Dolin Vermouth Blanc [75 cl, side] – Dolin||~k1czx7hi4
 barsol-quebranta|275||1|70|https://rombo.dk/products/pisco-barsol-quebranta|Pisco Barsol Quebranta [70 cl, side] – Barsol||~k1cpz93ks
 luxardo-maraschino|219||1|70|https://rombo.dk/products/luxardo-maraschino-liqueur-originale|Luxardo Maraschino Liqueur Originale [70 cl, side] – Luxardo||~k1devxoik
 benedictine|265||1|70|https://rombo.dk/products/dom-benedictine|DOM Bénédictine Likør [70 cl, side] – Palais Bénédictine||~k1d5lrfq4
