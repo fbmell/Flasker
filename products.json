@@ -6273,6 +6273,168 @@
     ],
     "not": []
    }
+  },
+  {
+   "id": "derrumbes-durango",
+   "name": "Derrumbes Mezcal Durango",
+   "brand": "Derrumbes",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "mezcal",
+    "derrumbes"
+   ],
+   "match": {
+    "query": "derrumbes mezcal durango",
+    "must": [
+     "derrumbes",
+     "durango"
+    ],
+    "not": [
+     "michoacan",
+     "oaxaca",
+     "san luis|potosi",
+     "tamaulipas",
+     "zacatecas",
+     "gaveæske",
+     "miniature"
+    ]
+   }
+  },
+  {
+   "id": "derrumbes-michoacan",
+   "name": "Derrumbes Mezcal Michoacán",
+   "brand": "Derrumbes",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "mezcal",
+    "derrumbes"
+   ],
+   "match": {
+    "query": "derrumbes mezcal michoacan",
+    "must": [
+     "derrumbes",
+     "michoacan"
+    ],
+    "not": [
+     "durango",
+     "oaxaca",
+     "san luis|potosi",
+     "tamaulipas",
+     "zacatecas",
+     "gaveæske",
+     "miniature"
+    ]
+   }
+  },
+  {
+   "id": "derrumbes-oaxaca",
+   "name": "Derrumbes Mezcal Oaxaca",
+   "brand": "Derrumbes",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "mezcal",
+    "derrumbes"
+   ],
+   "match": {
+    "query": "derrumbes mezcal oaxaca",
+    "must": [
+     "derrumbes",
+     "oaxaca"
+    ],
+    "not": [
+     "durango",
+     "michoacan",
+     "san luis|potosi",
+     "tamaulipas",
+     "zacatecas",
+     "gaveæske",
+     "miniature"
+    ]
+   }
+  },
+  {
+   "id": "derrumbes-san-luis-potosi",
+   "name": "Derrumbes Mezcal San Luis Potosí",
+   "brand": "Derrumbes",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "mezcal",
+    "derrumbes"
+   ],
+   "match": {
+    "query": "derrumbes mezcal san luis potosi",
+    "must": [
+     "derrumbes",
+     "san luis|potosi"
+    ],
+    "not": [
+     "durango",
+     "michoacan",
+     "oaxaca",
+     "tamaulipas",
+     "zacatecas",
+     "gaveæske",
+     "miniature"
+    ]
+   }
+  },
+  {
+   "id": "derrumbes-tamaulipas",
+   "name": "Derrumbes Mezcal Tamaulipas",
+   "brand": "Derrumbes",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "mezcal",
+    "derrumbes"
+   ],
+   "match": {
+    "query": "derrumbes mezcal tamaulipas",
+    "must": [
+     "derrumbes",
+     "tamaulipas"
+    ],
+    "not": [
+     "durango",
+     "michoacan",
+     "oaxaca",
+     "san luis|potosi",
+     "zacatecas",
+     "gaveæske",
+     "miniature"
+    ]
+   }
+  },
+  {
+   "id": "derrumbes-zacatecas",
+   "name": "Derrumbes Mezcal Zacatecas",
+   "brand": "Derrumbes",
+   "category": "Tequila & mezcal",
+   "size_cl": 70,
+   "aliases": [
+    "mezcal",
+    "derrumbes"
+   ],
+   "match": {
+    "query": "derrumbes mezcal zacatecas",
+    "must": [
+     "derrumbes",
+     "zacatecas"
+    ],
+    "not": [
+     "durango",
+     "michoacan",
+     "oaxaca",
+     "san luis|potosi",
+     "tamaulipas",
+     "gaveæske",
+     "miniature"
+    ]
+   }
   }
  ],
  "groups": [
@@ -6772,7 +6934,13 @@
     "ojo-de-tigre",
     "nucano-espadin",
     "casamigos-mezcal",
-    "san-cosme"
+    "san-cosme",
+    "derrumbes-durango",
+    "derrumbes-michoacan",
+    "derrumbes-oaxaca",
+    "derrumbes-san-luis-potosi",
+    "derrumbes-tamaulipas",
+    "derrumbes-zacatecas"
    ]
   },
   {
