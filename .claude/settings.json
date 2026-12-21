@@ -1,0 +1,19 @@
+{
+  "effortLevel": "medium",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "bash",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" || exit 0; if out=$(git pull --ff-only 2>&1); then case \"$out\" in *\"Already up to date\"*) ;; *) echo '{\"hookSpecificOutput\":{\"hookEventName\":\"SessionStart\",\"additionalContext\":\"Ved start af samtalen blev nye ændringer hentet fra GitHub (git pull --ff-only).\"}}';; esac; else echo '{\"systemMessage\":\"Kunne ikke hente det nyeste fra GitHub (git pull --ff-only fejlede). Bed Claude om at se på det.\",\"hookSpecificOutput\":{\"hookEventName\":\"SessionStart\",\"additionalContext\":\"git pull --ff-only fejlede ved start af samtalen. Fortæl brugeren det og undersøg git status.\"}}'; fi",
+            "timeout": 30,
+            "statusMessage": "Henter det nyeste fra GitHub…"
+          }
+        ]
+      }
+    ]
+  }
+}

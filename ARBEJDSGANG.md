@@ -1,5 +1,8 @@
 # Arbejdsgang – sådan bliver Flasker opdateret og udvidet
 
+
+> **Lokalt i Claude Code** (`C:\Users\fbmel\flasker`) bruges `node tools/scrape_local.mjs` i stedet for fanerne, loader-linjen, FLASKERDATA-tricket og indsætningen i bidder nedenfor – se `CLAUDE.md`. Kontrollerne (compare, regler, assemble, test) er de samme.
+
 Skrevet til den næste Claude-session (Flaskers ugentlige kørsel, eller et nyt projekt som Vinish, der genbruger metoden). `SCRAPING.md` beskriver *hvad* der køres pr. butik; denne fil beskriver *hvordan* arbejdet foregår i praksis: værktøjer, rækkefølge, kontroller og de fejl, der er gjort undervejs.
 
 ## 1. Opsætningen

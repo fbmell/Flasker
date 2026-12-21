@@ -1,5 +1,7 @@
 # Prisopdatering – sådan gør du
 
+**Lokalt i Claude Code (fra 21/12-2026):** `node tools/scrape_local.mjs` henter alle butikker i et Chrome-vindue og skriver `data/raw/<butik>.txt` direkte – se `CLAUDE.md` og `CLAUDE-CODE.md`. Trin 2–4 nedenfor (faner, loader-linje, FLASKERDATA, indsætning i bidder) gælder kun for kørslen i Claude-appens indbyggede browser (den planlagte opgave i skyen).
+
 Se også `ARBEJDSGANG.md`: hvordan arbejdet foregår i praksis (browserværktøjer, faner, kontroller, nye produkter og kendte faldgruber).
 
 Priserne hentes i **den indbyggede browser i Claude-appen** på en computer (ikke med curl fra en sandkasse, hvor netværket er blokeret). Hver butik har en lille scraper i `scrape/`, som køres med `javascript_tool` på butikkens egen hjemmeside og bruger butikkens egne søgesider/feeds. **Udtræk aldrig API-nøgler fra siderne.**

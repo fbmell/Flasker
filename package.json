@@ -1,0 +1,13 @@
+{
+  "name": "flasker",
+  "private": true,
+  "description": "Flasker – kun værktøjer til lokal kørsel (siden selv har intet byggetrin)",
+  "scripts": {
+    "scrape": "node tools/scrape_local.mjs",
+    "assemble": "node scrape/assemble.js",
+    "test-rules": "node scrape/tools/test_rules.js"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}

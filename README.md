@@ -25,6 +25,8 @@ Kun hjemmelevering (ingen afhentning/click & collect) – undtagen Force Majeure
 | `scrape/` | Scrapere til den indbyggede browser i Claude-appen, matcher og `assemble.js` |
 | `data/raw/` | Rå scraper-output pr. butik; `data/pins/` låste produktsider |
 | `SCRAPING.md` | Fremgangsmåde for prisopdatering |
+| `CLAUDE.md`, `CLAUDE-CODE.md` | Instruks til Claude Code og opsætning af lokal kørsel (Windows) |
+| `tools/scrape_local.mjs` | Henter alle butikker lokalt med Playwright og skriver `data/raw/` direkte |
 | `ARBEJDSGANG.md` | Hvordan arbejdet foregår i praksis: browserværktøjer, faner, kontroller, nye produkter, faldgruber |
 | `scrape/tools/` | Hjælpescripts: `extract.py` (data ud af værktøjssvar), `compare.py`, `check_new.js`, `inline.js`, `test_rules.js` + `rule_examples.tsv`, `test_page.js` |
 
