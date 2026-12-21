@@ -252,6 +252,17 @@
    "extra_fees": 0,
    "min_order": null,
    "delivery_note": "Hjemmelevering med PostNord 49 kr. (vist under \"Se leveringsmuligheder og -priser\" på produktsiden for 8000 Aarhus C den 1/12); ingen fri fragt-grænse fundet. Klik & Hent i butikken er ikke regnet med. Køb af alkohol kræver aldersbekræftelse med MitID."
+  },
+  {
+   "id": "whiskyeksperten",
+   "name": "Whiskyeksperten",
+   "url": "https://www.whiskyeksperten.dk",
+   "type": "Whisky & spiritus",
+   "fee": 39,
+   "free_from": 999,
+   "extra_fees": 0,
+   "min_order": null,
+   "delivery_note": "GLS Pakkeshop 39 kr. (GLS til døren 59 kr.), gratis fragt fra 999 kr. (tjekket på /levering 21/12-2026)."
   }
  ],
  "excluded": [
