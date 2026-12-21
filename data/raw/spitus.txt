@@ -1,7 +1,7 @@
 talisker-10|349||1|70|https://spitus.dk/product/talisker-10-y-o/|Talisker 10 Y.O. [70 cl]||2635
 talisker-storm|389||1|70|https://spitus.dk/product/talisker-storm/|Talisker Storm [70 cl]||6979
 laphroaig-10|389||1|70|https://spitus.dk/product/laphroaig-10-y-o/|Laphroaig 10 Y.O. [70 cl]||20825
-laphroaig-qc|425||0|70|https://spitus.dk/product/laphroaig-quarter-cask/|Laphroaig Quarter Cask [70 cl]||11013
+laphroaig-qc|425||1|70|https://spitus.dk/product/laphroaig-quarter-cask/|Laphroaig Quarter Cask [70 cl]||11013
 lagavulin-16|729||1|70|https://spitus.dk/product/lagavulin-16-y-o/|Lagavulin 16 Y.O. [70 cl]||15054
 highland-park-12|419||1|70|https://spitus.dk/product/highland-park-12-y-o-spicy-well-rounded/|Highland Park 12 Y.O. Spicy & Well-Rounded whisky [70 cl]||21533
 ardbeg-uigeadail|669||0|70|https://spitus.dk/product/ardbeg-uigeadail-islay-single-malt-whisky-outlet/|Ardbeg Uigeadail Islay Single Malt Whisky – Outlet [70 cl]||29798

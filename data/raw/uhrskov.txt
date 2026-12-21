@@ -1,6 +1,5 @@
 goslings|279||1|70|https://www.uhrskov-vine.dk/goslings-black-seal-bermuda-black-rum|Goslings Black Seal, Bermuda Black Rum 40% [70 cl, side]
 diplomatico|319||1|70|https://www.uhrskov-vine.dk/diplomatico-reserva-exclusiva-rum-12-ar-venezuela|Diplomatico Reserva Exclusiva Rum 12 år Venezuela 40% [70 cl, side]
-monkey-47|339||0|50|https://www.uhrskov-vine.dk/monkey-47-gin-schwarzwald-50cl|Monkey 47 Dry Gin, Schwarzwald 47% 50cl
 glenfiddich-12|379||1|70|https://www.uhrskov-vine.dk/glenfiddich-12-aar-single-malt-whisky|Glenfiddich 12 år Single Malt Whisky 40% [70 cl, side]
 balvenie-12|459||1|70|https://www.uhrskov-vine.dk/balvenie-doublewood-12-ar-40|Balvenie 12 år Doublewood Single Malt Whisky 40% [70 cl, side]
 glenlivet-12|399||0|70|https://www.uhrskov-vine.dk/glenlivet-12yo|The Glenlivet 12 år Single Malt Scotch Whisky 40% [70 cl, side]
@@ -42,7 +41,6 @@ belvedere|349||1|70|https://www.uhrskov-vine.dk/belvedere-vodka-pure|Belvedere V
 aalborg-jubilaeum|169||1|70|https://www.uhrskov-vine.dk/aalborg-jubilaeums-akvavit-40|Aalborg Jubilæums Akvavit 40% [70 cl, side]
 cocchi-torino|239|6:199|1|75|https://www.uhrskov-vine.dk/cocchi-storico-vermouth-di-torino|Cocchi Storico Vermouth di Torino 16% [75 cl, side]
 geranium-55|425||1|70|https://www.uhrskov-vine.dk/geranium-premium-london-dry-gin-55|Geranium Premium London Dry Gin 55% [70 cl, side]
-jagermeister|175||0|70|https://www.uhrskov-vine.dk/jagermeister-bitter|Jägermeister Bitter 35% [70 cl, side]
 cointreau|249||1|70|https://www.uhrskov-vine.dk/cointreau-likor|Cointreau Likør 40% [70 cl, side]
 doorlys-xo|359||1|70|https://www.uhrskov-vine.dk/doorlys-xo-fine-old-rum-barbados-40|Doorly's XO Fine Old Rum, Barbados 43% [70 cl, side]
 licor-43|199||0|70|https://www.uhrskov-vine.dk/licor-43-cuarenta-y-tres-31|Licor 43 Cuarenta y Tres 31% [70 cl, side]
@@ -74,11 +72,10 @@ ocho-plata|309||1|50|https://www.uhrskov-vine.dk/ocho-tequila-blanco-plata-rio-l
 ocho-plata|309||0|50|https://www.uhrskov-vine.dk/ocho-tequila-blanco-plata-la-mesa|OCHO Tequila Blanco Plata La Mesa, 40% 50cl
 ocho-anejo|619||0|70|https://www.uhrskov-vine.dk/ocho-tequila-anejo-san-jeronimo-40-70|OCHO Tequila Anejo San Jeronimo, 40% 70cl
 nikka-from-the-barrel|299||1|50|https://www.uhrskov-vine.dk/nikka-whisky-from-the-barrel-japan-514-50cl|Nikka Whisky From The Barrel, Japan 51,4% 50cl
-nikka-from-the-barrel|339||0|50|https://www.uhrskov-vine.dk/nikka-etui-whisky-from-the-barrel|Nikka Whisky From The Barrel Étui, Japan 51,4% 50cl
 rhum-jm-blanc|309||0|70|https://www.uhrskov-vine.dk/rhum-j-m-blanc-agricole-rom-martinique-50|Rhum JM, Blanc Agricole Rom, Martinique 50% [70 cl, side]
+dolin-dry|129||1|75|https://www.uhrskov-vine.dk/dolin-vermouth-dry|Dolin Vermouth Dry 17,5% [75 cl, side]
 dolin-blanc|129||1|75|https://www.uhrskov-vine.dk/dolin-vermouth-blanc-16|Dolin Vermouth Blanc 16% [75 cl, side]
 dolin-rouge|129||0|75|https://www.uhrskov-vine.dk/dolin-vermouth-rouge-16|Dolin Vermouth Rouge 16% [75 cl, side]
-dolin-dry|129||0|75|https://www.uhrskov-vine.dk/dolin-vermouth-dry|Dolin Vermouth Dry 17,5% [75 cl, side]
 cocchi-americano|239||1|75|https://www.uhrskov-vine.dk/cocchi-americano-vermouth-16-50|Cocchi Americano Bianco Vermouth 16,50% [75 cl, side]
 cocchi-americano-rosa|229||1|75|https://www.uhrskov-vine.dk/cocchi-rosa-vermouth-16-50|Cocchi Americano Rosa Vermouth 16,50% [75 cl, side]
 cocchi-dopo-teatro|259||1|75|https://www.uhrskov-vine.dk/cocchi-dopo-teatro-amaro-vermouth-16|Cocchi Dopo Teatro Amaro Vermouth 16% [75 cl, side]
@@ -95,7 +92,7 @@ tullamore-dew|199||1|70|https://www.uhrskov-vine.dk/tullamore-dew-whisky-40-70|T
 macallan-12-double-cask|549||1|70|https://www.uhrskov-vine.dk/macallan-12-double-cask-2025-40|Macallan 12 år Double Cask 2025 Single Malt Whisky 40% [70 cl, side]
 macallan-12-double-cask|599||0|70|https://www.uhrskov-vine.dk/the-macallan-12-ar-double-cask-single-malt-whisky-40|Macallan 12 år Double Cask Single Malt Whisky 40% [70 cl, side]
 caol-ila-12|449||0|70|https://www.uhrskov-vine.dk/caol-ila-12-aar-islay-single-malt-scotch-whisky-43|Caol Ila 12 år Islay Single Malt Scotch Whisky 43% [70 cl, side]
-southern-comfort|159||1|70|https://www.uhrskov-vine.dk/southern-comfort-likoer-70cl|Southern Comfort, Whisky Likør 35% [70 cl, side]
+southern-comfort|159||0|70|https://www.uhrskov-vine.dk/southern-comfort-likoer-70cl|Southern Comfort, Whisky Likør 35% [70 cl, side]
 frangelico|179||1||https://www.uhrskov-vine.dk/frangelico-likor-20|Frangelico Likør 20%
-drambuie|249||0|70|https://www.uhrskov-vine.dk/drambuie-likor-40|Drambuie Likør 40% [70 cl, side]
+drambuie|249||1|70|https://www.uhrskov-vine.dk/drambuie-likor-40|Drambuie Likør 40% [70 cl, side]
 pimms|185||0|70|https://www.uhrskov-vine.dk/pimm-s-no-1-the-original-25|Pimm's No.1 The Original 25% [70 cl, side]

@@ -1116,7 +1116,11 @@
      "yellow",
      "rose",
      "rosé",
-     "bitter dram rose"
+     "bitter dram rose",
+     "halvbitter",
+     "honning",
+     "lakrids",
+     "brombaer"
     ]
    }
   },
@@ -6381,60 +6385,6 @@
      "miniature"
     ]
    }
-  },
-  {
-   "id": "derrumbes-tamaulipas",
-   "name": "Derrumbes Mezcal Tamaulipas",
-   "brand": "Derrumbes",
-   "category": "Tequila & mezcal",
-   "size_cl": 70,
-   "aliases": [
-    "mezcal",
-    "derrumbes"
-   ],
-   "match": {
-    "query": "derrumbes mezcal tamaulipas",
-    "must": [
-     "derrumbes",
-     "tamaulipas"
-    ],
-    "not": [
-     "durango",
-     "michoacan",
-     "oaxaca",
-     "san luis|potosi",
-     "zacatecas",
-     "gaveæske",
-     "miniature"
-    ]
-   }
-  },
-  {
-   "id": "derrumbes-zacatecas",
-   "name": "Derrumbes Mezcal Zacatecas",
-   "brand": "Derrumbes",
-   "category": "Tequila & mezcal",
-   "size_cl": 70,
-   "aliases": [
-    "mezcal",
-    "derrumbes"
-   ],
-   "match": {
-    "query": "derrumbes mezcal zacatecas",
-    "must": [
-     "derrumbes",
-     "zacatecas"
-    ],
-    "not": [
-     "durango",
-     "michoacan",
-     "oaxaca",
-     "san luis|potosi",
-     "tamaulipas",
-     "gaveæske",
-     "miniature"
-    ]
-   }
   }
  ],
  "groups": [
@@ -6938,9 +6888,7 @@
     "derrumbes-durango",
     "derrumbes-michoacan",
     "derrumbes-oaxaca",
-    "derrumbes-san-luis-potosi",
-    "derrumbes-tamaulipas",
-    "derrumbes-zacatecas"
+    "derrumbes-san-luis-potosi"
    ]
   },
   {
