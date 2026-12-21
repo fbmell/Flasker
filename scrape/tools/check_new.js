@@ -44,7 +44,7 @@ console.log('\nDÆKNING (butikker i standardstørrelsen; !! = højst én butik �
 for (const id of NEW) {
   if (!byId[id]) continue;
   const s = shops[id] || {}, n = Object.keys(s).length;
-  console.log(`${n < 2 ? '!!' : '  '} ${String(n).padStart(2)} ${id.padEnd(26)} ${byId[id].size_cl} cl  ${Object.entries(s).map(([k, v]) => k + ' ' + v).join(', ')}`);
+  console.log(`${n < 1 ? '!!' : '  '} ${String(n).padStart(2)} ${id.padEnd(26)} ${byId[id].size_cl} cl  ${Object.entries(s).map(([k, v]) => k + ' ' + v).join(', ')}`);
 }
 if (write) for (const [shop, lines] of Object.entries(kept)) {
   const f = ROOT + '/data/raw/' + shop + '.txt';

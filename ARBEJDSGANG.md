@@ -49,7 +49,7 @@ Skrevet til den næste Claude-session (Flaskers ugentlige kørsel, eller et nyt 
 2. Første kørsel med **brede størrelser** (`alt_sizes_cl` 50/75/100), så du kan se, hvilken flaskestørrelse butikkerne faktisk sælger. Byg og push bundterne, vent på Pages.
 3. Kør alle butikker med `FLASKER_ONLY = [nye id'er]`. Scraperne finder også eksisterende produkter (fra mærke-søgningerne) – dem skal du **ikke** flette ind; de er allerede hentet i den almindelige kørsel.
 4. Hent resultaterne til en staging-mappe (`RAW=<mappe>/ python3 scrape/tools/extract.py <butik>`), og læs linjerne igennem. Typiske fejlmatch: vine/andre varer med samme navn (Châteauneuf "Clos du Bélvèdere", Galliano-mousserende vin, en Barbie-"Malibu"-dukke), specialudgaver (Extra Marriage, 100 Years, uafhængige aftapninger som Adelphi), smagsvarianter (Spiced, Peated, Citron), andre mærker af samme slags (Bitter Truth Golden Falernum). Stram reglerne.
-5. Vælg standardstørrelsen ud fra data, sæt de endelige regler, og kør `node scrape/tools/check_new.js <staging> <ids.json>`. **Et produkt kommer kun med, hvis det findes i mindst 2 butikker** i standardstørrelsen (brugerens regel). `--write` fletter de godkendte linjer ind.
+5. Vælg standardstørrelsen ud fra data, sæt de endelige regler, og kør `node scrape/tools/check_new.js <staging> <ids.json>`. **Et produkt kommer med, hvis det findes i mindst 1 butik** i standardstørrelsen (brugerens regel; før 21/12-2026 var det 2). `--write` fletter de godkendte linjer ind.
 6. Supermarkedernes generiske navne ("Lys spiritus m. kokossmag") kan afvises af reglerne: lås varen i `data/pins/<butik>.json` og hent igen.
 7. Opdatér typerne (`groups`), README-tallene og `SCRAPING.md`.
 

@@ -6385,6 +6385,160 @@
      "miniature"
     ]
    }
+  },
+  {
+   "id": "select-aperitivo",
+   "name": "Select Aperitivo",
+   "brand": "Select",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "select"
+   ],
+   "match": {
+    "query": "select aperitivo",
+    "must": [
+     "\\bselect\\b",
+     "aperitivo"
+    ],
+    "not": [
+     "spritz",
+     "tonic",
+     "rtd"
+    ]
+   }
+  },
+  {
+   "id": "luxardo-bitter-bianco",
+   "name": "Luxardo Bitter Bianco",
+   "brand": "Luxardo",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [],
+   "match": {
+    "query": "luxardo bitter bianco",
+    "must": [
+     "luxardo",
+     "bitter",
+     "bianco"
+    ],
+    "not": [
+     "rosso",
+     "\\bred\\b",
+     "spritz"
+    ]
+   }
+  },
+  {
+   "id": "mr-black",
+   "name": "Mr Black Cold Brew Coffee Liqueur",
+   "brand": "Mr Black",
+   "category": "Likør",
+   "size_cl": 70,
+   "aliases": [
+    "kaffelikor"
+   ],
+   "match": {
+    "query": "mr black",
+    "must": [
+     "mr black"
+    ],
+    "not": [
+     "amaro",
+     "single origin",
+     "salted",
+     "tiramisu",
+     "espresso martini",
+     "rtd"
+    ]
+   }
+  },
+  {
+   "id": "bombay-bramble",
+   "name": "Bombay Bramble",
+   "brand": "Bombay",
+   "category": "Gin",
+   "size_cl": 70,
+   "aliases": [
+    "bramble"
+   ],
+   "match": {
+    "query": "bombay bramble",
+    "must": [
+     "bombay",
+     "bramble"
+    ],
+    "not": [
+     "0 0",
+     "alkoholfri",
+     "tonic",
+     "rtd"
+    ]
+   }
+  },
+  {
+   "id": "leblon",
+   "name": "Leblon Cachaça",
+   "brand": "Leblon",
+   "category": "Cachaça",
+   "size_cl": 70,
+   "aliases": [
+    "cachaca",
+    "caipirinha"
+   ],
+   "match": {
+    "query": "leblon cachaca",
+    "must": [
+     "leblon"
+    ],
+    "not": [
+     "reserva",
+     "especial"
+    ]
+   }
+  },
+  {
+   "id": "ypioca-prata",
+   "name": "Ypióca Prata Cachaça",
+   "brand": "Ypióca",
+   "category": "Cachaça",
+   "size_cl": 70,
+   "aliases": [
+    "cachaca",
+    "caipirinha"
+   ],
+   "match": {
+    "query": "ypioca cachaca",
+    "must": [
+     "ypioca"
+    ],
+    "not": [
+     "ouro",
+     "gold",
+     "\\b(150|160)\\b",
+     "reserva",
+     "envelhecida",
+     "empalhada"
+    ]
+   }
+  },
+  {
+   "id": "regans-orange",
+   "name": "Regans' Orange Bitters No. 6",
+   "brand": "Regans'",
+   "category": "Bitters",
+   "size_cl": 14.8,
+   "aliases": [
+    "orange bitters"
+   ],
+   "match": {
+    "query": "regans orange bitters",
+    "must": [
+     "regans",
+     "orange"
+    ],
+    "not": []
+   }
   }
  ],
  "groups": [
@@ -6953,7 +7107,8 @@
    "size_cl": 70,
    "products": [
     "kahlua",
-    "tia-maria"
+    "tia-maria",
+    "mr-black"
    ]
   },
   {
