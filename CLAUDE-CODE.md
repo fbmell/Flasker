@@ -5,10 +5,10 @@ computer. Bagefter kører prisopdateringen lokalt, og data går direkte til disk
 
 ## 1. Hent projektet
 
-Åbn PowerShell:
+Åbn Kommandoprompt (cmd):
 
 ```
-cd $HOME
+cd %USERPROFILE%
 git clone https://github.com/fbmell/Flasker.git flasker
 cd flasker
 npm install
@@ -20,9 +20,11 @@ mangler den, så kør `npx playwright install chromium`.
 ## 2. Start Claude Code
 
 ```
-cd $HOME\flasker
+cd %USERPROFILE%\flasker
 claude
 ```
+
+(I PowerShell hedder mappen `$HOME\flasker` i stedet for `%USERPROFILE%\flasker`.)
 
 Claude Code læser selv `CLAUDE.md` (reglerne for projektet) og henter det nyeste fra GitHub, når en samtale starter
 (`.claude/settings.json`, samme opsætning som Vinish, med medium effort). Start en ny samtale pr. opgave – fx "opdater priserne" eller
