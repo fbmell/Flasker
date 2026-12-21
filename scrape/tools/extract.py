@@ -53,5 +53,5 @@ if merge and os.path.exists(path):
     old = [l for l in open(path).read().split('\n') if l.strip() and l.split('|')[0] not in new_ids]
     lines = old + lines
 os.makedirs(RAW, exist_ok=True)
-open(path, 'w').write('\n'.join(lines) + '\n')
+open(path, 'w', encoding='utf-8', newline='\n').write('\n'.join(lines) + '\n')
 print(shop, len(lines), 'linjer ->', path)

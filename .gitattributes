@@ -1,0 +1,2 @@
+# Hold LF-linjeskift overalt (også på Windows): scripts og data læses linje for linje
+* text=auto eol=lf

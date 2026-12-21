@@ -14,5 +14,5 @@ for f in sorted((root / "scrape").glob("*.js")):
     pins_file = root / "data" / "pins" / (f.stem + ".json")
     pins = json.load(open(pins_file, encoding="utf-8"))["pins"] if pins_file.exists() else {}
     pins_js = "window.PINS = " + json.dumps(pins, ensure_ascii=False, separators=(",", ":")) + ";\n"
-    (dist / f.name).write_text(head + pins_js + match + "\n" + f.read_text(encoding="utf-8"), encoding="utf-8")
+    (dist / f.name).write_text(head + pins_js + match + "\n" + f.read_text(encoding="utf-8"), encoding="utf-8", newline="\n")
     print("dist/" + f.name, len(head + match) + f.stat().st_size, "tegn")
