@@ -249,3 +249,7 @@ flor-de-cana-12|280||0|70|https://www.topdrinks.dk/flor-de-cana-12-years-70cl-l6
 flor-de-cana-12|310||0|70|https://www.topdrinks.dk/flor-de-cana-12-years-70cl-l0925900|Flor De Cana 12 Years 70cl
 santa-teresa-1796|310||1|70|https://www.topdrinks.dk/santa-teresa-1796-solera-rum-70cl|Santa Teresa 1796 Solera Rum 70cl
 pussers-gunpowder|255||0|70|https://www.topdrinks.dk/pusser-s-navy-rum-gunpowder-proof-70cl|Pusser's Navy Rum Gunpowder Proof 70cl
+select-aperitivo|125||1|70|https://www.topdrinks.dk/pilla-select-aperitivo-0-70-liter|Pilla Select Aperitivo 0.70 liter
+mr-black|260||0|70|https://www.topdrinks.dk/mr-black-cold-brew-coffee-liqueur-70cl|Mr Black Cold Brew Coffee Liqueur 70cl
+leblon|204||1|70|https://www.topdrinks.dk/leblon-cachaca-70cl|Leblon Cachaca 70cl
+regans-orange|110||0|15|https://www.topdrinks.dk/regans-orange-bitters-0-15-liter-l0038700|Regan's Orange Bitters 0.15 liter

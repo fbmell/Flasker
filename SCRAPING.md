@@ -44,6 +44,7 @@ Siden (`index.html`) læser kun `products.json`, `shops.json` og `prices.json`. 
 | føtex.dk | `foetex.js` | https://www.foetex.dk/search/?q=whisky (skal startes på en søgeside – fra forsiden skifter routeren adresse uden at vise resultater) | Søgningen kører i browseren (Algolia – nøglen bruges ikke); scraperen skifter søgeord med sidens router (`$nuxt.$router.push('/search/?q=…')`), læser `a.product-card` og slår hver ny vare op på produktsiden (schema.org `Product`: mærke, navn, beskrivelse, pris) | Generiske navne ("Irish Whisky"): matcher på mærke + navn + beskrivelse, ellers første sætning af varebeskrivelsen. Tvetydige varer låses i `data/pins/foetex.json` (fx JW 12 år = Black Label). Lager = "På lager online" på kortet. Fragt 49 kr. |
 | Philipson Wine | `philipson.js` | https://philipsonwine.com | JSON-feed `/Default.aspx?Search=…&ID=6301&…&feed=true&feedtype=productListOnly` | `priceDouble` = enkeltpris; `quantityDescription` ("Pr. fl. v/ 2") = mængdepris. |
 | Juul's Vin & Spiritus | `juuls.js` | https://www.juuls.dk | `/system/data/relewise-search?q=…` (JSON med HTML-kort) | Kun 5 resultater pr. søgning. |
+| Whiskyeksperten | `whiskyeksperten.js` | https://www.whiskyeksperten.dk | Butikkens søgeside `/soeg?q=…` (server-renderet, 60 kort pr. side, `&p=2`) | Kortene (`a.product`) har navn, "70 cl, 46,9%", lagerstatus og pris; en evt. førpris (`.price_before`) ignoreres. Hurtig (få minutter). |
 | Whisky.dk | `whiskydk.js` | https://www.whisky.dk/shop/frontpage.html | `/shop/search-1.html?keyword=…` (server-renderet) | Meget støj (vandkander, askebægre), så kendte varer er låst i `data/pins/whiskydk.json`; låste varer, som søgningen ikke viser, hentes fra produktsiden. Svarer tomt ved hurtige søgninger, så scraperen holder pause (ca. 5 min.). |
 | Bevco | `shopify.js` | https://www.bevco.dk | Shopify: `/search/suggest.json` + `/products/<handle>.js` | Størrelse står sjældent i navnet; scraperen anslår den ud fra variantens vægt (70/75 cl ≈ 1,0–1,65 kg). Varianter kaldet "Kasse" springes over. |
 | Bottle Hero | `shopify.js` | https://bottlehero.dk | Shopify: som Bevco + produktsidens "Størrelse" | Markedsplads; samme vare kan findes fra flere partnere til forskellige priser. |
@@ -74,6 +75,7 @@ Fragtregler står i `shops.json` (beløb, trin efter varebeløb, gratis-grænse,
 - BilkaToGo: levering 39 kr. + pakkegebyr 39 kr., minimum 500 kr. inkl. gebyrer.
 - Philipson Wine: 79 kr., gratis fra 799 kr.
 - Juul's: hjemmelevering 69 kr., gratis over 500 kr.
+- Whiskyeksperten: GLS Pakkeshop 39 kr. (til døren 59 kr.), gratis fra 999 kr.
 - Whisky.dk: PostNord 49 kr. (≤10 kg) / 99 kr. (≤20 kg) + 59 kr. for omdeling; grundfragten gratis over 899 kr.
 - Bevco: 59 kr. til adresse, gratis over 499 kr.; miljøtillæg 0,69 kr./kg.
 - Topdrinks: 75 kr. under 350 kr., 65 kr. fra 350 kr., gratis fra 1.550 kr.

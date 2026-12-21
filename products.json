@@ -148,7 +148,8 @@
     "not": [
      "smokey",
      "lazy peat",
-     "peat"
+     "peat",
+     "fresh"
     ]
    }
   },
@@ -650,7 +651,9 @@
      "dry gin original",
      "original",
      "premium cru",
-     "murcian"
+     "murcian",
+     "english estate",
+     "estate"
     ]
    }
   },
@@ -975,7 +978,8 @@
      "tabasco",
      "pear",
      "kaws",
-     "passion"
+     "passion",
+     "peach"
     ]
    }
   },
@@ -4866,7 +4870,10 @@
      "bols",
      "blue"
     ],
-    "not": []
+    "not": [
+     "genever",
+     "delft"
+    ]
    }
   },
   {
@@ -5141,7 +5148,12 @@
      "\\b80 20\\b",
      "steamship",
      "bourbon",
-     "reserve"
+     "reserve",
+     "causeway",
+     "1608",
+     "\\b11\\b",
+     "cask",
+     "jupille"
     ]
    }
   },
@@ -5740,7 +5752,9 @@
     "not": [
      "cream",
      "spritz",
-     "tonic"
+     "tonic",
+     "riserva",
+     "don salvatore"
     ]
    }
   },
@@ -6129,7 +6143,9 @@
      "sherry",
      "rye",
      "cask",
-     "finish"
+     "finish",
+     "orange",
+     "sevillian"
     ]
    }
   },

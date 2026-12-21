@@ -177,3 +177,5 @@ derrumbes-durango|589||1|70|https://www.juuls.dk/oevrige-spiritus/varekort/derru
 derrumbes-san-luis-potosi|579||1|70|https://www.juuls.dk/oevrige-spiritus/varekort/derrumbes-san-luis-potosi-lote-105|Derrumbes San Luis Potosi Lote 105 (• 2025 • 70CL • 44,5%)
 derrumbes-san-luis-potosi|579||1|70|https://www.juuls.dk/oevrige-spiritus/varekort/derrumbes-san-luis-potosi-lote-107|Derrumbes San Luis Potosi Lote 107 (• 2025 • 70CL • 44,3%)
 derrumbes-michoacan|739||1|70|https://www.juuls.dk/oevrige-spiritus/varekort/derrumbes-michoacan-lote-19|Derrumbes Michoacan Lote 19 (Mezcal • 2025 • 70CL • 46,5%)
+luxardo-bitter-bianco|179||1|70|https://www.juuls.dk/oevrige-spiritus/varekort/luxardo-bitter-bianco|Luxardo Bitter Bianco (Bitter • 70CL • 30%)
+ypioca-prata|209||1|70|https://www.juuls.dk/rom/varekort/ypioca-cachaca-prata|Ypioca Cachaca Prata (Cachaca • 70CL • 38%)

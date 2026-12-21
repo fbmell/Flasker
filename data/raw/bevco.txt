@@ -128,3 +128,4 @@ malfy|249||0|70|https://www.bevco.dk/products/malfy-originale-gin-11853|Malfy Or
 bols-blue|69||0|70|https://www.bevco.dk/products/bols-blue-curacao-likor-55928|Bols Blue Curacao Likør - 70 cl [70 cl, navn] – Anker Amsterdam Spirits B. V.||~hs7q14m05
 angostura-aromatic|129||0|20|https://www.bevco.dk/products/angostura-aromatic-bitter-10002|Angostura Aromatic Bitter [20 cl, vægt 500 g] – Anker Amsterdam Spirits B. V.||~hsg5qp7qd
 nikka-from-the-barrel|369||1|50|https://www.bevco.dk/products/nikka-from-the-barrel-blended-japanese-whisky-11215|Nikka From The Barrel Blended Japanese Whisky [70 cl, vægt 1000 g] – Juuls Engros A/S||~hsg531aat
+bombay-bramble|185||0|70|https://www.bevco.dk/products/bombay-bramble-blackberry-raspberry-gin-52494|Bombay Bramble Blackberry & Raspberry Gin [70 cl, vægt 1300 g] – Carlsberg Danmark A/S||~hsg5uk9yd

@@ -10,7 +10,7 @@ Vælg flasker (søg fx "bull" → Bulleit Bourbon) – eller en type som "Gin", 
 - billigste enkelt-butik og besparelsen i forhold til den
 - hvad hver butik ville koste for hele kurven (hvis de har alle varer)
 
-246 flasker (klassikere + cocktailbar: 55 whiskyer – heraf 17 bourbons, 10 rye, 15 single malts og irsk og japansk whisky – 33 rom, 24 gin, 8 vodkaer, 33 likører og amari, 35 vermouths og aperitiffer, 38 tequilaer og mezcaler, cognac, pisco og bitters) og 18 butikker: Nemlig.com, BilkaToGo, føtex.dk, Philipson Wine, Juul's, Whisky.dk, Bevco, Topdrinks, Bottle Hero, Spitus, Barlife, H.J. Hansen Vin, VildMedVin, Uhrskov Vine, Whiskystack, Rombo, Romdeluxe og Force Majeure (Aarhus).
+257 flasker (klassikere + cocktailbar: 55 whiskyer – heraf 17 bourbons, 10 rye, 15 single malts og irsk og japansk whisky – 33 rom, 24 gin, 8 vodkaer, 33 likører og amari, 35 vermouths og aperitiffer, 38 tequilaer og mezcaler, cognac, pisco og bitters) og 19 butikker: Nemlig.com, BilkaToGo, føtex.dk, Philipson Wine, Juul's, Whisky.dk, Whiskyeksperten, Bevco, Topdrinks, Bottle Hero, Spitus, Barlife, H.J. Hansen Vin, VildMedVin, Uhrskov Vine, Whiskystack, Rombo, Romdeluxe og Force Majeure (Aarhus).
 
 Kun hjemmelevering (ingen afhentning/click & collect) – undtagen Force Majeure, der kun sender til GLS Pakkeshop. Kun standardstørrelsen (70 cl for spiritus, 75 cl for vermouth osv.) – ingen miniaturer, sæt med glas eller bundter. Udsolgte varer bruges ikke.
 

@@ -151,6 +151,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "1800-blanco",
+   "price": 299,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/1800-silver-tequila.html",
+   "name": "1800 Silver Tequila (70 cl, 38%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "1800-reposado",
    "price": 349,
@@ -204,6 +215,17 @@
    "in_stock": false,
    "url": "https://www.whisky.dk/shop/1800-reposado-mexicansk-8198p.html",
    "name": "1800 Reposado Mexicansk Tequila 70 cl 38%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "1800-reposado",
+   "price": 289,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/1800-reposado-tequila.html",
+   "name": "1800 Reposado Tequila (70 cl, 38%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -294,6 +316,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/aalborg-jubilaeums-dansk-10730p.html",
    "name": "Aalborg Jubilæums Dansk Akvavit 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "aalborg-jubilaeum",
+   "price": 175,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/aalborg-jubilaeums-akvavit.html",
+   "name": "Aalborg Jubilæums Akvavit (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -415,6 +448,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "aalborg-taffel",
+   "price": 145,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/aalborg-taffel-akvavit.html",
+   "name": "Aalborg Taffel Akvavit (70 cl, 45%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "absolut",
    "price": 159,
@@ -521,6 +565,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "absolut",
+   "price": 149,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/absolut-vodka.html",
+   "name": "Absolut Vodka (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "amaro-montenegro",
    "price": 179,
@@ -600,6 +655,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "amaro-montenegro",
+   "price": 179,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/amaro-montenegro.html",
+   "name": "Amaro Montenegro (70 cl, 23%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "topdrinks",
    "product": "amaro-nonino",
    "price": 235,
@@ -629,6 +695,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/amaro-nonino-bitter-23477p.html",
    "name": "Amaro Nonino Bitter Italien 70 cl 35%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "amaro-nonino",
+   "price": 299,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/nonino-amaro-quintessentia-di-erbe.html",
+   "name": "Nonino Amaro Quintessentia di Erbe (70 cl, 35%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -781,6 +858,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "angostura-aromatic",
+   "price": 119,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/angostura-aromatic-bitters.html",
+   "name": "Angostura Aromatic Bitters (20 cl, 44,7%)",
+   "size_cl": 20,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "angostura-cocoa",
    "price": 119,
@@ -868,6 +956,17 @@
    "in_stock": true,
    "url": "https://www.vildmedvin.dk/angostura-cocoa-bitters-48-10cl",
    "name": "Angostura Cocoa Bitters 48% 10cl [10 cl]",
+   "size_cl": 10,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "angostura-cocoa",
+   "price": 99,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/angostura-cocoa-bitter.html",
+   "name": "Angostura Cocoa Bitter (10 cl, 48%)",
    "size_cl": 10,
    "fetched": "2026-12-21"
   },
@@ -992,6 +1091,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/angostura-orange-bitters-2270p.html",
    "name": "Angostura Orange Bitters 10 cl 28%",
+   "size_cl": 10,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "angostura-orange",
+   "price": 99,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/angostura-orange-bitters.html",
+   "name": "Angostura Orange Bitters (10 cl, 28%)",
    "size_cl": 10,
    "fetched": "2026-12-21"
   },
@@ -1133,6 +1243,17 @@
    "in_stock": false,
    "url": "https://www.vildmedvin.dk/aperol-11",
    "name": "Aperol 11% [70 cl]",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "aperol",
+   "price": 119,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/aperol-aperitivo.html",
+   "name": "Aperol Aperitivo (70 cl, 11%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -1318,6 +1439,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "appleton-signature",
+   "price": 199,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/appleton-estate-signature-blend.html",
+   "name": "Appleton Estate Signature Blend (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "ardbeg-10",
    "price": 449,
@@ -1438,6 +1570,17 @@
    "in_stock": false,
    "url": "https://www.whisky.dk/shop/ardbeg-ten-10-3419p.html",
    "name": "Ardbeg Ten 10 år The Ultimate Single Islay Malt Scotch Whisky 70 cl 46%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "ardbeg-10",
+   "price": 479,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/ardbeg-10-aar-whisky.html",
+   "name": "Ardbeg 10 År (70 cl, 46%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -1566,6 +1709,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "ardbeg-uigeadail",
+   "price": 719,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/ardbeg-uigeadail-whisky.html",
+   "name": "Ardbeg Uigeadail (70 cl, 54,2%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "averna",
    "price": 155,
@@ -1618,6 +1772,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/amaro-averna-original-10115p.html",
    "name": "Amaro Averna Original Italiensk Bitter 70 cl 29%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "averna",
+   "price": 139,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/amaro-averna.html",
+   "name": "Amaro Averna (70 cl, 29%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -1719,6 +1884,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/aviation-gin-american-3786p.html",
    "name": "Aviation Gin American Batch Distilled USA 70 cl 42%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "aviation",
+   "price": 239,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/aviation-gin.html",
+   "name": "Aviation Gin (70 cl, 42%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -1835,6 +2011,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "bacardi",
+   "price": 159,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/bacardi-carta-blanca-rom.html",
+   "name": "Bacardi Carta Blanca (70 cl, 37,5%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "bevco",
    "product": "bacardi-8",
    "price": 269,
@@ -1865,6 +2052,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/bacardi-8-aar-7329p.html",
    "name": "Bacardi 8 år Rare Gold Reserva Ocho Puerto Rico Rom 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "bacardi-8",
+   "price": 269,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/bacardi-reserva-8-aar-rom.html",
+   "name": "Bacardi Reserva 8 År Reserva Ocho (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -2167,6 +2365,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "balvenie-12",
+   "price": 489,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/balvenie-12-aar-doublewood-whisky.html",
+   "name": "Balvenie 12 År DoubleWood (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "barcelo-imperial",
    "price": 279,
@@ -2209,6 +2418,17 @@
    "in_stock": true,
    "url": "https://www.topdrinks.dk/ron-barcelo-imperial-70cl",
    "name": "Ron Barcelo Imperial 70cl",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "barcelo-imperial",
+   "price": 269,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/ron-barcelo-imperial-rom.html",
+   "name": "Ron Barceló Imperial (70 cl, 38%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -2405,6 +2625,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "beefeater",
+   "price": 179,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/beefeater-gin.html",
+   "name": "Beefeater Gin (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "juuls",
    "product": "belsazar-dry",
    "price": 209,
@@ -2434,6 +2665,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/belsazar-vermouth-dry-7102p.html",
    "name": "Belsazar Vermouth Dry Tyskland 19%",
+   "size_cl": 75,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "belsazar-dry",
+   "price": 189,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/belsazar-vermouth-dry.html",
+   "name": "Belsazar Vermouth Dry (75 cl, 19%)",
    "size_cl": 75,
    "fetched": "2026-12-21"
   },
@@ -2479,6 +2721,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/belsazar-vermouth-red-7104p.html",
    "name": "Belsazar Vermouth Red Tyskland 18%",
+   "size_cl": 75,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "belsazar-red",
+   "price": 229,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/belsazar-vermouth-red.html",
+   "name": "Belsazar Vermouth Red (75 cl, 18%)",
    "size_cl": 75,
    "fetched": "2026-12-21"
   },
@@ -2613,6 +2866,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "belvedere",
+   "price": 349,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/belvedere-vodka.html",
+   "name": "Belvedere Vodka (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "benedictine",
    "price": 219,
@@ -2703,6 +2967,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "benedictine",
+   "price": 219,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/benedictine-d-o-m.html",
+   "name": "Bénédictine D.O.M. (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "hjhansen",
    "product": "blantons",
    "price": 699.95,
@@ -2789,6 +3064,40 @@
    "in_stock": true,
    "url": "https://www.topdrinks.dk/bols-blue-curacao-70cl",
    "name": "Bols Blue Curacao 70cl",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "bols-blue",
+   "price": 99,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/bols-blue-curacao-likoer.html",
+   "name": "Bols Blue Curaçao (70 cl, 21%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "bevco",
+   "product": "bombay-bramble",
+   "price": 185,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.bevco.dk/products/bombay-bramble-blackberry-raspberry-gin-52494",
+   "name": "Bombay Bramble Blackberry & Raspberry Gin [70 cl, vægt 1300 g] – Carlsberg Danmark A/S",
+   "cart_id": "50188247204197",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "bombay-bramble",
+   "price": 229,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/bombay-bramble-gin.html",
+   "name": "Bombay Bramble Gin (70 cl, 37,5%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -2889,6 +3198,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/bombay-sapphire-premium-3795p.html",
    "name": "Bombay Sapphire Premium London Dry Gin England 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "bombay-sapphire",
+   "price": 189,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/bombay-sapphire-gin.html",
+   "name": "Bombay Sapphire Gin (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -3150,6 +3470,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "boulard-pays-dauge",
+   "price": 249,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/boulard-grand-solage-calvados.html",
+   "name": "Boulard Grand Solage Calvados (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "buffalo-trace",
    "price": 255,
@@ -3275,6 +3606,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "buffalo-trace",
+   "price": 229,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/buffalo-trace-whiskey.html",
+   "name": "Buffalo Trace (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "bulldog",
    "price": 229,
@@ -3338,6 +3680,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/bulldog-engelsk-premium-3807p.html",
    "name": "Bulldog Engelsk Premium London Dry Gin 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "bulldog",
+   "price": 229,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/bulldog-gin.html",
+   "name": "Bulldog Gin (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -3466,6 +3819,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "bulleit",
+   "price": 229,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/bulleit-bourbon-whiskey.html",
+   "name": "Bulleit Bourbon (70 cl, 45%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "bulleit-rye",
    "price": 289,
@@ -3570,6 +3934,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/bulleit-95-rye-2506p.html",
    "name": "Bulleit 95 Rye Small Batch American Whiskey 70 cl 45%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "bulleit-rye",
+   "price": 289,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/bulleit-rye-whiskey.html",
+   "name": "Bulleit Rye (70 cl, 45%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -3691,6 +4066,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "bumbu",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/bumbu-rom.html",
+   "name": "Bumbu Rum (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "bushmills",
    "price": 205,
@@ -3776,6 +4162,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/bushmills-the-original-15492p.html",
    "name": "Bushmills The Original Blended Irish Whiskey 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "bushmills",
+   "price": 169,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/bushmills-original-irish-whiskey.html",
+   "name": "Bushmills Original Irish Whiskey (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -3950,6 +4347,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "campari",
+   "price": 139,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/campari-bitter.html",
+   "name": "Campari (70 cl, 25%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "caol-ila-12",
    "price": 649,
@@ -4070,6 +4478,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/caol-ila-12-471p.html",
    "name": "Caol Ila 12 år Single Islay Malt Whisky 70 cl 43%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "caol-ila-12",
+   "price": 399,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/caol-ila-12-aar-whisky.html",
+   "name": "Caol Ila 12 År (70 cl, 43%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -4197,6 +4616,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "captain-morgan",
+   "price": 139,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/captain-morgan-spiced-gold-rom.html",
+   "name": "Captain Morgan Spiced Gold (70 cl, 35%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "carpano-antica",
    "price": 399,
@@ -4238,6 +4668,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/carpano-antica-formula-21075p.html",
    "name": "Carpano Antica Formula Italiensk Vermouth 100 cl 16,5%",
+   "size_cl": 100,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "carpano-antica",
+   "price": 319,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/carpano-antica-formula-vermouth-1-liter.html",
+   "name": "Carpano Antica Formula (1 Liter) (100 cl, 16,5%)",
    "size_cl": 100,
    "fetched": "2026-12-21"
   },
@@ -4342,6 +4783,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "casamigos-blanco",
+   "price": 399,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/casamigos-blanco-tequila.html",
+   "name": "Casamigos Blanco Tequila (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "bevco",
    "product": "casamigos-mezcal",
    "price": 686,
@@ -4388,6 +4840,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "casamigos-mezcal",
+   "price": 499,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/casamigos-mezcal-joven.html",
+   "name": "Casamigos Mezcal Joven (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "spitus",
    "product": "casamigos-reposado",
    "price": 619,
@@ -4418,6 +4881,17 @@
    "in_stock": false,
    "url": "https://www.vildmedvin.dk/casamigos-reposado-40-70-cl",
    "name": "Casamigos Reposado 40% 70 cl. [70 cl]",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "casamigos-reposado",
+   "price": 499,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/casamigos-reposado-tequila.html",
+   "name": "Casamigos Reposado Tequila (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -4533,6 +5007,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "chambord",
+   "price": 169,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/chambord-brombaervodka-liqueur-50-cl.html",
+   "name": "Chambord (50 cl, 16,5%)",
+   "size_cl": 50,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "bottlehero",
    "product": "chartreuse-green",
    "price": 450,
@@ -4578,6 +5063,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "chartreuse-green",
+   "price": 279,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/chartreuse-green.html",
+   "name": "Chartreuse Green (70 cl, 55%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "topdrinks",
    "product": "chartreuse-jaune",
    "price": 580,
@@ -4607,6 +5103,17 @@
    "in_stock": false,
    "url": "https://www.vildmedvin.dk/chartreuse-gul-70cl",
    "name": "Chartreuse Gul, 70cl [70 cl]",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "chartreuse-jaune",
+   "price": 399,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/chartreuse-yellow.html",
+   "name": "Chartreuse Yellow (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -4701,6 +5208,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "cherry-heering",
+   "price": 159,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/heering-cherry-liqueur.html",
+   "name": "Heering Cherry Liqueur (70 cl, 24%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "bevco",
    "product": "chivas-12",
    "price": 249,
@@ -4765,6 +5283,17 @@
    "in_stock": true,
    "url": "https://www.topdrinks.dk/chivas-regal-12-years-70cl",
    "name": "Chivas Regal 12 Years 70cl",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "chivas-12",
+   "price": 269,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/chivas-regal-12-aar-whisky.html",
+   "name": "Chivas Regal 12 År (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -4877,6 +5406,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/clement-rhum-vieux-11225p.html",
    "name": "Clement Rhum Vieux Agricole Select Barrel Martinique Rom 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "clement-select-barrel",
+   "price": 249,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/clement-select-barrel-rom.html",
+   "name": "Clément Select Barrel (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -5168,6 +5708,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "cocchi-torino",
+   "price": 229,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/cocchi-vermouth-de-torino.html",
+   "name": "Cocchi Vermouth di Torino (75 cl, 16%)",
+   "size_cl": 75,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "cointreau",
    "price": 169,
@@ -5338,6 +5889,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "cointreau",
+   "price": 189,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/cointreau-fransk-appelsinlikoer.html",
+   "name": "Cointreau (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "corralejo-reposado",
    "price": 339,
@@ -5451,6 +6013,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "courvoisier-vs",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/courvoisier-vs-cognac.html",
+   "name": "Courvoisier VS Cognac (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "cynar",
    "price": 125,
@@ -5469,6 +6042,17 @@
    "in_stock": true,
    "url": "https://www.topdrinks.dk/cynar-artisjokbitter-70cl",
    "name": "Cynar Artisjokbitter 70cl",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "cynar",
+   "price": 125,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/cynar-liqueur.html",
+   "name": "Cynar Liqueur (70 cl, 16,5%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -5492,6 +6076,17 @@
    "in_stock": false,
    "url": "https://www.topdrinks.dk/danzka-vodka-1ltr",
    "name": "Danzka Vodka 1ltr",
+   "size_cl": 100,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "danzka",
+   "price": 219,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/danzka-vodka-1-liter.html",
+   "name": "Danzka Vodka (1 Liter) (100 cl, 40%)",
    "size_cl": 100,
    "fetched": "2026-12-21"
   },
@@ -5609,6 +6204,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "del-maguey-vida",
+   "price": 379,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/del-maguey-vida-mezcal.html",
+   "name": "Del Maguey Vida Mezcal (70 cl, 42%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "juuls",
    "product": "derrumbes-durango",
    "price": 589,
@@ -5631,6 +6237,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "derrumbes-durango",
+   "price": 529,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/derrumbes-durango-mezcal.html",
+   "name": "Derrumbes Durango Mezcal (70 cl, 44,8%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "juuls",
    "product": "derrumbes-michoacan",
    "price": 739,
@@ -5638,6 +6255,17 @@
    "in_stock": true,
    "url": "https://www.juuls.dk/oevrige-spiritus/varekort/derrumbes-michoacan-lote-19",
    "name": "Derrumbes Michoacan Lote 19 (Mezcal • 2025 • 70CL • 46,5%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "derrumbes-michoacan",
+   "price": 699,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/derrumbes-michoacan-mezcal-46-3.html",
+   "name": "Derrumbes Michoacan Mezcal (46.3%) (70 cl, 46,3%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -5671,6 +6299,17 @@
    "in_stock": false,
    "url": "https://www.whisky.dk/shop/derrumbes-oaxaca-joven-18545p.html",
    "name": "Derrumbes Oaxaca Joven Mexican Mezcal 70 cl 46,4%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "derrumbes-oaxaca",
+   "price": 519,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/derrumbes-oaxaca-mezcal.html",
+   "name": "Derrumbes Oaxaca Mezcal (70 cl, 46,9%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -5832,6 +6471,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "diplomatico",
+   "price": 329,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/diplomatico-exclusiva-rom.html",
+   "name": "Diplomático Exclusiva (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "diplomatico-mantuano",
    "price": 229,
@@ -5945,6 +6595,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "diplomatico-mantuano",
+   "price": 239,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/diplomatico-mantuano-armagnac.html",
+   "name": "Diplomático Mantuano (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "diplomatico-planas",
    "price": 259,
@@ -6031,6 +6692,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/diplomatico-planas-aged-6001p.html",
    "name": "Diplomatico Planas Aged Sipping Venezuela Rom 47%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "diplomatico-planas",
+   "price": 269,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/diplomatico-planas-rom.html",
+   "name": "Diplomático Planas (70 cl, 47%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -6147,6 +6819,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "disaronno",
+   "price": 149,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/disaronno-amaretto.html",
+   "name": "Disaronno Amaretto (70 cl, 28%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "dolin-blanc",
    "price": 115,
@@ -6244,6 +6927,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/dolin-french-blanc-7107p.html",
    "name": "Dolin French Blanc Vermouth 75 cl 16%",
+   "size_cl": 75,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "dolin-blanc",
+   "price": 119,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/dolin-vermouth-de-chambery-blanc.html",
+   "name": "Dolin Vermouth de Chambéry Blanc (75 cl, 16%)",
    "size_cl": 75,
    "fetched": "2026-12-21"
   },
@@ -6349,6 +7043,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "dolin-dry",
+   "price": 119,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/dolin-vermouth-de-chambery-dry.html",
+   "name": "Dolin Vermouth de Chambéry Dry (75 cl, 17,5%)",
+   "size_cl": 75,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "dolin-rouge",
    "price": 119,
@@ -6450,6 +7155,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "dolin-rouge",
+   "price": 119,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/dolin-vermouth-de-chambery-rouge.html",
+   "name": "Dolin Vermouth de Chambéry Rouge (75 cl, 16%)",
+   "size_cl": 75,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "don-julio-anejo",
    "price": 539,
@@ -6513,6 +7229,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/don-julio-anejo-7999p.html",
    "name": "Don Julio Anejo Tequila Mexico 70 cl 38%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "don-julio-anejo",
+   "price": 539,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/don-julio-anejo-tequila.html",
+   "name": "Don Julio Anejo Tequila (70 cl, 38%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -6608,6 +7335,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "don-julio-blanco",
+   "price": 469,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/don-julio-blanco-tequila.html",
+   "name": "Don Julio Blanco Tequila (70 cl, 38%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "don-julio-reposado",
    "price": 579,
@@ -6673,6 +7411,17 @@
    "in_stock": true,
    "url": "https://www.topdrinks.dk/don-julio-reposado-70cl-l0545700",
    "name": "Don Julio Reposado 70cl",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "don-julio-reposado",
+   "price": 519,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/don-julio-reposado-tequila.html",
+   "name": "Don Julio Reposado Tequila (70 cl, 38%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -6763,6 +7512,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/don-papa-mount-3471p.html",
    "name": "Don Papa Mount Kanlaon Small Batch Filippinerne Rom 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "don-papa",
+   "price": 349,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/don-papa-philippine-rum.html",
+   "name": "Don Papa Philippine Rum (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -6900,6 +7660,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "drambuie",
+   "price": 259,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/drambuie-the-isle-of-skye-liqueur.html",
+   "name": "Drambuie The Isle of Skye Liqueur (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "eagle-rare-10",
    "price": 399,
@@ -7002,6 +7773,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "eagle-rare-10",
+   "price": 399,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/eagle-rare-10-aar-whiskey.html",
+   "name": "Eagle Rare 10 År (70 cl, 45%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "el-dorado-12",
    "price": 379,
@@ -7093,6 +7875,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "el-dorado-12",
+   "price": 349,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/el-dorado-12-aar-rum.html",
+   "name": "El Dorado 12 År (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "el-jimador-blanco",
    "price": 199,
@@ -7133,6 +7926,17 @@
    "in_stock": true,
    "url": "https://www.topdrinks.dk/el-jimador-reposado-70cl",
    "name": "El Jimador Reposado 70cl",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "el-jimador-reposado",
+   "price": 259,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/el-jimador-reposado-tequila.html",
+   "name": "El Jimador Reposado Tequila (70 cl, 38%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -7228,6 +8032,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "elijah-craig",
+   "price": 349,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/elijah-craig-small-batch.html",
+   "name": "Elijah Craig Small Batch (70 cl, 47%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "espolon-blanco",
    "price": 299,
@@ -7272,6 +8087,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "espolon-blanco",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/epsolon-blanco-tequila.html",
+   "name": "Espolòn Blanco Tequila (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "espolon-reposado",
    "price": 349,
@@ -7301,6 +8127,17 @@
    "in_stock": true,
    "url": "https://www.vildmedvin.dk/tequila-espolon-reposado-40-70-cl",
    "name": "Tequila Espolon Reposado 40% 70 cl. [70 cl]",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "espolon-reposado",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/epsolon-reposado-tequila.html",
+   "name": "Espolòn Reposado Tequila (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -7390,6 +8227,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/famous-grouse-blended-817p.html",
    "name": "Famous Grouse Blended Whisky 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "famous-grouse",
+   "price": 159,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/famous-grouse-whisky.html",
+   "name": "Famous Grouse (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -7557,6 +8405,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "fernet-branca",
+   "price": 179,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/fernet-branca-35.html",
+   "name": "Fernet-Branca (35%) (70 cl, 35%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "ferrand-dry-curacao",
    "price": 259,
@@ -7620,6 +8479,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/pierre-ferrand-dry-7562p.html",
    "name": "Pierre Ferrand Dry Curacao Triple Sec 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "ferrand-dry-curacao",
+   "price": 289,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/pierre-ferrand-dry-curacao.html",
+   "name": "Pierre Ferrand Dry Curacao (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -7723,6 +8593,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/ron-flor-de-7120p.html",
    "name": "Ron Flor de Cana Centenario 12 år Nicaragua Rom 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "flor-de-cana-12",
+   "price": 299,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/flor-de-cana-12-aar-rom.html",
+   "name": "Flor de Caña 12 År (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -7934,6 +8815,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "four-roses",
+   "price": 199,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/four-roses-bourbon-whiskey.html",
+   "name": "Four Roses Bourbon (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "four-roses-small-batch",
    "price": 329,
@@ -8021,6 +8913,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/four-roses-small-263p.html",
    "name": "Four Roses Small Batch Kentucky Straight Bourbon Whiskey 45%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "four-roses-small-batch",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/four-roses-small-batch-bourbon-whiskey.html",
+   "name": "Four Roses Small Batch Bourbon (70 cl, 45%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -8126,6 +9029,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "frangelico",
+   "price": 149,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/frangelico-liqueur.html",
+   "name": "Frangelico (70 cl, 20%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "galliano",
    "price": 169,
@@ -8184,6 +9098,17 @@
    "in_stock": true,
    "url": "https://www.topdrinks.dk/galliano-l-autentico-70cl",
    "name": "Galliano L'Autentico 70cl",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "galliano",
+   "price": 179,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/galliano-lautentico-likoer.html",
+   "name": "Galliano L'Autentico (70 cl, 42,3%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -8396,6 +9321,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "geranium",
+   "price": 249,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/geranium-london-dry-gin.html",
+   "name": "Geranium London Dry Gin (70 cl, 44%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "hjhansen",
    "product": "geranium-55",
    "price": 449.95,
@@ -8449,6 +9385,17 @@
    "in_stock": true,
    "url": "https://www.vildmedvin.dk/geranium-gin-55-70-cl",
    "name": "Hammer & Son, Geranium Gin 55% 70 cl [70 cl]",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "geranium-55",
+   "price": 399,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/geranium-london-dry-gin-55.html",
+   "name": "Geranium London Dry Gin 55° (70 cl, 55%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -8674,6 +9621,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "gin-mare",
+   "price": 319,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/mare-mediterranean-gin.html",
+   "name": "Gin Mare (70 cl, 42,7%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "glenfiddich-12",
    "price": 349,
@@ -8786,6 +9744,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "glenfiddich-12",
+   "price": 349,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/glenfiddich-12-aar.html",
+   "name": "Glenfiddich 12 År (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "bevco",
    "product": "glenlivet-12",
    "price": 359,
@@ -8872,6 +9841,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/glenlivet-12-aar-11102p.html",
    "name": "Glenlivet 12 år Double Oak Single Speyside Malt Scotch Whisky 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "glenlivet-12",
+   "price": 369,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/glenlivet-12-aar-whisky.html",
+   "name": "The Glenlivet 12 År (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -9254,6 +10234,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "grand-marnier",
+   "price": 249,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/grand-marnier-cordon-rouge-fransk-appelsinlikoer.html",
+   "name": "Grand Marnier Cordon Rouge (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "grey-goose",
    "price": 399,
@@ -9379,6 +10370,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "grey-goose",
+   "price": 319,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/grey-goose-original-vodka.html",
+   "name": "Grey Goose Original Vodka (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "bevco",
    "product": "hampden-8",
    "price": 599,
@@ -9479,6 +10481,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/hampden-estate-8-8236p.html",
    "name": "Hampden Estate 8 år Pure Single Jamaica Rom 70 cl 46%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "hampden-8",
+   "price": 499,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/hampden-estate-rum.html",
+   "name": "Hampden Estate 8 År Rum (70 cl, 46%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -9773,6 +10786,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/havana-club-7-767p.html",
    "name": "Havana Club 7 år El ron de Cuba Rom 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "havana-7",
+   "price": 249,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/havana-club-7-aar-rum.html",
+   "name": "Havana Club 7 År (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -10130,6 +11154,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "hennessy-vs",
+   "price": 349,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/hennessy-vs-cognac.html",
+   "name": "Hennessy VS Cognac (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "hennessy-vsop",
    "price": 399,
@@ -10208,6 +11243,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "herradura-plata",
+   "price": 349,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/herradura-blanco-tequila.html",
+   "name": "Herradura Blanco Tequila (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "herradura-reposado",
    "price": 559,
@@ -10226,6 +11272,17 @@
    "in_stock": true,
    "url": "https://www.topdrinks.dk/herradura-reposado-70cl",
    "name": "Herradura Reposado 70cl",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "herradura-reposado",
+   "price": 379,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/herradura-reposado-tequila.html",
+   "name": "Herradura Reposado Tequila (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -10259,6 +11316,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/high-west-whiskey-2409p.html",
    "name": "High West Whiskey Double Rye Small Batch USA 46%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "high-west-double-rye",
+   "price": 399,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/high-west-double-rye-whiskey.html",
+   "name": "High West Double Rye! (70 cl, 46%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -10377,6 +11445,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "highland-park-12",
+   "price": 349,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/highland-park-12-aar-whisky-viking-honour.html",
+   "name": "Highland Park 12 År - Viking Honour (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "whiskystack",
    "product": "highland-park-12",
    "price": 429,
@@ -10407,6 +11486,17 @@
    "in_stock": false,
    "url": "https://www.whisky.dk/shop/ilegal-joven-mezcal-8192p.html",
    "name": "Ilegal Joven Mezcal Mexico 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "ilegal-joven",
+   "price": 439,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/illegal-joven-mezcal.html",
+   "name": "Ilegal Joven Mezcal (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -10624,6 +11714,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "jagermeister",
+   "price": 139,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/jaegermeister.html",
+   "name": "Jägermeister (70 cl, 35%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "jameson",
    "price": 169,
@@ -10741,6 +11842,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "jameson",
+   "price": 189,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/jameson-irish-whiskey-whiskey.html",
+   "name": "Jameson Irish Whiskey (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "jim-beam",
    "price": 175,
@@ -10831,6 +11943,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "jim-beam",
+   "price": 179,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/jim-beam-white-label.html",
+   "name": "Jim Beam White Label (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "jim-beam-black",
    "price": 225,
@@ -10864,6 +11987,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "jim-beam-black",
+   "price": 219,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/jim-beam-black-extra-aged-bourbon.html",
+   "name": "Jim Beam Black Extra-Aged (70 cl, 43%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "juuls",
    "product": "jim-beam-rye",
    "price": 239,
@@ -10893,6 +12027,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/jim-beam-pre-prohibition-5460p.html",
    "name": "Jim Beam Pre-prohibition Rye Whiskey 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "jim-beam-rye",
+   "price": 219,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/jim-beam-rye.html",
+   "name": "Jim Beam Rye (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -11100,6 +12245,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "jw-black",
+   "price": 249,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/johnnie-walker-black-label-12-aar-whisky.html",
+   "name": "Johnnie Walker Black Label 12 År (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "jw-red",
    "price": 169,
@@ -11185,6 +12341,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/johnnie-walker-red-1396p.html",
    "name": "Johnnie Walker Red Label Blended Whisky 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "jw-red",
+   "price": 159,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/johnnie-walker-red-label-whisky.html",
+   "name": "Johnnie Walker Red Label (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -11330,6 +12497,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "kahlua",
+   "price": 145,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/kahlua-kaffelikoer.html",
+   "name": "Kahlúa Coffee Liqueur (70 cl, 16%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "bevco",
    "product": "ketel-one",
    "price": 225,
@@ -11387,6 +12565,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "ketel-one",
+   "price": 219,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/ketel-one-vodka.html",
+   "name": "Ketel One Vodka (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "juuls",
    "product": "knob-creek-9",
    "price": 509,
@@ -11440,6 +12629,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/knob-creek-9-17058p.html",
    "name": "Knob Creek 9 år Kentucky Straight Bourbon Whiskey 70 cl 50%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "knob-creek-9",
+   "price": 399,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/knob-creek-9-aar-bourbon-whiskey.html",
+   "name": "Knob Creek 9 År Bourbon (70 cl, 50%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -11564,6 +12764,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/kraken-spiced-black-1064p.html",
    "name": "Kraken Spiced Black Trinidad Rom 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "kraken",
+   "price": 199,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/kraken-black-spiced-rom.html",
+   "name": "Kraken Black Spiced Rom (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -11716,6 +12927,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "lagavulin-16",
+   "price": 849,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/lagavulin-16-aar-whisky.html",
+   "name": "Lagavulin 16 År (70 cl, 43%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "laphroaig-10",
    "price": 369,
@@ -11841,6 +13063,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "laphroaig-10",
+   "price": 369,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/laphroaig-10-aar-whisky.html",
+   "name": "Laphroaig 10 År (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "whiskystack",
    "product": "laphroaig-10",
    "price": 399,
@@ -11932,6 +13165,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "laphroaig-qc",
+   "price": 429,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/laphroaig-quarter-cask-whisky.html",
+   "name": "Laphroaig Quarter Cask (70 cl, 48%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "whiskystack",
    "product": "laphroaig-qc",
    "price": 479,
@@ -11940,6 +13184,28 @@
    "url": "https://whiskystack.com/products/laphroaig-quarter-cask",
    "name": "Laphroaig Quarter Cask Whisky [størrelse ukendt] – Laphroaig",
    "cart_id": "47466612851034",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "topdrinks",
+   "product": "leblon",
+   "price": 204,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.topdrinks.dk/leblon-cachaca-70cl",
+   "name": "Leblon Cachaca 70cl",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "leblon",
+   "price": 289,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/leblon-cachaca.html",
+   "name": "Leblon Cachaça (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -12035,6 +13301,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/licor-43-cuarenta-6146p.html",
    "name": "Licor 43 Cuarenta y tres Likør 70 cl 31%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "licor-43",
+   "price": 169,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/licor-43-cuarenta-y-tres-likoer.html",
+   "name": "Licor 43 Cuarenta y Tres (70 cl, 31%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -12145,6 +13422,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "lillet-blanc",
+   "price": 129,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/lillet-blanc-vermouth.html",
+   "name": "Lillet Blanc (75 cl, 17%)",
+   "size_cl": 75,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "linie",
    "price": 209,
@@ -12247,6 +13535,28 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/lysholm-linie-matured-10729p.html",
    "name": "Lysholm Linie Matured at Sea in Sherr Casks Norsk Akvavit 70 cl 41,5%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "linie",
+   "price": 175,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/linie-akvavit.html",
+   "name": "Linie Akvavit (70 cl, 41,5%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "juuls",
+   "product": "luxardo-bitter-bianco",
+   "price": 179,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/oevrige-spiritus/varekort/luxardo-bitter-bianco",
+   "name": "Luxardo Bitter Bianco (Bitter • 70CL • 30%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -12393,6 +13703,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "luxardo-maraschino",
+   "price": 179,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/luxardo-maraschino-liqueur.html",
+   "name": "Luxardo Maraschino Liqueur (70 cl, 32%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "macallan-12-double-cask",
    "price": 649,
@@ -12502,6 +13823,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/macallan-12-aar-23055p.html",
    "name": "Macallan 12 år Double Cask Highland Single Malt Scotch Whisky 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "macallan-12-double-cask",
+   "price": 649,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/macallan-12-aar-double-cask-whisky.html",
+   "name": "Macallan 12 År Double Cask (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -12868,6 +14200,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "malfy",
+   "price": 229,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/malfy-gin-originale.html",
+   "name": "Malfy Gin Originale (70 cl, 41%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "malibu",
    "price": 125,
@@ -12954,6 +14297,17 @@
    "in_stock": true,
    "url": "https://www.topdrinks.dk/malibu-70cl-2",
    "name": "Malibu 70cl 18%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "malibu",
+   "price": 139,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/malibu-caribbean-rum-with-coconut-flavour.html",
+   "name": "Malibu (70 cl, 21%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -13092,6 +14446,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "martell-vs",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/martell-vs-cognac.html",
+   "name": "Martell VS Cognac (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "topdrinks",
    "product": "martini-ambrato",
    "price": 135,
@@ -13099,6 +14464,17 @@
    "in_stock": false,
    "url": "https://www.topdrinks.dk/martini-riserva-ambrato-75cl",
    "name": "Martini Riserva Ambrato 75cl",
+   "size_cl": 75,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "martini-ambrato",
+   "price": 169,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/martini-riserva-speciale-ambrato-vermouth.html",
+   "name": "Martini Riserva Speciale Ambrato (75 cl, 18%)",
    "size_cl": 75,
    "fetched": "2026-12-21"
   },
@@ -13155,6 +14531,17 @@
    "in_stock": true,
    "url": "https://www.topdrinks.dk/martini-bianco-0-75-liter-l6602300",
    "name": "Martini Bianco 0.75 liter 14,5%",
+   "size_cl": 75,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "martini-bianco",
+   "price": 99,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/martini-bianco-vermouth.html",
+   "name": "Martini Bianco Vermouth (75 cl, 15%)",
    "size_cl": 75,
    "fetched": "2026-12-21"
   },
@@ -13252,6 +14639,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "martini-fiero",
+   "price": 109,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/martini-fiero-vermouth.html",
+   "name": "Martini Fiero Vermouth (75 cl, 14,9%)",
+   "size_cl": 75,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "martini-rosato",
    "price": 95,
@@ -13281,6 +14679,17 @@
    "in_stock": false,
    "url": "https://www.whisky.dk/shop/martini-rosato-vermouth-7294p.html",
    "name": "Martini Rosato Vermouth Italien 15%",
+   "size_cl": 75,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "martini-rosato",
+   "price": 99,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/martini-rosato.html",
+   "name": "Martini Rosato (75 cl, 14,4%)",
    "size_cl": 75,
    "fetched": "2026-12-21"
   },
@@ -13357,6 +14766,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "martini-rosso",
+   "price": 79,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/martini-rosso-vermouth.html",
+   "name": "Martini Rosso Vermouth (75 cl, 15%)",
+   "size_cl": 75,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "bevco",
    "product": "martini-rubino",
    "price": 189,
@@ -13376,6 +14796,17 @@
    "in_stock": true,
    "url": "https://www.topdrinks.dk/martini-riserva-speciale-rubino-75cl",
    "name": "Martini Riserva Speciale Rubino 75cl",
+   "size_cl": 75,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "martini-rubino",
+   "price": 169,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/martini-riserva-speciale-rubino-vermouth.html",
+   "name": "Martini Riserva Speciale Rubino (75 cl, 18%)",
    "size_cl": 75,
    "fetched": "2026-12-21"
   },
@@ -13469,6 +14900,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "metaxa-7",
+   "price": 179,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/metaxa-7-star-brandy.html",
+   "name": "Metaxa 7 Stars Brandy (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "michters-bourbon",
    "price": 549,
@@ -13548,6 +14990,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "michters-bourbon",
+   "price": 549,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/michter-s-us-1-bourbon-whiskey.html",
+   "name": "Michter's US*1 Bourbon (70 cl, 45,7%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "michters-rye",
    "price": 525,
@@ -13623,6 +15076,17 @@
    "in_stock": false,
    "url": "https://www.vildmedvin.dk/michters-us1-single-barrel-rye",
    "name": "Michters US1 Single Barrel Rye [70 cl]",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "michters-rye",
+   "price": 549,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/michter-s-us-1-single-barrel-rye-whiskey.html",
+   "name": "Michter's US*1 Single Barrel Rye (70 cl, 42,4%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -13752,6 +15216,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "monkey-47",
+   "price": 349,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/monkey-47-schwarzwald-dry-gin.html",
+   "name": "Monkey 47 Schwarzwald Dry Gin (50 cl, 47%)",
+   "size_cl": 50,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "monkey-shoulder",
    "price": 279,
@@ -13877,6 +15352,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "monkey-shoulder",
+   "price": 279,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/monkey-shoulder-blended-malt-whisky.html",
+   "name": "Monkey Shoulder Blended Malt (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "topdrinks",
    "product": "montelobos",
    "price": 375,
@@ -13884,6 +15370,17 @@
    "in_stock": false,
    "url": "https://www.topdrinks.dk/montelobos-mezcal-joven-70cl",
    "name": "Montelobos Mezcal Joven 70cl",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "montelobos",
+   "price": 449,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/montelobos-joven-mezcal.html",
+   "name": "Montelobos Joven Mezcal (70 cl, 43,2%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -13964,6 +15461,39 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/mount-gay-eclipse-771p.html",
    "name": "Mount Gay Eclipse Barbados Rom 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "mount-gay-eclipse",
+   "price": 229,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/mount-gay-eclipse-barbados-rom.html",
+   "name": "Mount Gay Eclipse (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "topdrinks",
+   "product": "mr-black",
+   "price": 260,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.topdrinks.dk/mr-black-cold-brew-coffee-liqueur-70cl",
+   "name": "Mr Black Cold Brew Coffee Liqueur 70cl",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "mr-black",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/mr-black-cold-brew-coffee-liqueur.html",
+   "name": "Mr. Black Cold Brew Coffee Liqueur (70 cl, 23%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -14093,6 +15623,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "nikka-from-the-barrel",
+   "price": 379,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/nikka-whisky-from-the-barrel-whisky.html",
+   "name": "Nikka Whisky From The Barrel (50 cl, 51,4%)",
+   "size_cl": 50,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "noilly-prat",
    "price": 159,
@@ -14187,6 +15728,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "noilly-prat",
+   "price": 119,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/noilly-prat-original-dry-vermouth.html",
+   "name": "Noilly Prat Original Dry Vermouth (75 cl, 18%)",
+   "size_cl": 75,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "topdrinks",
    "product": "noilly-prat-rouge",
    "price": 125,
@@ -14256,6 +15808,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "nordes",
+   "price": 369,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/nordes-atlantic-galician-gin.html",
+   "name": "Nordés Atlantic Galician Gin (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "topdrinks",
    "product": "nucano-espadin",
    "price": 375,
@@ -14307,6 +15870,17 @@
    "in_stock": false,
    "url": "https://www.whisky.dk/shop/oban-14-aar-14046p.html",
    "name": "Oban 14 år Single West Highland Malt Scotch Whisky 70 cl 43%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "oban-14",
+   "price": 599,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/oban-14-aar-whisky.html",
+   "name": "Oban 14 År (70 cl, 43%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -14411,6 +15985,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "ocho-plata",
+   "price": 319,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/ocho-blanco-tequila.html",
+   "name": "Ocho Blanco Tequila (50 cl, 40%)",
+   "size_cl": 50,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "hjhansen",
    "product": "ocho-reposado",
    "price": 339.95,
@@ -14463,6 +16048,17 @@
    "in_stock": true,
    "url": "https://www.uhrskov-vine.dk/tequila-ocho-reposado-40-tequila-ocho-reposado-capulin-1",
    "name": "OCHO Tequila Reposado \"Capulin\" 40% 50cl",
+   "size_cl": 50,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "ocho-reposado",
+   "price": 319,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/ocho-reposado-tequila.html",
+   "name": "Ocho Reposado Tequila (50 cl, 40%)",
    "size_cl": 50,
    "fetched": "2026-12-21"
   },
@@ -14781,6 +16377,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "patron-anejo",
+   "price": 549,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/patron-anejo-tequila.html",
+   "name": "Patrón Añejo Tequila (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "patron-reposado",
    "price": 545,
@@ -14871,6 +16478,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "patron-reposado",
+   "price": 479,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/patron-reposado-tequila.html",
+   "name": "Patrón Reposado Tequila (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "patron-silver",
    "price": 449,
@@ -14949,6 +16567,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "patron-silver",
+   "price": 449,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/patron-silver-tequila.html",
+   "name": "Patrón Silver Tequila (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "pernod-absinthe",
    "price": 609,
@@ -15013,6 +16642,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/pernod-absinthe-recette-16732p.html",
    "name": "Pernod Absinthe Recette Traditionnelle Fransk Absint 70 cl 68%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "pernod-absinthe",
+   "price": 369,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/pernod-absinthe.html",
+   "name": "Pernod Absinthe (70 cl, 68%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -15757,6 +17397,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "plymouth",
+   "price": 269,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/plymouth-gin.html",
+   "name": "Plymouth Gin (70 cl, 41,2%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "plymouth-sloe",
    "price": 309,
@@ -15905,6 +17556,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "punt-e-mes",
+   "price": 109,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/punt-e-mes-vermouth.html",
+   "name": "Punt E Mes (75 cl, 16%)",
+   "size_cl": 75,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "juuls",
    "product": "pussers-gunpowder",
    "price": 299,
@@ -16041,6 +17703,39 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "redbreast-12",
+   "price": 469,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/redbreast-12-aar-whiskey.html",
+   "name": "Redbreast 12 År (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "topdrinks",
+   "product": "regans-orange",
+   "price": 110,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.topdrinks.dk/regans-orange-bitters-0-15-liter-l0038700",
+   "name": "Regan's Orange Bitters 0.15 liter",
+   "size_cl": 15,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "regans-orange",
+   "price": 119,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/regans-orange-bitters-no-6.html",
+   "name": "Regans' Orange Bitters No. 6 (15 cl, 45%)",
+   "size_cl": 15,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "remy-vsop",
    "price": 385,
@@ -16137,6 +17832,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/remy-martin-vsop-10601p.html",
    "name": "Remy Martin VSOP Red Label Fransk Cognac 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "remy-vsop",
+   "price": 399,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/remy-martin-vsop-cognac.html",
+   "name": "Rémy Martin VSOP Cognac (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -16262,6 +17968,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/rittenhouse-rye-kentucky-1804p.html",
    "name": "Rittenhouse Rye Kentucky Straight Rye Whiskey 50%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "rittenhouse-rye",
+   "price": 369,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/rittenhouse-bottled-in-bond-whiskey.html",
+   "name": "Rittenhouse Rye Bottled In Bond (70 cl, 50%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -16414,6 +18131,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "roku",
+   "price": 249,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/roku-gin.html",
+   "name": "Roku Gin (70 cl, 43%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "sailor-jerry",
    "price": 225,
@@ -16470,6 +18198,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "sailor-jerry",
+   "price": 229,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/sailor-jerry-spiced-rom.html",
+   "name": "Sailor Jerry Spiced Rom (70 cl, 40%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "bevco",
    "product": "san-cosme",
    "price": 373,
@@ -16489,6 +18228,17 @@
    "in_stock": false,
    "url": "https://www.topdrinks.dk/san-cosme-mezcal-blanco-70cl",
    "name": "San Cosme Mezcal Blanco 70cl",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "san-cosme",
+   "price": 369,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/san-cosme-mezcal.html",
+   "name": "San Cosme Mezcal (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -16534,6 +18284,17 @@
    "in_stock": false,
    "url": "https://www.vildmedvin.dk/santa-teresa-1796",
    "name": "Santa Teresa 1796 [70 cl]",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "santa-teresa-1796",
+   "price": 439,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/santa-teresa-1796-solera-rom.html",
+   "name": "Santa Teresa 1796 (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -16616,6 +18377,28 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "sazerac-rye",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/sazerac-rye-whisky.html",
+   "name": "Sazerac Rye (70 cl, 45%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "topdrinks",
+   "product": "select-aperitivo",
+   "price": 125,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.topdrinks.dk/pilla-select-aperitivo-0-70-liter",
+   "name": "Pilla Select Aperitivo 0.70 liter",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "sierra-silver",
    "price": 169,
@@ -16657,6 +18440,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/sierra-silver-tequila-8014p.html",
    "name": "Sierra Silver Tequila Mexico 70 cl 38%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "sierra-silver",
+   "price": 169,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/sierra-silver-tequila.html",
+   "name": "Sierra Silver Tequila (70 cl, 38%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -16759,6 +18553,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/sipsmith-small-batch-6540p.html",
    "name": "Sipsmith Small Batch London Dry Gin 70 cl 41,6%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "sipsmith",
+   "price": 269,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/sipsmith-london-dry-gin.html",
+   "name": "Sipsmith London Dry Gin (70 cl, 41,6%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -16982,6 +18787,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "smith-cross",
+   "price": 269,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/smithcross-navy-strength-rom.html",
+   "name": "Smith & Cross Navy Strength (70 cl, 57%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "southern-comfort",
    "price": 159,
@@ -17082,6 +18898,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "southern-comfort",
+   "price": 149,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.whiskyeksperten.dk/southern-comfort-whiskylikoer.html",
+   "name": "Southern Comfort (70 cl, 35%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "st-germain",
    "price": 319,
@@ -17145,6 +18972,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/st-germain-elderflower-7330p.html",
    "name": "St Germain Elderflower Likør 70 cl 20%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "st-germain",
+   "price": 319,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/st-germain-elderflower-liqueur.html",
+   "name": "St-Germain Elderflower Liqueur (70 cl, 20%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -17332,6 +19170,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "suntory-toki",
+   "price": 299,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/suntory-toki.html",
+   "name": "Suntory Toki (70 cl, 43%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "whiskystack",
    "product": "suntory-toki",
    "price": 399,
@@ -17385,6 +19234,17 @@
    "in_stock": true,
    "url": "https://www.topdrinks.dk/suze-liqueur-de-gentiane-70cl",
    "name": "Suze Liqueur De Gentiane 70cl",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "suze",
+   "price": 159,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/suze-fransk-aperitif.html",
+   "name": "Suze (70 cl, 20%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -17536,6 +19396,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "talisker-10",
+   "price": 349,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/talisker-10-aar-whisky.html",
+   "name": "Talisker 10 År (70 cl, 45,8%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "talisker-storm",
    "price": 559,
@@ -17611,6 +19482,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/talisker-storm-single-15756p.html",
    "name": "Talisker Storm Single Malt Whisky Skye 70 cl 45,8%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "talisker-storm",
+   "price": 389,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/talisker-storm-whisky.html",
+   "name": "Talisker Storm (70 cl, 45,8%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -17732,6 +19614,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "tanqueray",
+   "price": 179,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/tanqueray-export-strength-43-1-gin.html",
+   "name": "Tanqueray Export Strength 43,1% Gin (70 cl, 43,1%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "tanqueray-sevilla",
    "price": 159,
@@ -17812,6 +19705,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/tanqueray-flor-de-8977p.html",
    "name": "Tanqueray Flor de Sevilla Gin England 70 cl 41,3%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "tanqueray-sevilla",
+   "price": 199,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/tanqueray-flor-de-sevilla-gin.html",
+   "name": "Tanqueray Flor de Sevilla (70 cl, 41,3%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -17907,6 +19811,17 @@
    "in_stock": false,
    "url": "https://www.vildmedvin.dk/tanqueray-no-ten-gin-70-cl",
    "name": "Tanqueray No Ten Gin 70 cl [70 cl]",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "tanqueray-ten",
+   "price": 279,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/tanqueray-no-ten-gin.html",
+   "name": "Tanqueray No. Ten Gin (70 cl, 47,3%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -18023,6 +19938,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "the-botanist",
+   "price": 279,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/the-botanist-islay-dry-gin.html",
+   "name": "The Botanist Islay Dry Gin (70 cl, 46%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "tia-maria",
    "price": 169,
@@ -18063,6 +19989,17 @@
    "in_stock": false,
    "url": "https://www.vildmedvin.dk/tia-maria",
    "name": "Tia Maria [70 cl]",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "tia-maria",
+   "price": 169,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/tia-maria-coffee-liqueur.html",
+   "name": "Tia Maria Coffee Liqueur (70 cl, 20%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -18242,6 +20179,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/tullamore-dew-triple-8946p.html",
    "name": "Tullamore Dew Triple Distilled Irish Whiskey 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "tullamore-dew",
+   "price": 169,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/tullamore-dew-rom.html",
+   "name": "Tullamore D.E.W. (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -18474,6 +20422,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "wild-turkey-101",
+   "price": 269,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/wild-turkey-101-proof-bourbon-whisky.html",
+   "name": "Wild Turkey 101 Proof Bourbon (70 cl, 50,5%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "wild-turkey-81",
    "price": 259,
@@ -18525,6 +20484,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/wild-turkey-bourbon-10757p.html",
    "name": "Wild Turkey Bourbon Whiskey Kentucky Straight Whiskey 40,5%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "wild-turkey-81",
+   "price": 219,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/wild-turkey-81-proof-bourbon-whiskey.html",
+   "name": "Wild Turkey 81 Proof Bourbon (70 cl, 40,5%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   },
@@ -18756,6 +20726,17 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "woodford-reserve",
+   "price": 319,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/woodford-reserve-whiskey.html",
+   "name": "Woodford Reserve Bourbon (70 cl, 43,2%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "bevco",
    "product": "woodford-rye",
    "price": 389,
@@ -18869,6 +20850,28 @@
    "fetched": "2026-12-21"
   },
   {
+   "shop": "whiskyeksperten",
+   "product": "wray-nephew",
+   "price": 269,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/wraynephew-white-overproof-rom.html",
+   "name": "Wray & Nephew White Overproof (70 cl, 63%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "juuls",
+   "product": "ypioca-prata",
+   "price": 209,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.juuls.dk/rom/varekort/ypioca-cachaca-prata",
+   "name": "Ypioca Cachaca Prata (Cachaca • 70CL • 38%)",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
    "shop": "barlife",
    "product": "zacapa-23",
    "price": 379,
@@ -18978,6 +20981,17 @@
    "in_stock": true,
    "url": "https://www.whisky.dk/shop/ron-zacapa-23-853p.html",
    "name": "Ron Zacapa 23 Guatemala Solera Rom 70 cl 40%",
+   "size_cl": 70,
+   "fetched": "2026-12-21"
+  },
+  {
+   "shop": "whiskyeksperten",
+   "product": "zacapa-23",
+   "price": 399,
+   "tiers": [],
+   "in_stock": true,
+   "url": "https://www.whiskyeksperten.dk/ron-zacapa-23-rum.html",
+   "name": "Ron Zacapa 23 (70 cl, 40%)",
    "size_cl": 70,
    "fetched": "2026-12-21"
   }
