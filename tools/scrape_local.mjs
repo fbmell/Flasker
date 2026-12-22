@@ -10,6 +10,8 @@
 //                       (findes en vare ikke, beholdes den gamle linje med sin gamle dato, og det står i resultatet)
 //   FL_PAR=3 …          færre samtidige faner
 //   FL_FORCE=1 …        overskriv også, selvom en butik pludselig giver langt færre linjer end sidst
+//   FL_PROFILE=chrome-profile-2 …   egen Chrome-profil, så en butik kan køres igen, mens en anden kørsel er i gang
+//   FL_WAIT_MIN=5 …     så længe ventes der på, at du selv løser en robot-udfordring i vinduet (ellers 2 min)
 //   FL_HEADLESS=1, FL_URL_<butik>=<adresse>   kun til test af selve kørslen
 //
 // Bagefter:  python scrape/tools/compare.py  →  node scrape/assemble.js  (+ tests, se CLAUDE.md).
@@ -49,11 +51,11 @@ const want = process.argv.slice(2);
 for (const w of want) if (!SHOPS.some(([s]) => s === w)) console.warn('ukendt butik:', w, '– kendte:', SHOPS.map(s => s[0]).join(' '));
 const todo = want.length ? SHOPS.filter(([s]) => want.includes(s)) : SHOPS;
 const ONLY = (process.env.FL_ONLY || '').split(',').map(s => s.trim()).filter(Boolean);
-const PAR = +(process.env.FL_PAR || 7), MAX_MIN = +(process.env.FL_MAX_MIN || 150);
+const PAR = +(process.env.FL_PAR || 7), MAX_MIN = +(process.env.FL_MAX_MIN || 150), WAIT_MIN = +(process.env.FL_WAIT_MIN || 2);
 const RAW = path.join(ROOT, 'data/raw');
 const raw = require('../scrape/tools/raw.js'), { idOf } = raw; // fil-format med hentedato: se raw.js
 const KEEP_DAYS = 21; // så længe beholdes en gammel linje højst, når varen mangler efter fejlede søgninger
-const profile = path.join(ROOT, 'tools/cache/chrome-profile'); fs.mkdirSync(profile, { recursive: true });
+const profile = path.join(ROOT, 'tools/cache', path.basename(process.env.FL_PROFILE || 'chrome-profile')); fs.mkdirSync(profile, { recursive: true });
 
 const opts = { headless: !!process.env.FL_HEADLESS, bypassCSP: true, viewport: { width: 1280, height: 860 }, locale: 'da-DK' };
 let ctx; try { ctx = await chromium.launchPersistentContext(profile, Object.assign({ channel: process.env.FL_CHANNEL || 'chrome' }, opts)); }
@@ -88,12 +90,17 @@ async function runShop([shop, bundle, url]) {
   const log = m => console.log(`[${new Date().toTimeString().slice(0, 8)}] ${shop}: ${m}`);
   try {
     await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 90000 }); await sleep(3000);
-    // robot-udfordring? Vent op til 2 min på, at brugeren selv løser den i vinduet – ellers spring over
-    for (let k = 0; k < 24; k++) {
-      const t = (await page.title()) + ' ' + (await page.evaluate(() => document.body ? document.body.innerText.slice(0, 400) : ''));
-      if (!/just a moment|et øjeblik ?(\.\.\.|…)|verify you are human|attention required|bekræft at du er et menneske|captcha/i.test(t)) break;
-      if (k === 0) log('robot-udfordring – løs den i vinduet, ellers springes butikken over om 2 min.');
-      if (k === 23) throw new Error('robot-udfordring ikke løst'); await sleep(5000);
+    // robot-udfordring? Vent (WAIT_MIN) på, at brugeren selv løser den i vinduet – ellers spring over.
+    // Siden kan være tom, mens udfordringen loader, så der skal to rene tjek i træk til, før vi går i gang.
+    const blocked = () => page.evaluate(() => {
+      const t = document.title + ' ' + (document.body ? document.body.innerText.slice(0, 600) : '');
+      return !!window._cf_chl_opt || !(document.body && document.body.innerText.trim()) ||
+        /just a moment|et øjeblik ?(\.\.\.|…)|sikkerhedsverificering|verify you are human|attention required|bekræft at du er et menneske|captcha/i.test(t);
+    }).catch(() => true); // siden skifter netop nu
+    for (let k = 0, clear = 0, told = false, n = Math.max(2, Math.round(WAIT_MIN * 12)); clear < 2; k++) {
+      clear = await blocked() ? 0 : clear + 1; if (clear >= 2) break;
+      if (!clear && k >= 1 && !told) { told = true; log('robot-udfordring – løs den i vinduet, ellers springes butikken over om ' + WAIT_MIN + ' min.'); }
+      if (k >= n) throw new Error('robot-udfordring ikke løst'); await sleep(clear ? 1500 : 5000);
     }
     const code = fs.readFileSync(path.join(ROOT, 'scrape/dist', bundle + '.js'), 'utf8');
     const file = path.join(RAW, shop + '.txt'), { date: oldDate, lines: old } = raw.read(file), today = raw.today();

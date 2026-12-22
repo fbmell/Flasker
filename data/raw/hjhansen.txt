@@ -1,8 +1,8 @@
-# hentet 2026-12-21
+# hentet 2026-12-22
 glenfiddich-12|459.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/glenfiddich-12-years-40-70-cl|Glenfiddich 12 Years, 40%, 70 cl
-talisker-10|439.95||0|70|https://www.hjhansen-vin.dk/spiritus/whisky/talisker-10-years-458-single-malt-70-cl|Talisker 10 Years 45,8%, Single Malt, 70 cl
+talisker-10|439.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/talisker-10-years-458-single-malt-70-cl|Talisker 10 Years 45,8%, Single Malt, 70 cl
 laphroaig-10|399.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/laphroaig-10-years-40-single-malt-70-cl|Laphroaig 10 Years 40%, Single Malt, 70 cl
-lagavulin-16|879.95||0|70|https://www.hjhansen-vin.dk/spiritus/whisky/lagavulin-16-years-43-single-malt-70-cl|Lagavulin 16 Years 43%, Single Malt, 70 cl
+lagavulin-16|879.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/lagavulin-16-years-43-single-malt-70-cl|Lagavulin 16 Years 43%, Single Malt, 70 cl
 highland-park-12|369.95||0|70|https://www.hjhansen-vin.dk/spiritus/whisky/highland-park-12-years-40-single-malt-70-cl|Highland Park 12 Years 40%, Single Malt, 70 cl
 ardbeg-10|499.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/ardbeg-10-years-46-single-malt-70-cl|Ardbeg 10 Years 46%, Single Malt, 70 cl
 ardbeg-uigeadail|759.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/ardbeg-uigeadail-542-single-malt-70-cl|Ardbeg Uigeadail 54,2%, Single Malt, 70 cl
@@ -50,7 +50,7 @@ plymouth|379.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/plymouth-gin-412-
 plymouth-sloe|319.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/plymouth-sloe-gin-26-70-cl|Plymouth Sloe Gin 26%, 70 cl
 malfy|259.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/malfy-original-gin-41-70-cl|Malfy Original Gin 41%, 70 cl
 geranium|349.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/geranium-premium-london-gin-44-70-cl|Geranium Premium London Gin 44%, 70 cl
-geranium-55|449.95||1|70|https://www.hjhansen-vin.dk/spiritus/gin/geranium-gin-55-70-cl|Geranium Gin 55%, 70 cl
+geranium-55|449.95||0|70|https://www.hjhansen-vin.dk/spiritus/gin/geranium-gin-55-70-cl|Geranium Gin 55%, 70 cl
 monkey-47|499.95||1|50|https://www.hjhansen-vin.dk/spiritus/gin/monkey-47-gin-47-50-cl|Monkey 47 Gin 47%, 50 cl
 linie|239.95||1|70|https://www.hjhansen-vin.dk/spiritus/snaps/lysholm-linie-aquavit-415-70-cl|Lysholm Linie Aquavit 41,5%, 70 cl
 zacapa-23|569.95||1|70|https://www.hjhansen-vin.dk/spiritus/rom/ron-zacapa-23-solera-40-70-cl|Ron zacapa 23 Solera 40%, 70 cl
@@ -62,8 +62,8 @@ olmeca-blanco|279.95||1|70|https://www.hjhansen-vin.dk/spiritus/tequila/olmeca-t
 don-julio-blanco|519.95||1|70|https://www.hjhansen-vin.dk/spiritus/tequila/don-julio-blanco-38-70-cl|Don Julio Blanco 38%, 70 cl
 don-julio-reposado|579.95||1|70|https://www.hjhansen-vin.dk/spiritus/tequila/don-julio-reposado-38-70-cl|Don Julio Reposado 38%, 70 cl
 don-julio-anejo|639.95||1|70|https://www.hjhansen-vin.dk/spiritus/tequila/don-julio-anejo-38-70-cl|Don Julio Anejo 38%, 70 cl
-ocho-plata|309.95||1|50|https://www.hjhansen-vin.dk/spiritus/tequila/ocho-blanco-plata-rio-lerma-tequila-40-50-cl|Ocho Blanco Plata Rio Lerma Tequila 40%, 50 cl
-ocho-reposado|339.95||1|50|https://www.hjhansen-vin.dk/spiritus/tequila/ocho-reposado-capulin-tequila-40-50-cl-1|Ocho Reposado Capulin Tequila 40%, 50 cl
+ocho-plata|309.95||0|50|https://www.hjhansen-vin.dk/spiritus/tequila/ocho-blanco-plata-rio-lerma-tequila-40-50-cl|Ocho Blanco Plata Rio Lerma Tequila 40%, 50 cl
+ocho-reposado|339.95||0|50|https://www.hjhansen-vin.dk/spiritus/tequila/ocho-reposado-capulin-tequila-40-50-cl-1|Ocho Reposado Capulin Tequila 40%, 50 cl
 dolin-dry|149.95||1|75|https://www.hjhansen-vin.dk/andre-vintyper/vermouth/dolin-dry|Dolin Dry [75 cl]
 dolin-blanc|149.95||1|75|https://www.hjhansen-vin.dk/andre-vintyper/vermouth/dolin-bianco|Dolin Bianco [75 cl]
 dolin-rouge|149.95||1|75|https://www.hjhansen-vin.dk/andre-vintyper/vermouth/dolin-rouge|Dolin Rouge [75 cl]
@@ -80,10 +80,10 @@ redbreast-12|539.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/redbreast-
 nikka-from-the-barrel|389.95||0|50|https://www.hjhansen-vin.dk/spiritus/whisky/nikka-from-the-barrel-514-50-cl|Nikka From The Barrel 51,4%, 50 cl
 macallan-12-double-cask|649.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/macallan-12-years-double-cask-40-single-malt-70-cl|Macallan 12 Years Double Cask 40%, Single Malt, 70 cl
 grand-marnier|289.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/grand-marnier-roed-40-70-cl|Grand Marnier Rød 40%, 70 cl
-cherry-heering|219.95||0|70|https://www.hjhansen-vin.dk/spiritus/likoer/heering-cherry-liqueur-24-70-cl|Heering Cherry Liqueur 24%, 70 cl
+cherry-heering|219.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/heering-cherry-liqueur-24-70-cl|Heering Cherry Liqueur 24%, 70 cl
 frangelico|239.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/frangelico-hazelnut-20-70-cl|Frangelico Hazelnut 20%, 70 cl
 drambuie|299.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/drambuie-40-70-cl|Drambuie 40%, 70 cl
-amaro-montenegro|189.95||0|70|https://www.hjhansen-vin.dk/spiritus/likoer/amaro-di-montenegro-23-70-cl|Amaro di Montenegro 23%, 70 cl
+amaro-montenegro|189.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/amaro-di-montenegro-23-70-cl|Amaro di Montenegro 23%, 70 cl
 pimms|179.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/pimms-no-1-25-70-cl|PIMM´S No. 1 25%, 70 cl
 velvet-falernum|229.95||1|70|https://www.hjhansen-vin.dk/spiritus/likoer/velvet-falernum-jd-taylors-11-70-cl|Velvet Falernum J.D. Taylor´s 11%, 70 cl
 derrumbes-oaxaca|619.95||1|70|https://www.hjhansen-vin.dk/spiritus/mezcal/mezcal-derrumbes-oaxaca-lote-477-70-cl|Mezcal Derrumbes Oaxaca Lote **, 47,7%, 70 cl

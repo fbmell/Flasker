@@ -1,11 +1,11 @@
-# hentet 2026-12-21
+# hentet 2026-12-22
 monkey-shoulder|299||0|70|https://www.vildmedvin.dk/monkey-shoulder-blended-malt-whiskey|Monkey Shoulder, Blended Malt Whiskey [70 cl]
 talisker-10|349||0|70|https://www.vildmedvin.dk/talisker-10-ars-single-malt|Talisker 10 års Single Malt [70 cl]
 talisker-storm|375||0|70|https://www.vildmedvin.dk/talisker-storm-single-malt|Talisker Storm 70 cl. [70 cl]
 laphroaig-10|369||1|70|https://www.vildmedvin.dk/laphroaig-10-years-old-40-70-cl-2|Laphroaig 10 Years old 40%, 70 cl [70 cl]
 laphroaig-qc|429||0|70|https://www.vildmedvin.dk/laphroaig-quarter-cask-48-70-cl|Laphroaig Quarter Cask 48% 70 cl. [70 cl]
 lagavulin-16|699||0|70|https://www.vildmedvin.dk/lagavulin-aged-16-years-43-70-cl|Lagavulin, Aged 16 Years, 43% 70 cl [70 cl]
-highland-park-12|349||1|70|https://www.vildmedvin.dk/highland-park-12-years-old|Highland Park 12 Years Old [70 cl]
+highland-park-12|349||0|70|https://www.vildmedvin.dk/highland-park-12-years-old|Highland Park 12 Years Old [70 cl]
 ardbeg-10|479||1|70|https://www.vildmedvin.dk/ardbeg-ten-46-70-cl|Ardbeg Ten 46%, 70 cl [70 cl]
 ardbeg-uigeadail|749||1|70|https://www.vildmedvin.dk/ardbeg-uigeadail-70-cl-54-2|Ardbeg Uigeadail 70 cl, 54,2% [70 cl]
 makers-mark|249||1|70|https://www.vildmedvin.dk/undefined|Makers Mark, Kentucky Straight Bourbon [70 cl]
@@ -87,7 +87,7 @@ suntory-toki|349||0|70|https://www.vildmedvin.dk/suntory-whisky-toki|Suntory Whi
 macallan-12-double-cask|549||1|70|https://www.vildmedvin.dk/macallan-12-years-old-double-cask|Macallan 12 Years Old Double Cask [70 cl]
 balvenie-12|489||0|70|https://www.vildmedvin.dk/the-balvenie-doublewood-aged-12-years-1|The Balvenie, Doublewood, Aged 12 Years [70 cl]
 caol-ila-12|425||0|70|https://www.vildmedvin.dk/caol-ila-12-ars|Caol Ila 12 års [70 cl]
-cherry-heering|199||1|70|https://www.vildmedvin.dk/cherry-heering-24-70-cl|Cherry Heering, 24% 70 cl [70 cl]
+cherry-heering|199||0|70|https://www.vildmedvin.dk/cherry-heering-24-70-cl|Cherry Heering, 24% 70 cl [70 cl]
 frangelico|169||1|70|https://www.vildmedvin.dk/frangelico-hasselnod-likor|Frangelico Hasselnød Likør  [70 cl]
 drambuie|229||0|70|https://www.vildmedvin.dk/drambuie-70-cl|Drambuie 70 cl [70 cl]
 tia-maria|189||0|70|https://www.vildmedvin.dk/tia-maria|Tia Maria [70 cl]

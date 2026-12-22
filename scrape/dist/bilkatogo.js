@@ -37,18 +37,21 @@ window.flaskerRun = async function () {
   // Søgeord ud fra produktsidens slug (aar -> år osv.), med produktets almindelige søgeord som reserve.
   const fix = w => ({ aar: 'år', moerk: 'mørk', likoer: 'likør', cremelikoer: 'cremelikør', kaffelikoer: 'kaffelikør', m: '' }[w] ?? w);
   const slugQ = pin => pin.split('/')[0].split('-').map(fix).filter(Boolean).join(' ');
-  const found = new Set(), done = new Set();
+  const found = new Set(), done = new Set(), empty = new Set();
   const qs = r => [...new Set([r[1], r[5]])]; // egne søgeord pr. produkt (dubletter fanges af done)
   const search = async q => {
     if (done.has(q)) return; done.add(q);
     try { const pr = window.$nuxt.$router.push({ path: '/s/', query: { query: q } }); if (pr && pr.catch) await pr.catch(() => {}); } catch (e) { }
     let prev = null, stable = 0;
-    for (let i = 0; i < 30 && stable < 2; i++) {
+    // Siden viser 0 varer, mens den venter på svaret – en tom side godtages derfor først efter 6 sek. (ellers tabes varer, når Bilka er langsom)
+    const t0 = Date.now(), cards = () => document.querySelectorAll('.product-card a[href*="/produkt/"]').length;
+    for (let i = 0; i < 40 && (stable < 2 || (!cards() && Date.now() - t0 < 6000)); i++) {
       await sleep(350);
       const ok = (window.$nuxt.$store.state.search.searchConfig || {}).query === q;
       const sig = ok + [...document.querySelectorAll('.product-card a[href*="/produkt/"]')].map(a => a.href).join();
       stable = (sig === prev && ok) ? stable + 1 : 0; prev = sig;
     }
+    if (cards()) empty.delete(q); else empty.add(q);
     readCards();
   };
   const readCards = () => {
@@ -81,6 +84,15 @@ window.flaskerRun = async function () {
     if (pin) { for (const q of [slugQ(pin), ...qs(r)]) { if (found.has(r[0])) break; await search(q); } }
     else for (const q of qs(r)) await search(q);
   }
+  // Varer, der var her sidst (FLASKER_KNOWN sættes af scrape_local.mjs), men mangler nu: prøv igen efter en pause.
+  // Er søgningen stadig tom, meldes den som fejlet, så den gamle linje beholdes; giver den andre varer, er flasken reelt væk.
+  const gone = () => flaskerRules().filter(r => (window.FLASKER_KNOWN || []).includes(r[0]) && !res[r[0]]);
+  const words = r => { const pin = (window.PINS || {})[r[0]]; return pin ? [slugQ(pin), ...qs(r)] : qs(r); };
+  if (gone().length) {
+    await sleep(8000);
+    for (const r of gone()) for (const q of words(r)) { if (res[r[0]]) break; done.delete(q); await search(q); await sleep(700); }
+  }
+  for (const r of gone()) if (words(r).every(q => empty.has(q))) flaskerFail(r[0], 'tom søgning, men varen var her sidst');
   return flaskerCompact(res);
 };
 flaskerStart();

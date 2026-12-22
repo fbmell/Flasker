@@ -1,4 +1,4 @@
-# hentet 2026-12-21
+# hentet 2026-12-22
 jw-red|159||1|70|https://www.whiskyeksperten.dk/johnnie-walker-red-label-whisky.html|Johnnie Walker Red Label (70 cl, 40%)
 jw-black|249||1|70|https://www.whiskyeksperten.dk/johnnie-walker-black-label-12-aar-whisky.html|Johnnie Walker Black Label 12 År (70 cl, 40%)
 famous-grouse|159||1|70|https://www.whiskyeksperten.dk/famous-grouse-whisky.html|Famous Grouse (70 cl, 40%)
@@ -174,6 +174,6 @@ clement-select-barrel|249||1|70|https://www.whiskyeksperten.dk/clement-select-ba
 derrumbes-durango|529||0|70|https://www.whiskyeksperten.dk/derrumbes-durango-mezcal.html|Derrumbes Durango Mezcal (70 cl, 44,8%)
 derrumbes-michoacan|699||1|70|https://www.whiskyeksperten.dk/derrumbes-michoacan-mezcal-46-3.html|Derrumbes Michoacan Mezcal (46.3%) (70 cl, 46,3%)
 derrumbes-oaxaca|519||1|70|https://www.whiskyeksperten.dk/derrumbes-oaxaca-mezcal.html|Derrumbes Oaxaca Mezcal (70 cl, 46,9%)
-mr-black|299||1|70|https://www.whiskyeksperten.dk/mr-black-cold-brew-coffee-liqueur.html|Mr. Black Cold Brew Coffee Liqueur (70 cl, 23%)
+mr-black|299||0|70|https://www.whiskyeksperten.dk/mr-black-cold-brew-coffee-liqueur.html|Mr. Black Cold Brew Coffee Liqueur (70 cl, 23%)
 leblon|289||1|70|https://www.whiskyeksperten.dk/leblon-cachaca.html|Leblon Cachaça (70 cl, 40%)
 regans-orange|119||1|15|https://www.whiskyeksperten.dk/regans-orange-bitters-no-6.html|Regans' Orange Bitters No. 6 (15 cl, 45%)

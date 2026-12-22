@@ -1,4 +1,4 @@
-# hentet 2026-12-21
+# hentet 2026-12-22
 talisker-10|349||1|70|https://spitus.dk/product/talisker-10-y-o/|Talisker 10 Y.O. [70 cl]||2635
 talisker-storm|389||1|70|https://spitus.dk/product/talisker-storm/|Talisker Storm [70 cl]||6979
 laphroaig-10|389||1|70|https://spitus.dk/product/laphroaig-10-y-o/|Laphroaig 10 Y.O. [70 cl]||20825
@@ -52,7 +52,6 @@ bumbu|319||1|70|https://spitus.dk/product/bumbu-original/|Bumbu Original [70 cl]
 don-julio-blanco|449||1|70|https://spitus.dk/product/don-julio-blanco/|Don Julio Blanco [70 cl]||12090
 don-julio-reposado|495||1|70|https://spitus.dk/product/don-julio-tequila-reposado-100-agave-uden-gaveaeske/|Don Julio Tequila Reposado 100% Agave (uden gaveæske) [70 cl]||25740
 don-julio-reposado|539||0|70|https://spitus.dk/product/don-julio-tequila-reposado-100-agave/|Don Julio Tequila Reposado 100% Agave [70 cl]||12082
-don-julio-reposado|1295||1|70|https://spitus.dk/product/don-julio-rosado-reposado-tequila-100-agave/|Don Julio Rosado Reposado Tequila 100% Agave [70 cl]||34034
 don-julio-anejo|549||1|70|https://spitus.dk/product/don-julio-anejo/|Don Julio Anejo Tequila [70 cl]||17747
 casamigos-mezcal|699||1|70|https://spitus.dk/product/casamigos-mezcal-joven-100-agave-espadin/|Casamigos Mezcal Joven 100% Agave Espadín [70 cl]||17465
 casamigos-reposado|619||1|70|https://spitus.dk/product/casamigos-tequila-reposado-100-agave-azul/|Casamigos Tequila Reposado 100% Agave Azul [70 cl]||17468

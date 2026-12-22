@@ -1,4 +1,4 @@
-# hentet 2026-12-21
+# hentet 2026-12-22
 monkey-shoulder|299||1|70|https://bottlehero.dk/products/monkey-shoulder-whisky|Monkey Shoulder Whisky 70 cl [70 cl, navn] – Monkey Shoulder||~ht99xufyl
 monkey-47|370||1|50|https://bottlehero.dk/products/monkey-47-schwarzwald-dry-gin-05l|Monkey 47 Schwarzwald Dry Gin 0.5L [50 cl, navn] – Bottle Hero||~km674a0lc
 monkey-47|469||1|50|https://bottlehero.dk/products/monkey-47-schwarzwald-dry-gin-50-cl|Monkey 47 Schwarzwald Dry Gin, 50 Cl [50 cl, navn] – Monkey 47||~h6di93ih9
@@ -16,7 +16,6 @@ buffalo-trace|349||1|70|https://bottlehero.dk/products/buffalo-trace-kentucky-st
 eagle-rare-10|549||1|70|https://bottlehero.dk/products/eagle-rare-bourbon-70-cl|Eagle Rare Bourbon 70 cl. [70 cl, navn] – Buffalo Trace Distillery||~hai6ceqfh
 makers-mark|299||1|70|https://bottlehero.dk/products/makers-mark-kentucky-straight-bourbon-whisky-45|Makers Mark Kentucky Straight Bourbon Whisky 45% [70 cl, vægt 1250 g] – Maker’s Mark Distillery||~fe5hrqfp4
 woodford-reserve|399||1|70|https://bottlehero.dk/products/woodford-reserve-kentucky-straight-bourbon-whiskey-43-2-70cl|Woodford Reserve Kentucky Straight Bourbon Whiskey 43,2% 70cl [70 cl, navn] – Woodford||~fb63si1o8
-four-roses|279||1|70|https://bottlehero.dk/products/four-roses-kentucky-bourbon-70cl-40|Four Roses Kentucky Bourbon 70cl 40% [70 cl, navn] – Four Roses||~gveicbnt9
 four-roses-small-batch|399||1|70|https://bottlehero.dk/products/four-roses-small-batch-kentucky-straight-bourbon-whiskey-70cl-45|Four Roses Small Batch Kentucky Straight Bourbon Whiskey 70cl 45% [70 cl, navn] – Four Roses||~fb63dlgqg
 michters-bourbon|629||1|70|https://bottlehero.dk/products/michter-s-us1-kentucky-straight-bourbon-whiskey-45-7-70-cl|Michter’s US1 Kentucky Straight Bourbon Whiskey 45.7% 70 cl [70 cl, navn] – Mitcher's||~fdtzea4u0
 hendricks|379||1|70|https://bottlehero.dk/products/hendricks-gin|Hendricks Gin [70 cl, side] – Hendricks||~fevgfnpq0
@@ -42,6 +41,7 @@ campari|250||1|70|https://bottlehero.dk/products/campari-bitter-25|Campari bitte
 jose-cuervo|275||1|70|https://bottlehero.dk/products/jose-cuervo-especial-gold-tequila-mexico-38-70-cl|Jose Cuervo Especial Gold Tequila Mexico 38% 70 cl [70 cl, navn] – José Cuervo||~fb63e5tyw
 jose-cuervo-silver|275||1|70|https://bottlehero.dk/products/jose-cuervo-silver-tequila-mexico-38-70-cl|Jose Cuervo Silver Tequila Mexico 38% 70 cl [70 cl, navn] – José Cuervo||~fb63e7xtk
 wild-turkey-101|349||1|70|https://bottlehero.dk/products/wild-turkey-101-proof-kentucky-straight-bourbon-70cl-50-5|Wild Turkey 101 Proof Kentucky Straight Bourbon 70cl 50,5% [70 cl, navn] – Wild Turkey||~fe5hrp14o
+four-roses|279||1|70|https://bottlehero.dk/products/four-roses-kentucky-bourbon-70cl-40|Four Roses Kentucky Bourbon 70cl 40% [70 cl, navn] – Four Roses||~gveicbnt9
 michters-rye|629||1|70|https://bottlehero.dk/products/michter-s-us1-kentucky-single-barrel-straight-rye-whiskey-42-2-70-cl|Michter’s US1 Kentucky Single Barrel Straight Rye Whiskey 42.2% 70 cl [70 cl, navn] – Mitcher's||~fe5huut4o
 velvet-falernum|259||1|70|https://bottlehero.dk/products/velvet-falernum-11-70-cl|Velvet Falernum 11% 70 cl [70 cl, navn] – R.L Seale||~fe1nb5blk
 stauning-rye|495||1||https://bottlehero.dk/products/stauning-danish-whisky-rye-48|Stauning Danish Whisky Rye 48% [størrelse ukendt] – Stauning Whisky||~fevg96jg8
@@ -54,13 +54,13 @@ roku|295||1|70|https://bottlehero.dk/products/roku-gin-suntory-07l|Roku Gin Sunt
 roku|299||1|70|https://bottlehero.dk/products/roku-gin-43|Roku Gin 43% [70 cl, vægt 1250 g] – Suntory||~fb62x3zso
 nordes|310||1|70|https://bottlehero.dk/products/nordes-gin-the-taste-of-atlantic-spain-07l|Nordes Gin The Taste Of Atlantic Spain 0.7L [70 cl, navn] – Bottle Hero||~kar2oage8
 elg-gin-1|299||1|50|https://bottlehero.dk/products/elg-no-1-premium-danish-gin-47-2-50cl|Elg No. 1 - Premium Danish Gin 47,2% 50cl [50 cl, navn] – Elg||~fe5hrxgjc
-planteray-oftd|349||1|70|https://bottlehero.dk/products/plantation-oftd-lkjuu|Plantation O.F.T.D. [70 cl, side] – Plantation||~fevgnbqbc
 planteray-original-dark|220||1|70|https://bottlehero.dk/products/plantation-original-dark|Plantation Original Dark [70 cl, side] – Plantation||~fevglx5vc
+planteray-oftd|349||1|70|https://bottlehero.dk/products/plantation-oftd-lkjuu|Plantation O.F.T.D. [70 cl, side] – Plantation||~fevgnbqbc
+hampden-8|550||1|70|https://bottlehero.dk/products/hampden-estate-jamaican-pure-single-jamaican-rum-8-yo-07l|Hampden Estate Jamaican Pure Single Jamaican Rum 8 Y.O. 0.7L [70 cl, navn] – Hampden Estate||~kar2lfwxs
+hampden-8|628.15||1|70|https://bottlehero.dk/products/hampden-estate-8-years-46-jdp84|Hampden Estate 8 years 46% [70 cl, side] – Hampden Estate||~goiog1bnx
 el-dorado-12|499||1|70|https://bottlehero.dk/products/el-dorado-12-ar-rom|El Dorado 12 år Rom [70 cl, side] – Demerara Distillers Limited||~hu6oqnqrx
 zacapa-23|499||1|70|https://bottlehero.dk/products/ron-zacapa-cent-23-years-40|Ron Zacapa Cent 23 Years 40% [70 cl, side] – Ron Zacapa||~goz6iymod
 don-papa|375.06||1||https://bottlehero.dk/products/don-papa-alm-canister|Don Papa - Alm. Canister [størrelse ukendt] – Don Papa||~fgr79c6ig
-hampden-8|550||1|70|https://bottlehero.dk/products/hampden-estate-jamaican-pure-single-jamaican-rum-8-yo-07l|Hampden Estate Jamaican Pure Single Jamaican Rum 8 Y.O. 0.7L [70 cl, navn] – Hampden Estate||~kar2lfwxs
-hampden-8|628.15||1|70|https://bottlehero.dk/products/hampden-estate-8-years-46-jdp84|Hampden Estate 8 years 46% [70 cl, side] – Hampden Estate||~goiog1bnx
 la-chica-blanco|186.15||1|70|https://bottlehero.dk/products/la-chica-tequila-blanco-mixto|La Chica Tequila Blanco Mixto [70 cl, side] – La Chica Tequila||~h1z8pf231
 cocchi-americano|211.65||1|75|https://bottlehero.dk/products/cocchi-americano-bianco|Cocchi Americano Bianco [75 cl, side] – Giulio Cocchi||~goflssswd
 cocchi-americano-rosa|211.65||1|75|https://bottlehero.dk/products/cocchi-americano-rosa|Cocchi Americano Rosa [75 cl, side] – Giulio Cocchi||~goflsi9n1

@@ -1,4 +1,4 @@
-# hentet 2026-12-21
+# hentet 2026-12-22
 campari|225||1|70|https://www.forcemajeureaarhus.dk/vare/campari-70cl/|Campari 70cl [70 cl]||3317
 wild-turkey-101|399||1|70|https://www.forcemajeureaarhus.dk/vare/wild-turkey-bourbon-101/|Wild Turkey Bourbon 101 70cl [70 cl]||3299
 wild-turkey-rye|399||1|70|https://www.forcemajeureaarhus.dk/vare/wild-turkey-rye/|Wild Turkey Rye 70cl [70 cl]||3575

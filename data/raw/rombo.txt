@@ -1,8 +1,7 @@
-# hentet 2026-12-21
+# hentet 2026-12-22
 dolin-rouge|115||1|75|https://rombo.dk/products/dolin-vermouth-rouge|Dolin Vermouth Rouge [75 cl, side] – Dolin||~k1czze5b0
 redbreast-12|499||1|70|https://rombo.dk/products/redbreast-12-irish-whiskey|Redbreast 12 års Irish Whiskey [70 cl, side] – Redbreast||~k1c9rblng
 goslings|225||1|70|https://rombo.dk/products/goslings-black-seal-80-proof-rum|Gosling's Black Seal Rom [70 cl, side] – Gosling's||~k1c9mzom4
-appleton-8|299||1|70|https://rombo.dk/products/appleton-estate-reserve-rum-8-ar|Appleton Estate Reserve Rum 8 år [70 cl, side] – Appleton||~k1cuo6lb0
 balvenie-12|499||1|70|https://rombo.dk/products/the-balvenie-doublewood-12-whisky|The Balvenie DoubleWood 12 års Single Malt Whisky [70 cl, side] – Balvenie||~k1ca2kuho
 glenfiddich-12|325||1|70|https://rombo.dk/products/glenfiddich-12-whisky|Glenfiddich 12 års Single Malt Whisky [70 cl, side] – Glenfiddich||~k1ca1davw
 talisker-10|399||1|70|https://rombo.dk/products/talisker-10|Talisker 10 års Single Malt Scotch Whisky [70 cl, side] – Talisker||~k1c90qbmk
@@ -10,6 +9,7 @@ laphroaig-10|365||1|70|https://rombo.dk/products/laphroaig-10-whisky|Laphroaig 1
 laphroaig-qc|425||1|70|https://rombo.dk/products/laphroaig-quarter-cask-whisky|Laphroaig Quarter Cask Single Malt Scotch Whisky [70 cl, side] – Laphroaig||~k1c8ythss
 lagavulin-16|749||1|70|https://rombo.dk/products/lagavulin-16-whisky|Lagavulin 16 års Single Malt Whisky [70 cl, side] – Lagavulin||~k1c90hw7w
 highland-park-12|349||1|70|https://rombo.dk/products/highland-park-12-whisky|Highland Park 12 års Single Malt Scotch Whisky [70 cl, side] – Highland Park||~k1c8xo21o
+ardbeg-10|499||1|70|https://rombo.dk/products/ardbeg-ten-whisky-10-70cl|Ardbeg 10 års Single Malt Whisky [70 cl, navn] – Ardbeg||~k1cuji15o
 ardbeg-uigeadail|699||1|70|https://rombo.dk/products/ardbeg-uigeadail-whisky|Ardbeg Uigeadail Single Malt Whisky [70 cl, side] – Ardbeg||~k1c93174s
 smith-cross|275||1|70|https://rombo.dk/products/smith-cross-traditional-jamaica-rum|Smith & Cross Traditional Jamaica Rum [70 cl, side] – Smith & Cross||~k1cbzkajg
 hampden-8|499||1|70|https://rombo.dk/products/hampden-estate-46-jamaican-rum|Hampden Estate 8 års Rom [70 cl, side] – Hampden||~k1ck4ht24
@@ -21,43 +21,41 @@ buffalo-trace|249||1|70|https://rombo.dk/products/buffalo-trace-bourbon-whiskey|
 blantons|649||1|70|https://rombo.dk/products/blantons-the-original-single-barrel-bourbon|Blanton's The Original Single Barrel Bourbon Whiskey [70 cl, side] – Buffalo Trace||~k1de9qfdo
 eagle-rare-10|425||1|70|https://rombo.dk/products/eagle-rare-10-bourbon-whiskey|Eagle Rare 10 års Kentucky Straight Bourbon Whiskey [70 cl, side] – Eagle Rare||~k1c8b45ss
 makers-mark|275||1|70|https://rombo.dk/products/makers-mark-bourbon-whisky|Maker's Mark Kentucky Straight Bourbon Whisky [70 cl, side] – Maker's Mark||~k1c8z5fmk
-woodford-reserve|325||1|70|https://rombo.dk/products/woodford-reserve-bourbon-whiskey|Woodford Reserve Kentucky Straight Bourbon Whiskey [70 cl, side] – Woodford||~k1ccy20kc
 elijah-craig|365||1|70|https://rombo.dk/products/elijah-craig-small-batch-kentucky-straight-bourbon-whiskey|Elijah Craig Small Batch Kentucky Straight Bourbon Whiskey [70 cl, side] – Elijah Craig||~k1c9rsggs
-sazerac-rye|499||1|70|https://rombo.dk/products/sazerac-straight-rye-whiskey|Sazerac Straight Rye Whiskey [70 cl, side] – Sazerac||~k1cfx1lr0
+woodford-reserve|325||1|70|https://rombo.dk/products/woodford-reserve-bourbon-whiskey|Woodford Reserve Kentucky Straight Bourbon Whiskey [70 cl, side] – Woodford||~k1ccy20kc
 woodford-double-oaked|399||1|70|https://rombo.dk/products/woodford-reserve-double-oaked-bourbon-whiskey|Woodford Reserve Double Oaked Bourbon Whiskey [70 cl, side] – Woodford||~k1d6gu924
+sazerac-rye|499||1|70|https://rombo.dk/products/sazerac-straight-rye-whiskey|Sazerac Straight Rye Whiskey [70 cl, side] – Sazerac||~k1cfx1lr0
 makers-46|399||1|70|https://rombo.dk/products/makers-mark-46-bourbon-whiskey|Maker's Mark No. 46 Kentucky Straight Bourbon Whisky [70 cl, side] – Maker's Mark||~k1cducdi4
+appleton-8|299||1|70|https://rombo.dk/products/appleton-estate-reserve-rum-8-ar|Appleton Estate Reserve Rum 8 år [70 cl, side] – Appleton||~k1cuo6lb0
 geranium|275||1|70|https://rombo.dk/products/geranium-gin|Geranium Gin [70 cl, side] – Hammer & Son||~k1c9k31b0
 sipsmith|349||1|70|https://rombo.dk/products/sipsmith-london-dry-gin|Sipsmith London Dry Gin [70 cl, side] – Sipsmith||~k1cbloxng
-geranium-55|399||1|70|https://rombo.dk/products/geranium-gin-55|Geranium 55% Gin [70 cl, side] – Hammer & Son||~k1cc47g4c
 planteray-pineapple|299||1|70|https://rombo.dk/products/plantation-pineapple|Planteray Stiggins Fancy Pineapple Spirit Drink [70 cl, side] – Plantation||~k1ce14318
 diplomatico|299||1|70|https://rombo.dk/products/diplomatico-reserva-exclusiva-rom|Diplomatico Reserva Exclusiva Rom [70 cl, side] – Diplomatico||~k1c94tt98
 pussers-gunpowder|299||1|70|https://rombo.dk/products/pussers-gunpowder-proof-rum-54-black|Pusser's Gunpowder Proof 54,5% Rom [70 cl, side] – Pusser's||~k1cdcapuk
-wray-nephew|275||1|70|https://rombo.dk/products/wray-nephew-overproof-rum|Wray & Nephew White Overproof Rum 63% [70 cl, side] – Wray & Nephew||~k1cdbf42k
+the-botanist|349||1|70|https://rombo.dk/products/the-botanist-islay-dry-gin|The Botanist Islay Dry Gin [70 cl, side] – Bruichladdich Distillery||~k1cjn17x8
+geranium-55|399||1|70|https://rombo.dk/products/geranium-gin-55|Geranium 55% Gin [70 cl, side] – Hammer & Son||~k1cc47g4c
 barcelo-imperial|275||1|70|https://rombo.dk/products/ron-barcelo-imperial-rum|Barceló Imperial Rum [70 cl, side] – Barceló||~k1c9ixljw
 havana-3|169||1|70|https://rombo.dk/products/havana-club-3-rom|Havana Club 3 års Rom [70 cl, side] – Havana Club||~k1ca38q58
-havana-7|299||1|70|https://rombo.dk/products/havana-club-7-anejo-rom|Havana Club 7 års Rom [70 cl, side] – Havana Club||~k1c9p00v0
 don-papa|399||1|70|https://rombo.dk/products/don-papa-single-island-rum|Don Papa Single Island 7 års Rom [70 cl, side] – Don Papa||~k1d0aar18
 diplomatico-mantuano|265||1|70|https://rombo.dk/products/diplomatico-mantuano-extra-anejo|Diplomatico Mantuano Ron Extra Anejo Rom [70 cl, side] – Diplomatico||~k1cdrqyqk
 diplomatico-planas|249||1|70|https://rombo.dk/products/diplomatico-planas-rom|Diplomatico Planas Rom [70 cl, side] – Diplomatico||~k1ce1urto
 grey-goose|349||1|70|https://rombo.dk/products/grey-goose-vodka|Grey Goose Vodka [70 cl, side] – Grey Goose||~k1cbq52e4
+wray-nephew|275||1|70|https://rombo.dk/products/wray-nephew-overproof-rum|Wray & Nephew White Overproof Rum 63% [70 cl, side] – Wray & Nephew||~k1cdbf42k
 campari|185||1|70|https://rombo.dk/products/campari-bitter|Campari Bitter [70 cl, side] – Campari||~k1ccpfl24
 cointreau|225||1|70|https://rombo.dk/products/cointreau-triple-sec-appelsinlikor|Cointreau Triple Sec Appelsinlikør [70 cl, side] – Cointreau||~k1crvtsnw
 aperol|139||1|70|https://rombo.dk/products/aperol-aperitivo|Aperol Aperitivo [70 cl, side] – Aperol||~k1cc6qr18
-michters-rye|535||1|70|https://rombo.dk/products/michters-single-barrel-rye-whiskey|Michter's US*1 Single Barrel Kentucky Straight Rye Whiskey [70 cl, side] – Michter's||~k1cemlcnw
 macallan-12-double-cask|549||1|70|https://rombo.dk/products/the-macallan-12-ar-double-cask-single-malt-scotch-whisky|The Macallan 12 års Double Cask Single Malt Whisky [70 cl, side] – The Macallan||~k1cdqzknw
+michters-rye|535||1|70|https://rombo.dk/products/michters-single-barrel-rye-whiskey|Michter's US*1 Single Barrel Kentucky Straight Rye Whiskey [70 cl, side] – Michter's||~k1cemlcnw
 santa-teresa-1796|475||1|70|https://rombo.dk/products/santa-teresa-1796|Santa Teresa 1796 Rom [70 cl, side] – Santa Teresa||~k1d438f30
 michters-bourbon|535||1|70|https://rombo.dk/products/michters-bourbon-small-batch-american-whiskey|Michter's US*1 Small Batch Bourbon Whiskey [70 cl, side] – Michter's||~k1cemxzrw
 knob-creek-rye|449||1|70|https://rombo.dk/products/knob-creek-rye-whiskey|Knob Creek Straight Rye Whiskey [70 cl, side] – Knob Creek||~k1ccz85lo
 rittenhouse-rye|349||1|70|https://rombo.dk/products/rittenhouse-straight-rye-whiskey|Rittenhouse Straight Rye Whiskey [70 cl, side] – Heaven Hill Distilleries||~k1d4rb3h8
 stauning-rye|495||1|70|https://rombo.dk/products/stauning-rye-whisky|Stauning R.Y.E. Danish Rye Whisky [70 cl, side] – Stauning||~k1cua7pzw
-haymans-old-tom|249||1|70|https://rombo.dk/products/hayman-s-old-tom-gin|Hayman's Old Tom Gin [70 cl, side] – Hayman's||~k1daokzmk
 roku|299||1|70|https://rombo.dk/products/roku-gin|Roku Gin [70 cl, side] – Suntory||~k1chulf18
-the-botanist|349||1|70|https://rombo.dk/products/the-botanist-islay-dry-gin|The Botanist Islay Dry Gin [70 cl, side] – Bruichladdich Distillery||~k1cjn17x8
 monkey-47|375||1|50|https://rombo.dk/products/monkey-47-schwarzwald-dry-gin|Monkey 47 Schwarzwald Dry Gin [50 cl, side] – Monkey 47||~k1cbmzae4
 el-dorado-12|349||1|70|https://rombo.dk/products/el-dorado-rum-12|El Dorado Rum 12 år [70 cl, side] – El Dorado||~k1c9b0g9o
 planteray-3-stars|189||1|70|https://rombo.dk/products/planteray-3-stars-rom|Planteray 3 Stars Rom [70 cl, side] – Plantation||~k1cps7k2k
 planteray-xo|399||1|70|https://rombo.dk/products/plantation-xo-20th-anniversary|Planteray XO 20th Anniversary Rom [70 cl, side] – Plantation||~k1c9an3vg
-appleton-signature|225||1|70|https://rombo.dk/products/appleton-signature-blend-rum|Appleton Signature Blend Rom [70 cl, side] – Appleton||~k1cd5q15o
 planteray-original-dark|185||1|70|https://rombo.dk/products/planteray-original-dark-double-aged|Planteray Original Dark Double Aged Rom [70 cl, side] – Plantation||~k1ciux5r0
 planteray-oftd|299||1|70|https://rombo.dk/products/planteray-rum-overproof-oftd|Planteray Overproof OFTD 69% Rom [70 cl, side] – Plantation||~k1c99wf30
 mount-gay-eclipse|185||1|70|https://rombo.dk/products/mount-gay-eclipse-rum-70cl|Mount Gay Eclipse Rom [70 cl, navn] – Mount Gay||~k1c8zacm4
@@ -67,6 +65,7 @@ flor-de-cana-12|349||1|70|https://rombo.dk/products/flor-de-cana-12-rum|Flor de 
 corralejo-reposado|299||1|70|https://rombo.dk/products/tequila-corralejo-reposado-bla|Tequila Corralejo Reposado [70 cl, side] – Corralejo||~k1c98t36k
 ocho-reposado|299||1|50|https://rombo.dk/products/ocho-tequila-reposado|OCHO Tequila Reposado [50 cl, side] – OCHO||~kydhda0d8
 fortaleza-blanco|699||1|70|https://rombo.dk/products/fortaleza-tequila-blanco|Fortaleza Tequila Blanco [70 cl, side] – Fortaleza||~k1d9k99p8
+haymans-old-tom|249||1|70|https://rombo.dk/products/hayman-s-old-tom-gin|Hayman's Old Tom Gin [70 cl, side] – Hayman's||~k1daokzmk
 dolin-dry|115||1|75|https://rombo.dk/products/dolin-vermouth-dry|Dolin Vermouth Dry [75 cl, side] – Dolin||~k1czz8j18
 angostura-orange|119||1|10|https://rombo.dk/products/angostura-orange-bitters|Angostura Orange Bitters [10 cl, side] – Angostura||~k1ccrbplo
 angostura-cocoa|119||1|10|https://rombo.dk/products/angostura-cocoa-bitters|Angostura Cocoa Bitters [10 cl, side] – Angostura||~k1cpyoqcc
@@ -78,9 +77,10 @@ angostura-aromatic|149||1|20|https://rombo.dk/products/angostura-aromatic-bitter
 nikka-from-the-barrel|325||1|50|https://rombo.dk/products/nikka-from-the-barrel-whisky|Nikka From the Barrel Blended Whisky [50 cl, side] – Nikka||~k1c8ac2fw
 suntory-toki|349||1|70|https://rombo.dk/products/toki-suntory-whisky|Suntory Toki Whisky [70 cl, side] – Suntory||~k1cjbus7w
 caol-ila-12|425||1|70|https://rombo.dk/products/caol-ila-12-whisky|Caol Ila 12 års Single Malt Whisky [70 cl, side] – Caol Ila||~k1c9u4qjg
-ardbeg-10|499||0|70|https://rombo.dk/products/ardbeg-ten-whisky-10-70cl|Ardbeg 10 års Single Malt Whisky [70 cl, navn] – Ardbeg||~k1cuji15o
 metaxa-7|199||1|70|https://rombo.dk/products/metaxa-7-stjerner|Metaxa 7 Stars Græsk Brandy [70 cl, side] – Metaxa||~k1cbou0d8
 pimms|149||1|70|https://rombo.dk/products/pimm-s-no-1|Pimm’s No. 1 [70 cl, side] – Pimm’s||~k1cw1uq8s
 giffard-cassis|175||1|70|https://rombo.dk/products/giffard-creme-de-cassis|Giffard Crème de Cassis d'Anjou Solbærlikør [70 cl, side] – Giffard||~k1d5e8c4c
 haymans-sloe|225||1|70|https://rombo.dk/products/haymans-sloe-gin|Hayman's Sloe Gin [70 cl, side] – Hayman's||~k1c8x1kyk
+appleton-signature|225||0|70|https://rombo.dk/products/appleton-signature-blend-rum|Appleton Signature Blend Rom [70 cl, side] – Appleton||~k1cd5q15o
 monkey-shoulder|275||0|70|https://rombo.dk/products/monkey-shoulder-whisky|Monkey Shoulder Blended Malt Whisky [70 cl, side] – Monkey Shoulder||~k1c9s5sv0
+havana-7|299||1|70|https://rombo.dk/products/havana-club-7-anejo-rom|Havana Club 7 års Rom [70 cl, side] – Havana Club||~k1c9p00v0

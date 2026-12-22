@@ -1,4 +1,4 @@
-# hentet 2026-12-21
+# hentet 2026-12-22
 goslings|279||1|70|https://www.uhrskov-vine.dk/goslings-black-seal-bermuda-black-rum|Goslings Black Seal, Bermuda Black Rum 40% [70 cl, side]
 diplomatico|319||1|70|https://www.uhrskov-vine.dk/diplomatico-reserva-exclusiva-rum-12-ar-venezuela|Diplomatico Reserva Exclusiva Rum 12 år Venezuela 40% [70 cl, side]
 glenfiddich-12|379||1|70|https://www.uhrskov-vine.dk/glenfiddich-12-aar-single-malt-whisky|Glenfiddich 12 år Single Malt Whisky 40% [70 cl, side]
@@ -31,7 +31,7 @@ haymans-old-tom|249||1|70|https://www.uhrskov-vine.dk/hayman-s-old-tom-gin-40|Ha
 aviation|199||1|70|https://www.uhrskov-vine.dk/aviation-american-gin|Aviation American Gin 42% [70 cl, side]
 tanqueray-sevilla|299||0|70|https://www.uhrskov-vine.dk/tanqueray-sevilla-gin|Tanqueray Flor De Sevilla Gin 41,3% [70 cl, side]
 captain-morgan|139||1|70|https://www.uhrskov-vine.dk/captain-morgan-original-spiced-gold-70cl|Captain Morgan, Original Spiced Gold 35% [70 cl, side]
-planteray-3-stars|209|3:189|1|70|https://www.uhrskov-vine.dk/planteray-3-stars|Planteray 3 Stars White Rum 41,2% [70 cl, side]
+planteray-3-stars|209|3:189|0|70|https://www.uhrskov-vine.dk/planteray-3-stars|Planteray 3 Stars White Rum 41,2% [70 cl, side]
 metaxa-7|199||1|70|https://www.uhrskov-vine.dk/metaxa-7-stars-the-original-greek-spirit|Metaxa 7 Stars The Original Greek Spirit 40% [70 cl, side]
 angostura-aromatic|159||1|20|https://www.uhrskov-vine.dk/angostura-aromatic-bitters-44-7-20cl|Angostura Aromatic Bitters 44,7% 20cl
 hampden-8|599||0|70|https://www.uhrskov-vine.dk/hampden-estate-8yo|Hampden Estate 8 år Pure Single Jamaican 46% [70 cl, side]
@@ -59,7 +59,7 @@ stauning-rye|495||1|70|https://www.uhrskov-vine.dk/stauning-rye-floor-malted-whi
 stauning-rye|499||1|70|https://www.uhrskov-vine.dk/stauning-rye-whisky-48|Stauning RYE Whisky 48% [70 cl, side]
 makers-mark|279||1|70|https://www.uhrskov-vine.dk/makers-mark-handmade-bourbon-whisky-45|Makers Mark, Handmade Bourbon Whisky 45% [70 cl, side]
 rittenhouse-rye|389||0||https://www.uhrskov-vine.dk/rittenhouse-straight-rye-whisky-50|Rittenhouse Straight Rye Whisky 50%
-pierre-ferrand-1840|509||1|70|https://www.uhrskov-vine.dk/pierre-ferrand-1840-formula-1er-cru|Pierre Ferrand 1840 Formula 1er Cru Cognac 45% [70 cl, side]
+pierre-ferrand-1840|509||0|70|https://www.uhrskov-vine.dk/pierre-ferrand-1840-formula-1er-cru|Pierre Ferrand 1840 Formula 1er Cru Cognac 45% [70 cl, side]
 ferrand-dry-curacao|249||0|70|https://www.uhrskov-vine.dk/p-p-triple-sec-dry-curacao|Pierre Ferrand Triple Sec Dry Curacao 40% [70 cl, side]
 planteray-pineapple|299||1|70|https://www.uhrskov-vine.dk/planteray-pineapple-rum-original-dark|Planteray Pineapple, Original Dark Rum 40% [70 cl, side]
 the-botanist|349||1|70|https://www.uhrskov-vine.dk/the-botanist-islay-dry-gin-22-46|The Botanist Islay Dry Gin 22 46% [70 cl, side]
