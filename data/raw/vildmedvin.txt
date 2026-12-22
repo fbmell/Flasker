@@ -1,3 +1,4 @@
+# hentet 2026-12-21
 monkey-shoulder|299||0|70|https://www.vildmedvin.dk/monkey-shoulder-blended-malt-whiskey|Monkey Shoulder, Blended Malt Whiskey [70 cl]
 talisker-10|349||0|70|https://www.vildmedvin.dk/talisker-10-ars-single-malt|Talisker 10 års Single Malt [70 cl]
 talisker-storm|375||0|70|https://www.vildmedvin.dk/talisker-storm-single-malt|Talisker Storm 70 cl. [70 cl]

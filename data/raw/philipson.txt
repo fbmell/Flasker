@@ -1,3 +1,4 @@
+# hentet 2026-12-21
 chivas-12|280||1|70|https://philipsonwine.com/produkter/chivas-regal-12-years-old|Chivas Regal 12 years old (Pr. fl. v/ 1 (70 cl.), lager 11)||90170400
 monkey-shoulder|259.95||1|70|https://philipsonwine.com/produkter/monkey-shoulder-whisky|Monkey Shoulder Whisky (Pr. fl. v/ 1 (70 cl.), lager 12)||90000049
 glenfiddich-12|399.95||1|70|https://philipsonwine.com/produkter/glenfiddich-malt-whisky-12-aars|Glenfiddich Malt whisky 12 års (Pr. fl. v/ 1 (70 cl.), lager 1)||90510400

@@ -2,7 +2,7 @@
 window.flaskerRun = async function () {
   const res = {};
   for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
-    const j = await (await fetch('/system/data/relewise-search?q=' + encodeURIComponent(q))).json();
+    let j; try { j = await flaskerJSON('/system/data/relewise-search?q=' + encodeURIComponent(q)); } catch (e) { flaskerFail(q, e); continue; }
     for (const p of j.products || []) {
       const doc = new DOMParser().parseFromString(p.searchItemHtml, 'text/html');
       const a = doc.querySelector('a[href*="/varekort/"]') || doc.querySelector('a[href]');

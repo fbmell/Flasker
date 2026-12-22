@@ -1,3 +1,4 @@
+# hentet 2026-12-21
 jw-red|169||1|70|https://www.barlife.dk/johnnie-walker-red-label-fl-70-15975.html|Johnnie Walker Red Label FL 70
 jw-black|229||1|70|https://www.barlife.dk/johnnie-walker-black-label-fl-70-11054.html|Johnnie Walker Black Label 12 Års Whisky 70 cl
 smirnoff|109||1|70|https://www.barlife.dk/smirnoff-vodka-red-fl-70-10632.html|Smirnoff Vodka Red FL 70

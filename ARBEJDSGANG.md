@@ -42,9 +42,9 @@ Skrevet til den næste Claude-session (Flaskers ugentlige kørsel, eller et nyt 
    - Shopify-butikker (Bevco, Bottle Hero, Whiskystack, Rombo) viser ikke udsolgte varer i søgningen: slå varen op på `/products/<handle>.js` (fetch i butikkens fane). Er den udsolgt, så behold den gamle linje med lager `0`.
    - Se produktsiden med `get_page_text` – det er hurtigt og viser, hvad kunden ser (pris, "UDSOLGT", tilbudsperiode).
 3. **Store prisændringer**: tjek, om det er et tilbud, der er startet/slut (Nemlig og Bilka/føtex har ugeaviser; se etilbudsavis.dk for perioderne), eller en fejl i scraperen. Eksempel: BilkaToGos udsolgte kort har ingen pris, og scraperen tog "70" fra "70 cl" – det viste sig som Grey Goose til 70 kr.
-4. `node scrape/assemble.js <dato>` og læs advarslerne (droppede linjer, forkerte matches). Målet er 0 advarsler; en advarsel betyder, at en regel eller en låst vare skal rettes.
+4. `node scrape/assemble.js` (hentedatoen står i første linje af hver `data/raw/`-fil) og læs advarslerne (droppede linjer, forkerte matches). Målet er 0 advarsler; en advarsel betyder, at en regel eller en låst vare skal rettes.
 5. `node scrape/tools/test_rules.js` efter enhver regelændring (regressionstest i `rule_examples.tsv`; tilføj navne, der har matchet forkert).
-6. Test siden headless: `NODE_PATH=$(npm root -g) node scrape/tools/test_page.js '<kurv>' <skærmbillede.png>` (starter selv en server på en ledig port). Kig på skærmbilledet med Read. Ingen konsolfejl er et krav.
+6. Test siden headless: `NODE_PATH=$(npm root -g) node scrape/tools/test_page.js '<kurv>' <skærmbillede.png>` (starter selv en server på en ledig port). Kig på skærmbilledet med Read. Ingen konsolfejl er et krav. `node scrape/tools/test_optimize.js` tjekker prisberegningen mod en facitliste.
 7. Commit med en dansk besked, der siger, hvad der er ændret, og hvad der er usikkert. Push til `main`.
 
 ## 5. Nye produkter (udvidelse af sortimentet)
@@ -60,10 +60,10 @@ Skrevet til den næste Claude-session (Flaskers ugentlige kørsel, eller et nyt 
 ## 6. Kendte faldgruber (pr. butik)
 
 - **føtex.dk:** scraperen skal startes på en søgeside (`/search/?q=whisky`), ellers viser routeren ingen resultater.
-- **BilkaToGo/føtex:** generiske navne → låste varer. Weekendtilbud (fre–søn) kan stå online til mandag; aviserne gælder fre–tor. Udsolgte kort hos BilkaToGo har ingen pris (scraperen regner den ud fra literprisen).
+- **BilkaToGo/føtex:** generiske navne → låste varer. "Skarp pris" er ofte ikke et ugetilbud: 12 af 27 varer lå 21/12-2026 ikke under butikkens egen tidligere pris, så kun priser under butikkens egen tidligere pris får en slutdato. Weekendtilbud (fre–søn) kan stå online til mandag; aviserne gælder fre–tor. Udsolgte kort hos BilkaToGo har ingen pris (scraperen regner den ud fra literprisen).
 - **Nemlig.com:** server-renderet søgning (data i `<script id="ng-state">`); blokerer eksterne scripts. Ugeavis man–søn. Lille spiritussortiment.
 - **Bevco:** størrelsen anslås ud fra vægten – forkert for 50 cl-flasker (Nikka From the Barrel blev "70 cl"). Ret linjen eller lås størrelsen.
-- **Whisky.dk:** svarer tomt ved hurtige søgninger, så scraperen holder pauser; fuld kørsel tager omkring en time.
+- **Whisky.dk:** svarer tomt ved hurtige søgninger, så scraperen holder pauser (teksten er den samme, som når varen ikke findes; var varen der sidst, meldes det som fejl); fuld kørsel tager omkring en time.
 - **Topdrinks:** viser en Cloudflare-kontrol i det lokale Chrome-vindue (`tools/scrape_local.mjs`, set 22/12-2026). Omgå den aldrig: løs den selv i vinduet inden for 2 minutter, eller hent butikken i den indbyggede browser, hvor den svarer normalt. Butikken er billigst på omkring halvdelen af flaskerne, så byg ikke nye priser uden den. I den indbyggede browser: blokerer script-tag, men `fetch`+`eval` virker (loaderen klarer det selv).
 - **Uhrskov Vine:** blokerer eksterne scripts; størrelsen hentes fra produktsiden, når den ikke står i navnet.
 

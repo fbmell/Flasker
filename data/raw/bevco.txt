@@ -1,3 +1,4 @@
+# hentet 2026-12-21
 jw-red|149||1|70|https://www.bevco.dk/products/johnnie-walker-red-label-blended-scotch-whisky-10562|Johnnie Walker Red Label Blended Scotch Whisky [70 cl, vægt 1100 g] – Diageo Denmark A/S||~hsg53iued
 jw-black|169||1|70|https://www.bevco.dk/products/johnnie-walker-black-label-12-ars-blended-scotch-whisky-56805|Johnnie Walker Black Label 12 års Blended Scotch Whisky [70 cl, vægt 1200 g] – Anker Amsterdam Spirits B. V.||~ht2nacsit
 jw-black|315||0|70|https://www.bevco.dk/products/johnnie-walker-black-label-12-ars-blended-scotch-whisky-10561|Johnnie Walker Black Label 12 års Blended Scotch Whisky [70 cl, vægt 1120 g] – Anker Amsterdam Spirits B. V.||~hsg5lao2t

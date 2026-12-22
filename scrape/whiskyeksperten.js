@@ -6,7 +6,7 @@ window.flaskerRun = async function () {
   const res = {};
   const seen = new Set();
   const num = s => parseFloat(s.replace(/\./g, '').replace(',', '.'));
-  const page = async (q, p) => new DOMParser().parseFromString(await (await flaskerFetch('/soeg?q=' + encodeURIComponent(q) + (p > 1 ? '&p=' + p : ''))).text(), 'text/html');
+  const page = async (q, p) => new DOMParser().parseFromString(await flaskerText('/soeg?q=' + encodeURIComponent(q) + (p > 1 ? '&p=' + p : '')), 'text/html');
   for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
     for (let p = 1; p <= 3; p++) {
       let doc; try { doc = await page(q, p); } catch (e) { flaskerFail(q, e); break; }

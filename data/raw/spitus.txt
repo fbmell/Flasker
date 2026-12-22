@@ -1,3 +1,4 @@
+# hentet 2026-12-21
 talisker-10|349||1|70|https://spitus.dk/product/talisker-10-y-o/|Talisker 10 Y.O. [70 cl]||2635
 talisker-storm|389||1|70|https://spitus.dk/product/talisker-storm/|Talisker Storm [70 cl]||6979
 laphroaig-10|389||1|70|https://spitus.dk/product/laphroaig-10-y-o/|Laphroaig 10 Y.O. [70 cl]||20825

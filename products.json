@@ -4483,31 +4483,6 @@
    }
   },
   {
-   "id": "cocchi-extra-dry",
-   "name": "Cocchi Vermouth di Torino Extra Dry",
-   "brand": "Cocchi",
-   "category": "Vermouth & aperitif",
-   "size_cl": 75,
-   "aliases": [
-    "cocchi dry",
-    "tør vermouth"
-   ],
-   "match": {
-    "query": "cocchi extra dry",
-    "must": [
-     "cocchi",
-     "\\bdry\\b"
-    ],
-    "not": [
-     "americano",
-     "rosa",
-     "dopo",
-     "chinato",
-     "barolo"
-    ]
-   }
-  },
-  {
    "id": "vittore-rojo",
    "name": "Vittore Rojo",
    "brand": "Vittore",
@@ -7179,7 +7154,6 @@
     "carpano-dry",
     "mancino-secco",
     "belsazar-dry",
-    "cocchi-extra-dry",
     "bordiga-extra-dry"
    ]
   },

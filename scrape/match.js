@@ -15,6 +15,8 @@ window.flaskerQueries = r => [...new Set([r[1], r[5]])].filter(q => { window.__f
 window.flaskerFetch = async function (u, opt) { for (let i = 0; i < 5; i++) { const r = await fetch(u, opt); if (r.status !== 429) return r; await new Promise(ok => setTimeout(ok, 1500 * (i + 1))); } return fetch(u, opt); };
 // JSON med nye forsøg: hvis svaret ikke kan læses (fx en midlertidig fejlside), ventes der og prøves igen.
 window.flaskerJSON = async function (u, opt) { for (let i = 0; i < 4; i++) { try { const r = await flaskerFetch(u, opt); return JSON.parse((await r.text()).trim()); } catch (e) { await new Promise(ok => setTimeout(ok, 2000 * (i + 1))); } } throw new Error('JSON fejlede: ' + u); };
+// Tekst (HTML) med nye forsøg: netværksfejl, 403, 429 og 5xx er fejl – ikke "ingen varer". Kaster til sidst, så kalderen kan melde det med flaskerFail.
+window.flaskerText = async function (u, opt) { let err; for (let i = 0; i < 4; i++) { if (i) await new Promise(ok => setTimeout(ok, 2000 * i)); try { const r = await fetch(u, opt); if (r.status === 403 || r.status === 429 || r.status >= 500) { err = new Error('HTTP ' + r.status); continue; } return await r.text(); } catch (e) { err = e; } } throw err; };
 // Søgninger/sider, der fejlede, samles i window.__flErr, så en delvis kørsel kan ses (scrape_local.mjs skriver dem ud).
 window.flaskerFail = (what, e) => { (window.__flErr = window.__flErr || []).push(what + ': ' + String((e && e.message) || e).slice(0, 80)); };
 window.flaskerAdd = function (res, id, c) { (res[id] = res[id] || []).push(c); };

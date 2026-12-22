@@ -13,6 +13,7 @@ const prods = JSON.parse(fs.readFileSync(ROOT + '/products.json', 'utf8')).produ
 global.RULES = prods.map(p => [p.id, p.match.query, p.match.must, p.match.not, [p.size_cl || 70, ...(p.alt_sizes_cl || [])], p.brand.toLowerCase()]);
 eval(fs.readFileSync(ROOT + '/scrape/match.js', 'utf8'));
 const NEW = new Set(JSON.parse(fs.readFileSync(idsFile, 'utf8')));
+const raw = require('./raw.js');
 const byId = Object.fromEntries(prods.map(p => [p.id, p]));
 const write = process.argv.includes('--write');
 const shops = {}, kept = {}, dropped = [];
@@ -35,7 +36,8 @@ for (const f of fs.readdirSync(stage).filter(f => f.endsWith('.txt'))) {
     if (pins[id] && !pinned) { dropped.push(`[${shop}] ${id} (ikke den låste vare): ${name}`); continue; }
     const chk = pinned ? id : flaskerMatch(clean, size);
     if (chk !== id) { dropped.push(`[${shop}] ${id} -> ${chk}: ${name} (${size} cl, ${parts[1]} kr.)`); continue; }
-    (kept[shop] = kept[shop] || []).push(line);
+    const r = raw.read(path.join(stage, f)); // linjen får stagingfilens hentedato, så den ikke arver den gamle fils
+    (kept[shop] = kept[shop] || []).push(raw.stamp(line, raw.parse(line).date || r.date || raw.today()));
     (shops[id] = shops[id] || {})[shop] = Math.min(shops[id][shop] || 1e9, +parts[1]);
   }
 }
@@ -48,7 +50,7 @@ for (const id of NEW) {
 }
 if (write) for (const [shop, lines] of Object.entries(kept)) {
   const f = ROOT + '/data/raw/' + shop + '.txt';
-  const old = fs.existsSync(f) ? fs.readFileSync(f, 'utf8').split('\n').filter(l => l.trim() && !NEW.has(l.split('|')[0])) : [];
-  fs.writeFileSync(f, [...old, ...lines].join('\n') + '\n');
+  const old = raw.read(f);
+  raw.write(f, old.date || raw.today(), [...old.lines.filter(l => !NEW.has(raw.idOf(l))), ...lines]);
   console.log('skrev', shop, lines.length, 'nye linjer');
 }

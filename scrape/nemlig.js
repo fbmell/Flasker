@@ -2,10 +2,9 @@
 window.flaskerRun = async function () {
   const res = {};
   for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
-    const html = await (await fetch('/soeg?query=' + encodeURIComponent(q))).text();
+    let html; try { html = await flaskerText('/soeg?query=' + encodeURIComponent(q)); } catch (e) { flaskerFail(q, e); continue; }
     const m = html.match(/<script id="ng-state" type="application\/json">([\s\S]*?)<\/script>/);
-    if (!m) continue;
-    const st = JSON.parse(m[1]);
+    let st; try { st = JSON.parse(m[1]); } catch (e) { flaskerFail(q, 'ingen søgedata på siden'); continue; }
     let items = [];
     for (const k in st) { const b = st[k] && st[k].b; if (b && b.searchResult) items = b.searchResult.items || []; }
     for (const it of items) {
@@ -23,7 +22,7 @@ window.flaskerRun = async function () {
       });
       const camp = (p.campaignLines || []).map(c => c.text).filter(t => t && t !== 'Priskup').join(',');
       flaskerAdd(res, pid, {
-        n: p.title + ' (' + p.description + ')' + (camp ? ' [' + camp + ']' : ''),
+        n: p.title + ' (' + p.description + ')' + (camp ? ' [' + camp + ']' : '') + (p.priceOriginal > p.price ? ' [før ' + p.priceOriginal / 100 + ']' : (p.campaignLines || []).some(c => c.text === 'Priskup') ? ' [tilbud]' : ''), // førprisen giver tilbuddet en slutdato i assemble.js
         p: p.price / 100, t: tiers, s: !!(p.availability && p.availability.type === 'Available'),
         u: 'https://www.nemlig.com/produkt/' + p.url, z
       });

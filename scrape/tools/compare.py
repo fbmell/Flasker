@@ -6,6 +6,8 @@ Brug: python3 scrape/tools/compare.py bevco rombo …   (uden navne: alle ændre
 """
 import os, subprocess, sys
 
+sys.stdout.reconfigure(encoding='utf-8')  # Windows bruger ellers cp1252, så æ/ø/å bliver forkerte
+
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 os.chdir(ROOT)
 shops = sys.argv[1:] or [os.path.basename(f)[:-4] for f in subprocess.run(['git', 'diff', '--name-only', 'HEAD', '--', 'data/raw'], capture_output=True, text=True).stdout.split()]
@@ -19,8 +21,9 @@ def parse(lines):
     return d
 
 for s in shops:
-    old_txt = subprocess.run(['git', 'show', f'HEAD:data/raw/{s}.txt'], capture_output=True, text=True).stdout.split('\n')
-    new_txt = open(f'data/raw/{s}.txt').read().split('\n')
+    old_txt = subprocess.run(['git', 'show', f'HEAD:data/raw/{s}.txt'], capture_output=True, encoding='utf-8').stdout.split('\n')
+    new_txt = open(f'data/raw/{s}.txt', encoding='utf-8').read().split('\n')
+    old_txt, new_txt = ([l for l in t if not l.startswith('#')] for t in (old_txt, new_txt))  # uden '# hentet'-linjen
     old_ids = {l.split('|')[0] for l in old_txt if l.strip()}
     new_ids = {l.split('|')[0] for l in new_txt if l.strip()}
     o, n = parse(old_txt), parse(new_txt)

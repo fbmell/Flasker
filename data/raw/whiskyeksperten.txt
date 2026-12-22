@@ -1,3 +1,4 @@
+# hentet 2026-12-21
 jw-red|159||1|70|https://www.whiskyeksperten.dk/johnnie-walker-red-label-whisky.html|Johnnie Walker Red Label (70 cl, 40%)
 jw-black|249||1|70|https://www.whiskyeksperten.dk/johnnie-walker-black-label-12-aar-whisky.html|Johnnie Walker Black Label 12 År (70 cl, 40%)
 famous-grouse|159||1|70|https://www.whiskyeksperten.dk/famous-grouse-whisky.html|Famous Grouse (70 cl, 40%)

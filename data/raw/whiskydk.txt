@@ -1,3 +1,4 @@
+# hentet 2026-12-21
 jw-red|206.1||1|70|https://www.whisky.dk/shop/johnnie-walker-red-1396p.html|Johnnie Walker Red Label Blended Whisky 70 cl 40%
 caol-ila-12|629.1||1|70|https://www.whisky.dk/shop/caol-ila-12-471p.html|Caol Ila 12 år Single Islay Malt Whisky 70 cl 43%
 jw-black|404.1||1|70|https://www.whisky.dk/shop/johnnie-walker-black-411p.html|Johnnie Walker Black Label 12 år Blended Scotch Whisky 70 cl 40%

@@ -5,8 +5,8 @@ window.flaskerRun = async function () {
   const seen = new Set();
   const dec = s => { const t = document.createElement('textarea'); t.innerHTML = s || ''; return t.value; };
   for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
-    let j; try { j = await (await fetch('/wp-json/wc/store/v1/products?search=' + encodeURIComponent(q) + '&per_page=30')).json(); } catch (e) { flaskerFail(q, e); continue; }
-    if (!Array.isArray(j)) continue;
+    let j; try { j = await flaskerJSON('/wp-json/wc/store/v1/products?search=' + encodeURIComponent(q) + '&per_page=30'); } catch (e) { flaskerFail(q, e); continue; }
+    if (!Array.isArray(j)) { flaskerFail(q, (j && (j.message || j.code)) || 'intet svar'); continue; }
     for (const p of j) {
       if (seen.has(p.id)) continue; seen.add(p.id);
       const name = dec(p.name);

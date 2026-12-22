@@ -31,7 +31,7 @@ window.flaskerRun = async function () {
   const firstSentence = t => (t || '').replace(/\s+/g, ' ').split(/(?<=[a-zæøå0-9])\.\s/i)[0].slice(0, 160);
   const look = async (card) => {
     const id = (card.href.match(/\/(\d+)\/?$/) || [])[1] || '';
-    let d; try { d = new DOMParser().parseFromString(await (await flaskerFetch(card.href)).text(), 'text/html'); } catch (e) { flaskerFail(card.href, e); return; }
+    let d; try { d = new DOMParser().parseFromString(await flaskerText(card.href), 'text/html'); } catch (e) { flaskerFail(card.href, e); return; }
     const p = [...d.querySelectorAll('script[type="application/ld+json"]')].map(s => { try { return JSON.parse(s.textContent); } catch (e) { return null; } }).find(x => x && x['@type'] === 'Product');
     if (!p) return;
     // Kun varer fra afdelingen Vin & Spiritus (føtex.dk sælger også høretelefoner, legetøj, bøger …)
@@ -57,7 +57,8 @@ window.flaskerRun = async function () {
     const price = +((p.offers || {}).price);
     if (!price) return;
     const online = /p[åa] lager online/i.test(card.txt) && !/s[æa]lges ikke online|udsolgt online|ikke p[åa] lager online/i.test(card.txt);
-    flaskerAdd(res, pid, { n: n.slice(0, 150), p: price, t: [], s: online, u: 'https://www.foetex.dk' + card.href, z });
+    const offer = /skarp\s*pris/i.test(card.txt) ? ' [skarp pris]' : ''; // mærkatet bruges i assemble.js til at give tilbud en slutdato
+    flaskerAdd(res, pid, { n: n.slice(0, 150) + offer, p: price, t: [], s: online, u: 'https://www.foetex.dk' + card.href, z });
   };
   for (const r of flaskerRules()) {
     for (const q of qs(r)) {

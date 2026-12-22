@@ -1,3 +1,4 @@
+# hentet 2026-12-21
 jw-red|169||1|70|https://www.juuls.dk/whisky/varekort/johnnie-walker-red-label|Johnnie Walker Red label (Blended Whisky • 70CL • 40%)
 jw-black|309||1|70|https://www.juuls.dk/whisky/varekort/johnnie-walker-black-label|Johnnie Walker Black Label (Blended Whisky • 70CL • 40%)
 famous-grouse|149||1|70|https://www.juuls.dk/whisky/varekort/the-famous-grouse|The Famous Grouse (Blended Whisky • 70CL • 40%)

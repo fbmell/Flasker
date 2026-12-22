@@ -1,5 +1,5 @@
 {
- "_comment": "Butikker og fragtregler (hjemmelevering). Ret beløbene her, hvis butikkerne ændrer vilkår. Alle beløb i kr. inkl. moms. fee = fragt for almindelig hjemmelevering. fee_by_bottles = [[max_flasker, fragt], ...] bruges i stedet for fee, hvis angivet. free_from = varebeløb hvor fragten bortfalder. fee_when_free = fragt der stadig betales over free_from (fx tillæg for omdeling). extra_fees = faste gebyrer pr. ordre (fx pakkegebyr). min_order = mindste varebeløb; min_order_includes_fees = true betyder at gebyrer tæller med i minimum. fee_by_subtotal = [[under_beløb, fragt], ...] bruges, hvis fragten afhænger af varebeløbet. per_bottle_fee = gebyr pr. flaske (fx miljøtillæg). ships_from = land, hvis butikken sender fra udlandet (kan slås fra på siden).",
+ "_comment": "Butikker og fragtregler (hjemmelevering). Ret beløbene her, hvis butikkerne ændrer vilkår. Alle beløb i kr. inkl. moms. fee = fragt for almindelig hjemmelevering. fee_by_bottles = [[max_flasker, fragt], ...] bruges i stedet for fee, hvis angivet. free_from = varebeløb hvor fragten bortfalder. fee_when_free = fragt der stadig betales over free_from (fx tillæg for omdeling). extra_fees = faste gebyrer pr. ordre (fx pakkegebyr). min_order = mindste varebeløb; min_order_includes_fees = true betyder at gebyrer tæller med i minimum. fee_by_subtotal = [[under_beløb, fragt], ...] bruges, hvis fragten afhænger af varebeløbet. per_bottle_fee = gebyr pr. flaske (fx miljøtillæg). offer_week_end = sidste dag i butikkens tilbudsuge (1 = mandag … 7 = søndag); bruges til at skønne, hvornår et tilbud slutter. ships_from = land, hvis butikken sender fra udlandet (kan slås fra på siden).",
  "shops": [
   {
    "id": "nemlig",
@@ -11,6 +11,7 @@
    "extra_fees": 0,
    "min_order": 400,
    "min_order_includes_fees": false,
+   "offer_week_end": 7,
    "delivery_note": "Levering 0–69 kr. afhængigt af postnummer og tidspunkt (19–66 kr. set for Aarhus C den 30/11). Vi regner med 29 kr. Minimumskøb 400 kr."
   },
   {
@@ -23,6 +24,7 @@
    "extra_fees": 39,
    "min_order": 500,
    "min_order_includes_fees": true,
+   "offer_week_end": 4,
    "delivery_note": "Hjemmelevering 39 kr. + pakkegebyr 39 kr. Minimum 500 kr. inkl. gebyrer. Priser er standardvarehusets (uden login) og kan variere lidt mellem varehuse."
   },
   {
@@ -252,6 +254,7 @@
    "free_from": null,
    "extra_fees": 0,
    "min_order": null,
+   "offer_week_end": 4,
    "delivery_note": "Hjemmelevering med PostNord 49 kr. (vist under \"Se leveringsmuligheder og -priser\" på produktsiden for 8000 Aarhus C den 1/12); ingen fri fragt-grænse fundet. Klik & Hent i butikken er ikke regnet med. Køb af alkohol kræver aldersbekræftelse med MitID."
   },
   {

@@ -1,3 +1,4 @@
+# hentet 2026-12-21
 dolin-rouge|115||1|75|https://rombo.dk/products/dolin-vermouth-rouge|Dolin Vermouth Rouge [75 cl, side] – Dolin||~k1czze5b0
 redbreast-12|499||1|70|https://rombo.dk/products/redbreast-12-irish-whiskey|Redbreast 12 års Irish Whiskey [70 cl, side] – Redbreast||~k1c9rblng
 goslings|225||1|70|https://rombo.dk/products/goslings-black-seal-80-proof-rum|Gosling's Black Seal Rom [70 cl, side] – Gosling's||~k1c9mzom4

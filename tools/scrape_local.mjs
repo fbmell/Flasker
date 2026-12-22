@@ -7,11 +7,12 @@
 //   node tools/scrape_local.mjs                    alle 19 butikker (langsomste først, højst 7 ad gangen)
 //   node tools/scrape_local.mjs bevco topdrinks    kun de nævnte
 //   FL_ONLY=mr-black,leblon node tools/scrape_local.mjs …   kun de nævnte produkter; linjerne flettes ind i den eksisterende fil
+//                       (findes en vare ikke, beholdes den gamle linje med sin gamle dato, og det står i resultatet)
 //   FL_PAR=3 …          færre samtidige faner
 //   FL_FORCE=1 …        overskriv også, selvom en butik pludselig giver langt færre linjer end sidst
 //   FL_HEADLESS=1, FL_URL_<butik>=<adresse>   kun til test af selve kørslen
 //
-// Bagefter:  python scrape/tools/compare.py  →  node scrape/assemble.js ÅÅÅÅ-MM-DD  (+ tests, se CLAUDE.md).
+// Bagefter:  python scrape/tools/compare.py  →  node scrape/assemble.js  (+ tests, se CLAUDE.md).
 //
 // Siden kører med bypassCSP, så Nemlig og Uhrskov (der blokerer eksterne scripts) ikke længere kræver indsætning i bidder.
 // Det ændrer intet ved butikkernes beskyttelse mod robotter: møder en butik en Cloudflare-udfordring e.l., springes den over
@@ -50,10 +51,9 @@ const todo = want.length ? SHOPS.filter(([s]) => want.includes(s)) : SHOPS;
 const ONLY = (process.env.FL_ONLY || '').split(',').map(s => s.trim()).filter(Boolean);
 const PAR = +(process.env.FL_PAR || 7), MAX_MIN = +(process.env.FL_MAX_MIN || 150);
 const RAW = path.join(ROOT, 'data/raw');
+const raw = require('../scrape/tools/raw.js'), { idOf } = raw; // fil-format med hentedato: se raw.js
+const KEEP_DAYS = 21; // så længe beholdes en gammel linje højst, når varen mangler efter fejlede søgninger
 const profile = path.join(ROOT, 'tools/cache/chrome-profile'); fs.mkdirSync(profile, { recursive: true });
-
-const readLines = f => fs.existsSync(f) ? fs.readFileSync(f, 'utf8').split('\n').filter(l => l.trim()) : [];
-const idOf = l => l.split('|')[0];
 
 const opts = { headless: !!process.env.FL_HEADLESS, bypassCSP: true, viewport: { width: 1280, height: 860 }, locale: 'da-DK' };
 let ctx; try { ctx = await chromium.launchPersistentContext(profile, Object.assign({ channel: process.env.FL_CHANNEL || 'chrome' }, opts)); }
@@ -64,20 +64,22 @@ const t0 = Date.now(); const results = [];
 
 // Shopify-butikker viser ikke udsolgte varer i søgningen. Mangler en vare, der var med sidst, slås den op på /products/<handle>.js:
 // findes den stadig, beholdes linjen med dagens pris og lagerstatus (typisk udsolgt); er den væk (404), droppes den.
+// Kan den ikke slås op (for mange forespørgsler, netværksfejl), beholdes den gamle linje med sin gamle dato.
 async function keepShopifyMissing(page, oldLines, newLines) {
-  const have = new Set(newLines.map(idOf)); const kept = [], gone = [];
+  const have = new Set(newLines.map(idOf)); const kept = [], gone = [], unsure = [];
   for (const l of oldLines) {
     const c = l.split('|'); if (have.has(c[0])) continue;
     if (ONLY.length && !ONLY.includes(c[0])) continue;
     const h = (c[5].match(/\/products\/([^/?#]+)/) || [])[1]; if (!h) { gone.push(c[0]); continue; }
-    const j = await page.evaluate(async h => { const r = await fetch('/products/' + h + '.js'); return r.ok ? r.json() : null; }, h).catch(() => null);
-    if (!j || !j.variants) { gone.push(c[0]); continue; }
+    const j = await page.evaluate(async h => { const r = await flaskerFetch('/products/' + h + '.js'); return r.ok ? r.json() : { status: r.status }; }, h).catch(e => ({ status: 'fejl' }));
+    if (j.status === 404 || j.status === 410) { gone.push(c[0]); continue; }
+    if (!j.variants || !j.variants.length) { unsure.push(l); have.add(c[0]); continue; }
     const v = j.variants.find(v => !/kasse/i.test(v.title || '')) || j.variants[0];
     c[1] = String(v.price / 100); c[3] = j.variants.some(x => x.available && !/kasse/i.test(x.title || '')) ? '1' : '0'; c[7] = '';
     kept.push(c.join('|')); have.add(c[0]);
     await sleep(300);
   }
-  return { kept, gone };
+  return { kept, gone, unsure };
 }
 
 async function runShop([shop, bundle, url]) {
@@ -94,7 +96,9 @@ async function runShop([shop, bundle, url]) {
       if (k === 23) throw new Error('robot-udfordring ikke løst'); await sleep(5000);
     }
     const code = fs.readFileSync(path.join(ROOT, 'scrape/dist', bundle + '.js'), 'utf8');
-    await page.evaluate(only => { if (only.length) window.FLASKER_ONLY = only; else delete window.FLASKER_ONLY; }, ONLY);
+    const file = path.join(RAW, shop + '.txt'), { date: oldDate, lines: old } = raw.read(file), today = raw.today();
+    const withDate = l => raw.stamp(l, raw.parse(l).date || oldDate); // en gammel linje, der beholdes, skal beholde sin gamle dato
+    await page.evaluate(([only, known]) => { window.FLASKER_KNOWN = known; if (only.length) window.FLASKER_ONLY = only; else delete window.FLASKER_ONLY; }, [ONLY, [...new Set(old.map(idOf))]]);
     await page.evaluate(code); log('startet (' + (await page.evaluate(() => flaskerRules().length)) + ' produkter)');
     let lastLog = Date.now();
     for (;;) {
@@ -108,27 +112,35 @@ async function runShop([shop, bundle, url]) {
     }
     const res = await page.evaluate(() => String(window.__flRes));
     let lines = res === '(ingen)' ? [] : res.split('\n').filter(l => l.trim());
-    const file = path.join(RAW, shop + '.txt'); const old = readLines(file);
     let note = '';
     const errs = await page.evaluate(() => window.__flErr || []);
     if (errs.length) { note += `, ADVARSEL: ${errs.length} søgninger/sider fejlede`; log(`${errs.length} fejlede: ${errs.slice(0, 8).join(' | ')}`); }
+    const goneIds = new Set(); // bekræftet væk fra butikken (404) – beholdes aldrig
     if (bundle === 'shopify' && old.length) {
-      const { kept, gone } = await keepShopifyMissing(page, old, lines);
-      lines = lines.concat(kept);
+      const { kept, gone, unsure } = await keepShopifyMissing(page, old, lines);
+      lines = lines.concat(kept, unsure.map(withDate)); gone.forEach(id => goneIds.add(id));
+      if (unsure.length) note += `, ADVARSEL: ${unsure.length} kunne ikke slås op (gammel linje beholdt): ${unsure.map(idOf).join(' ')}`;
       if (kept.length) note += `, ${kept.length} skjulte (udsolgte) beholdt`;
       if (gone.length) note += `, væk: ${gone.join(' ')}`;
     }
     if (ONLY.length) { // flet kun de valgte produkter ind (mærke-søgningerne finder også andre flasker – de ville ellers stå dobbelt)
       lines = lines.filter(l => ONLY.includes(idOf(l)));
-      const merged = old.filter(l => !ONLY.includes(idOf(l))).concat(lines);
-      fs.writeFileSync(file, merged.join('\n') + '\n');
+      const got = new Set(lines.map(idOf)), lost = [...new Set(old.map(idOf))].filter(id => ONLY.includes(id) && !got.has(id) && !goneIds.has(id));
+      if (lost.length) note += `, IKKE FUNDET (gammel linje beholdt – slet den selv, hvis varen er væk fra butikken): ${lost.join(' ')}`;
+      const merged = old.filter(l => !got.has(idOf(l)) && !goneIds.has(idOf(l))).concat(lines.map(l => { const d = raw.parse(l).date || today; return d === oldDate ? l : raw.stamp(l, d); }));
+      raw.write(file, oldDate || today, merged); // filens dato er den seneste FULDE hentning; de nye linjer har deres egen
       results.push([shop, 'ok', `${lines.length} linjer flettet ind${note}`]); log(`flettet ${lines.length} linjer ind i data/raw/${shop}.txt`);
     } else if (old.length && lines.length < 0.7 * old.length && !process.env.FL_FORCE) {
-      const alt = path.join(RAW, shop + '.ny.txt'); fs.writeFileSync(alt, lines.join('\n') + '\n');
+      const alt = path.join(RAW, shop + '.ny.txt'); raw.write(alt, today, lines);
       results.push([shop, 'TJEK', `kun ${lines.length} linjer mod ${old.length} sidst – gemt som data/raw/${shop}.ny.txt (FL_FORCE=1 overskriver)`]);
       log(`FÆRRE LINJER END SIDST (${lines.length}/${old.length}) – gemt som ${shop}.ny.txt`);
     } else {
-      fs.writeFileSync(file, lines.join('\n') + '\n');
+      if (errs.length) { // fejlede søgninger: en vare, der mangler, kan være en fejl – behold den gamle linje med sin gamle dato (højst KEEP_DAYS dage)
+        const got = new Set(lines.map(idOf)), min = new Date(Date.parse(today) - KEEP_DAYS * 864e5).toISOString().slice(0, 10);
+        const keep = old.filter(l => !got.has(idOf(l)) && !goneIds.has(idOf(l))).map(withDate).filter(l => (raw.parse(l).date || '') >= min);
+        if (keep.length) { lines = lines.concat(keep); note += `, gamle linjer beholdt pga. fejl: ${[...new Set(keep.map(idOf))].join(' ')}`; }
+      }
+      raw.write(file, today, lines);
       const oldIds = new Set(old.map(idOf)), newIds = new Set(lines.map(idOf));
       const missing = [...oldIds].filter(i => !newIds.has(i));
       if (missing.length) note += `, mangler: ${missing.join(' ')}`;
@@ -144,5 +156,5 @@ let next = 0; await Promise.all(Array.from({ length: Math.min(PAR, todo.length) 
 await ctx.close();
 console.log(`\nFærdig på ${Math.round((Date.now() - t0) / 60000)} min:`);
 for (const [s, k, m] of results) console.log(`  ${k === 'ok' ? '✓' : k === 'TJEK' ? '!' : '✗'} ${s.padEnd(16)} ${m}`);
-console.log('\nNæste: python scrape/tools/compare.py  →  node scrape/assemble.js ÅÅÅÅ-MM-DD   (se CLAUDE.md for tests og push)');
+console.log('\nNæste: python scrape/tools/compare.py  →  node scrape/assemble.js   (se CLAUDE.md for tests og push)');
 process.exitCode = results.some(r => r[1] !== 'ok') ? 2 : 0;

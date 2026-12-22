@@ -8,7 +8,7 @@ window.flaskerRun = async function () {
   const seen = new Set();
   const num = s => parseFloat(s.replace(/\./g, '').replace(',', '.'));
   for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
-    let doc; try { doc = new DOMParser().parseFromString(await (await fetch('/catalogsearch/result/?q=' + encodeURIComponent(q) + '&product_list_limit=36')).text(), 'text/html'); } catch (e) { flaskerFail(q, e); continue; }
+    let doc; try { doc = new DOMParser().parseFromString(await flaskerText('/catalogsearch/result/?q=' + encodeURIComponent(q) + '&product_list_limit=36'), 'text/html'); } catch (e) { flaskerFail(q, e); continue; }
     for (const e of doc.querySelectorAll('.product-item')) {
       const a = e.querySelector('a.product-item-link') || e.querySelector('a[href]');
       if (!a) continue;
@@ -31,11 +31,11 @@ window.flaskerRun = async function () {
       const inStock = st ? !/unavailable|out-of-stock/.test(st.className) && !/udsolgt|ikke på lager/i.test(st.textContent) : !!e.querySelector('button.tocart, [data-addto="cart"], form[action*="cart/add"] button');
       if (z == null) {
         try {
-          const pd = new DOMParser().parseFromString(await (await fetch(url)).text(), 'text/html');
+          const pd = new DOMParser().parseFromString(await flaskerText(url), 'text/html');
           const t = ((pd.querySelector('main') || pd.body).textContent || '').replace(/\s+/g, ' ');
           const m = t.match(/(flaskestørrelse|størrelse|indhold|volumen)\s*:?\s*(\d+(?:[.,]\d+)?\s?(cl|ml|liter|ltr|l))\b/i);
           if (m) z = flaskerSize(m[2]);
-        } catch (err) { }
+        } catch (err) { flaskerFail(url, err); }
       }
       const pid = flaskerMatch(name, z);
       if (!pid) continue;

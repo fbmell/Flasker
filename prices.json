@@ -1,6 +1,27 @@
 {
  "_comment": "Genereres af scrape/assemble.js ud fra data/raw/*.txt. price = pris for én flaske; tiers = mængdepris pr. flaske fra et vist antal af samme vare. deals = flasker der lige nu er markant billigere end normalt (se assemble.js).",
  "updated": "2026-12-21",
+ "shop_fetched": {
+  "nemlig": "2026-12-21",
+  "bilkatogo": "2026-12-21",
+  "philipson": "2026-12-21",
+  "juuls": "2026-12-21",
+  "whiskydk": "2026-12-21",
+  "bevco": "2026-12-21",
+  "topdrinks": "2026-12-21",
+  "bottlehero": "2026-12-21",
+  "spitus": "2026-12-21",
+  "barlife": "2026-12-21",
+  "hjhansen": "2026-12-21",
+  "vildmedvin": "2026-12-21",
+  "uhrskov": "2026-12-21",
+  "whiskystack": "2026-12-21",
+  "rombo": "2026-12-21",
+  "romdeluxe": "2026-12-21",
+  "forcemajeure": "2026-12-21",
+  "foetex": "2026-12-21",
+  "whiskyeksperten": "2026-12-21"
+ },
  "currency": "DKK",
  "history_from": "2026-11-30",
  "deals": [
@@ -22,7 +43,8 @@
    "normal_here": 183.75,
    "normal_elsewhere": 135,
    "normal_best": 135,
-   "saving_pct": 26
+   "saving_pct": 26,
+   "until": "2026-12-27"
   },
   {
    "product": "chivas-12",
@@ -32,7 +54,8 @@
    "normal_here": 199,
    "normal_elsewhere": 209,
    "normal_best": 199,
-   "saving_pct": 25.1
+   "saving_pct": 25.1,
+   "until": "2026-12-24"
   },
   {
    "product": "bacardi",
@@ -42,7 +65,8 @@
    "normal_here": 129.95,
    "normal_elsewhere": 139,
    "normal_best": 129.95,
-   "saving_pct": 23.1
+   "saving_pct": 23.1,
+   "until": "2026-12-27"
   },
   {
    "product": "bushmills",
@@ -52,7 +76,8 @@
    "normal_here": 139,
    "normal_elsewhere": 133,
    "normal_best": 133,
-   "saving_pct": 18
+   "saving_pct": 18,
+   "until": "2026-12-24"
   },
   {
    "product": "ardbeg-10",
@@ -72,7 +97,8 @@
    "normal_here": 199,
    "normal_elsewhere": 167,
    "normal_best": 167,
-   "saving_pct": 10.8
+   "saving_pct": 10.8,
+   "until": "2026-12-24"
   },
   {
    "product": "hendricks",
@@ -82,7 +108,8 @@
    "normal_here": 239,
    "normal_elsewhere": 223,
    "normal_best": 223,
-   "saving_pct": 10.8
+   "saving_pct": 10.8,
+   "until": "2026-12-24"
   },
   {
    "product": "monkey-47",
@@ -92,7 +119,8 @@
    "normal_here": 309,
    "normal_elsewhere": 276,
    "normal_best": 276,
-   "saving_pct": 9.8
+   "saving_pct": 9.8,
+   "until": "2026-12-24"
   },
   {
    "product": "hampden-8",
@@ -363,7 +391,9 @@
    "url": "https://www.bilkatogo.dk/produkt/aalborg-akvavit-taffel-akvavit/31835/",
    "name": "SKARP PRIS Akvavit Aalborg AkvavitTaffel70 cl141,43/L. 99,-",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-21",
+   "until": "2026-12-24",
+   "normal": 109
   },
   {
    "shop": "foetex",
@@ -2099,7 +2129,9 @@
    "url": "https://www.bilkatogo.dk/produkt/baileys-cremelikoer/19276/",
    "name": "SKARP PRIS Cremelikør Baileys70 cl155,71/L. 109,-",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-21",
+   "until": "2026-12-24",
+   "normal": 149
   },
   {
    "shop": "bottlehero",
@@ -3649,7 +3681,9 @@
    "url": "https://www.bilkatogo.dk/produkt/bulldog-london-dry-gin/33654/",
    "name": "SKARP PRIS London Dry gin Bulldog70 cl212,86/L. 149,-",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-21",
+   "until": "2026-12-24",
+   "normal": 199
   },
   {
    "shop": "foetex",
@@ -4109,7 +4143,9 @@
    "url": "https://www.bilkatogo.dk/produkt/bushmills-irish-whisky/134228/",
    "name": "SKARP PRIS Irish whisky Bushmills70 cl155,71/L. 109,-",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-21",
+   "until": "2026-12-24",
+   "normal": 139
   },
   {
    "shop": "foetex",
@@ -5240,7 +5276,9 @@
    "url": "https://www.bilkatogo.dk/produkt/chivas-regal-blended-scotch-whisky-12-aar/19236/",
    "name": "SKARP PRIS BILKA AVISEN Blended Scotch Whisky 12 år Chivas Regal70 cl212,86/L. 149,-",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-21",
+   "until": "2026-12-24",
+   "normal": 289
   },
   {
    "shop": "foetex",
@@ -6514,7 +6552,9 @@
    "url": "https://www.bilkatogo.dk/produkt/diplomatico-mantuano-rom/88016/",
    "name": "SKARP PRIS BILKA AVISEN Mantuano rom Diplomatico70 cl212,86/L. 149,-",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-21",
+   "until": "2026-12-24",
+   "normal": 229
   },
   {
    "shop": "foetex",
@@ -9652,7 +9692,9 @@
    "url": "https://www.bilkatogo.dk/produkt/glenfiddich-single-malt-scotch-whisky-12-aar/19235/",
    "name": "SKARP PRIS Single Malt Scotch Whisky 12 år Glenfiddich70 cl455,71/L. 319,-",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-21",
+   "until": "2026-12-24",
+   "normal": 399
   },
   {
    "shop": "foetex",
@@ -10934,7 +10976,9 @@
    "url": "https://www.bilkatogo.dk/produkt/hendricks-gin/187254/",
    "name": "SKARP PRIS Gin Hendrick's70 cl284,29/L. 199,-",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-21",
+   "until": "2026-12-24",
+   "normal": 239
   },
   {
    "shop": "bottlehero",
@@ -11757,7 +11801,9 @@
    "url": "https://www.bilkatogo.dk/produkt/jameson-irish-whisky/19246/",
    "name": "SKARP PRIS Irish Whisky Jameson70 cl198,57/L. 139,-",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-21",
+   "until": "2026-12-24",
+   "normal": 179
   },
   {
    "shop": "foetex",
@@ -12288,7 +12334,9 @@
    "url": "https://www.bilkatogo.dk/produkt/johnnie-walker-blended-scotch-whisky/19272/",
    "name": "SKARP PRIS Blended Scotch Whisky Johnnie Walker70 cl155,71/L. 109,-",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-21",
+   "until": "2026-12-24",
+   "normal": 149.95
   },
   {
    "shop": "foetex",
@@ -12388,7 +12436,9 @@
    "url": "https://www.bilkatogo.dk/produkt/kahlua-kaffelikoer/84501/",
    "name": "SKARP PRIS Kaffelikør Kahlúa70 cl155,71/L. 109,-",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-21",
+   "until": "2026-12-24",
+   "normal": 149.95
   },
   {
    "shop": "bottlehero",
@@ -14511,7 +14561,9 @@
    "url": "https://www.bilkatogo.dk/produkt/martini-la-peritivo-bianco-vermouth/19087/",
    "name": "SKARP PRIS Bianco Vermouth MartiniL'a Peritivo75 cl92,00/L. 69,-",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-21",
+   "until": "2026-12-24",
+   "normal": 79.95
   },
   {
    "shop": "juuls",
@@ -14566,7 +14618,9 @@
    "url": "https://www.bilkatogo.dk/produkt/martini-la-peritivo-vermouth-extra-dry/19088/",
    "name": "SKARP PRIS Vermouth Extra Dry MartiniL'a Peritivo75 cl92,00/L. 69,-",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-21",
+   "until": "2026-12-24",
+   "normal": 84.95
   },
   {
    "shop": "juuls",
@@ -14726,7 +14780,9 @@
    "url": "https://www.bilkatogo.dk/produkt/martini-la-peritivo-rosso-vermouth/19086/",
    "name": "SKARP PRIS Rosso Vermouth MartiniL'a Peritivo75 cl92,00/L. 69,-",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-21",
+   "until": "2026-12-24",
+   "normal": 89
   },
   {
    "shop": "juuls",
@@ -18830,7 +18886,9 @@
    "url": "https://www.bilkatogo.dk/produkt/southern-comfort-likoer-m-whisky/33652/",
    "name": "SKARP PRIS Likør m. Whisky Southern Comfort70 cl212,86/L. 149,-",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-21",
+   "until": "2026-12-24",
+   "normal": 199
   },
   {
    "shop": "foetex",

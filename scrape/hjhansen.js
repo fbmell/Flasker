@@ -4,7 +4,7 @@
 window.flaskerRun = async function () {
   const res = {};
   const seen = new Set();
-  const getJ = async u => (await fetch(u, { headers: { Accept: 'application/json' }, credentials: 'same-origin' })).json();
+  const getJ = u => flaskerJSON(u, { headers: { Accept: 'application/json' }, credentials: 'same-origin' });
   for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
     let j; try { j = await getJ('/internal/search?phrase=' + encodeURIComponent(q)); } catch (e) { flaskerFail(q, e); continue; }
     for (const p of (j.products || [])) {

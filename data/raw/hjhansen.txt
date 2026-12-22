@@ -1,3 +1,4 @@
+# hentet 2026-12-21
 glenfiddich-12|459.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/glenfiddich-12-years-40-70-cl|Glenfiddich 12 Years, 40%, 70 cl
 talisker-10|439.95||0|70|https://www.hjhansen-vin.dk/spiritus/whisky/talisker-10-years-458-single-malt-70-cl|Talisker 10 Years 45,8%, Single Malt, 70 cl
 laphroaig-10|399.95||1|70|https://www.hjhansen-vin.dk/spiritus/whisky/laphroaig-10-years-40-single-malt-70-cl|Laphroaig 10 Years 40%, Single Malt, 70 cl

@@ -1,3 +1,4 @@
+# hentet 2026-12-21
 jw-red|99.95||1|70|https://www.nemlig.com/produkt/1014003|Johnnie Walker Red Label (40%) (0,70 l / Whisky)
 jw-black|199.95||1|70|https://www.nemlig.com/produkt/5011329|Johnnie Walker black (40%) (0,70 l / Whisky)
 famous-grouse|141.75||1|70|https://www.nemlig.com/produkt/101665|Famous Grouse Whisky (70 cl / Whisky)

@@ -1,3 +1,4 @@
+# hentet 2026-12-21
 jw-red|124||1|70|https://www.topdrinks.dk/johnnie-walker-red-label-70cl|Johnnie Walker Red Label 70cl
 jw-black|189||1|70|https://www.topdrinks.dk/johnnie-walker-black-label-70cl|Johnnie Walker Black Label 70cl
 famous-grouse|128||1|70|https://www.topdrinks.dk/famous-grouse-70cl|Famous Grouse 70cl
