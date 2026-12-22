@@ -37,7 +37,7 @@ Skriv "opdater priserne" i Claude Code. Eller selv:
 
 ```
 python scrape/build.py
-node tools/scrape_local.mjs          # alle 19 butikker; et Chrome-vindue åbner sig – lad det stå (ca. en time pga. Whisky.dk)
+node tools/scrape_local.mjs          # alle butikker undtagen Topdrinks (den henter Claude i den indbyggede browser); et Chrome-vindue åbner sig – lad det stå (ca. en time pga. Whisky.dk)
 python scrape/tools/compare.py
 node scrape/assemble.js
 git add -A && git commit -m "Priser 28/12" && git push

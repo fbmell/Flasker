@@ -54,7 +54,7 @@ Siden (`index.html`) læser kun `products.json`, `shops.json` og `prices.json`. 
 | Whiskystack | `shopify.js` | https://whiskystack.com | Shopify: som Bevco | Vægten er pakkevægt (ca. 2 kg) og bruges ikke; ukendt størrelse markeres. Lille udvalg af listens flasker. |
 | Rombo | `shopify.js` | https://rombo.dk | Shopify: som Bevco | Rom-specialist med et bredt udvalg af klassikere. |
 | Spitus | `woocommerce.js` | https://spitus.dk | WooCommerce' butiks-API `/wp-json/wc/store/v1/products?search=…` | Priser i øre (`currency_minor_unit`). |
-| Topdrinks | `magento.js` | https://www.topdrinks.dk | Magento GraphQL `/graphql` med header `Store: da_dk` (læses fra siden) | Blokerer script-tag, men `fetch`+`eval` virker. Mange specialudgaver (+ krus, + glas) – filtreres af reglerne. |
+| Topdrinks | `magento.js` | https://www.topdrinks.dk | Magento GraphQL `/graphql` med header `Store: da_dk` (læses fra siden) | Hentes altid i den indbyggede browser (robot-kontrol i det lokale Chrome-vindue). Blokerer script-tag, men `fetch`+`eval` virker. Mange specialudgaver (+ krus, + glas) – filtreres af reglerne. |
 | Barlife | `magento.js` | https://www.barlife.dk | Magento GraphQL `/graphql` (`Store: default`) | Navne som "FL 70" = 70 cl. Barudstyr/merchandise filtreres fra. |
 | Uhrskov Vine | `magentohtml.js` | https://www.uhrskov-vine.dk | Magento-søgeside `/catalogsearch/result/?q=…` (GraphQL er lukket) | Blokerer eksterne scripts: indsæt bundtet. Prisen står som "159,00 DKK ved 1 stk." (evt. flere trin). |
 | Romdeluxe | `magentohtml.js` | https://romdeluxe.dk | Magento-søgeside `/catalogsearch/result/?q=…` | Rom-specialist; kun få af listens flasker. |

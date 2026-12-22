@@ -30,8 +30,10 @@ før større ændringer. `README.md` beskriver siden.
 1. `python scrape/build.py` – bygger `scrape/dist/<scraper>.js` = regler fra `products.json` + låste varer (`data/pins/`) + matcher +
    scraper. Kør det altid efter ændringer i `products.json` eller `data/pins/`.
 2. `node tools/scrape_local.mjs [butik …]` – åbner hver butik i et synligt Chrome-vindue (Playwright, fast profil i `tools/cache/`),
-   kører scraperen i siden og skriver `data/raw/<butik>.txt` direkte. Uden navne: alle 19 butikker, højst 7 ad gangen (`FL_PAR`).
+   kører scraperen i siden og skriver `data/raw/<butik>.txt` direkte. Uden navne: alle butikker undtagen Topdrinks, højst 7 ad gangen (`FL_PAR`).
    Whisky.dk tager ca. en time og føtex.dk 15–90 min; resten få minutter. Lad vinduet stå.
+   - **Topdrinks hentes altid i den indbyggede browser** (robot-kontrollen går i ring i det lokale vindue) – opskrift i `ARBEJDSGANG.md`.
+     Viser den en kontrol dér, springes den over.
    - Shopify-butikker (Bevco, Bottle Hero, Rombo, Whiskystack) skjuler udsolgte varer i søgningen; scriptet slår de manglende op på
      `/products/<handle>.js` og beholder dem med dagens pris og lager 0.
    - Giver en butik under 70 % af sidste uges linjer, gemmes resultatet som `data/raw/<butik>.ny.txt` i stedet – find årsagen.

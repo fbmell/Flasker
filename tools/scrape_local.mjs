@@ -4,8 +4,8 @@
 // SYNLIGT Chrome-vindue med en fast Flasker-profil (cookievalg huskes), kører scraperen i siden og læser window.__flRes direkte.
 // Opskriften er den samme som Vinish' tools/scrape_local.mjs.
 //
-//   node tools/scrape_local.mjs                    alle 19 butikker (langsomste først, højst 7 ad gangen)
-//   node tools/scrape_local.mjs bevco topdrinks    kun de nævnte
+//   node tools/scrape_local.mjs                    alle butikker undtagen Topdrinks (langsomste først, højst 7 ad gangen)
+//   node tools/scrape_local.mjs bevco rombo        kun de nævnte
 //   FL_ONLY=mr-black,leblon node tools/scrape_local.mjs …   kun de nævnte produkter; linjerne flettes ind i den eksisterende fil
 //                       (findes en vare ikke, beholdes den gamle linje med sin gamle dato, og det står i resultatet)
 //   FL_PAR=3 …          færre samtidige faner
@@ -49,7 +49,9 @@ const SHOPS = [
 ];
 const want = process.argv.slice(2);
 for (const w of want) if (!SHOPS.some(([s]) => s === w)) console.warn('ukendt butik:', w, '– kendte:', SHOPS.map(s => s[0]).join(' '));
-const todo = want.length ? SHOPS.filter(([s]) => want.includes(s)) : SHOPS;
+// Topdrinks' robot-kontrol går i ring i dette vindue; butikken hentes i Claude-appens indbyggede browser (se ARBEJDSGANG.md) og køres kun her, hvis den nævnes.
+const PANE = ['topdrinks'];
+const todo = SHOPS.filter(([s]) => want.length ? want.includes(s) : !PANE.includes(s));
 const ONLY = (process.env.FL_ONLY || '').split(',').map(s => s.trim()).filter(Boolean);
 const PAR = +(process.env.FL_PAR || 7), MAX_MIN = +(process.env.FL_MAX_MIN || 150), WAIT_MIN = +(process.env.FL_WAIT_MIN || 2);
 const RAW = path.join(ROOT, 'data/raw');
@@ -163,5 +165,6 @@ let next = 0; await Promise.all(Array.from({ length: Math.min(PAR, todo.length) 
 await ctx.close();
 console.log(`\nFærdig på ${Math.round((Date.now() - t0) / 60000)} min:`);
 for (const [s, k, m] of results) console.log(`  ${k === 'ok' ? '✓' : k === 'TJEK' ? '!' : '✗'} ${s.padEnd(16)} ${m}`);
+if (!want.length) console.log(`\nMangler: ${PANE.join(', ')} – hentes i den indbyggede browser (se ARBEJDSGANG.md).`);
 console.log('\nNæste: python scrape/tools/compare.py  →  node scrape/assemble.js   (se CLAUDE.md for tests og push)');
 process.exitCode = results.some(r => r[1] !== 'ok') ? 2 : 0;
