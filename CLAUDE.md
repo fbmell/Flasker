@@ -35,6 +35,7 @@ før større ændringer. `README.md` beskriver siden.
    - Shopify-butikker (Bevco, Bottle Hero, Rombo, Whiskystack) skjuler udsolgte varer i søgningen; scriptet slår de manglende op på
      `/products/<handle>.js` og beholder dem med dagens pris og lager 0.
    - Giver en butik under 70 % af sidste uges linjer, gemmes resultatet som `data/raw/<butik>.ny.txt` i stedet – find årsagen.
+   - Står der ADVARSEL om fejlede søgninger, så hent de berørte varer igen.
    - Kun enkelte produkter: `FL_ONLY=id1,id2 node tools/scrape_local.mjs …` fletter linjerne ind i de eksisterende filer.
 3. `python scrape/tools/compare.py` – manglende varer, prisændringer over 12 % og lagerskift mod sidste commit. Undersøg det, der mangler
    hos ikke-Shopify-butikker (udsolgt → behold den gamle linje med lager 0; væk fra butikken (404) → drop den).
@@ -42,7 +43,7 @@ før større ændringer. `README.md` beskriver siden.
    `products.json`, tilføj eksempler i `scrape/tools/rule_examples.tsv`, og kør `node scrape/tools/test_rules.js` (0 fejl). Hos føtex.dk
    og BilkaToGo er navnene generiske; lås tvetydige varer i `data/pins/<butik>.json`.
 5. `node scrape/assemble.js ÅÅÅÅ-MM-DD` → `prices.json` og `data/history.json`. Tjek dækningen pr. butik og "gode tilbud".
-6. Test siden: `python -m http.server 8765 --bind 127.0.0.1` (i baggrunden) og `node scrape/tools/test_page.js '<kurv>' [skærmbillede.png]`
+6. Test siden: `node scrape/tools/test_page.js '<kurv>' [skærmbillede.png]` (starter selv en server på en ledig port)
    – ingen konsolfejl er et krav.
 7. Commit `data/ prices.json scrape/dist products.json` m.m. og push. Giv Fredrik et kort resumé: butikker, antal priser, ugens bedste
    tilbud, og hvad der er rettet.

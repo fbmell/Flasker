@@ -36,7 +36,7 @@ window.flaskerRun = async function () {
   // Låste varer, der ikke dukkede op i søgningen (fx skubbet ned af vandkander), hentes direkte fra produktsiden.
   for (const [pid, slug] of Object.entries(window.PINS || {})) {
     if ((res[pid] || []).some(c => c.u.endsWith(slug))) continue;
-    let doc; try { doc = new DOMParser().parseFromString(await (await fetch('/shop/' + slug)).text(), 'text/html'); } catch (e) { continue; }
+    let doc; try { doc = new DOMParser().parseFromString(await (await fetch('/shop/' + slug)).text(), 'text/html'); } catch (e) { flaskerFail(slug, e); continue; }
     const name = ((doc.querySelector('h1') || {}).textContent || doc.title || '').replace(/\s+/g, ' ').trim();
     const tiers = []; let unit = null;
     for (const li of doc.querySelectorAll('ul.Prices_Custom_UL li')) {

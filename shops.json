@@ -1,5 +1,5 @@
 {
- "_comment": "Butikker og fragtregler (hjemmelevering). Ret beløbene her, hvis butikkerne ændrer vilkår. Alle beløb i kr. inkl. moms. fee = fragt for almindelig hjemmelevering. fee_by_bottles = [[max_flasker, fragt], ...] bruges i stedet for fee, hvis angivet. free_from = varebeløb hvor fragten bortfalder. fee_when_free = fragt der stadig betales over free_from (fx tillæg for omdeling). extra_fees = faste gebyrer pr. ordre (fx pakkegebyr). min_order = mindste varebeløb; min_order_includes_fees = true betyder at gebyrer tæller med i minimum. fee_by_subtotal = [[under_beløb, fragt], ...] bruges, hvis fragten afhænger af varebeløbet. per_bottle_fee = gebyr pr. flaske (fx miljøtillæg).",
+ "_comment": "Butikker og fragtregler (hjemmelevering). Ret beløbene her, hvis butikkerne ændrer vilkår. Alle beløb i kr. inkl. moms. fee = fragt for almindelig hjemmelevering. fee_by_bottles = [[max_flasker, fragt], ...] bruges i stedet for fee, hvis angivet. free_from = varebeløb hvor fragten bortfalder. fee_when_free = fragt der stadig betales over free_from (fx tillæg for omdeling). extra_fees = faste gebyrer pr. ordre (fx pakkegebyr). min_order = mindste varebeløb; min_order_includes_fees = true betyder at gebyrer tæller med i minimum. fee_by_subtotal = [[under_beløb, fragt], ...] bruges, hvis fragten afhænger af varebeløbet. per_bottle_fee = gebyr pr. flaske (fx miljøtillæg). ships_from = land, hvis butikken sender fra udlandet (kan slås fra på siden).",
  "shops": [
   {
    "id": "nemlig",
@@ -111,7 +111,8 @@
    "free_from": 1550,
    "extra_fees": 0,
    "min_order": null,
-   "delivery_note": "DPD hjemmelevering: 75 kr. under 350 kr., 65 kr. fra 350 kr., gratis fra 1.550 kr. Rabatkampagner i kurven (fx '2 for') er ikke medregnet."
+   "ships_from": "Holland",
+   "delivery_note": "Sendes fra Holland; der skal ikke betales ekstra ved levering i Danmark. DPD hjemmelevering: 75 kr. under 350 kr., 65 kr. fra 350 kr., gratis fra 1.550 kr. Rabatkampagner i kurven (fx '2 for') er ikke medregnet."
   },
   {
    "id": "bottlehero",
@@ -258,11 +259,11 @@
    "name": "Whiskyeksperten",
    "url": "https://www.whiskyeksperten.dk",
    "type": "Whisky & spiritus",
-   "fee": 39,
+   "fee": 59,
    "free_from": 999,
    "extra_fees": 0,
    "min_order": null,
-   "delivery_note": "GLS Pakkeshop 39 kr. (GLS til døren 59 kr.), gratis fragt fra 999 kr. (tjekket på /levering 21/12-2026)."
+   "delivery_note": "GLS til døren 59 kr., gratis fra 999 kr. (tjekket på /levering 22/12-2026). GLS Pakkeshop koster 39 kr., men er ikke regnet med."
   }
  ],
  "excluded": [

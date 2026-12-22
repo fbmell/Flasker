@@ -5,7 +5,7 @@ window.flaskerRun = async function () {
   const seen = new Set();
   const dec = s => { const t = document.createElement('textarea'); t.innerHTML = s || ''; return t.value; };
   for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
-    let j; try { j = await (await fetch('/wp-json/wc/store/v1/products?search=' + encodeURIComponent(q) + '&per_page=30')).json(); } catch (e) { continue; }
+    let j; try { j = await (await fetch('/wp-json/wc/store/v1/products?search=' + encodeURIComponent(q) + '&per_page=30')).json(); } catch (e) { flaskerFail(q, e); continue; }
     if (!Array.isArray(j)) continue;
     for (const p of j) {
       if (seen.has(p.id)) continue; seen.add(p.id);

@@ -9,7 +9,7 @@ window.flaskerRun = async function () {
   const page = async (q, p) => new DOMParser().parseFromString(await (await flaskerFetch('/soeg?q=' + encodeURIComponent(q) + (p > 1 ? '&p=' + p : ''))).text(), 'text/html');
   for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
     for (let p = 1; p <= 3; p++) {
-      let doc; try { doc = await page(q, p); } catch (e) { break; }
+      let doc; try { doc = await page(q, p); } catch (e) { flaskerFail(q, e); break; }
       const cards = [...doc.querySelectorAll('a.product')];
       for (const a of cards) {
         const url = a.href.split('?')[0];

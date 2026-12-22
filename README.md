@@ -19,7 +19,7 @@ Kun hjemmelevering (ingen afhentning/click & collect) – undtagen Force Majeure
 | Fil | Indhold |
 |---|---|
 | `index.html` | Hele siden (ren JS, ingen afhængigheder) |
-| `products.json` | De 246 flasker: navn, mærke, kategori, størrelse, søgeord/aliaser og matchregler. Fjern et produkt ved at slette det. Under `groups` står typerne (gin, rom, bourbon, tør vermouth …) og hvilke flasker de omfatter. |
+| `products.json` | De 257 flasker: navn, mærke, kategori, størrelse, søgeord/aliaser og matchregler. Fjern et produkt ved at slette det. Under `groups` står typerne (gin, rom, bourbon, tør vermouth …) og hvilke flasker de omfatter. |
 | `shops.json` | Butikker og fragtregler (ret her, hvis vilkår ændres) + fravalgte butikker med begrundelse |
 | `prices.json` | Priser pr. butik og produkt (pris, mængdepris, url, lager, dato) |
 | `scrape/` | Scrapere til den indbyggede browser i Claude-appen, matcher og `assemble.js` |
@@ -32,7 +32,11 @@ Kun hjemmelevering (ingen afhentning/click & collect) – undtagen Force Majeure
 
 Under kurven er en **sortliste**: mærker, flasker og butikker på den bruges aldrig i beregningen – heller ikke når siden vælger den billigste af en type (der er også et “aldrig …”-link ved flasker, som siden har valgt for en type). Sortlisten gemmes i browseren (localStorage).
 
-**Virkelig gode tilbud lige nu:** Nederst på siden vises flasker, der lige nu er mindst 15 % billigere end butikkens normale pris og samtidig mindst 5 % billigere end den laveste normalpris i alle butikkerne (normalpris = medianen af de priser, Flasker har set de seneste 90 dage; historikken ligger i `data/history.json`). Flasker og butikker på sortlisten vises ikke, og et tilbud med en kendt slutdato forsvinder, når den er passeret.
+**Virkelig gode tilbud lige nu:** Nederst på siden vises flasker, der lige nu er mindst 15 % billigere end butikkens normale pris og samtidig mindst 5 % billigere end den laveste normalpris i alle butikkerne (normalpris = medianen af de priser, Flasker har set, højst 90 dage tilbage – siden viser, hvornår historikken begynder, og butikkens egen normalpris kræver mindst 3 tidligere hentninger; historikken ligger i `data/history.json`). Flasker og butikker på sortlisten vises ikke, og et tilbud med en kendt slutdato forsvinder, når den er passeret.
+
+**Butikker, der sender fra udlandet** (Topdrinks, Holland), er med, fordi der ikke skal betales ekstra ved levering i Danmark. De er mærket i resultatet og kan slås fra under kurven.
+
+**Gamle priser:** Er priserne over 10 dage gamle, advarer siden øverst og skjuler tilbudsboksen.
 
 **Kurv-links:** Ved hver butik i resultatet er der, hvor butikken tillader det, et link der lægger varerne i butikkens egen kurv. Shopify-butikkerne (Bevco, Bottle Hero, Whiskystack, Rombo) får én knap, der åbner kassen med alle varerne og antal. Hos Spitus, Force Majeure (WooCommerce) og Philipson Wine er der et “læg i kurv”-link ved hver vare; de samles i samme kurv. De øvrige butikker (Magento-butikkerne, Nemlig, BilkaToGo, føtex med MitID-alderstjek m.fl.) kan ikke fyldes via et link, så der linkes til varesiderne.
 

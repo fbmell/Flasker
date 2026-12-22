@@ -11,7 +11,7 @@ window.flaskerRun = async function () {
   for (const h of (attr.hits && attr.hits.hits) || []) for (const o of (h._source.options || [])) opts[o.value] = o.label;
   const seen = new Map();
   for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
-    let j; try { j = await post('product/_search?from=0&size=40&_source_include=sku,name,url_path,bottle_size,stock.is_in_stock,status,visibility', { query: { bool: { must: [{ match: { name: { query: q, operator: 'and' } } }], filter: [{ terms: { visibility: [2, 3, 4] } }, { terms: { status: [1] } }] } } }); } catch (e) { continue; }
+    let j; try { j = await post('product/_search?from=0&size=40&_source_include=sku,name,url_path,bottle_size,stock.is_in_stock,status,visibility', { query: { bool: { must: [{ match: { name: { query: q, operator: 'and' } } }], filter: [{ terms: { visibility: [2, 3, 4] } }, { terms: { status: [1] } }] } } }); } catch (e) { flaskerFail(q, e); continue; }
     for (const h of (j.hits && j.hits.hits) || []) {
       const p = h._source;
       if (seen.has(p.sku)) continue;
@@ -26,7 +26,7 @@ window.flaskerRun = async function () {
   const now = new Date();
   for (let i = 0; i < items.length; i += 20) {
     const chunk = items.slice(i, i + 20);
-    let pr; try { pr = await (await fetch('/api/product/prices?skus=' + chunk.map(x => encodeURIComponent(x.p.sku)).join('%2C') + '&currencyCode=DKK&storeId=1&storeCode=default')).json(); } catch (e) { continue; }
+    let pr; try { pr = await (await fetch('/api/product/prices?skus=' + chunk.map(x => encodeURIComponent(x.p.sku)).join('%2C') + '&currencyCode=DKK&storeId=1&storeCode=default')).json(); } catch (e) { flaskerFail('priser', e); continue; }
     const bySku = {}; for (const it of (pr.result && pr.result.items) || []) bySku[it.sku] = it;
     for (const { pid, p, z } of chunk) {
       const it = bySku[p.sku]; if (!it || !it.price) continue;

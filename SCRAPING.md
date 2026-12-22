@@ -32,9 +32,9 @@ Siden (`index.html`) læser kun `products.json`, `shops.json` og `prices.json`. 
    node scrape/assemble.js YYYY-MM-DD
    ```
    Et `must`- eller `not`-mønster i `products.json`, der starter med `raw:`, testes mod butikkens rå navn – fx `raw:\b55\s?%` for at skille Geranium 55 % fra den almindelige, da alkoholprocenter ellers fjernes ved normaliseringen.
-   Den vælger pr. butik og produkt den billigste linje på lager, kontrollerer navnet og størrelsen mod reglerne i `products.json` og skriver, hvad den har droppet. Priser under 35 % af produktets medianpris på tværs af butikkerne droppes også (det er næsten altid tilbehør eller miniaturer). Butikker med `currency` ≠ DKK i `shops.json` (ingen lige nu) omregnes med `rate` og indgår ikke i medianen.
+   Den vælger pr. butik og produkt den billigste linje på lager, kontrollerer navnet og størrelsen mod reglerne i `products.json` og skriver, hvad den har droppet. Priser under 35 % af produktets medianpris på tværs af butikkerne droppes også (det er næsten altid tilbehør eller miniaturer). En pris over 2,25 gange medianen giver en `TJEK`-advarsel (ofte en specialudgave, der er blevet valgt, fordi den almindelige er udsolgt) – linjen beholdes, så ret `not`-listen, hvis den er forkert. Butikker med `currency` ≠ DKK i `shops.json` (ingen lige nu) omregnes med `rate` og indgår ikke i medianen.
    Samtidig opdaterer den `data/history.json` (pris for én flaske på lager pr. produkt, butik og dato, de seneste 120 dage – huller fyldes fra tidligere udgaver af `prices.json` i git) og skriver `deals` i `prices.json`: flasker, der er mindst 15 % (og 20 kr.) under butikkens egen normalpris og mindst 5 % under den laveste normalpris i alle butikker. Normalpris = medianen af de seneste 90 dages priser før i dag. De vises i boksen “Virkelig gode tilbud lige nu” nederst på siden. Commit `data/history.json` sammen med `prices.json`.
-6. Test siden i en headless browser (`python3 -m http.server 8765 --bind 127.0.0.1 &` + `node scrape/tools/test_page.js '<kurv>'`): læg nogle varer i kurven, tjek at der ikke er konsolfejl, og at totaler ser rimelige ud. Efter regelændringer: `node scrape/tools/test_rules.js`.
+6. Test siden i en headless browser (`node scrape/tools/test_page.js '<kurv>'` – starter selv en server på en ledig port): læg nogle varer i kurven, tjek at der ikke er konsolfejl, og at totaler ser rimelige ud. Efter regelændringer: `node scrape/tools/test_rules.js`.
 7. Commit og push til `main` (inkl. `data/raw/`, `data/history.json` og `prices.json`). GitHub Pages opdaterer selv.
 
 ## Butikkerne
@@ -77,10 +77,10 @@ Fragtregler står i `shops.json` (beløb, trin efter varebeløb, gratis-grænse,
 - BilkaToGo: levering 39 kr. + pakkegebyr 39 kr., minimum 500 kr. inkl. gebyrer.
 - Philipson Wine: 79 kr., gratis fra 799 kr.
 - Juul's: hjemmelevering 69 kr., gratis over 500 kr.
-- Whiskyeksperten: GLS Pakkeshop 39 kr. (til døren 59 kr.), gratis fra 999 kr.
+- Whiskyeksperten: GLS til døren 59 kr., gratis fra 999 kr. (pakkeshop 39 kr. er ikke regnet med – siden regner med levering til døren).
 - Whisky.dk: PostNord 49 kr. (≤10 kg) / 99 kr. (≤20 kg) + 59 kr. for omdeling; grundfragten gratis over 899 kr.
 - Bevco: 59 kr. til adresse, gratis over 499 kr.; miljøtillæg 0,69 kr./kg.
-- Topdrinks: 75 kr. under 350 kr., 65 kr. fra 350 kr., gratis fra 1.550 kr.
+- Topdrinks: 75 kr. under 350 kr., 65 kr. fra 350 kr., gratis fra 1.550 kr. Sælgeren er hollandsk (DistrElux B.V.) og sender fra Holland (`ships_from` i `shops.json`), men der skal ikke betales ekstra ved levering i Danmark (bekræftet af Fredrik 22/12-2026).
 - Bottle Hero: altid gratis levering.
 - Spitus: Danske Fragtmænd 69 kr., gratis hjemmelevering fra 999 kr.
 - Barlife: 59 kr. til privatadresse; over 699 kr. 29 kr.

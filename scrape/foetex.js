@@ -31,7 +31,7 @@ window.flaskerRun = async function () {
   const firstSentence = t => (t || '').replace(/\s+/g, ' ').split(/(?<=[a-zæøå0-9])\.\s/i)[0].slice(0, 160);
   const look = async (card) => {
     const id = (card.href.match(/\/(\d+)\/?$/) || [])[1] || '';
-    let d; try { d = new DOMParser().parseFromString(await (await flaskerFetch(card.href)).text(), 'text/html'); } catch (e) { return; }
+    let d; try { d = new DOMParser().parseFromString(await (await flaskerFetch(card.href)).text(), 'text/html'); } catch (e) { flaskerFail(card.href, e); return; }
     const p = [...d.querySelectorAll('script[type="application/ld+json"]')].map(s => { try { return JSON.parse(s.textContent); } catch (e) { return null; } }).find(x => x && x['@type'] === 'Product');
     if (!p) return;
     // Kun varer fra afdelingen Vin & Spiritus (føtex.dk sælger også høretelefoner, legetøj, bøger …)

@@ -89,7 +89,7 @@ async function runShop([shop, bundle, url]) {
     // robot-udfordring? Vent op til 2 min på, at brugeren selv løser den i vinduet – ellers spring over
     for (let k = 0; k < 24; k++) {
       const t = (await page.title()) + ' ' + (await page.evaluate(() => document.body ? document.body.innerText.slice(0, 400) : ''));
-      if (!/just a moment|verify you are human|attention required|bekræft at du er et menneske|captcha/i.test(t)) break;
+      if (!/just a moment|et øjeblik ?(\.\.\.|…)|verify you are human|attention required|bekræft at du er et menneske|captcha/i.test(t)) break;
       if (k === 0) log('robot-udfordring – løs den i vinduet, ellers springes butikken over om 2 min.');
       if (k === 23) throw new Error('robot-udfordring ikke løst'); await sleep(5000);
     }
@@ -110,13 +110,16 @@ async function runShop([shop, bundle, url]) {
     let lines = res === '(ingen)' ? [] : res.split('\n').filter(l => l.trim());
     const file = path.join(RAW, shop + '.txt'); const old = readLines(file);
     let note = '';
+    const errs = await page.evaluate(() => window.__flErr || []);
+    if (errs.length) { note += `, ADVARSEL: ${errs.length} søgninger/sider fejlede`; log(`${errs.length} fejlede: ${errs.slice(0, 8).join(' | ')}`); }
     if (bundle === 'shopify' && old.length) {
       const { kept, gone } = await keepShopifyMissing(page, old, lines);
       lines = lines.concat(kept);
       if (kept.length) note += `, ${kept.length} skjulte (udsolgte) beholdt`;
       if (gone.length) note += `, væk: ${gone.join(' ')}`;
     }
-    if (ONLY.length) { // flet kun de valgte produkter ind
+    if (ONLY.length) { // flet kun de valgte produkter ind (mærke-søgningerne finder også andre flasker – de ville ellers stå dobbelt)
+      lines = lines.filter(l => ONLY.includes(idOf(l)));
       const merged = old.filter(l => !ONLY.includes(idOf(l))).concat(lines);
       fs.writeFileSync(file, merged.join('\n') + '\n');
       results.push([shop, 'ok', `${lines.length} linjer flettet ind${note}`]); log(`flettet ${lines.length} linjer ind i data/raw/${shop}.txt`);

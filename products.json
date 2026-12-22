@@ -400,7 +400,8 @@
      "coca",
      "likor",
      "bourbon",
-     "barrel proof"
+     "barrel proof",
+     "guitar"
     ]
    }
   },
@@ -493,7 +494,9 @@
      "private",
      "wood finish",
      "kentucky mule",
-     "cellar"
+     "cellar",
+     "\\bvip\\b",
+     "bespoke"
     ]
    }
   },
@@ -1399,7 +1402,8 @@
      "tercet",
      "louis",
      "\\bst remy",
-     "saint remy"
+     "saint remy",
+     "vintage"
     ]
    }
   },
@@ -3308,7 +3312,8 @@
      "\\b70\\b",
      "anejo",
      "extra anejo",
-     "cristalino"
+     "cristalino",
+     "rosado"
     ]
    }
   },
@@ -6982,8 +6987,10 @@
     "olmeca-altos-reposado",
     "fortaleza-blanco",
     "clase-azul-reposado",
-    "la-chica-blanco"
-   ]
+    "la-chica-blanco",
+    "ocho-anejo"
+   ],
+   "note": "Tequila Ocho Plata og Reposado (50 cl) er ikke med i tequilatyperne, fordi de sælges i en mindre flaske."
   },
   {
    "id": "tequila-blanco",

@@ -8,12 +8,12 @@ window.flaskerRun = async function () {
   const seen = new Set();
   const sizeOf = t => flaskerSize(t);
   for (const r of flaskerRules()) for (const q of flaskerQueries(r)) {
-    let j; try { j = await (await flaskerFetch('/search/suggest.json?q=' + encodeURIComponent(q) + '&resources[type]=product&resources[limit]=10&resources[options][unavailable_products]=last')).json(); } catch (e) { continue; }
+    let j; try { j = await (await flaskerFetch('/search/suggest.json?q=' + encodeURIComponent(q) + '&resources[type]=product&resources[limit]=10&resources[options][unavailable_products]=last')).json(); } catch (e) { flaskerFail(q, e); continue; }
     for (const p of ((j.resources || {}).results || {}).products || []) {
       if (seen.has(p.handle)) continue; seen.add(p.handle);
       let z = sizeOf(p.title) ?? sizeOf(p.handle.replace(/-/g, ' '));
       if (!flaskerMatch(p.title, z)) continue;
-      let pj; try { pj = await (await flaskerFetch('/products/' + p.handle + '.js')).json(); } catch (e) { continue; }
+      let pj; try { pj = await (await flaskerFetch('/products/' + p.handle + '.js')).json(); } catch (e) { flaskerFail(p.handle, e); continue; }
       const v = (pj.variants || []).find(x => !/kasse|pakke|\d+\s*x|\bstk\b/i.test(x.title)) ;
       if (!v) continue;
       let how = z != null ? 'navn' : '';

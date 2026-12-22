@@ -23,6 +23,7 @@ Skrevet til den næste Claude-session (Flaskers ugentlige kørsel, eller et nyt 
 - **Kun udvalgte produkter:** sæt `window.FLASKER_ONLY = ['id', …]` i samme kald, lige før loader-linjen. Bruges til at hente manglende varer igen og til nye produkter.
 - **Sider, der blokerer eksterne scripts** (Nemlig.com, Uhrskov Vine – loaderen svarer `FEJL TypeError: Failed to fetch`): indsæt koden direkte i to kald. `node scrape/tools/inline.js <scraper> [ids.json] --print 1` giver kald 1 (RULES + et tjeksum-udtryk) og `--print 2` kald 2 (resten). Sammenlign tjeksummen fra siden med den, `inline.js` viser uden `--print` – så ved du, at intet er gået tabt ved indsættelsen. Ved en `FLASKER_ONLY`-kørsel er det nok at indsætte RULES for de valgte produkter (meget kortere).
 - `javascript_tool` afbrydes efter ca. 45 sekunder. Vent derfor højst ~40 sekunder i ét kald (`for (let i = 0; i < 40 && window.__flRes == null; i++) await new Promise(r => setTimeout(r, 1000))`), og brug ellers `sleep 240` i Bash mellem tjek af de langsomme butikker i stedet for mange korte kald.
+- **Fejlede søgninger:** `window.__flErr` er en liste over søgninger og sider, der fejlede. Er den ikke tom, så hent de berørte varer igen (`tools/scrape_local.mjs` skriver den ud som ADVARSEL).
 - **Fremdrift:** `window.__flQ.size` er antallet af søgninger, der er kørt; sammenlign med antallet af unikke søgeord (query + mærke) for de valgte produkter.
 
 ## 3. Resultater ud af browseren
@@ -43,7 +44,7 @@ Skrevet til den næste Claude-session (Flaskers ugentlige kørsel, eller et nyt 
 3. **Store prisændringer**: tjek, om det er et tilbud, der er startet/slut (Nemlig og Bilka/føtex har ugeaviser; se etilbudsavis.dk for perioderne), eller en fejl i scraperen. Eksempel: BilkaToGos udsolgte kort har ingen pris, og scraperen tog "70" fra "70 cl" – det viste sig som Grey Goose til 70 kr.
 4. `node scrape/assemble.js <dato>` og læs advarslerne (droppede linjer, forkerte matches). Målet er 0 advarsler; en advarsel betyder, at en regel eller en låst vare skal rettes.
 5. `node scrape/tools/test_rules.js` efter enhver regelændring (regressionstest i `rule_examples.tsv`; tilføj navne, der har matchet forkert).
-6. Test siden headless: `python3 -m http.server 8765 --bind 127.0.0.1 &` og `NODE_PATH=$(npm root -g) node scrape/tools/test_page.js '<kurv>' <skærmbillede.png>`. Kig på skærmbilledet med Read. Ingen konsolfejl er et krav.
+6. Test siden headless: `NODE_PATH=$(npm root -g) node scrape/tools/test_page.js '<kurv>' <skærmbillede.png>` (starter selv en server på en ledig port). Kig på skærmbilledet med Read. Ingen konsolfejl er et krav.
 7. Commit med en dansk besked, der siger, hvad der er ændret, og hvad der er usikkert. Push til `main`.
 
 ## 5. Nye produkter (udvidelse af sortimentet)
@@ -63,7 +64,7 @@ Skrevet til den næste Claude-session (Flaskers ugentlige kørsel, eller et nyt 
 - **Nemlig.com:** server-renderet søgning (data i `<script id="ng-state">`); blokerer eksterne scripts. Ugeavis man–søn. Lille spiritussortiment.
 - **Bevco:** størrelsen anslås ud fra vægten – forkert for 50 cl-flasker (Nikka From the Barrel blev "70 cl"). Ret linjen eller lås størrelsen.
 - **Whisky.dk:** svarer tomt ved hurtige søgninger, så scraperen holder pauser; fuld kørsel tager omkring en time.
-- **Topdrinks:** blokerer script-tag, men `fetch`+`eval` virker (loaderen klarer det selv).
+- **Topdrinks:** viser en Cloudflare-kontrol i det lokale Chrome-vindue (`tools/scrape_local.mjs`, set 22/12-2026). Omgå den aldrig: løs den selv i vinduet inden for 2 minutter, eller hent butikken i den indbyggede browser, hvor den svarer normalt. Butikken er billigst på omkring halvdelen af flaskerne, så byg ikke nye priser uden den. I den indbyggede browser: blokerer script-tag, men `fetch`+`eval` virker (loaderen klarer det selv).
 - **Uhrskov Vine:** blokerer eksterne scripts; størrelsen hentes fra produktsiden, når den ikke står i navnet.
 
 ## 7. Samarbejdet med brugeren
