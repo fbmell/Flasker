@@ -1,4 +1,4 @@
-# hentet 2026-12-21
+# hentet 2026-12-23
 jw-red|124||1|70|https://www.topdrinks.dk/johnnie-walker-red-label-70cl|Johnnie Walker Red Label 70cl
 jw-black|189||1|70|https://www.topdrinks.dk/johnnie-walker-black-label-70cl|Johnnie Walker Black Label 70cl
 famous-grouse|128||1|70|https://www.topdrinks.dk/famous-grouse-70cl|Famous Grouse 70cl
@@ -21,7 +21,6 @@ ardbeg-uigeadail|537||1|70|https://www.topdrinks.dk/ardbeg-uigeadail-70cl|Ardbeg
 jameson|158||1|70|https://www.topdrinks.dk/jameson-70cl|Jameson 70cl
 jack-daniels|166||1|70|https://www.topdrinks.dk/jack-daniel-s-70cl|Jack Daniel's 70cl
 jack-daniels|166||0|70|https://www.topdrinks.dk/jack-daniel-s-0-7-liter|Jack Daniel's 0.7 liter
-jack-daniels|499||0|70|https://www.topdrinks.dk/jack-daniel-s-guitar-giftbox|Jack Daniel's Guitar Giftbox 70cl
 jim-beam|135||1|70|https://www.topdrinks.dk/jim-beam-70cl|Jim Beam 70cl
 jim-beam-rye|195||1|70|https://www.topdrinks.dk/jim-beam-rye-70cl|Jim Beam RYE 70cl
 bulleit|180||1|70|https://www.topdrinks.dk/bulleit-bourbon-70cl|Bulleit Bourbon 70cl
@@ -42,7 +41,7 @@ gin-mare|281||1|70|https://www.topdrinks.dk/gin-mare-70cl|Gin Mare 70cl
 malfy|195||1|70|https://www.topdrinks.dk/malfy-gin-orginale-70cl|Malfy Gin Orginale 70cl
 tanqueray|136||1|70|https://www.topdrinks.dk/tanqueray-gin-70cl|Tanqueray Gin 70cl
 tanqueray-ten|223||1|70|https://www.topdrinks.dk/tanqueray-ten-0-70-liter-l6450700|Tanqueray Ten 0.70 liter
-tanqueray-sevilla|200||1|70|https://www.topdrinks.dk/tanqueray-flor-de-sevilla-70cl|Tanqueray Flor de Sevilla 70cl
+tanqueray-sevilla|235||0|70|https://www.topdrinks.dk/tanqueray-flor-de-sevilla-70cl|Tanqueray Flor de Sevilla 70cl
 bombay-sapphire|135||1|70|https://www.topdrinks.dk/bombay-sapphire-70cl|Bombay Sapphire 70cl
 hendricks|223||1|70|https://www.topdrinks.dk/hendrick-s-gin-70cl|Hendrick's Gin 70cl 41,4%
 hendricks|242||1|70|https://www.topdrinks.dk/hendrick-s-gin-l0940700|Hendrick's Gin 70cl 44%
@@ -52,7 +51,7 @@ bacardi|119||0|70|https://www.topdrinks.dk/bacardi-carta-blanca-70cl|Bacardi Car
 havana-3|141||0|70|https://www.topdrinks.dk/havana-club-anejo-3-anos-70cl|Havana Club Anejo 3 Anos 70cl
 havana-3|170||1|70|https://www.topdrinks.dk/havana-club-3-anos-0-70-liter|Havana Club 3 Anos 70cl
 havana-7|195||0|70|https://www.topdrinks.dk/havana-club-anejo-7-anos-70cl|Havana Club Anejo 7 Anos 70cl
-havana-7|240||0|70|https://www.topdrinks.dk/havana-club-anejo-7-anos-0-70-liter-l0189400|Havana Club Anejo 7 Anos 0.70 liter
+havana-7|240||1|70|https://www.topdrinks.dk/havana-club-anejo-7-anos-0-70-liter-l0189400|Havana Club Anejo 7 Anos 0.70 liter
 diplomatico|255||1|70|https://www.topdrinks.dk/diplomatico-reserva-exclusiva-70cl|Diplomatico Reserva Exclusiva 70cl
 diplomatico|260||0|70|https://www.topdrinks.dk/diplomatico-reserva-exclusiva-gb-70cl|Diplomatico Reserva Exclusiva 70cl
 diplomatico-mantuano|178||1|70|https://www.topdrinks.dk/diplomatico-mantuano-70cl-l0917100|Diplomatico Mantuano 70cl
@@ -132,7 +131,7 @@ planteray-pineapple|233||1|70|https://www.topdrinks.dk/planteray-pineapple-stigg
 planteray-xo|328||1|70|https://www.topdrinks.dk/planteray-xo-20th-anniversary-gb-0-70-liter|Planteray XO 20Th Anniversary + GB 0.70 liter
 appleton-signature|225||0|70|https://www.topdrinks.dk/appleton-estate-signature-blend-70cl|Appleton Estate Signature Blend 70cl
 appleton-8|270||1|70|https://www.topdrinks.dk/appleton-estate-8-years-reserve-70cl|Appleton Estate 8 Years Reserve 70cl
-el-dorado-12|252||0|70|https://www.topdrinks.dk/el-dorado-12-years-0-7-liter|El Dorado 12 Years 0.7 liter
+el-dorado-12|265||0|70|https://www.topdrinks.dk/el-dorado-12-years-0-7-liter|El Dorado 12 Years 0.7 liter
 el-jimador-blanco|175||1|70|https://www.topdrinks.dk/el-jimador-blanco-70cl|El Jimador Blanco 70cl
 el-jimador-reposado|215||1|70|https://www.topdrinks.dk/el-jimador-reposado-70cl|El Jimador Reposado 70cl
 herradura-plata|325||1|70|https://www.topdrinks.dk/herradura-plata-70cl|Herradura Plata 70cl
@@ -148,9 +147,10 @@ ocho-plata|245||1|50|https://www.topdrinks.dk/tequila-ocho-blanco-plata-terroir-
 ocho-plata|250||0|50|https://www.topdrinks.dk/ocho-tequila-plata-8-0-50-liter|Ocho Tequila Plata 8 0.50 liter
 doorlys-xo|350||1|70|https://www.topdrinks.dk/doorly-s-xo-70cl|Doorly's XO 70cl
 goslings|195||1|70|https://www.topdrinks.dk/gosling-s-black-seal-rum-70cl|Gosling's Black Seal Rum 70cl
+mr-black|260||0|70|https://www.topdrinks.dk/mr-black-cold-brew-coffee-liqueur-70cl|Mr Black Cold Brew Coffee Liqueur 70cl
 smith-cross|240||1|70|https://www.topdrinks.dk/smith-cross-traditional-jamaica-70cl|Smith & Cross Traditional Jamaica 70cl
 wray-nephew|172||1|70|https://www.topdrinks.dk/wray-nephew-white-overproof-rum-nrf|Wray & Nephew White Overproof Rum 70cl
-sailor-jerry|142||0|70|https://www.topdrinks.dk/sailor-jerry-spiced-70cl|Sailor Jerry Spiced 70cl
+sailor-jerry|150||0|70|https://www.topdrinks.dk/sailor-jerry-spiced-70cl|Sailor Jerry Spiced 70cl
 bumbu|230||1|70|https://www.topdrinks.dk/bumbu-70cl|Bumbu 70cl
 olmeca-altos-plata|285||1|70|https://www.topdrinks.dk/olmeca-altos-plata-70cl|Olmeca Altos Plata 70cl
 olmeca-altos-reposado|264||0|70|https://www.topdrinks.dk/olmeca-altos-reposado-70cl|Olmeca Altos Reposado 70cl
@@ -174,7 +174,7 @@ montelobos|375||0|70|https://www.topdrinks.dk/montelobos-mezcal-joven-70cl|Monte
 san-cosme|293||0|70|https://www.topdrinks.dk/san-cosme-mezcal-blanco-70cl|San Cosme Mezcal Blanco 70cl
 ilegal-joven|460||1|70|https://www.topdrinks.dk/ilegal-mezcal-joven-0-70-liter|Ilegal Mezcal Joven 0.70 liter
 nucano-espadin|375||1|70|https://www.topdrinks.dk/nucano-espadin-joven-70cl|Nucano Espadin Joven 70cl
-ojo-de-tigre|485||1|70|https://www.topdrinks.dk/ojo-de-tigre-joven-70cl|Ojo de Tigre Joven 70cl
+ojo-de-tigre|485||0|70|https://www.topdrinks.dk/ojo-de-tigre-joven-70cl|Ojo de Tigre Joven 70cl
 carpano-antica|260||0|100|https://www.topdrinks.dk/antica-formula-carpano-1ltr|Antica Formula Carpano 1ltr
 martini-rosso|70||1|75|https://www.topdrinks.dk/martini-rosso-0-75-liter-l6602100|Martini Rosso 0.75 liter 14.5%
 martini-rosso|85||0|75|https://www.topdrinks.dk/martini-rosso-0-75-liter-l6755600|Martini Rosso 0.75 liter 15%
@@ -192,7 +192,8 @@ dolin-rouge|100||1|75|https://www.topdrinks.dk/dolin-rouge-75cl|Dolin Rouge 75cl
 noilly-prat|100||1|75|https://www.topdrinks.dk/noilly-prat-dry-75cl|Noilly Prat Dry 75cl
 belsazar-dry|140||0|75|https://www.topdrinks.dk/belsazar-dry-0-75-litre|Belsazar Dry 0.75 liter
 noilly-prat-rouge|125||1|75|https://www.topdrinks.dk/noilly-prat-rouge-0-75-liter|Noilly Prat Rouge 75cl
-cocchi-americano-rosa|250||1|75|https://www.topdrinks.dk/cocchi-americano-rosa-0-75-liter-l5687600|Cocchi Americano Rosa 0.75 liter
+cocchi-americano|210||0|75|https://www.topdrinks.dk/cocchi-americano-bianco-0-75-liter-l5687500|Cocchi Americano Bianco 0.75 liter
+cocchi-americano-rosa|200||1|75|https://www.topdrinks.dk/cocchi-americano-rosa-0-75-liter-l5687600|Cocchi Americano Rosa 0.75 liter
 lillet-blanc|123||0|75|https://www.topdrinks.dk/lillet-blanc-75cl|Lillet Blanc 75cl
 lillet-blanc|150||1|75|https://www.topdrinks.dk/lillet-blanc-0-75-liter|Lillet Blanc 0.75 liter
 mancino-bianco|250||0|75|https://www.topdrinks.dk/mancino-vermouth-bianco-ambrato-0-75-liter-l6557800|Mancino Vermouth Bianco Ambrato 0.75 liter
@@ -202,6 +203,7 @@ tullamore-dew|128||0|70|https://www.topdrinks.dk/tullamore-d-e-w-the-legendary-i
 belsazar-red|188||0|75|https://www.topdrinks.dk/belsazar-vermouth-red-75cl|Belsazar Vermouth Red 75cl
 mancino-secco|250||0|75|https://www.topdrinks.dk/mancino-vermouth-secco-0-75-liter-l6478800|Mancino Vermouth Secco 0.75 liter
 angostura-orange|85||1|10|https://www.topdrinks.dk/angostura-bitter-orange-10cl|Angostura Bitter Orange 10cl
+regans-orange|110||0|15|https://www.topdrinks.dk/regans-orange-bitters-0-15-liter-l0038700|Regan's Orange Bitters 0.15 liter
 bols-blue|93||1|70|https://www.topdrinks.dk/bols-blue-curacao-70cl|Bols Blue Curacao 70cl
 luxardo-maraschino|166||1|70|https://www.topdrinks.dk/luxardo-maraschino-nrf-70cl|Luxardo Maraschino 70cl
 chartreuse-green|800||0|70|https://www.topdrinks.dk/chartreuse-green-70cl|Chartreuse Green 70cl
@@ -236,7 +238,7 @@ southern-comfort|112||1|70|https://www.topdrinks.dk/southern-comfort-70cl|Southe
 frangelico|142||1|70|https://www.topdrinks.dk/frangelico-70cl|Frangelico 70cl
 drambuie|185||1|70|https://www.topdrinks.dk/drambuie-70cl|Drambuie 70cl
 tia-maria|139||1|70|https://www.topdrinks.dk/tia-maria-cold-brew-coffee-liqueur-with-vanilla-and-100-arabica-l0507300|Tia Maria 70cl
-metaxa-7|138||0|70|https://www.topdrinks.dk/metaxa-7-70cl|Metaxa 7* 70cl
+metaxa-7|138||1|70|https://www.topdrinks.dk/metaxa-7-70cl|Metaxa 7* 70cl
 cynar|110||1|70|https://www.topdrinks.dk/cynar-artisjokbitter-70cl|Cynar Artisjokbitter 70cl
 suze|125||1|70|https://www.topdrinks.dk/suze-liqueur-de-gentiane-70cl|Suze Liqueur De Gentiane 70cl
 galliano|145||1|70|https://www.topdrinks.dk/galliano-l-autentico-70cl|Galliano L'Autentico 70cl
@@ -251,6 +253,4 @@ flor-de-cana-12|310||0|70|https://www.topdrinks.dk/flor-de-cana-12-years-70cl-l0
 santa-teresa-1796|310||1|70|https://www.topdrinks.dk/santa-teresa-1796-solera-rum-70cl|Santa Teresa 1796 Solera Rum 70cl
 pussers-gunpowder|255||0|70|https://www.topdrinks.dk/pusser-s-navy-rum-gunpowder-proof-70cl|Pusser's Navy Rum Gunpowder Proof 70cl
 select-aperitivo|125||1|70|https://www.topdrinks.dk/pilla-select-aperitivo-0-70-liter|Pilla Select Aperitivo 0.70 liter
-mr-black|260||0|70|https://www.topdrinks.dk/mr-black-cold-brew-coffee-liqueur-70cl|Mr Black Cold Brew Coffee Liqueur 70cl
 leblon|204||1|70|https://www.topdrinks.dk/leblon-cachaca-70cl|Leblon Cachaca 70cl
-regans-orange|110||0|15|https://www.topdrinks.dk/regans-orange-bitters-0-15-liter-l0038700|Regan's Orange Bitters 0.15 liter

@@ -122,7 +122,7 @@ for (const p of Object.keys(H)) {
 // Butikkens egen normalpris skal bygge på mindst MIN_OBS tidligere hentninger.
 // Normalpris = medianen af de priser, Flasker har set i butikken de foregående REF_DAYS dage (kun dage før i dag).
 const curOf = {}; for (const r of out) curOf[r.product + '|' + r.shop] = r;
-const medianOf = a => { const v = [...a].sort((x, y) => x - y); const m = Math.floor(v.length / 2); return v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2; };
+const medianOf = a => { const v = [...a].sort((x, y) => x - y); const m = Math.floor(v.length / 2); return v.length % 2 ? v[m] : v[m - 1]; }; // lige antal: den laveste af de to midterste – et gennemsnit ville være en pris, butikken aldrig har haft
 const refFrom = dayAdd(date, -REF_DAYS);
 // ---------- Tilbud med slutdato ----------
 // Kun priser, butikken selv mærker som tilbud (BilkaToGo/føtex "Skarp pris", Nemlig "Priskup" med førpris), OG som ligger under

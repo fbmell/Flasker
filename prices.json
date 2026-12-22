@@ -8,7 +8,7 @@
   "juuls": "2026-12-22",
   "whiskydk": "2026-12-22",
   "bevco": "2026-12-22",
-  "topdrinks": "2026-12-21",
+  "topdrinks": "2026-12-23",
   "bottlehero": "2026-12-22",
   "spitus": "2026-12-22",
   "barlife": "2026-12-22",
@@ -25,16 +25,6 @@
  "currency": "DKK",
  "history_from": "2026-11-30",
  "deals": [
-  {
-   "product": "casamigos-reposado",
-   "shop": "topdrinks",
-   "price": 310,
-   "url": "https://www.topdrinks.dk/casamigos-reposado-70cl",
-   "normal_here": 515,
-   "normal_elsewhere": 619,
-   "normal_best": 515,
-   "saving_pct": 39.8
-  },
   {
    "product": "bombay-sapphire",
    "shop": "nemlig",
@@ -68,17 +58,6 @@
    "saving_pct": 16
   },
   {
-   "product": "bushmills",
-   "shop": "bilkatogo",
-   "price": 109,
-   "url": "https://www.bilkatogo.dk/produkt/bushmills-irish-whisky/134228/",
-   "normal_here": 129,
-   "normal_elsewhere": 133,
-   "normal_best": 129,
-   "saving_pct": 15.5,
-   "until": "2026-12-24"
-  },
-  {
    "product": "bulldog",
    "shop": "bilkatogo",
    "price": 149,
@@ -109,6 +88,16 @@
    "normal_elsewhere": 549,
    "normal_best": 549,
    "saving_pct": 9.1
+  },
+  {
+   "product": "cocchi-americano-rosa",
+   "shop": "topdrinks",
+   "price": 200,
+   "url": "https://www.topdrinks.dk/cocchi-americano-rosa-0-75-liter-l5687600",
+   "normal_here": 250,
+   "normal_elsewhere": 211.65,
+   "normal_best": 211.65,
+   "saving_pct": 5.5
   }
  ],
  "prices": [
@@ -155,7 +144,7 @@
    "url": "https://www.topdrinks.dk/1800-tequila-reserva-silver-l0529200",
    "name": "1800 Tequila Blanco 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -212,7 +201,7 @@
    "url": "https://www.topdrinks.dk/1800-reposado-70cl",
    "name": "1800 Reposado 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -302,7 +291,7 @@
    "url": "https://www.topdrinks.dk/aalborg-jubileum-akvavit-0-70-liter-l6869800",
    "name": "Aalborg Jubileum Akvavit 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -447,7 +436,7 @@
    "url": "https://www.topdrinks.dk/aalborg-taffel-akvavit-0-70-liter-l6897500",
    "name": "Aalborg Taffel Akvavit 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -577,7 +566,7 @@
    "url": "https://www.topdrinks.dk/absolut-vodka-70cl",
    "name": "Absolut Vodka 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -656,7 +645,7 @@
    "url": "https://www.topdrinks.dk/amaro-montenegro-70cl",
    "name": "Amaro Montenegro 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -689,7 +678,7 @@
    "url": "https://www.topdrinks.dk/amaro-nonino-quintessentia-gb-0-70-liter-l5589300",
    "name": "Amaro Nonino Quintessentia + GB 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -848,7 +837,7 @@
    "url": "https://www.topdrinks.dk/angostura-bitter-20cl",
    "name": "Angostura Bitter 20cl",
    "size_cl": 20,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -950,7 +939,7 @@
    "url": "https://www.topdrinks.dk/angostura-cocoa-bitter-10cl",
    "name": "Angostura Cocoa Bitter 10cl",
    "size_cl": 10,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -1074,7 +1063,7 @@
    "url": "https://www.topdrinks.dk/angostura-bitter-orange-10cl",
    "name": "Angostura Bitter Orange 10cl",
    "size_cl": 10,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -1248,7 +1237,7 @@
    "url": "https://www.topdrinks.dk/aperol-barbieri-70cl",
    "name": "Aperol Barbieri 70cl 11%",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -1328,7 +1317,7 @@
    "url": "https://www.topdrinks.dk/appleton-estate-8-years-reserve-70cl",
    "name": "Appleton Estate 8 Years Reserve 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -1418,7 +1407,7 @@
    "url": "https://www.topdrinks.dk/appleton-estate-signature-blend-70cl",
    "name": "Appleton Estate Signature Blend 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -1553,7 +1542,7 @@
    "url": "https://www.topdrinks.dk/ardbeg-10-years-70cl",
    "name": "Ardbeg 10 Years 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -1688,7 +1677,7 @@
    "url": "https://www.topdrinks.dk/ardbeg-uigeadail-70cl",
    "name": "Ardbeg Uigeadail 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -1777,7 +1766,7 @@
    "url": "https://www.topdrinks.dk/averna-amaro-70cl",
    "name": "Averna Amaro 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -1881,7 +1870,7 @@
    "url": "https://www.topdrinks.dk/aviation-gin-70cl",
    "name": "Aviation Gin 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -2019,7 +2008,7 @@
    "url": "https://www.topdrinks.dk/bacardi-carta-blanca-70cl",
    "name": "Bacardi Carta Blanca 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -2064,7 +2053,7 @@
    "url": "https://www.topdrinks.dk/bacardi-8-years-reserva-ocho-70cl",
    "name": "Bacardi 8 Years Reserva Ocho 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -2199,7 +2188,7 @@
    "url": "https://www.topdrinks.dk/baileys-irish-cream-70cl",
    "name": "Baileys Irish Cream 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -2279,7 +2268,7 @@
    "url": "https://www.topdrinks.dk/ballantine-s-finest-blended-scotch-whisky-l0605800",
    "name": "Ballantine's Finest 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -2359,7 +2348,7 @@
    "url": "https://www.topdrinks.dk/balvenie-12-years-doublewood-70cl",
    "name": "Balvenie 12 Years DoubleWood 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -2449,7 +2438,7 @@
    "url": "https://www.topdrinks.dk/ron-barcelo-imperial-70cl",
    "name": "Ron Barcelo Imperial 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -2517,7 +2506,7 @@
    "url": "https://www.topdrinks.dk/barsol-primero-quebranta-pisco-0-70-liter",
    "name": "Barsol Primero Quebranta Pisco 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -2643,7 +2632,7 @@
    "url": "https://www.topdrinks.dk/beefeater-gin-70cl",
    "name": "Beefeater Gin 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -2687,7 +2676,7 @@
    "url": "https://www.topdrinks.dk/belsazar-dry-0-75-litre",
    "name": "Belsazar Dry 0.75 liter",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -2743,7 +2732,7 @@
    "url": "https://www.topdrinks.dk/belsazar-vermouth-red-75cl",
    "name": "Belsazar Vermouth Red 75cl",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -2974,7 +2963,7 @@
    "url": "https://www.topdrinks.dk/dom-benedictine-70cl",
    "name": "Dom Benedictine 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -3052,7 +3041,7 @@
    "url": "https://www.topdrinks.dk/blanton-s-original-70cl",
    "name": "Blanton's Original 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -3097,7 +3086,7 @@
    "url": "https://www.topdrinks.dk/bols-blue-curacao-70cl",
    "name": "Bols Blue Curacao 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -3224,7 +3213,7 @@
    "url": "https://www.topdrinks.dk/bombay-sapphire-70cl",
    "name": "Bombay Sapphire 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -3492,7 +3481,7 @@
    "url": "https://www.topdrinks.dk/boulard-calvados-grand-solage-70cl",
    "name": "Boulard Calvados Grand Solage 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -3606,7 +3595,7 @@
    "url": "https://www.topdrinks.dk/buffalo-trace-70cl",
    "name": "Buffalo Trace 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -3708,7 +3697,7 @@
    "url": "https://www.topdrinks.dk/bulldog-70cl",
    "name": "Bulldog 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -3843,7 +3832,7 @@
    "url": "https://www.topdrinks.dk/bulleit-bourbon-70cl",
    "name": "Bulleit Bourbon 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -3962,7 +3951,7 @@
    "url": "https://www.topdrinks.dk/bulleit-rye-70cl",
    "name": "Bulleit Rye 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -4068,7 +4057,7 @@
    "url": "https://www.topdrinks.dk/bumbu-70cl",
    "name": "Bumbu 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -4181,7 +4170,7 @@
    "url": "https://www.topdrinks.dk/bushmills-the-original-irish-whiskey-l0611800",
    "name": "Bushmills The Original Irish Whiskey 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -4351,7 +4340,7 @@
    "url": "https://www.topdrinks.dk/campari-bitter-70cl",
    "name": "Campari Bitter 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -4486,7 +4475,7 @@
    "url": "https://www.topdrinks.dk/caol-ila-12-years-70cl",
    "name": "Caol Ila 12 Years 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -4635,7 +4624,7 @@
    "url": "https://www.topdrinks.dk/captain-morgan-spiced-70cl",
    "name": "Captain Morgan Spiced Gold 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -4702,7 +4691,7 @@
    "url": "https://www.topdrinks.dk/antica-formula-carpano-1ltr",
    "name": "Antica Formula Carpano 1ltr",
    "size_cl": 100,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -4802,7 +4791,7 @@
    "url": "https://www.topdrinks.dk/casamigos-blanco-70cl",
    "name": "Casamigos Blanco 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -4870,7 +4859,7 @@
    "url": "https://www.topdrinks.dk/casamigos-mezcal-70cl",
    "name": "Casamigos Mezcal 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -4915,7 +4904,7 @@
    "url": "https://www.topdrinks.dk/casamigos-reposado-70cl",
    "name": "Casamigos Reposado 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -4959,7 +4948,7 @@
    "url": "https://www.topdrinks.dk/cazadores-blanco-70cl",
    "name": "Cazadores Blanco 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "topdrinks",
@@ -4970,7 +4959,7 @@
    "url": "https://www.topdrinks.dk/cazadores-reposado-70cl",
    "name": "Cazadores Reposado 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "barlife",
@@ -5026,7 +5015,7 @@
    "url": "https://www.topdrinks.dk/chambord-liqueur-royale-de-france-50cl",
    "name": "Chambord Liqueur Royale de France 50cl",
    "size_cl": 50,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -5082,7 +5071,7 @@
    "url": "https://www.topdrinks.dk/chartreuse-green-70cl",
    "name": "Chartreuse Green 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -5126,7 +5115,7 @@
    "url": "https://www.topdrinks.dk/chartreuse-yellow-70cl",
    "name": "Chartreuse Yellow 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -5227,7 +5216,7 @@
    "url": "https://www.topdrinks.dk/heering-cherry-70cl",
    "name": "Heering Cherry 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -5332,7 +5321,7 @@
    "url": "https://www.topdrinks.dk/chivas-regal-12-years-70cl",
    "name": "Chivas Regal 12 Years 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -5388,7 +5377,7 @@
    "url": "https://www.topdrinks.dk/clase-azul-reposado-gb-0-7-liter",
    "name": "Clase Azul Reposado + GB 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -5433,7 +5422,7 @@
    "url": "https://www.topdrinks.dk/clement-select-barrel-70cl",
    "name": "Clement Select Barrel 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -5501,6 +5490,17 @@
    "name": "Cocchi Americano Bianco (Vermouth • 75CL • 16,5%)",
    "size_cl": 75,
    "fetched": "2026-12-22"
+  },
+  {
+   "shop": "topdrinks",
+   "product": "cocchi-americano",
+   "price": 210,
+   "tiers": [],
+   "in_stock": false,
+   "url": "https://www.topdrinks.dk/cocchi-americano-bianco-0-75-liter-l5687500",
+   "name": "Cocchi Americano Bianco 0.75 liter",
+   "size_cl": 75,
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -5584,13 +5584,13 @@
   {
    "shop": "topdrinks",
    "product": "cocchi-americano-rosa",
-   "price": 250,
+   "price": 200,
    "tiers": [],
    "in_stock": true,
    "url": "https://www.topdrinks.dk/cocchi-americano-rosa-0-75-liter-l5687600",
    "name": "Cocchi Americano Rosa 0.75 liter",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -5903,7 +5903,7 @@
    "url": "https://www.topdrinks.dk/cointreau-70cl",
    "name": "Cointreau 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -5993,7 +5993,7 @@
    "url": "https://www.topdrinks.dk/corralejo-tequila-reposado-70cl",
    "name": "Corralejo Tequila Reposado 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -6049,7 +6049,7 @@
    "url": "https://www.topdrinks.dk/courvoisier-vs-70cl",
    "name": "Courvoisier VS 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -6093,7 +6093,7 @@
    "url": "https://www.topdrinks.dk/cynar-artisjokbitter-70cl",
    "name": "Cynar Artisjokbitter 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -6127,7 +6127,7 @@
    "url": "https://www.topdrinks.dk/danzka-vodka-1ltr",
    "name": "Danzka Vodka 1ltr",
    "size_cl": 100,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -6229,7 +6229,7 @@
    "url": "https://www.topdrinks.dk/del-maguey-mezcal-vida-70cl",
    "name": "Del Maguey Mezcal Vida 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -6485,7 +6485,7 @@
    "url": "https://www.topdrinks.dk/diplomatico-reserva-exclusiva-70cl",
    "name": "Diplomatico Reserva Exclusiva 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -6622,7 +6622,7 @@
    "url": "https://www.topdrinks.dk/diplomatico-mantuano-70cl-l0917100",
    "name": "Diplomatico Mantuano 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -6712,7 +6712,7 @@
    "url": "https://www.topdrinks.dk/diplomatico-planas-white-70cl",
    "name": "Diplomatico Planas White 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -6846,7 +6846,7 @@
    "url": "https://www.topdrinks.dk/disaronno-originale-0-70-liter-l0140800",
    "name": "Disaronno Originale 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -6947,7 +6947,7 @@
    "url": "https://www.topdrinks.dk/dolin-blanc-75cl",
    "name": "Dolin Blanc 75cl",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -7059,7 +7059,7 @@
    "url": "https://www.topdrinks.dk/dolin-dry-75cl",
    "name": "Dolin Dry 75cl",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -7171,7 +7171,7 @@
    "url": "https://www.topdrinks.dk/dolin-rouge-75cl",
    "name": "Dolin Rouge 75cl",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -7260,7 +7260,7 @@
    "url": "https://www.topdrinks.dk/don-julio-anejo-0-7-liter",
    "name": "Don Julio Anejo 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -7384,7 +7384,7 @@
    "url": "https://www.topdrinks.dk/don-julio-blanco-70cl-l0545500",
    "name": "Don Julio Blanco 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -7464,7 +7464,7 @@
    "url": "https://www.topdrinks.dk/don-julio-reposado-70cl-l0545700",
    "name": "Don Julio Reposado 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -7543,7 +7543,7 @@
    "url": "https://www.topdrinks.dk/don-papa-single-island-rum-gb-0-70-liter-l0183100",
    "name": "Don Papa Single Island Rum + GB 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -7621,7 +7621,7 @@
    "url": "https://www.topdrinks.dk/doorly-s-xo-70cl",
    "name": "Doorly's XO 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -7676,7 +7676,7 @@
    "url": "https://www.topdrinks.dk/drambuie-70cl",
    "name": "Drambuie 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -7800,7 +7800,7 @@
    "url": "https://www.topdrinks.dk/eagle-rare-10-years-single-barrel-70cl",
    "name": "Eagle Rare 10 Years Single Barrel 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -7896,13 +7896,13 @@
   {
    "shop": "topdrinks",
    "product": "el-dorado-12",
-   "price": 252,
+   "price": 265,
    "tiers": [],
    "in_stock": false,
    "url": "https://www.topdrinks.dk/el-dorado-12-years-0-7-liter",
    "name": "El Dorado 12 Years 0.7 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -7957,7 +7957,7 @@
    "url": "https://www.topdrinks.dk/el-jimador-blanco-70cl",
    "name": "El Jimador Blanco 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "barlife",
@@ -7979,7 +7979,7 @@
    "url": "https://www.topdrinks.dk/el-jimador-reposado-70cl",
    "name": "El Jimador Reposado 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -8059,7 +8059,7 @@
    "url": "https://www.topdrinks.dk/elijah-craig-small-batch-70cl",
    "name": "Elijah Craig Small Batch 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -8125,7 +8125,7 @@
    "url": "https://www.topdrinks.dk/espolon-tequila-blanco-70cl",
    "name": "Espolon Tequila Blanco 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -8169,7 +8169,7 @@
    "url": "https://www.topdrinks.dk/espolon-tequila-reposado-70cl",
    "name": "Espolon Tequila Reposado 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -8269,7 +8269,7 @@
    "url": "https://www.topdrinks.dk/famous-grouse-70cl",
    "name": "Famous Grouse 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -8432,7 +8432,7 @@
    "url": "https://www.topdrinks.dk/fernet-branca-70cl-l6064000",
    "name": "Fernet Branca 70cl 35%",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -8510,7 +8510,7 @@
    "url": "https://www.topdrinks.dk/pierre-ferrand-curacao-70cl",
    "name": "Pierre Ferrand Curacao 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -8588,7 +8588,7 @@
    "url": "https://www.topdrinks.dk/finlandia-70cl",
    "name": "Finlandia 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "bottlehero",
@@ -8635,7 +8635,7 @@
    "url": "https://www.topdrinks.dk/flor-de-cana-12-years-gb-0-70-liter-l0112900",
    "name": "Flor De Cana 12 Years + GB 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -8679,7 +8679,7 @@
    "url": "https://www.topdrinks.dk/fords-gin-70cl",
    "name": "Fords Gin 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "barlife",
@@ -8736,7 +8736,7 @@
    "url": "https://www.topdrinks.dk/fortaleza-blanco-70cl",
    "name": "Fortaleza Blanco 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -8842,7 +8842,7 @@
    "url": "https://www.topdrinks.dk/four-roses-70cl",
    "name": "Four Roses 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -8955,7 +8955,7 @@
    "url": "https://www.topdrinks.dk/four-roses-small-batch-70cl",
    "name": "Four Roses Small Batch 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -9045,7 +9045,7 @@
    "url": "https://www.topdrinks.dk/frangelico-70cl",
    "name": "Frangelico 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -9151,7 +9151,7 @@
    "url": "https://www.topdrinks.dk/galliano-l-autentico-70cl",
    "name": "Galliano L'Autentico 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -9650,7 +9650,7 @@
    "url": "https://www.topdrinks.dk/gin-mare-70cl",
    "name": "Gin Mare 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -9775,7 +9775,7 @@
    "url": "https://www.topdrinks.dk/glenfiddich-12-years-70cl",
    "name": "Glenfiddich 12 Years 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -9876,7 +9876,7 @@
    "url": "https://www.topdrinks.dk/the-glenlivet-12-years-double-oak-70cl-l0788900",
    "name": "The Glenlivet 12 Years Double Oak 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -10034,7 +10034,7 @@
    "url": "https://www.topdrinks.dk/gordon-s-gin-70cl",
    "name": "Gordon's Gin 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "barlife",
@@ -10149,7 +10149,7 @@
    "url": "https://www.topdrinks.dk/gosling-s-black-seal-rum-70cl",
    "name": "Gosling's Black Seal Rum 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -10267,7 +10267,7 @@
    "url": "https://www.topdrinks.dk/grand-marnier-rouge-70cl",
    "name": "Grand Marnier Rouge 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -10416,7 +10416,7 @@
    "url": "https://www.topdrinks.dk/grey-goose-berry-rouge-0-70-liter-l0222500",
    "name": "Grey Goose Berry Rouge 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -10685,7 +10685,7 @@
    "url": "https://www.topdrinks.dk/havana-club-3-anos-0-70-liter",
    "name": "Havana Club 3 Anos 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -10834,13 +10834,13 @@
   {
    "shop": "topdrinks",
    "product": "havana-7",
-   "price": 195,
+   "price": 240,
    "tiers": [],
-   "in_stock": false,
-   "url": "https://www.topdrinks.dk/havana-club-anejo-7-anos-70cl",
-   "name": "Havana Club Anejo 7 Anos 70cl",
+   "in_stock": true,
+   "url": "https://www.topdrinks.dk/havana-club-anejo-7-anos-0-70-liter-l0189400",
+   "name": "Havana Club Anejo 7 Anos 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -10896,7 +10896,7 @@
    "url": "https://www.topdrinks.dk/hayman-s-old-tom-s-70cl",
    "name": "Hayman's Old Tom's 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -10952,7 +10952,7 @@
    "url": "https://www.topdrinks.dk/hayman-s-sloe-gin-70cl",
    "name": "Hayman's Sloe Gin 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -11081,7 +11081,7 @@
    "url": "https://www.topdrinks.dk/hendrick-s-gin-70cl",
    "name": "Hendrick's Gin 70cl 41,4%",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -11195,7 +11195,7 @@
    "url": "https://www.topdrinks.dk/hennessy-vs-70cl-l6465600",
    "name": "Hennessy VS 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -11273,7 +11273,7 @@
    "url": "https://www.topdrinks.dk/hennessy-vsop-70cl",
    "name": "Hennessy VSOP 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -11306,7 +11306,7 @@
    "url": "https://www.topdrinks.dk/herradura-plata-70cl",
    "name": "Herradura Plata 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -11339,7 +11339,7 @@
    "url": "https://www.topdrinks.dk/herradura-reposado-70cl",
    "name": "Herradura Reposado 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -11361,7 +11361,7 @@
    "url": "https://www.topdrinks.dk/high-west-double-rye-70cl",
    "name": "High West Double Rye 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -11486,7 +11486,7 @@
    "url": "https://www.topdrinks.dk/highland-park-12-years-70cl",
    "name": "Highland Park 12 Years 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -11542,7 +11542,7 @@
    "url": "https://www.topdrinks.dk/ilegal-mezcal-joven-0-70-liter",
    "name": "Ilegal Mezcal Joven 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -11673,7 +11673,7 @@
    "url": "https://www.topdrinks.dk/jack-daniel-s-70cl",
    "name": "Jack Daniel's 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -11781,7 +11781,7 @@
    "url": "https://www.topdrinks.dk/jagermeister-70cl-l0488700",
    "name": "Jagermeister 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -11902,7 +11902,7 @@
    "url": "https://www.topdrinks.dk/jameson-70cl",
    "name": "Jameson 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -12003,7 +12003,7 @@
    "url": "https://www.topdrinks.dk/jim-beam-70cl",
    "name": "Jim Beam 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -12091,7 +12091,7 @@
    "url": "https://www.topdrinks.dk/jim-beam-rye-70cl",
    "name": "Jim Beam RYE 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -12171,7 +12171,7 @@
    "url": "https://www.topdrinks.dk/jose-cuervo-especial-reposado-0-70-liter",
    "name": "Jose Cuervo Especial Reposado 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -12216,7 +12216,7 @@
    "url": "https://www.topdrinks.dk/jose-cuervo-especial-silver-0-70-liter",
    "name": "Jose Cuervo Especial Silver 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -12307,7 +12307,7 @@
    "url": "https://www.topdrinks.dk/johnnie-walker-black-label-70cl",
    "name": "Johnnie Walker Black Label 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -12411,7 +12411,7 @@
    "url": "https://www.topdrinks.dk/johnnie-walker-red-label-70cl",
    "name": "Johnnie Walker Red Label 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -12567,7 +12567,7 @@
    "url": "https://www.topdrinks.dk/kahlua",
    "name": "Kahlua 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -12635,7 +12635,7 @@
    "url": "https://www.topdrinks.dk/ketel-one-vodka-70cl",
    "name": "Ketel One Vodka 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -12771,7 +12771,7 @@
    "url": "https://www.topdrinks.dk/knob-creek-rye-0-7-liter",
    "name": "Knob Creek RYE 0.7 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -12838,7 +12838,7 @@
    "url": "https://www.topdrinks.dk/kraken-black-spiced-rum-70cl",
    "name": "Kraken Black Spiced Rum 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -13111,7 +13111,7 @@
    "url": "https://www.topdrinks.dk/laphroaig-10-years-70cl",
    "name": "Laphroaig 10 Years 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -13224,7 +13224,7 @@
    "url": "https://www.topdrinks.dk/laphroaig-quarter-cask-70cl",
    "name": "Laphroaig Quarter Cask 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -13280,7 +13280,7 @@
    "url": "https://www.topdrinks.dk/leblon-cachaca-70cl",
    "name": "Leblon Cachaca 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -13364,7 +13364,7 @@
    "url": "https://www.topdrinks.dk/licor-43-70cl",
    "name": "Licor 43 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -13492,7 +13492,7 @@
    "url": "https://www.topdrinks.dk/lillet-blanc-0-75-liter",
    "name": "Lillet Blanc 0.75 liter",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -13600,7 +13600,7 @@
    "url": "https://www.topdrinks.dk/lysholm-linie-akvavit-matured-in-oak-sherry-casks-l0567700",
    "name": "Linie Akvavit Fra Norge 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -13753,7 +13753,7 @@
    "url": "https://www.topdrinks.dk/luxardo-maraschino-nrf-70cl",
    "name": "Luxardo Maraschino 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -13877,7 +13877,7 @@
    "url": "https://www.topdrinks.dk/the-macallan-12-years-double-cask-70cl",
    "name": "The Macallan 12 Years Double Cask 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -13990,7 +13990,7 @@
    "url": "https://www.topdrinks.dk/maker-s-mark-46-0-7-liter",
    "name": "Maker's Mark 46 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -14115,7 +14115,7 @@
    "url": "https://www.topdrinks.dk/maker-s-mark-70cl",
    "name": "Maker's Mark 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -14261,7 +14261,7 @@
    "url": "https://www.topdrinks.dk/malfy-gin-orginale-70cl",
    "name": "Malfy Gin Orginale 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -14386,7 +14386,7 @@
    "url": "https://www.topdrinks.dk/malibu-70cl-2",
    "name": "Malibu 70cl 18%",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -14408,7 +14408,7 @@
    "url": "https://www.topdrinks.dk/mancino-vermouth-bianco-ambrato-0-75-liter-l6557800",
    "name": "Mancino Vermouth Bianco Ambrato 0.75 liter",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "topdrinks",
@@ -14419,7 +14419,7 @@
    "url": "https://www.topdrinks.dk/mancino-vermouth-rosso-amaranto-0-75-liter-l6478600",
    "name": "Mancino Vermouth Rosso Amaranto 0.75 liter",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "barlife",
@@ -14441,7 +14441,7 @@
    "url": "https://www.topdrinks.dk/mancino-vermouth-secco-0-75-liter-l6478800",
    "name": "Mancino Vermouth Secco 0.75 liter",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "bevco",
@@ -14520,7 +14520,7 @@
    "url": "https://www.topdrinks.dk/martell-vs-70cl",
    "name": "Martell VS 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -14553,7 +14553,7 @@
    "url": "https://www.topdrinks.dk/martini-riserva-ambrato-75cl",
    "name": "Martini Riserva Ambrato 75cl",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -14622,7 +14622,7 @@
    "url": "https://www.topdrinks.dk/martini-bianco-0-75-liter-l6602300",
    "name": "Martini Bianco 0.75 liter 14,5%",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -14695,7 +14695,7 @@
    "url": "https://www.topdrinks.dk/martini-extra-dry-75cl",
    "name": "Martini Extra Dry 75cl",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "barlife",
@@ -14717,7 +14717,7 @@
    "url": "https://www.topdrinks.dk/martini-fiero-0-75-liter",
    "name": "Martini Fiero 0.75 liter",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -14761,7 +14761,7 @@
    "url": "https://www.topdrinks.dk/martini-rosato-0-75-liter",
    "name": "Martini Rosato 0.75 liter",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -14857,7 +14857,7 @@
    "url": "https://www.topdrinks.dk/martini-rosso-0-75-liter-l6602100",
    "name": "Martini Rosso 0.75 liter 14.5%",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -14891,7 +14891,7 @@
    "url": "https://www.topdrinks.dk/martini-riserva-speciale-rubino-75cl",
    "name": "Martini Riserva Speciale Rubino 75cl",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -14954,11 +14954,11 @@
    "product": "metaxa-7",
    "price": 138,
    "tiers": [],
-   "in_stock": false,
+   "in_stock": true,
    "url": "https://www.topdrinks.dk/metaxa-7-70cl",
    "name": "Metaxa 7* 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -15059,7 +15059,7 @@
    "url": "https://www.topdrinks.dk/michter-s-bourbon-70cl",
    "name": "Michter's Bourbon 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -15149,7 +15149,7 @@
    "url": "https://www.topdrinks.dk/michters-straight-rye-gb-0-70-liter",
    "name": "Michter's Straight Rye + GB 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -15285,7 +15285,7 @@
    "url": "https://www.topdrinks.dk/monkey-47-50cl",
    "name": "Monkey 47 50cl",
    "size_cl": 50,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -15421,7 +15421,7 @@
    "url": "https://www.topdrinks.dk/monkey-shoulder-70cl",
    "name": "Monkey Shoulder 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -15465,7 +15465,7 @@
    "url": "https://www.topdrinks.dk/montelobos-mezcal-joven-70cl",
    "name": "Montelobos Mezcal Joven 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -15545,7 +15545,7 @@
    "url": "https://www.topdrinks.dk/mount-gay-eclipse-70cl",
    "name": "Mount Gay Eclipse 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -15578,7 +15578,7 @@
    "url": "https://www.topdrinks.dk/mr-black-cold-brew-coffee-liqueur-70cl",
    "name": "Mr Black Cold Brew Coffee Liqueur 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -15681,7 +15681,7 @@
    "url": "https://www.topdrinks.dk/nikka-whisky-from-the-barrel-giftbox-l0680700",
    "name": "Nikka Whisky from The Barrel 50cl",
    "size_cl": 50,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -15808,7 +15808,7 @@
    "url": "https://www.topdrinks.dk/noilly-prat-dry-75cl",
    "name": "Noilly Prat Dry 75cl",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -15841,7 +15841,7 @@
    "url": "https://www.topdrinks.dk/noilly-prat-rouge-0-75-liter",
    "name": "Noilly Prat Rouge 75cl",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "bevco",
@@ -15888,7 +15888,7 @@
    "url": "https://www.topdrinks.dk/nordes-gin-70cl",
    "name": "Nordes Gin 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -15921,7 +15921,7 @@
    "url": "https://www.topdrinks.dk/nucano-espadin-joven-70cl",
    "name": "Nucano Espadin Joven 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "barlife",
@@ -15954,7 +15954,7 @@
    "url": "https://www.topdrinks.dk/oban-14-years-70cl",
    "name": "Oban 14 Years 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -15987,7 +15987,7 @@
    "url": "https://www.topdrinks.dk/tequila-ocho-anejo-0-70-liter",
    "name": "Tequila Ocho Anejo 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -16043,7 +16043,7 @@
    "url": "https://www.topdrinks.dk/tequila-ocho-blanco-plata-terroir-select-0-50-liter-l8008700",
    "name": "Tequila Ocho Blanco Plata Terroir Select 0.50 liter",
    "size_cl": 50,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -16132,7 +16132,7 @@
    "url": "https://www.topdrinks.dk/ocho-reposado-0-5-liter",
    "name": "Ocho Reposado 0.5 liter",
    "size_cl": 50,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -16172,11 +16172,11 @@
    "product": "ojo-de-tigre",
    "price": 485,
    "tiers": [],
-   "in_stock": true,
+   "in_stock": false,
    "url": "https://www.topdrinks.dk/ojo-de-tigre-joven-70cl",
    "name": "Ojo de Tigre Joven 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -16255,7 +16255,7 @@
    "url": "https://www.topdrinks.dk/olmeca-altos-plata-70cl",
    "name": "Olmeca Altos Plata 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -16300,7 +16300,7 @@
    "url": "https://www.topdrinks.dk/olmeca-altos-reposado-70cl",
    "name": "Olmeca Altos Reposado 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -16382,7 +16382,7 @@
    "url": "https://www.topdrinks.dk/olmeca-blanco-0-7-liter",
    "name": "Olmeca Blanco 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -16461,7 +16461,7 @@
    "url": "https://www.topdrinks.dk/patron-anejo-70cl",
    "name": "Patron Anejo 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -16540,7 +16540,7 @@
    "url": "https://www.topdrinks.dk/patron-reposado-70cl",
    "name": "Patron Reposado 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -16651,7 +16651,7 @@
    "url": "https://www.topdrinks.dk/patron-silver-70cl",
    "name": "Patron Silver 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -16730,7 +16730,7 @@
    "url": "https://www.topdrinks.dk/pernod-68-absinthe-70cl",
    "name": "Pernod 68 Absinthe 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -16809,7 +16809,7 @@
    "url": "https://www.topdrinks.dk/peychaud-s-bitter-148ml",
    "name": "Peychaud's Bitter 148ml",
    "size_cl": 14.8,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -16955,7 +16955,7 @@
    "url": "https://www.topdrinks.dk/pimm-s-no-1-70cl",
    "name": "Pimm's No.1 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -17034,7 +17034,7 @@
    "url": "https://www.topdrinks.dk/planteray-3-stars-0-70-liter",
    "name": "Planteray 3 Stars 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -17130,7 +17130,7 @@
    "url": "https://www.topdrinks.dk/planteray-overproof-oftd-0-70-liter",
    "name": "Planteray Overproof O.F.T.D 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -17221,7 +17221,7 @@
    "url": "https://www.topdrinks.dk/planteray-original-dark-0-70-liter",
    "name": "Planteray Original Dark 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -17300,7 +17300,7 @@
    "url": "https://www.topdrinks.dk/planteray-pineapple-stiggins-fancy-0-70-liter",
    "name": "Planteray Pineapple Stiggins Fancy 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -17390,7 +17390,7 @@
    "url": "https://www.topdrinks.dk/planteray-xo-20th-anniversary-gb-0-70-liter",
    "name": "Planteray XO 20Th Anniversary + GB 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -17640,7 +17640,7 @@
    "url": "https://www.topdrinks.dk/punt-e-mes-75cl",
    "name": "Punt E Mes 75cl",
    "size_cl": 75,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -17696,7 +17696,7 @@
    "url": "https://www.topdrinks.dk/pusser-s-navy-rum-gunpowder-proof-70cl",
    "name": "Pusser's Navy Rum Gunpowder Proof 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -17787,7 +17787,7 @@
    "url": "https://www.topdrinks.dk/redbreast-12-years-70cl",
    "name": "Redbreast 12 Years 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -17820,7 +17820,7 @@
    "url": "https://www.topdrinks.dk/regans-orange-bitters-0-15-liter-l0038700",
    "name": "Regan's Orange Bitters 0.15 liter",
    "size_cl": 15,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -17909,7 +17909,7 @@
    "url": "https://www.topdrinks.dk/remy-martin-vsop-70cl",
    "name": "Remy Martin VSOP 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -18045,7 +18045,7 @@
    "url": "https://www.topdrinks.dk/rittenhouse-straight-rye-100-proof-70cl",
    "name": "Rittenhouse Straight Rye 100 Proof 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -18193,7 +18193,7 @@
    "url": "https://www.topdrinks.dk/suntory-roku-the-japanese-craft-gin-l1768400",
    "name": "Suntory Roku Gin 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -18276,13 +18276,13 @@
   {
    "shop": "topdrinks",
    "product": "sailor-jerry",
-   "price": 142,
+   "price": 150,
    "tiers": [],
    "in_stock": false,
    "url": "https://www.topdrinks.dk/sailor-jerry-spiced-70cl",
    "name": "Sailor Jerry Spiced 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -18327,7 +18327,7 @@
    "url": "https://www.topdrinks.dk/san-cosme-mezcal-blanco-70cl",
    "name": "San Cosme Mezcal Blanco 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -18372,7 +18372,7 @@
    "url": "https://www.topdrinks.dk/santa-teresa-1796-solera-rum-70cl",
    "name": "Santa Teresa 1796 Solera Rum 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -18439,7 +18439,7 @@
    "url": "https://www.topdrinks.dk/sazerac-rye-70cl",
    "name": "Sazerac Rye 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -18494,7 +18494,7 @@
    "url": "https://www.topdrinks.dk/pilla-select-aperitivo-0-70-liter",
    "name": "Pilla Select Aperitivo 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "barlife",
@@ -18528,7 +18528,7 @@
    "url": "https://www.topdrinks.dk/sierra-tequila-blanco-0-70-liter",
    "name": "Sierra Tequila Blanco 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -18619,7 +18619,7 @@
    "url": "https://www.topdrinks.dk/sipsmith-london-dry-gin-70cl",
    "name": "Sipsmith London Dry Gin 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -18783,7 +18783,7 @@
    "url": "https://www.topdrinks.dk/smirnoff-red-70cl",
    "name": "Smirnoff Red 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -18851,7 +18851,7 @@
    "url": "https://www.topdrinks.dk/smith-cross-traditional-jamaica-70cl",
    "name": "Smith & Cross Traditional Jamaica 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -18977,7 +18977,7 @@
    "url": "https://www.topdrinks.dk/southern-comfort-70cl",
    "name": "Southern Comfort 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -19055,7 +19055,7 @@
    "url": "https://www.topdrinks.dk/st-germain-elderflower-70cl",
    "name": "St Germain Elderflower 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -19260,7 +19260,7 @@
    "url": "https://www.topdrinks.dk/suntory-whisky-toki-blended-japanese-l0640100",
    "name": "Suntory Toki 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -19339,7 +19339,7 @@
    "url": "https://www.topdrinks.dk/suze-liqueur-de-gentiane-70cl",
    "name": "Suze Liqueur De Gentiane 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskyeksperten",
@@ -19475,7 +19475,7 @@
    "url": "https://www.topdrinks.dk/talisker-10-years-70cl",
    "name": "Talisker 10 Years 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -19565,7 +19565,7 @@
    "url": "https://www.topdrinks.dk/talisker-storm-70cl",
    "name": "Talisker Storm 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -19706,7 +19706,7 @@
    "url": "https://www.topdrinks.dk/tanqueray-gin-70cl",
    "name": "Tanqueray Gin 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -19784,13 +19784,13 @@
   {
    "shop": "topdrinks",
    "product": "tanqueray-sevilla",
-   "price": 200,
+   "price": 235,
    "tiers": [],
-   "in_stock": true,
+   "in_stock": false,
    "url": "https://www.topdrinks.dk/tanqueray-flor-de-sevilla-70cl",
    "name": "Tanqueray Flor de Sevilla 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -19907,7 +19907,7 @@
    "url": "https://www.topdrinks.dk/tanqueray-ten-0-70-liter-l6450700",
    "name": "Tanqueray Ten 0.70 liter",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -20008,7 +20008,7 @@
    "url": "https://www.topdrinks.dk/the-botanist-islay-dry-gin-70cl",
    "name": "The Botanist Islay Dry Gin 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -20085,7 +20085,7 @@
    "url": "https://www.topdrinks.dk/tia-maria-cold-brew-coffee-liqueur-with-vanilla-and-100-arabica-l0507300",
    "name": "Tia Maria 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "vildmedvin",
@@ -20129,7 +20129,7 @@
    "url": "https://www.topdrinks.dk/tito-s-vodka-70cl",
    "name": "Tito's Vodka 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -20255,7 +20255,7 @@
    "url": "https://www.topdrinks.dk/tullamore-d-e-w-the-legendary-irish-whiskey-triple-distilled-l0691500",
    "name": "Tullamore Dew 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -20368,7 +20368,7 @@
    "url": "https://www.topdrinks.dk/taylors-velvet-falernum-70cl",
    "name": "Taylors Velvet Falernum 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -20494,7 +20494,7 @@
    "url": "https://www.topdrinks.dk/wild-turkey-101-proof-70cl",
    "name": "Wild Turkey 101 Proof 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -20571,7 +20571,7 @@
    "url": "https://www.topdrinks.dk/wild-turkey-81-proof-70cl",
    "name": "Wild Turkey 81 Proof 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
@@ -20717,7 +20717,7 @@
    "url": "https://www.topdrinks.dk/woodford-reserve-double-oaked-70cl",
    "name": "Woodford Reserve Double Oaked 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -20820,7 +20820,7 @@
    "url": "https://www.topdrinks.dk/woodford-reserve-distiller-s-select-70cl",
    "name": "Woodford Reserve Distiller's Select 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -20888,7 +20888,7 @@
    "url": "https://www.topdrinks.dk/woodford-reserve-rye-70cl",
    "name": "Woodford Reserve RYE 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "whiskydk",
@@ -20944,7 +20944,7 @@
    "url": "https://www.topdrinks.dk/wray-nephew-white-overproof-rum-nrf",
    "name": "Wray & Nephew White Overproof Rum 70cl",
    "size_cl": 70,
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-23"
   },
   {
    "shop": "uhrskov",
