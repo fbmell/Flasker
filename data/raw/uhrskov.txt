@@ -1,4 +1,4 @@
-# hentet 2026-12-22
+# hentet 2026-12-28
 goslings|279||1|70|https://www.uhrskov-vine.dk/goslings-black-seal-bermuda-black-rum|Goslings Black Seal, Bermuda Black Rum 40% [70 cl, side]
 diplomatico|319||1|70|https://www.uhrskov-vine.dk/diplomatico-reserva-exclusiva-rum-12-ar-venezuela|Diplomatico Reserva Exclusiva Rum 12 år Venezuela 40% [70 cl, side]
 glenfiddich-12|379||1|70|https://www.uhrskov-vine.dk/glenfiddich-12-aar-single-malt-whisky|Glenfiddich 12 år Single Malt Whisky 40% [70 cl, side]
@@ -52,7 +52,7 @@ hennessy-vsop|429||0|70|https://www.uhrskov-vine.dk/hennessy-vsop-cognac|Henness
 remy-vsop|439||1||https://www.uhrskov-vine.dk/remy-martin-vsop-fine-champagne-cognac-40|Rémy Martin VSOP Fine Champagne Cognac, 40%
 patron-reposado|349||0|70|https://www.uhrskov-vine.dk/patron-tequila-reposado-de-agave-mexico-70cl|Patron Tequila Reposado, De Agave, Mexico 40% [70 cl, side]
 wild-turkey-rye|299||1|70|https://www.uhrskov-vine.dk/wild-turkey-kentucky-straight-rye-whiskey-40-5|Wild Turkey, Kentucky Straight Rye Whiskey, 40,5% [70 cl, side]
-planteray-original-dark|219||1|70|https://www.uhrskov-vine.dk/planteray-original-dark|Planteray Original Dark Double Aged Rum 40% [70 cl, side]
+planteray-original-dark|219||0|70|https://www.uhrskov-vine.dk/planteray-original-dark|Planteray Original Dark Double Aged Rum 40% [70 cl, side]
 sipsmith|369||1|70|https://www.uhrskov-vine.dk/sipsmith-london-dry-gin-41-6|Sipsmith London Dry Gin 41,6% [70 cl, side]
 blantons|649||1|70|https://www.uhrskov-vine.dk/blanton-original-single-barrel-bourbon-whiskey-46-70|Blanton's The Original Single Barrel Bourbon Whiskey, 46,50% [70 cl, side]
 stauning-rye|495||1|70|https://www.uhrskov-vine.dk/stauning-rye-floor-malted-whisky|Stauning RYE Floor Malted Danish Rye Whisky 48% 70cl

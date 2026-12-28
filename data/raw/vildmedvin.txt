@@ -1,11 +1,11 @@
-# hentet 2026-12-22
+# hentet 2026-12-28
 monkey-shoulder|299||0|70|https://www.vildmedvin.dk/monkey-shoulder-blended-malt-whiskey|Monkey Shoulder, Blended Malt Whiskey [70 cl]
 talisker-10|349||0|70|https://www.vildmedvin.dk/talisker-10-ars-single-malt|Talisker 10 års Single Malt [70 cl]
 talisker-storm|375||0|70|https://www.vildmedvin.dk/talisker-storm-single-malt|Talisker Storm 70 cl. [70 cl]
 laphroaig-10|369||1|70|https://www.vildmedvin.dk/laphroaig-10-years-old-40-70-cl-2|Laphroaig 10 Years old 40%, 70 cl [70 cl]
 laphroaig-qc|429||0|70|https://www.vildmedvin.dk/laphroaig-quarter-cask-48-70-cl|Laphroaig Quarter Cask 48% 70 cl. [70 cl]
 lagavulin-16|699||0|70|https://www.vildmedvin.dk/lagavulin-aged-16-years-43-70-cl|Lagavulin, Aged 16 Years, 43% 70 cl [70 cl]
-highland-park-12|349||0|70|https://www.vildmedvin.dk/highland-park-12-years-old|Highland Park 12 Years Old [70 cl]
+highland-park-12|349||1|70|https://www.vildmedvin.dk/highland-park-12-years-old|Highland Park 12 Years Old [70 cl]
 ardbeg-10|479||1|70|https://www.vildmedvin.dk/ardbeg-ten-46-70-cl|Ardbeg Ten 46%, 70 cl [70 cl]
 ardbeg-uigeadail|749||1|70|https://www.vildmedvin.dk/ardbeg-uigeadail-70-cl-54-2|Ardbeg Uigeadail 70 cl, 54,2% [70 cl]
 makers-mark|249||1|70|https://www.vildmedvin.dk/undefined|Makers Mark, Kentucky Straight Bourbon [70 cl]

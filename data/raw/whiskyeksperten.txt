@@ -1,4 +1,4 @@
-# hentet 2026-12-22
+# hentet 2026-12-28
 jw-red|159||1|70|https://www.whiskyeksperten.dk/johnnie-walker-red-label-whisky.html|Johnnie Walker Red Label (70 cl, 40%)
 jw-black|249||1|70|https://www.whiskyeksperten.dk/johnnie-walker-black-label-12-aar-whisky.html|Johnnie Walker Black Label 12 År (70 cl, 40%)
 famous-grouse|159||1|70|https://www.whiskyeksperten.dk/famous-grouse-whisky.html|Famous Grouse (70 cl, 40%)
@@ -23,8 +23,8 @@ bulleit-rye|289||1|70|https://www.whiskyeksperten.dk/bulleit-rye-whiskey.html|Bu
 woodford-reserve|319||1|70|https://www.whiskyeksperten.dk/woodford-reserve-whiskey.html|Woodford Reserve Bourbon (70 cl, 43,2%)
 buffalo-trace|229||1|70|https://www.whiskyeksperten.dk/buffalo-trace-whiskey.html|Buffalo Trace (70 cl, 40%)
 tanqueray-ten|279||1|70|https://www.whiskyeksperten.dk/tanqueray-no-ten-gin.html|Tanqueray No. Ten Gin (70 cl, 47,3%)
-tanqueray|179||1|70|https://www.whiskyeksperten.dk/tanqueray-export-strength-43-1-gin.html|Tanqueray Export Strength 43,1% Gin (70 cl, 43,1%)
 tanqueray-sevilla|199||1|70|https://www.whiskyeksperten.dk/tanqueray-flor-de-sevilla-gin.html|Tanqueray Flor de Sevilla (70 cl, 41,3%)
+tanqueray|179||0|70|https://www.whiskyeksperten.dk/tanqueray-export-strength-43-1-gin.html|Tanqueray Export Strength 43,1% Gin (70 cl, 43,1%)
 bombay-sapphire|189||1|70|https://www.whiskyeksperten.dk/bombay-sapphire-gin.html|Bombay Sapphire Gin (70 cl, 40%)
 bombay-bramble|229||0|70|https://www.whiskyeksperten.dk/bombay-bramble-gin.html|Bombay Bramble Gin (70 cl, 37,5%)
 beefeater|179||1|70|https://www.whiskyeksperten.dk/beefeater-gin.html|Beefeater Gin (70 cl, 40%)
@@ -110,7 +110,7 @@ herradura-plata|349||1|70|https://www.whiskyeksperten.dk/herradura-blanco-tequil
 ocho-plata|319||1|50|https://www.whiskyeksperten.dk/ocho-blanco-tequila.html|Ocho Blanco Tequila (50 cl, 40%)
 ocho-reposado|319||1|50|https://www.whiskyeksperten.dk/ocho-reposado-tequila.html|Ocho Reposado Tequila (50 cl, 40%)
 montelobos|449||1|70|https://www.whiskyeksperten.dk/montelobos-joven-mezcal.html|Montelobos Joven Mezcal (70 cl, 43,2%)
-ilegal-joven|439||1|70|https://www.whiskyeksperten.dk/illegal-joven-mezcal.html|Ilegal Joven Mezcal (70 cl, 40%)
+ilegal-joven|439||0|70|https://www.whiskyeksperten.dk/illegal-joven-mezcal.html|Ilegal Joven Mezcal (70 cl, 40%)
 san-cosme|369||1|70|https://www.whiskyeksperten.dk/san-cosme-mezcal.html|San Cosme Mezcal (70 cl, 40%)
 carpano-antica|319||0|100|https://www.whiskyeksperten.dk/carpano-antica-formula-vermouth-1-liter.html|Carpano Antica Formula (1 Liter) (100 cl, 16,5%)
 martini-rosso|79||0|75|https://www.whiskyeksperten.dk/martini-rosso-vermouth.html|Martini Rosso Vermouth (75 cl, 15%)
@@ -168,7 +168,7 @@ cynar|125||1|70|https://www.whiskyeksperten.dk/cynar-liqueur.html|Cynar Liqueur 
 suze|159||1|70|https://www.whiskyeksperten.dk/suze-fransk-aperitif.html|Suze (70 cl, 20%)
 galliano|179||0|70|https://www.whiskyeksperten.dk/galliano-lautentico-likoer.html|Galliano L'Autentico (70 cl, 42,3%)
 flor-de-cana-12|299||0|70|https://www.whiskyeksperten.dk/flor-de-cana-12-aar-rom.html|Flor de Caña 12 År (70 cl, 40%)
-santa-teresa-1796|439||1|70|https://www.whiskyeksperten.dk/santa-teresa-1796-solera-rom.html|Santa Teresa 1796 (70 cl, 40%)
+santa-teresa-1796|439||0|70|https://www.whiskyeksperten.dk/santa-teresa-1796-solera-rom.html|Santa Teresa 1796 (70 cl, 40%)
 hampden-8|499||0|70|https://www.whiskyeksperten.dk/hampden-estate-rum.html|Hampden Estate 8 År Rum (70 cl, 46%)
 clement-select-barrel|249||1|70|https://www.whiskyeksperten.dk/clement-select-barrel-rom.html|Clément Select Barrel (70 cl, 40%)
 derrumbes-durango|529||0|70|https://www.whiskyeksperten.dk/derrumbes-durango-mezcal.html|Derrumbes Durango Mezcal (70 cl, 44,8%)
